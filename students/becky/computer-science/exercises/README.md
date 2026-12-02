@@ -16,6 +16,7 @@ One folder = one exercise (one exercise sheet). Inside: one folder per task, eac
 | 08 | [Methods II](exercise-08-methods-ii/README.md) | 08_1 · 08_2 · 08_3 · 08_4 |
 | 91 | [1D Arrays](exercise-91-1d-arrays/README.md) | 91_1 |
 | 92 | [Conway's Game of Life](exercise-92-conway-s-game-of-life/README.md) | 92_1 · 92_2 · 92_3 · 92_4 |
+| 10 | [Recursion](exercise-10-recursion/README.md) | 10_1 · 10_2 · 10_3 |
 <!-- index:end -->
 
 Back to [Computer Science](../README.md).

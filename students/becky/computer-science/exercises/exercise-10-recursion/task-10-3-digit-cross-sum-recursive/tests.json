@@ -1,0 +1,30 @@
+{
+  "task": "10_3",
+  "tests": [
+    {
+      "name": "sheet example four two one three three",
+      "input": ["42133"],
+      "expect": ["13"]
+    },
+    {
+      "name": "zero has cross-sum zero",
+      "input": ["0"],
+      "expect": ["0"]
+    },
+    {
+      "name": "single digit nine",
+      "input": ["9"],
+      "expect": ["9"]
+    },
+    {
+      "name": "one hundred is one plus two zeros",
+      "input": ["100"],
+      "expect": ["1"]
+    },
+    {
+      "name": "three nines sum to twenty-seven",
+      "input": ["999"],
+      "expect": ["27"]
+    }
+  ]
+}

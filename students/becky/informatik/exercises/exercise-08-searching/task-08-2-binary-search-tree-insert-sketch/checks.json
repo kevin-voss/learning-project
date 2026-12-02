@@ -1,0 +1,38 @@
+{
+  "nextTask": "task-08-3-binary-tree-insert-find-and-two-compare-element",
+  "nextLabel": "Task 08_3 · Binary tree insert find and two-compare element",
+  "parts": [
+    {
+      "id": "tree",
+      "label": "BST shape",
+      "file": "BstInsert.java",
+      "prompt": "After inserts 5, 11, 3, 4, 2, 13 — what is the right child of the root?",
+      "fields": [
+        {
+          "id": "rootRight",
+          "label": "right child of 5",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["11"],
+          "hint": "First larger value after the root is 11."
+        },
+        {
+          "id": "threeRight",
+          "label": "right child of 3",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["4"],
+          "hint": "4 is greater than 3 but still less than 5."
+        },
+        {
+          "id": "elevenRight",
+          "label": "right child of 11",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["13"],
+          "hint": "13 is the only value that goes to the right of 11."
+        }
+      ]
+    }
+  ]
+}

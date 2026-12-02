@@ -1,0 +1,47 @@
+{
+  "nextTask": "task-08-6-array-queue-after-ops",
+  "nextLabel": "Task 08_6 · Array queue after ops",
+  "parts": [
+    {
+      "id": "stack",
+      "label": "Final stack",
+      "file": "ArrayStack.java",
+      "prompt": "After all ops — values at indices 0–2 and pos?",
+      "fields": [
+        {
+          "id": "a0",
+          "label": "array[0]",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["4"]
+        },
+        {
+          "id": "a1",
+          "label": "array[1]",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["12"],
+          "hint": "push(12) runs when pos was 1."
+        },
+        {
+          "id": "a2",
+          "label": "array[2]",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["20"]
+        },
+        {
+          "id": "pos",
+          "label": "pos",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["3"],
+          "hint": "Three values on the stack → next free index 3.",
+          "traps": [
+            { "accept": ["2"], "hint": "With pos=2 only two slots are in use; count 4, 12, 20." }
+          ]
+        }
+      ]
+    }
+  ]
+}

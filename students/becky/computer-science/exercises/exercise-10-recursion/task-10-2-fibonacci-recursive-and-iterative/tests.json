@@ -1,0 +1,41 @@
+{
+  "task": "10_2",
+  "tests": [
+    {
+      "name": "fibonacci zero with both methods",
+      "part": "c",
+      "input": [],
+      "expect": ["recursive 0: 0", "iterative 0: 0"]
+    },
+    {
+      "name": "fibonacci one with both methods",
+      "part": "c",
+      "input": [],
+      "expect": ["recursive 1: 1", "iterative 1: 1"]
+    },
+    {
+      "name": "fibonacci ten matches the sheet sequence",
+      "part": "c",
+      "input": [],
+      "expect": ["recursive 10: 55", "iterative 10: 55"]
+    },
+    {
+      "name": "iterative forty-five is the sheet large example",
+      "part": "d",
+      "input": [],
+      "expect": ["iterative n=45: 1134903170"]
+    },
+    {
+      "name": "naive recursive is slower than the iterative loop",
+      "part": "d",
+      "input": [],
+      "expect": ["recursive slower: true"]
+    },
+    {
+      "name": "recursive demo value at thirty-five",
+      "part": "d",
+      "input": [],
+      "expect": ["recursive n=35: 9227465"]
+    }
+  ]
+}

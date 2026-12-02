@@ -1,0 +1,44 @@
+{
+  "nextTask": "task-08-2-binary-search-tree-insert-sketch",
+  "nextLabel": "Task 08_2 · Binary search tree insert sketch",
+  "parts": [
+    {
+      "id": "seq",
+      "label": "Sequential",
+      "file": "SearchSequential.java",
+      "prompt": "List every comparison (value vs 9) in a sequential search.",
+      "fields": [
+        {
+          "id": "seq",
+          "label": "comparisons",
+          "kind": "text",
+          "placeholder": "1 and 9; 3 and 9; …",
+          "accept": [
+            "1 and 9; 3 and 9; 4 and 9; 5 and 9; 7 and 9; 8 and 9; 9 and 9",
+            "1 und 9; 3 und 9; 4 und 9; 5 und 9; 7 und 9; 8 und 9; 9 und 9"
+          ],
+          "hint": "Walk from the left until you compare with 9 itself."
+        }
+      ]
+    },
+    {
+      "id": "bin",
+      "label": "Binary",
+      "file": "SearchBinary.java",
+      "prompt": "List every comparison (value vs 9) in a binary search.",
+      "fields": [
+        {
+          "id": "bin",
+          "label": "comparisons",
+          "kind": "text",
+          "placeholder": "7 and 9; …",
+          "accept": [
+            "7 and 9; 9 and 9",
+            "7 und 9; 9 und 9"
+          ],
+          "hint": "Middle of nine items is index 4 → 7. Then search only the right half."
+        }
+      ]
+    }
+  ]
+}

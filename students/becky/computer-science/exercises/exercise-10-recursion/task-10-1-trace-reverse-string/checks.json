@@ -1,0 +1,26 @@
+{
+  "nextTask": "task-10-2-fibonacci-recursive-and-iterative",
+  "nextLabel": "Task 10_2 · Fibonacci recursive and iterative",
+  "parts": [
+    {
+      "id": "result",
+      "label": "Final string",
+      "file": "TraceQ.java",
+      "prompt": "What string does q(\"Klausur\") return?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "result of q(\"Klausur\")",
+          "kind": "text",
+          "placeholder": "rusualK",
+          "accept": ["rusualK"],
+          "hint": "Work bottom-up from q(\"\") = \"\". Each step appends the first letter after the answer from the rest.",
+          "traps": [
+            { "accept": ["Klausur"], "hint": "That is the input. The method reverses the letters." },
+            { "accept": ["lausurK"], "hint": "Close — check the order from the deepest call back to the top." }
+          ]
+        }
+      ]
+    }
+  ]
+}

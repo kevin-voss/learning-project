@@ -1,0 +1,51 @@
+{
+  "nextTask": null,
+  "nextLabel": null,
+  "parts": [
+    {
+      "id": "queue",
+      "label": "Final queue",
+      "file": "ArrayQueue.java",
+      "prompt": "After all ops — array slots and s, e?",
+      "fields": [
+        {
+          "id": "a0",
+          "label": "array[0]",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["20"]
+        },
+        {
+          "id": "a2",
+          "label": "array[2]",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["12"]
+        },
+        {
+          "id": "a3",
+          "label": "array[3]",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["5"]
+        },
+        {
+          "id": "s",
+          "label": "s",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["2"],
+          "hint": "Front is 12 at index 2 after the second get."
+        },
+        {
+          "id": "e",
+          "label": "e",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["1"],
+          "hint": "e wrapped after put(5); put(20) then advanced e to 1."
+        }
+      ]
+    }
+  ]
+}

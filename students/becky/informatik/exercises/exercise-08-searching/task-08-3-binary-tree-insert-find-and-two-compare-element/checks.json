@@ -1,0 +1,58 @@
+{
+  "nextTask": "task-08-4-preorder-traversal-output",
+  "nextLabel": "Task 08_4 · Preorder traversal output",
+  "parts": [
+    {
+      "id": "insert17",
+      "label": "Insert 17",
+      "file": "Insert17.java",
+      "prompt": "How many comparisons when inserting 17?",
+      "fields": [
+        {
+          "id": "count",
+          "label": "comparisons",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["2"],
+          "hint": "Compare while walking: 15, then 21."
+        }
+      ]
+    },
+    {
+      "id": "find14",
+      "label": "Find 14",
+      "file": "Find14.java",
+      "prompt": "How many comparisons when finding 14?",
+      "fields": [
+        {
+          "id": "count",
+          "label": "comparisons",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["2"],
+          "hint": "15, then 11 — then you reach 14."
+        }
+      ]
+    },
+    {
+      "id": "twoCompare",
+      "label": "Two compares",
+      "file": "TwoCompare.java",
+      "prompt": "Give one value (>21) that inserts with exactly two comparisons.",
+      "fields": [
+        {
+          "id": "value",
+          "label": "example value",
+          "kind": "number",
+          "placeholder": "0",
+          "accept": ["22", "23", "25", "30", "100"],
+          "hint": "Empty right child of 21 — any integer greater than 21.",
+          "traps": [
+            { "accept": ["18"], "hint": "18 needs a compare with 16 — three comparisons." },
+            { "accept": ["7"], "hint": "7 would compare with 11 and then 2 or 14 — not two." }
+          ]
+        }
+      ]
+    }
+  ]
+}

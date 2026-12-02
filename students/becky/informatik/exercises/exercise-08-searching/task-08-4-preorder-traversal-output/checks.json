@@ -1,0 +1,27 @@
+{
+  "nextTask": "task-08-5-array-stack-after-ops",
+  "nextLabel": "Task 08_5 · Array stack after ops",
+  "parts": [
+    {
+      "id": "preorder",
+      "label": "Preorder",
+      "file": "Preorder.java",
+      "prompt": "Preorder traversal of the tree in the task (use commas or arrows).",
+      "fields": [
+        {
+          "id": "order",
+          "label": "visit order",
+          "kind": "text",
+          "placeholder": "5, 3, 2, …",
+          "accept": [
+            "5, 3, 2, 1, 4, 8, 6, 7, 9",
+            "5 3 2 1 4 8 6 7 9",
+            "5 → 3 → 2 → 1 → 4 → 8 → 6 → 7 → 9",
+            "5->3->2->1->4->8->6->7->9"
+          ],
+          "hint": "Root first, then all of the left subtree, then all of the right."
+        }
+      ]
+    }
+  ]
+}

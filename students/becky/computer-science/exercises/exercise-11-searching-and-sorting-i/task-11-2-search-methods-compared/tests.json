@@ -1,0 +1,65 @@
+{
+  "task": "11_2",
+  "tests": [
+    {
+      "name": "array has one million slots",
+      "part": "a",
+      "input": [],
+      "expect": ["array size: 1000000"]
+    },
+    {
+      "name": "linear finds the first element in one visit",
+      "part": "b",
+      "input": [],
+      "expect": ["linear start", "visits: 1", "index: 0"]
+    },
+    {
+      "name": "linear middle is one past half a million visits",
+      "part": "b",
+      "input": [],
+      "expect": ["linear middle", "visits: 500001", "index: 500000"]
+    },
+    {
+      "name": "linear end visits every slot",
+      "part": "b",
+      "input": [],
+      "expect": ["linear end", "visits: 1000000", "index: 999999"]
+    },
+    {
+      "name": "linear missing walks the whole array",
+      "part": "b",
+      "input": [],
+      "expect": ["linear missing", "visits: 1000000", "index: -1"]
+    },
+    {
+      "name": "binary finds start middle end and missing",
+      "part": "a",
+      "input": [],
+      "expect": ["binary start", "index: 0", "binary middle", "index: 500000", "binary end", "index: 999999", "binary missing", "index: -1"]
+    },
+    {
+      "name": "interpolation finds present values in one visit",
+      "part": "b",
+      "input": [],
+      "expect": ["interpolation start", "visits: 1", "index: 0", "interpolation middle", "visits: 1", "index: 500000", "interpolation end", "visits: 1", "index: 999999"]
+    },
+    {
+      "name": "interpolation missing is not in the array",
+      "part": "a",
+      "input": [],
+      "expect": ["interpolation missing", "index: -1"]
+    },
+    {
+      "name": "binary uses fewer visits than linear at the end",
+      "part": "b",
+      "input": [],
+      "expect": ["binary fewer visits than linear at end: true"]
+    },
+    {
+      "name": "interpolation uses fewer visits than linear at the end",
+      "part": "b",
+      "input": [],
+      "expect": ["interpolation fewer visits than linear at end: true"]
+    }
+  ]
+}

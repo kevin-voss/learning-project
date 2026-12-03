@@ -12,6 +12,7 @@ One folder = one exercise (one exercise sheet). Inside: one folder per task, eac
 | 08 | [Sets and Relations II](exercise-08-sets-and-relations-ii/README.md) | 08_1 · 08_2 · 08_3 · 08_4 |
 | 09 | [Sets and Relations III](exercise-09-sets-and-relations-iii/README.md) | 09_1 · 09_2 · 09_3 · 09_4 |
 | 10 | [Sets and Relations IV](exercise-10-sets-and-relations-iv/README.md) | 10_1 · 10_2 · 10_3 |
+| 11 | [Elementary Number Theory I](exercise-11-elementary-number-theory-i/README.md) | 11_1 · 11_2 · 11_3 · 11_4 · 11_5 |
 <!-- index:end -->
 
 Back to [Mathematical Foundations](../README.md).

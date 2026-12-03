@@ -1,0 +1,29 @@
+{
+  "nextTask": "task-10-2-rle-decode",
+  "nextLabel": "Task 10_2 · RLE decode",
+  "parts": [
+    {
+      "id": "position",
+      "label": "Error position",
+      "prompt": "Row and column of the single bit error (count from 1).",
+      "fields": [
+        {
+          "id": "row",
+          "label": "row",
+          "kind": "text",
+          "placeholder": "3",
+          "accept": ["3", "row 3", "Row 3", "Zeile 3"],
+          "hint": "Which full data row has an odd number of 1s (including column 8)?"
+        },
+        {
+          "id": "col",
+          "label": "column",
+          "kind": "text",
+          "placeholder": "6",
+          "accept": ["6", "column 6", "Column 6", "Spalte 6"],
+          "hint": "Which column 1–7 fails when you add row 5's parity bit?"
+        }
+      ]
+    }
+  ]
+}

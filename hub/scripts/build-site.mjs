@@ -63,7 +63,7 @@ function backHref(file) {
 
 // "Home › sheets › javascript › dom.md": every folder that has a page is a link.
 function crumbs(file) {
-  const parts = file.split('/')
+  const parts = file.split(/[/\\]/)
   const links = parts.slice(0, -1).map((name, i) => {
     const dir = parts.slice(0, i + 1).join('/')
     const page = ['index.html', 'README.md'].some((entry) => existsSync(join(ROOT, dir, entry)))
@@ -113,7 +113,7 @@ function lectureQuiz(file) {
   if (basename(file) !== 'README.md') return null
   const dir = dirname(file)
   if (!existsSync(join(ROOT, dir, 'quiz.json'))) return null
-  const parts = dir.split('/')
+  const parts = dir.split(/[/\\]/)
   if (parts.length !== 5 || parts[0] !== 'students' || parts[3] !== 'quizzes' || !parts[4].startsWith('quiz-')) return null
   const [, student, subject, , folder] = parts
   const number = folder.split('-')[1]

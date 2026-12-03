@@ -1,0 +1,51 @@
+{
+  "parts": [
+    {
+      "id": "codes",
+      "label": "Huffman codes",
+      "prompt": "List each letter and its code (left edge = 0, right = 1). Example: E: 1",
+      "fields": [
+        {
+          "id": "e",
+          "label": "E",
+          "kind": "text",
+          "placeholder": "1",
+          "accept": ["1"],
+          "hint": "Most frequent letter → shortest code."
+        },
+        {
+          "id": "i",
+          "label": "I",
+          "kind": "text",
+          "placeholder": "01",
+          "accept": ["01"],
+          "hint": "Next merge step after R."
+        },
+        {
+          "id": "r",
+          "label": "R",
+          "kind": "text",
+          "placeholder": "001",
+          "accept": ["001"],
+          "hint": "Three bits."
+        },
+        {
+          "id": "u",
+          "label": "U",
+          "kind": "text",
+          "placeholder": "0000",
+          "accept": ["0000"],
+          "hint": "Smallest frequency → longest code (with A)."
+        },
+        {
+          "id": "a",
+          "label": "A",
+          "kind": "text",
+          "placeholder": "0001",
+          "accept": ["0001"],
+          "hint": "Sibling of U under the same parent."
+        }
+      ]
+    }
+  ]
+}

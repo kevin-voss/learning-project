@@ -1,0 +1,45 @@
+{
+  "task": "11_1",
+  "tests": [
+    {
+      "name": "case-sensitive cat hits catalog not CATALOG",
+      "input": [],
+      "expect": ["sensitive cat: catalog @ 3"]
+    },
+    {
+      "name": "ignore-case cat hits CATALOG first",
+      "input": [],
+      "expect": ["ignore-case cat: CATALOG @ 2"]
+    },
+    {
+      "name": "case-sensitive CAT hits CATALOG",
+      "input": [],
+      "expect": ["sensitive CAT: CATALOG @ 2"]
+    },
+    {
+      "name": "substring Pie at the start of the list",
+      "input": [],
+      "expect": ["sensitive Pie: ApplePie @ 0"]
+    },
+    {
+      "name": "missing xyz prints none",
+      "input": [],
+      "expect": ["sensitive xyz: none"]
+    },
+    {
+      "name": "ignore-case DOG hits Dog",
+      "input": [],
+      "expect": ["ignore-case DOG: Dog @ 4"]
+    },
+    {
+      "name": "substring house at the last word",
+      "input": [],
+      "expect": ["sensitive house: doGhouse @ 5"]
+    },
+    {
+      "name": "empty array is none",
+      "input": [],
+      "expect": ["empty array: none"]
+    }
+  ]
+}

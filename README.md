@@ -103,6 +103,6 @@ Type `/` in the Cursor chat. Five commands for students, in the order you need t
 | `/check` | You think it works: it runs your examples and tells you what is good and what to improve |
 | `/done` | You are finished: last check, three questions, then what comes next |
 
-For teachers: `/new-exercise` (an exercise sheet for one student), `/new-quiz` (a lecture PDF becomes a multiple-choice quiz on that lecture's page), and `/new-content` (a lesson, sheet, project or drill, in its one home). Rules: [`.cursor/rules/`](.cursor/rules/) (`tutor.mdc` for the student commands). Skills: `learner-memory`, `caveman`.
+For teachers: `/new-exercise` (an exercise sheet for one student), `/new-quiz` (a lecture PDF becomes a multiple-choice quiz on that lecture's page), `/new-content` (a lesson, sheet, project or drill, in its one home), `/new-vorlesungsnotiz` (new Vorlesungsnotiz in Notion under **Vorlesungsnotizen**). Rules: [`.cursor/rules/`](.cursor/rules/) (`tutor.mdc` for the student commands). Skills: `learner-memory`, `caveman`.
 
 Agents: [`AGENTS.md`](AGENTS.md).

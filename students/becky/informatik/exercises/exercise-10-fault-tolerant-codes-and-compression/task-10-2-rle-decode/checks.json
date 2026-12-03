@@ -1,0 +1,21 @@
+{
+  "nextTask": "task-10-3-huffman-tree-and-codes",
+  "nextLabel": "Task 10_3 · Huffman tree and codes",
+  "parts": [
+    {
+      "id": "decode",
+      "label": "Decoded string",
+      "prompt": "Original string for 1H3A4L5O (no spaces).",
+      "fields": [
+        {
+          "id": "string",
+          "label": "string",
+          "kind": "text",
+          "placeholder": "HAAALLLLOOOOO",
+          "accept": ["HAAALLLLOOOOO"],
+          "hint": "1×H, then 3×A, then 4×L, then 5×O."
+        }
+      ]
+    }
+  ]
+}

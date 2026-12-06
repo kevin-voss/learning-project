@@ -12,10 +12,12 @@ public class LinearSubstringSearch {
     }
 
     public static int linearSubstringSearch(String[] strings, String substring) {
+        //casesensitivity 
         System.out.println("Suche unter beachtung der Groß/Kleinschreibung? y/n: ");
         String caseSensitivityYN = new java.util.Scanner(System.in).nextLine();
         boolean caseSensitivity = (caseSensitivityYN.equals("y")) ? true : false;
 
+        //controlling 
         System.out.println("Suche nach: " + substring);
 
         System.out.print("auf dem Array: ");
@@ -24,17 +26,23 @@ public class LinearSubstringSearch {
             System.out.print(word + "; ");
         }
         System.out.println();
-
+        
+        //linear search for substring
         for (int i = 0; i < strings.length; i++) {
+            //if casesensitivity is important
             if (caseSensitivity) {
+                //return index if subdtring found (1. Word)
                 if (strings[i].contains(substring)) {
                     System.out.println("gefunden: " + strings[i]);
                     return i;
                 }
+            //if casesensitivity is unimportant
             } else {
+                //everything to owercase so casesensitivity is turned off
                 String word = strings[i].toLowerCase();
                 String lowercaseSubstring = substring.toLowerCase();
 
+                //return index if subdtring found (1. Word)
                 if (word.contains(lowercaseSubstring)) {
                     System.out.println("gefunden: " + strings[i]);
                     return i;

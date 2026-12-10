@@ -1,0 +1,53 @@
+{
+  "task": "12_1",
+  "tests": [
+    {
+      "name": "selectionSort sorts the check array descending",
+      "part": "a",
+      "input": [],
+      "expect": ["check selectionSort: 4.0, 3.0, 2.0, 1.5, 1.0,", "check selectionSort descending: true"]
+    },
+    {
+      "name": "insertionSort sorts the check array descending",
+      "part": "a",
+      "input": [],
+      "expect": ["check insertionSort: 4.0, 3.0, 2.0, 1.5, 1.0,", "check insertionSort descending: true"]
+    },
+    {
+      "name": "bubbleSort sorts the check array descending",
+      "part": "a",
+      "input": [],
+      "expect": ["check bubbleSort: 4.0, 3.0, 2.0, 1.5, 1.0,", "check bubbleSort descending: true"]
+    },
+    {
+      "name": "quickSort sorts the check array descending",
+      "part": "a",
+      "input": [],
+      "expect": ["check quickSort: 4.0, 3.0, 2.0, 1.5, 1.0,", "check quickSort descending: true"]
+    },
+    {
+      "name": "mergeSort sorts the check array descending",
+      "part": "a",
+      "input": [],
+      "expect": ["check mergeSort: 4.0, 3.0, 2.0, 1.5, 1.0,", "check mergeSort descending: true"]
+    },
+    {
+      "name": "random array has length 100",
+      "part": "a",
+      "input": [],
+      "expect": ["random size: 100"]
+    },
+    {
+      "name": "random copies are descending for every method",
+      "part": "a",
+      "input": [],
+      "expect": [
+        "random selectionSort descending: true",
+        "random insertionSort descending: true",
+        "random bubbleSort descending: true",
+        "random quickSort descending: true",
+        "random mergeSort descending: true"
+      ]
+    }
+  ]
+}

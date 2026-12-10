@@ -1,0 +1,47 @@
+{
+  "task": "12_2",
+  "tests": [
+    {
+      "name": "array has ten thousand slots",
+      "part": "a",
+      "input": [],
+      "expect": ["array size: 10000"]
+    },
+    {
+      "name": "selectionSort is timed",
+      "part": "a",
+      "input": [],
+      "expect": ["selectionSort ms:", "selectionSort descending: true"]
+    },
+    {
+      "name": "insertionSort is timed",
+      "part": "a",
+      "input": [],
+      "expect": ["insertionSort ms:", "insertionSort descending: true"]
+    },
+    {
+      "name": "bubbleSort is timed",
+      "part": "a",
+      "input": [],
+      "expect": ["bubbleSort ms:", "bubbleSort descending: true"]
+    },
+    {
+      "name": "quickSort is timed",
+      "part": "a",
+      "input": [],
+      "expect": ["quickSort ms:", "quickSort descending: true"]
+    },
+    {
+      "name": "mergeSort is timed",
+      "part": "a",
+      "input": [],
+      "expect": ["mergeSort ms:", "mergeSort descending: true"]
+    },
+    {
+      "name": "all five methods were timed",
+      "part": "a",
+      "input": [],
+      "expect": ["all five timed: true"]
+    }
+  ]
+}

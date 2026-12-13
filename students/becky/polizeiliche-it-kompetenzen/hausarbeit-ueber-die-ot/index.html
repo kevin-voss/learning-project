@@ -28,8 +28,6 @@
     <iframe class="buf" id="bufA" src="slides/slide_01.html" title="Folie" tabindex="-1"></iframe>
     <iframe class="buf off" id="bufB" src="about:blank" title="Folie (Puffer)" tabindex="-1"></iframe>
     <div class="hit" aria-hidden="true">
-      <div class="zone left" id="zl" title="Zurück (←)"></div>
-      <div class="zone right" id="zr" title="Weiter (→)"></div>
     </div>
   </div>
   <div class="hint">← → NAVIGIEREN · G ÜBERSICHT · F VOLLBILD</div>
@@ -225,7 +223,6 @@
     else if (k === 'End') { e.preventDefault(); go(TOTAL - 1); }
   }
   window.addEventListener('keydown', onKey, true);
-  document.addEventListener('keydown', onKey, true);
 
   prevBtn.addEventListener('click', () => { go(cur - 1); keepFocus(); });
   nextBtn.addEventListener('click', () => { go(cur + 1); keepFocus(); });
@@ -235,27 +232,7 @@
       ? document.exitFullscreen()
       : document.documentElement.requestFullscreen().catch(() => {});
   });
-  document.getElementById('zl').addEventListener('click', () => { go(cur - 1); keepFocus(); });
-  document.getElementById('zr').addEventListener('click', () => { go(cur + 1); keepFocus(); });
   overview.addEventListener('click', (e) => { if (e.target === overview) closeOverview(); });
-
-  let tx = null;
-  addEventListener('touchstart', (e) => { tx = e.touches[0].clientX; }, { passive: true });
-  addEventListener('touchend', (e) => {
-    if (tx === null) return;
-    const dx = e.changedTouches[0].clientX - tx;
-    if (Math.abs(dx) > 50) (dx < 0 ? go(cur + 1) : go(cur - 1));
-    tx = null;
-  }, { passive: true });
-
-  let wl = 0;
-  addEventListener('wheel', (e) => {
-    if (overview.classList.contains('open')) return;
-    const now = Date.now();
-    if (now - wl < 400 || Math.abs(e.deltaY) < 20) return;
-    wl = now;
-    go(cur + (e.deltaY > 0 ? 1 : -1));
-  }, { passive: true });
 
   addEventListener('resize', () => {
     if (overview.classList.contains('open')) scaleThumbs();

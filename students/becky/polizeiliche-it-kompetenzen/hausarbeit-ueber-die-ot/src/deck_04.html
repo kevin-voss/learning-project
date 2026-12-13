@@ -317,8 +317,6 @@ document.getElementById('grid').onclick = () => { toggleOverview(); keepFocus();
 document.getElementById('fs').onclick = () => {
   document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {});
 };
-document.getElementById('zl').onclick = () => { go(cur - 1); keepFocus(); };
-document.getElementById('zr').onclick = () => { go(cur + 1); keepFocus(); };
 overview.onclick = e => { if (e.target === overview) closeOverview(); };
 
 function onKey(e) {
@@ -337,25 +335,6 @@ function onKey(e) {
   else if (k === 'End') { e.preventDefault(); go(TOTAL - 1); }
 }
 window.addEventListener('keydown', onKey, true);
-document.addEventListener('keydown', onKey, true);
-
-let tx = null;
-addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
-addEventListener('touchend', e => {
-  if (tx === null) return;
-  const dx = e.changedTouches[0].clientX - tx;
-  if (Math.abs(dx) > 50) (dx < 0 ? go(cur + 1) : go(cur - 1));
-  tx = null;
-}, { passive: true });
-
-let wl = 0;
-addEventListener('wheel', e => {
-  if (overview.classList.contains('open')) return;
-  const now = Date.now();
-  if (now - wl < 400 || Math.abs(e.deltaY) < 20) return;
-  wl = now;
-  go(cur + (e.deltaY > 0 ? 1 : -1));
-}, { passive: true });
 
 window.addEventListener('pointerdown', () => setTimeout(keepFocus, 0), true);
 document.addEventListener('fullscreenchange', keepFocus);

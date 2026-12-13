@@ -64,9 +64,9 @@ VIEWER ENGINE (last <script>)
    the next template into the inactive host with clip-path inset + 40px drift,
    then transitions to inset(0) in 680ms; the old layer fades/blurs out. A
    .beam (white core, red glow) sweeps in the travel direction, synced to the
-   clip edge. Controls: arrows, space, page up/down, home/end, 20%/28% click
-   zones, touch swipe, throttled wheel, G overview grid (16 live thumbs), F
-   fullscreen, Esc. Progress bar + 01/16 counter. Reduced-motion respected.
+   clip edge. Controls: bottom buttons, arrow keys, space, page up/down,
+   home/end, G overview grid (16 live thumbs), F fullscreen, Esc. Progress
+   bar + 01/16 counter. Reduced-motion respected.
 ================================================================================
 -->
 <html lang="de">
@@ -232,11 +232,6 @@ h1,h2,h3{font-family:var(--font-h);font-weight:600;line-height:1.1;letter-spacin
 }
 .host.active{opacity:1;z-index:2;pointer-events:none}
 .host.leaving{opacity:0;z-index:1}
-.hit{position:absolute;inset:0;z-index:5;display:flex}
-.hit .zone{flex:1;height:100%;cursor:pointer}
-.hit .zone:hover{background:rgba(232,234,237,.03)}
-.zone{position:absolute;top:0;bottom:0;width:50%;z-index:5;cursor:pointer}
-.zone.left{left:0}.zone.right{right:0}
 .hint{
   position:absolute;top:16px;right:20px;z-index:6;font-family:var(--font-m);font-size:10px;
   letter-spacing:.15em;color:rgba(154,163,178,.55);pointer-events:none;animation:hintFade 1s ease 4s both;
@@ -598,10 +593,6 @@ body:focus{outline:none}
   <div class="frame" id="frame">
     <div class="host" id="hostA"></div>
     <div class="host" id="hostB"></div>
-    <div class="hit" aria-hidden="true">
-      <div class="zone left" id="zl" title="Zurück (←)"></div>
-      <div class="zone right" id="zr" title="Weiter (→)"></div>
-    </div>
   </div>
   <div class="hint">← → NAVIGIEREN · G ÜBERSICHT · F VOLLBILD</div>
 </div>
@@ -1584,8 +1575,6 @@ document.getElementById('grid').onclick = () => { toggleOverview(); keepFocus();
 document.getElementById('fs').onclick = () => {
   document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {});
 };
-document.getElementById('zl').onclick = () => { go(cur - 1); keepFocus(); };
-document.getElementById('zr').onclick = () => { go(cur + 1); keepFocus(); };
 overview.onclick = e => { if (e.target === overview) closeOverview(); };
 
 function onKey(e) {
@@ -1604,25 +1593,6 @@ function onKey(e) {
   else if (k === 'End') { e.preventDefault(); go(TOTAL - 1); }
 }
 window.addEventListener('keydown', onKey, true);
-document.addEventListener('keydown', onKey, true);
-
-let tx = null;
-addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
-addEventListener('touchend', e => {
-  if (tx === null) return;
-  const dx = e.changedTouches[0].clientX - tx;
-  if (Math.abs(dx) > 50) (dx < 0 ? go(cur + 1) : go(cur - 1));
-  tx = null;
-}, { passive: true });
-
-let wl = 0;
-addEventListener('wheel', e => {
-  if (overview.classList.contains('open')) return;
-  const now = Date.now();
-  if (now - wl < 400 || Math.abs(e.deltaY) < 20) return;
-  wl = now;
-  go(cur + (e.deltaY > 0 ? 1 : -1));
-}, { passive: true });
 
 window.addEventListener('pointerdown', () => setTimeout(keepFocus, 0), true);
 document.addEventListener('fullscreenchange', keepFocus);

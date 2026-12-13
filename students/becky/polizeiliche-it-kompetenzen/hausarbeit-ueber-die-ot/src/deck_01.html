@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<!--
+================================================================================
+REBUILD PROMPT FOR ANOTHER AI AGENT  (reference comment, not rendered)
+================================================================================
+TASK
+Rebuild this presentation as ONE self-contained HTML file (1280x720 fixed canvas),
+German language, classified-dossier aesthetic. The working reference implementation
+is this file itself: design tokens + all slide CSS live in the first <style>,
+all 16 slides live in <template id="t1"> ... <template id="t16">, the icon sprite
+sits at the top of <body>, and the viewer engine is the last <script>.
+
+TOPIC
+"DIE ZUKUNFT DER OPERATIVTECHNIK - der Polizei Niedersachsen".
+Aktenzeichen AKTE 2026 OT-NI, STRENG VERTRAULICH stamp, grain overlay.
+No citation style, no source footers anywhere.
+
+SLIDE ORDER (16)
+ 01 Cover: AKTE 2026 OT-NI / stamp / per-char title / DER POLIZEI NIEDERSACHSEN /
+    noir photo right 42% with radar sweep.
+ 02 Section 01/03: small kicker SPIONAGETECHNIK, big header IM PRIVATEN BEREICH,
+    topics RECHTSRAHMEN - GADGETS, animated "PRIVATE SPY" SVG illustration right.
+ 03 RECHTSRAHMEN: PRIVAT - "Was Privatpersonen erlaubt ist - und was strafbar
+    wird": DSGVO, S 4 BDSG, S 1004 & 823 BGB i.V.m. Art. 2 Abs. 12 GG,
+    SS 22, 23 KunstUrhG, S 201, 201a, 202a StGB + abbreviation footnote.
+ 04 TECHNIK: PRIVAT - "Was Privatpersonen einsetzen koennen": two big cards
+    DIY-PROJEKTE (page 05) and FERTIGWARE (page 06), legal note.
+ 05 DIY deep dive: table of 5 projects with function, price, legal risk.
+ 06 Fertigware deep dive: 4 product cards + criminal-law warning banner.
+ 07 Section 02/03: OPERATIVTECHNIK DER POLIZEI, topics RECHT - TECHNIK.
+ 08 RECHTSRAHMEN: POLIZEI - "An Gesetze gebunden": overview of the four
+    measures (akustisch, TKUE, Post, Mobilfunk) + principles strip.
+ 09 MASSNAHME 01 - Akustische Wohnraumueberwachung, S 100c StPO, waveform.
+ 10 MASSNAHME 02 - Telekommunikationsueberwachung (TKUE): S 100a, 100d, 100e
+    StPO, TKUV, TKG.
+ 11 MASSNAHME 03 - Postbeschlagnahme und Auskunft, S 99 StPO, envelope art.
+ 12 MASSNAHME 04 - Mobilfunk / IMSI-Catcher, S 100i StPO, network diagram.
+ 13 Interview mit OT + "Technik heute - und morgen" (police photo, IM EINSATZ,
+    GEPLANT / DEBATTE).
+ 14 Section 03/03: VERKNUEPFUNG & FAZIT (full-bleed photo, ping rings).
+ 15 Vergleich: Staat vs. Markt (two columns + synthesis line).
+ 16 Fazit "Am Zahn der Zeit?" (2 cards + hero quote).
+
+DESIGN TOKENS
+ --bg:#0B0E14  --bg2:#11161F  --panel:#151B26  --primary:#E8EAED
+ --muted:#9AA3B2  --accent:#D42B2B  --line:rgba(232,234,237,.12)
+ Fonts: Oswald 500/600/700 (headings), Inter 400/500/600 (body),
+ IBM Plex Mono 400/500/600 (labels/numbers). All fonts, the 3 photos and all
+ icons are embedded as base64 / inline SVG: the file needs NO network.
+ Dossier decorations: .stamp, .mono, .kick, .card, .card.accent, .card.glow.
+
+ANIMATION SYSTEM (keep)
+ - Entrance utilities with staggered delays .d1-.d8: .a-up .a-blur .a-zoom
+   .a-inL .a-inR .a-stamp .a-pop .a-wipe .a-wipeR (fill both).
+ - Per-char headline reveal: [data-ch] split into word-grouped .ch spans by
+   initSlide(); [data-chars] is the plain per-char variant.
+ - SVG stroke draw: pathLength="1" + .svg-draw.
+ - Ambient loops: .radar-sweep, .amb-dash, .ping-ring, .amb-blink, .amb-float,
+   .amb-eq, .spy-sweep, .spy-smoke, .spy-glint, .spy-rec.
+ - Every navigation clones the template again, so entrances replay.
+
+VIEWER ENGINE (last <script>)
+ - Two persistent .host layers inside .frame (no DOM churn). go(n,dir) mounts
+   the next template into the inactive host with clip-path inset + 40px drift,
+   then transitions to inset(0) in 680ms; the old layer fades/blurs out. A
+   .beam (white core, red glow) sweeps in the travel direction, synced to the
+   clip edge. Controls: arrows, space, page up/down, home/end, 20%/28% click
+   zones, touch swipe, throttled wheel, G overview grid (16 live thumbs), F
+   fullscreen, Esc. Progress bar + 01/16 counter. Reduced-motion respected.
+================================================================================
+-->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIE ZUKUNFT DER OPERATIVTECHNIK — Präsentation</title>
+<style>
+/* ============================================================
+   FONTS — embedded, no network required
+   ============================================================ */
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:block;src:url(data:font/woff2;base64,__FONT_OSWALD_500__) format('woff2')}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:600;font-display:block;src:url(data:font/woff2;base64,__FONT_OSWALD_600__) format('woff2')}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,__FONT_OSWALD_700__) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,__FONT_INTER_400__) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:block;src:url(data:font/woff2;base64,__FONT_INTER_500__) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:block;src:url(data:font/woff2;base64,__FONT_INTER_600__) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,__FONT_PLEX_400__) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:block;src:url(data:font/woff2;base64,__FONT_PLEX_500__) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:block;src:url(data:font/woff2;base64,__FONT_PLEX_600__) format('woff2')}
+
+/* ============================================================
+   TOKENS / RESET
+   ============================================================ */
+:root{
+  --bg:#0B0E14; --bg2:#11161F; --panel:#151B26;
+  --primary:#E8EAED; --muted:#9AA3B2; --accent:#D42B2B;
+  --accent-soft:rgba(212,43,43,.14); --line:rgba(232,234,237,.12);
+  --glow:rgba(212,43,43,.45);
+  --font-h:'Oswald',sans-serif; --font-b:'Inter',sans-serif; --font-m:'IBM Plex Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden}
+body{
+  background:radial-gradient(1200px 700px at 50% 38%,#101620 0%,#07090D 62%,#05070A 100%);
+  color:var(--primary);font-family:var(--font-b);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+h1,h2,h3{font-family:var(--font-h);font-weight:600;line-height:1.1;letter-spacing:.01em}
+.mono{font-family:var(--font-m);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.red{color:var(--accent)}
+.muted{color:var(--muted)}
+.spacer{flex:1}
+
+/* ============================================================
+   SLIDE CANVAS
+   ============================================================ */
+.slide{
+  position:relative;width:1280px;height:720px;overflow:hidden;
+  background:var(--bg);color:var(--primary);font-family:var(--font-b);
+}
+.slide.grain::after{
+  content:'';position:absolute;inset:0;pointer-events:none;z-index:1;
+  background-image:repeating-linear-gradient(0deg,rgba(232,234,237,.014) 0 1px,transparent 1px 3px);
+}
+.slide>*{position:relative;z-index:2}
+.slide>.grain-fix{position:absolute;z-index:1}
+
+/* ============================================================
+   SHARED COMPONENTS
+   ============================================================ */
+.kick{display:flex;align-items:center;gap:14px;font-family:var(--font-m);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.kick .dash{width:26px;height:2px;background:var(--accent);display:inline-block;flex:none}
+.h1{font-size:46px;line-height:1.12;letter-spacing:.01em;color:var(--primary)}
+.h1.xl{font-size:52px}
+.h1.sm{font-size:42px}
+.lead{font-size:17px;line-height:1.55;color:var(--muted)}
+.card{
+  background:linear-gradient(180deg,rgba(21,27,38,.96),rgba(16,21,31,.96));
+  border:1px solid var(--line);border-radius:6px;
+}
+.card.accent{border-left:3px solid var(--accent)}
+.card.glow{box-shadow:0 0 30px rgba(212,43,43,.10),inset 0 0 40px rgba(212,43,43,.03)}
+.tag{font-family:var(--font-m);font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.tag.muted{color:var(--muted)}
+.body{font-size:16px;line-height:1.55;color:var(--primary)}
+.foot{font-family:var(--font-m);font-size:10.5px;letter-spacing:.04em;line-height:1.65;color:var(--muted)}
+.stamp{
+  display:inline-block;font-family:var(--font-m);font-weight:600;font-size:13px;
+  letter-spacing:.24em;text-transform:uppercase;color:var(--accent);
+  border:2px solid var(--accent);padding:6px 16px;transform:rotate(-4deg);opacity:.92;
+}
+.pill{
+  font-family:var(--font-m);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(212,43,43,.55);border-radius:3px;padding:5px 10px;white-space:nowrap;
+}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic.lg{width:30px;height:30px}
+.ic.xl{width:38px;height:38px}
+.icon-chip{
+  width:52px;height:52px;flex:0 0 52px;display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);border-radius:6px;background:rgba(17,22,31,.9);color:var(--accent);
+}
+
+/* ============================================================
+   ENTRANCE ANIMATIONS
+   ============================================================ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes blurIn{from{opacity:0;filter:blur(14px);transform:translateY(12px) scale(1.02)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes stampIn{0%{opacity:0;transform:rotate(-4deg) scale(2.4)}55%{opacity:1}70%{transform:rotate(-4deg) scale(.94)}100%{opacity:.92;transform:rotate(-4deg) scale(1)}}
+@keyframes popIn{0%{opacity:0;transform:scale(.4) rotate(-8deg)}70%{transform:scale(1.08) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes wipeUp{from{clip-path:inset(100% 0 0 0);transform:translateY(10px)}to{clip-path:inset(0 0 0 0);transform:none}}
+@keyframes wipeRight{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes charIn{from{opacity:0;transform:translateY(.55em) rotate(3deg);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes drawStroke{to{stroke-dashoffset:0}}
+@keyframes radarRot{to{transform:rotate(360deg)}}
+@keyframes ping{0%{transform:scale(.3);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:.12}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes dashFlow{to{stroke-dashoffset:-28}}
+@keyframes eqBounce{0%,100%{transform:scaleY(.22)}50%{transform:scaleY(1)}}
+@keyframes flicker{0%,100%{opacity:1}92%{opacity:1}93%{opacity:.4}94%{opacity:1}97%{opacity:.6}98%{opacity:1}}
+@keyframes slideInL{from{opacity:0;transform:translateX(-44px)}to{opacity:1;transform:none}}
+@keyframes slideInR{from{opacity:0;transform:translateX(44px)}to{opacity:1;transform:none}}
+@keyframes zoomIn{from{opacity:0;transform:scale(.82);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes glint{0%,100%{opacity:.2;transform:scale(.75)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes smokeRise{0%,100%{transform:translateY(0);opacity:.32}50%{transform:translateY(-22px);opacity:.58}}
+@keyframes scanY{to{transform:translateY(4px)}}
+@keyframes beamF{0%{opacity:1;transform:translateX(0)}100%{opacity:1;transform:translateX(1560px)}}
+@keyframes beamR{0%{opacity:1;transform:translateX(1560px)}100%{opacity:1;transform:translateX(0)}}
+@keyframes hintFade{to{opacity:0}}
+
+.a-up{animation:fadeUp .65s cubic-bezier(.22,.8,.3,1) both}
+.a-blur{animation:blurIn .85s cubic-bezier(.22,.8,.3,1) both}
+.a-stamp{animation:stampIn .6s cubic-bezier(.22,.8,.3,1) both}
+.a-pop{animation:popIn .55s cubic-bezier(.34,1.4,.4,1) both}
+.a-wipe{animation:wipeUp .7s cubic-bezier(.22,.8,.3,1) both}
+.a-wipeR{animation:wipeRight .8s cubic-bezier(.22,.8,.3,1) both}
+.a-zoom{animation:zoomIn .75s cubic-bezier(.22,.8,.3,1) both}
+.a-inL{animation:slideInL .65s cubic-bezier(.22,.8,.3,1) both}
+.a-inR{animation:slideInR .65s cubic-bezier(.22,.8,.3,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}
+.d4{animation-delay:.38s}.d5{animation-delay:.5s}.d6{animation-delay:.62s}
+.d7{animation-delay:.74s}.d8{animation-delay:.88s}
+.ch{display:inline-block;animation:charIn .5s cubic-bezier(.22,.8,.3,1) both}
+.svg-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:drawStroke 1.3s cubic-bezier(.22,.8,.3,1) both}
+
+.amb-blink{animation:blink 1.6s steps(1) infinite}
+.amb-float{animation:floaty 5s ease-in-out infinite}
+.amb-flicker{animation:flicker 6s linear infinite}
+.amb-dash{stroke-dasharray:6 8;animation:dashFlow 1.2s linear infinite}
+.amb-eq{animation:eqBounce 1.1s ease-in-out infinite;transform-origin:bottom}
+.ping-ring{position:absolute;border-radius:50%;border:1px solid var(--accent);opacity:0;animation:ping 3s cubic-bezier(.2,.6,.4,1) infinite}
+
+/* ============================================================
+   VIEWER CHROME
+   ============================================================ */
+.stage{position:absolute;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.frame{
+  position:relative;width:1280px;height:720px;flex:none;background:var(--bg);
+  border:1px solid rgba(232,234,237,.14);border-radius:10px;overflow:hidden;
+  box-shadow:0 30px 90px rgba(0,0,0,.68),0 0 0 1px rgba(0,0,0,.45);
+  transform:scale(var(--s,1));transform-origin:center center;
+}
+.frame::after{
+  content:'';position:absolute;inset:0;pointer-events:none;z-index:9;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px);
+}
+.host{
+  position:absolute;inset:0;opacity:0;pointer-events:none;z-index:1;
+  will-change:opacity;backface-visibility:hidden;contain:layout paint style;
+  transition:opacity .18s ease;
+}
+.host.active{opacity:1;z-index:2;pointer-events:none}
+.host.leaving{opacity:0;z-index:1}
+.hit{position:absolute;inset:0;z-index:5;display:flex}
+.hit .zone{flex:1;height:100%;cursor:pointer}
+.hit .zone:hover{background:rgba(232,234,237,.03)}
+.zone{position:absolute;top:0;bottom:0;width:50%;z-index:5;cursor:pointer}
+.zone.left{left:0}.zone.right{right:0}
+.hint{
+  position:absolute;top:16px;right:20px;z-index:6;font-family:var(--font-m);font-size:10px;
+  letter-spacing:.15em;color:rgba(154,163,178,.55);pointer-events:none;animation:hintFade 1s ease 4s both;
+}
+.bar{
+  position:absolute;left:0;right:0;bottom:0;height:56px;z-index:20;display:flex;align-items:center;
+  gap:18px;padding:0 20px;background:rgba(10,13,19,.92);border-top:1px solid var(--line);
+  backdrop-filter:blur(10px);
+}
+.counter{font-family:var(--font-m);font-size:12px;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+.counter b{color:var(--accent);font-weight:600}
+.progress{flex:1;height:3px;background:rgba(232,234,237,.1);border-radius:2px;overflow:hidden}
+.progress>div{height:100%;width:0%;background:var(--accent);border-radius:2px;transition:width .2s ease}
+.btns{display:flex;gap:8px}
+.btn{
+  width:34px;height:34px;border-radius:6px;border:1px solid var(--line);background:transparent;
+  color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:15px;transition:all .15s ease;font-family:var(--font-m);
+}
+.btn:hover{color:var(--primary);border-color:rgba(232,234,237,.35);background:rgba(232,234,237,.06)}
+.btn:active{transform:scale(.92)}
+.btn:disabled{opacity:.35;cursor:default}
+.title{font-family:var(--font-h);font-size:13px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.title .red{color:var(--accent)}
+.overview{position:absolute;inset:0;z-index:30;background:rgba(7,9,13,.975);display:none;padding:34px;overflow:auto}
+.overview.open{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;align-content:center}
+.ov-thumb{
+  aspect-ratio:16/9;border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;
+  position:relative;background:var(--bg);transition:border-color .15s ease,transform .15s ease;
+}
+.ov-thumb:hover{border-color:var(--accent);transform:translateY(-2px)}
+.ov-thumb.current{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.ov-thumb .th-in{position:absolute;top:0;left:0;width:1280px;height:720px;transform-origin:0 0;transform:scale(calc(var(--w,100)/1280));pointer-events:none}
+.ov-thumb .th-in *{animation-iteration-count:1!important;animation-duration:.3s!important;animation-delay:0s!important}
+.ov-thumb span{position:absolute;bottom:5px;left:8px;z-index:2;font-family:var(--font-m);font-size:10px;letter-spacing:.15em;color:var(--muted)}
+body:focus{outline:none}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important}
+  .host{transition:none!important}
+}
+
+/* ============================================================
+   SLIDE 01 — COVER
+   ============================================================ */
+.cover-left{position:absolute;left:0;top:0;bottom:0;width:58%;padding:54px 40px 48px 72px;display:flex;flex-direction:column;z-index:2}
+.cover-title{font-size:62px;line-height:1.08;letter-spacing:.01em;margin-top:26px;min-height:140px}
+.cover-sub{font-family:var(--font-m);font-weight:600;font-size:19px;letter-spacing:.08em;color:var(--accent);margin-top:10px;white-space:nowrap}
+.cover-lead{font-size:18px;line-height:1.6;color:var(--muted);max-width:460px;margin-top:22px}
+.cover-right{position:absolute;right:0;top:0;bottom:0;width:42%;z-index:1}
+.cover-right img{width:100%;height:100%;object-fit:cover;display:block}
+.cover-right::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--bg) 0%,rgba(11,14,20,.12) 34%,rgba(11,14,20,.22) 100%)}
+.radar-wrap{position:absolute;left:50%;top:50%;width:400px;height:400px;transform:translate(-50%,-50%);opacity:.85;z-index:2}
+.radar-svg{width:100%;height:100%;overflow:visible}
+.radar-sweep{transform-box:view-box;transform-origin:center;animation:radarRot 9s linear infinite}
+
+/* ============================================================
+   SLIDE 02 — SECTION 01 + PRIVATE SPY
+   ============================================================ */
+.sec-left{position:absolute;left:0;top:0;bottom:0;width:57%;padding:64px 40px 56px 88px;display:flex;flex-direction:column;justify-content:center;z-index:2}
+.sec-num{display:flex;align-items:baseline;gap:20px}
+.sec-num .big{font-family:var(--font-m);font-weight:600;font-size:150px;line-height:1;color:var(--accent);letter-spacing:-.02em}
+.sec-num .slash{font-family:var(--font-m);font-size:26px;color:var(--muted)}
+.sec-kicker{font-family:var(--font-m);font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);margin-top:26px}
+.sec-title{font-size:58px;line-height:1.1;margin-top:8px}
+.sec-topics{font-family:var(--font-m);font-size:14px;letter-spacing:.14em;color:var(--muted);margin-top:22px;text-transform:uppercase}
+.sec-topics .sep{color:var(--accent);margin:0 12px}
+.sec-art{position:absolute;right:0;top:0;bottom:0;width:43%;z-index:2}
+.spy-stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.spy-svg{width:100%;height:auto;max-height:100%;overflow:visible}
+.spy-live{
+  position:absolute;right:34px;top:48px;display:flex;align-items:center;gap:8px;
+  font-family:var(--font-m);font-size:10px;letter-spacing:.2em;color:var(--accent);
+}
+.spy-live i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--glow);animation:blink 1.4s steps(1) infinite}
+.spy-label{
+  position:absolute;left:42px;bottom:44px;font-family:var(--font-m);font-size:10px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+}
+.spy-label span{color:var(--accent)}
+.spy-sweep{transform-box:view-box;transform-origin:center;animation:radarRot 11s linear infinite}
+.spy-figure{animation:floaty 8s ease-in-out infinite}
+.spy-glint{transform-box:fill-box;transform-origin:center;animation:glint 3.2s ease-in-out infinite}
+.spy-rec{animation:blink 1.2s steps(1) infinite}
+.spy-fov-line{stroke-dasharray:5 7;animation:dashFlow 1.6s linear infinite}
+.spy-smoke{animation:smokeRise 6s ease-in-out infinite}
+.spy-scanlines{animation:scanY 9s linear infinite}
+.spy-dust circle{animation:floaty 6s ease-in-out infinite}
+
+/* ============================================================
+   SLIDE 03 — RECHTSRAHMEN: PRIVAT
+   ============================================================ */
+.pad{padding:52px 72px 34px}
+.law-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;height:440px;margin-top:20px}
+.law-col{display:flex;flex-direction:column;gap:11px}
+.law-card{padding:14px 20px;display:flex;flex-direction:column;justify-content:center;gap:6px;flex:1}
+.law-card p{font-size:14.5px;line-height:1.45;color:var(--primary)}
+.law-card.hot{border-left:3px solid var(--accent);background:linear-gradient(180deg,rgba(212,43,43,.075),rgba(16,21,31,.96))}
+.law-foot{margin-top:10px}
+
+/* ============================================================
+   SLIDE 04 — TECHNIK: PRIVAT (overview)
+   ============================================================ */
+.two-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px;height:444px}
+.bigcard{padding:28px 32px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.bigcard .watermark{position:absolute;right:18px;bottom:10px;color:rgba(212,43,43,.07);font-family:var(--font-m);font-size:150px;font-weight:600;line-height:1;pointer-events:none}
+.bigcard h2{font-size:34px;margin-top:16px;position:relative}
+.bigcard p{font-size:15.5px;line-height:1.55;color:var(--muted);margin-top:10px;max-width:420px;position:relative}
+.bigcard .meta{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;position:relative}
+.bigcard .go{margin-top:14px;font-family:var(--font-m);font-size:11px;letter-spacing:.16em;color:var(--accent);position:relative}
+.bigcard .go .ar{display:inline-block;margin-left:6px}
+.examples{margin-top:12px;display:flex;flex-direction:column;gap:5px;position:relative}
+.examples div{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted);border-bottom:1px solid rgba(232,234,237,.06);padding-bottom:5px}
+.examples b{color:var(--primary);font-weight:500}
+.bottom-note{
+  margin-top:14px;display:flex;align-items:center;gap:12px;font-family:var(--font-m);
+  font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+}
+.bottom-note .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--glow);flex:none}
+.bottom-note b{color:var(--primary);font-weight:500}
+
+/* ============================================================
+   SLIDE 05 — DIY
+   ============================================================ */
+.tbl{display:flex;flex-direction:column;margin-top:20px}
+.trow{display:grid;grid-template-columns:42px 260px 1fr 104px 248px;align-items:center;gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+.trow.head{border-top:none;padding:0 0 10px}
+.trow .idx{font-family:var(--font-m);font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.trow .pname{font-family:var(--font-h);font-size:20px;color:var(--primary);line-height:1.2}
+.trow .pdesc{font-size:14px;line-height:1.45;color:var(--muted)}
+.trow .price{font-family:var(--font-m);font-size:13.5px;font-weight:600;color:var(--accent)}
+.trow .legal{font-size:12px;line-height:1.4;color:var(--muted)}
+.tbl-note{margin-top:12px}
+.insight{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.insight div{border-left:2px solid var(--accent);padding-left:14px}
+.insight b{font-family:var(--font-m);font-size:21px;font-weight:600;color:var(--primary);display:block;line-height:1.1}
+.insight span{font-family:var(--font-m);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ============================================================
+   SLIDE 06 — FERTIGWARE
+   ============================================================ */
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.prod{padding:22px 24px;display:flex;gap:18px;align-items:flex-start;min-height:196px}
+.prod .icon-chip{width:46px;height:46px;flex:0 0 46px}
+.prod h3{font-size:20px;line-height:1.2}
+.prod p{font-size:14px;line-height:1.5;color:var(--muted);margin-top:6px}
+.prod .price{margin-top:8px;font-family:var(--font-m);font-size:12px;letter-spacing:.06em;color:var(--accent)}
+.warn{
+  margin-top:18px;padding:16px 22px;display:flex;align-items:center;gap:16px;
+  border:1px solid rgba(212,43,43,.4);border-left:3px solid var(--accent);border-radius:6px;
+  background:linear-gradient(90deg,rgba(212,43,43,.10),rgba(212,43,43,.02));
+}
+.warn p{font-size:14px;line-height:1.5;color:var(--primary)}
+.warn b{font-family:var(--font-m);color:var(--accent)}
+
+/* ============================================================
+   SLIDE 07 — SECTION 02
+   ============================================================ */
+.sec-center{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:70px 88px;z-index:2}
+
+/* ============================================================
+   SLIDE 04 — chips
+   ============================================================ */
+.chip{
+  font-family:var(--font-m);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:5px 9px;white-space:nowrap;
+}
+
+/* ============================================================
+   SLIDE 08 — MODULES / PRINCIPLES
+   ============================================================ */
+.mod-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.mod{padding:22px 26px;display:flex;gap:16px;align-items:flex-start;min-height:182px}
+.mod .n{font-family:var(--font-m);font-size:13px;color:var(--accent);letter-spacing:.1em;padding-top:3px;flex:none}
+.mod h3{font-size:21px;line-height:1.2}
+.mod p{font-size:14px;line-height:1.5;color:var(--muted);margin-top:7px}
+.principles{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:18px;
+  padding:16px 22px;border:1px solid var(--line);border-radius:6px;background:rgba(21,27,38,.5);
+}
+.principles span{font-family:var(--font-m);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.principles b{color:var(--primary);font-weight:500}
+
+/* ============================================================
+   SLIDE 09 / 12 — ACOUSTIC + INFO BLOCKS
+   ============================================================ */
+.ac-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:36px;margin-top:22px;height:466px}
+.ac-block{padding:14px 0;border-top:1px solid var(--line)}
+.ac-block p{font-size:14.5px;line-height:1.55;color:var(--muted);margin-top:6px}
+.ac-note{
+  margin-top:14px;display:flex;align-items:flex-start;gap:12px;padding:14px 18px;
+  border:1px solid rgba(212,43,43,.3);border-left:3px solid var(--accent);border-radius:6px;
+  background:linear-gradient(90deg,rgba(212,43,43,.07),rgba(212,43,43,.01));
+  font-size:13px;line-height:1.5;color:var(--primary);
+}
+.ac-note .ic{width:20px;height:20px;margin-top:1px}
+.ac-visual{padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
+.big-law{font-family:var(--font-m);font-size:58px;font-weight:600;color:var(--accent);line-height:1;margin-top:6px}
+.wave{display:flex;align-items:flex-end;gap:4px;height:170px;margin-top:18px}
+.wave i{
+  flex:1;height:calc(var(--h) * 1%);
+  background:linear-gradient(to top,rgba(212,43,43,.10),rgba(212,43,43,.85));
+  animation:eqBounce 1.15s ease-in-out infinite;transform-origin:bottom;
+  animation-delay:calc(var(--i) * .055s);
+}
+.ac-quote{font-family:var(--font-h);font-weight:500;font-size:18px;line-height:1.4;color:var(--primary);margin-top:16px}
+
+/* ============================================================
+   SLIDE 10 — TKÜ
+   ============================================================ */
+.tk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.tk-card{padding:22px 22px;min-height:225px;display:flex;flex-direction:column}
+.tk-card h3{font-size:24px;margin-top:8px}
+.tk-card p{font-size:13.5px;line-height:1.55;color:var(--muted);margin-top:8px}
+.tk-grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.tk-card2{padding:18px 22px;min-height:148px;display:flex;flex-direction:column;justify-content:center}
+.tk-card2 h3{font-size:18px;margin-top:6px}
+.tk-card2 p{font-size:13px;line-height:1.5;color:var(--muted);margin-top:5px}
+.flow{display:flex;align-items:center;gap:12px;margin-top:16px;font-family:var(--font-m);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.flow b{color:var(--primary);font-weight:500}
+.flow .ar{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+/* ============================================================
+   SLIDE 11 — POST
+   ============================================================ */
+.post-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;margin-top:22px;height:452px}
+.post-block{padding:14px 0;border-top:1px solid var(--line)}
+.post-block p{font-size:14px;line-height:1.55;color:var(--muted);margin-top:6px}
+.post-list{margin-top:14px;display:flex;flex-direction:column;gap:9px}
+.post-list div{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.post-list .ic{width:17px;height:17px;color:var(--accent)}
+.env{position:relative;display:flex;align-items:center;justify-content:center;padding:18px}
+.env-svg{width:100%;height:auto;max-height:100%}
+.env-stamp{transform-box:fill-box;transform-origin:center;animation:stampIn .7s cubic-bezier(.22,.8,.3,1) both;animation-delay:.5s}
+.env-caption{
+  position:absolute;left:0;right:0;bottom:14px;text-align:center;
+  font-family:var(--font-m);font-size:9.5px;letter-spacing:.16em;color:var(--muted);
+}
+
+/* ============================================================
+   SLIDE 12 — IMSI
+   ============================================================ */
+.imsi-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:20px;height:456px}
+.imsi-visual{display:flex;align-items:center;justify-content:center;padding:14px}
+.imsi-svg{width:100%;height:auto;max-height:100%}
+.svg-ping{transform-box:fill-box;transform-origin:center;animation:ping 3s cubic-bezier(.2,.6,.4,1) infinite}
+.imsi-right{display:flex;flex-direction:column;justify-content:flex-start;padding-top:6px}
+
+/* ============================================================
+   SLIDE 13 — INTERVIEW
+   ============================================================ */
+.int-photo{position:absolute;left:0;top:0;bottom:0;width:36%;overflow:hidden}
+.int-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.int-photo-grad{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(11,14,20,.82) 0%,rgba(11,14,20,.10) 42%,rgba(11,14,20,.16) 100%),
+             linear-gradient(to right,rgba(11,14,20,.1),rgba(11,14,20,.35));
+}
+.int-photo-label{position:absolute;left:32px;bottom:26px;font-size:10.5px;color:var(--primary)}
+.int-right{position:absolute;right:0;top:0;bottom:0;width:64%;padding:48px 64px 34px 54px;display:flex;flex-direction:column}
+.int-card{padding:18px 24px;margin-top:16px;display:flex;flex-direction:column;gap:6px}
+.int-badge{display:flex;align-items:center;gap:8px;font-family:var(--font-m);font-size:10.5px;letter-spacing:.18em;color:var(--accent)}
+.int-badge .ic{width:16px;height:16px}
+.int-quote{font-family:var(--font-h);font-weight:500;font-size:21px;line-height:1.38;color:var(--primary)}
+.int-sub{font-family:var(--font-m);font-size:10.5px;letter-spacing:.08em;color:var(--muted)}
+.int-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:16px}
+.int-list{margin-top:8px;display:flex;flex-direction:column;gap:7px}
+.int-list div{display:flex;align-items:center;gap:9px;font-size:13.5px;line-height:1.4;color:var(--primary)}
+.int-list .ic{width:17px;height:17px;color:var(--accent)}
+.int-foot{
+  margin-top:auto;display:flex;align-items:center;gap:16px;padding:14px 18px;
+  border:1px solid var(--line);border-radius:6px;background:rgba(21,27,38,.5);
+}
+.int-foot p{font-size:13.5px;line-height:1.45;color:var(--primary)}
+.int-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.int-stats div{border-left:2px solid var(--accent);padding-left:12px}
+.int-stats b{font-family:var(--font-m);font-size:20px;font-weight:600;color:var(--primary);display:block;line-height:1.1}
+.int-stats span{font-family:var(--font-m);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ============================================================
+   SLIDE 14 — SECTION 03
+   ============================================================ */
+.bleed{position:absolute;inset:0;z-index:0}
+.bleed img{width:100%;height:100%;object-fit:cover;display:block}
+.bleed-grad{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(to right,rgba(11,14,20,.93) 0%,rgba(11,14,20,.78) 42%,rgba(11,14,20,.50) 100%),
+             linear-gradient(to top,rgba(11,14,20,.80),rgba(11,14,20,.18) 55%,rgba(11,14,20,.38));
+}
+.chapter-title{
+  font-family:var(--font-h);font-weight:700;font-size:62px;line-height:1.1;
+  text-transform:uppercase;color:var(--primary);white-space:nowrap;margin-top:26px;
+}
+.bleed-ping{position:absolute;left:70%;top:38%;width:12px;height:12px;z-index:2}
+.bleed-ping .dot{position:absolute;inset:0;border-radius:50%;background:var(--accent);opacity:.9}
+
+/* ============================================================
+   SLIDE 15 — VERGLEICH
+   ============================================================ */
+.cmp{display:grid;grid-template-columns:1fr 1px 1fr;gap:0 44px;margin-top:26px}
+.cmp-head{font-family:var(--font-m);font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--primary);padding-bottom:14px}
+.cmp-head.red{color:var(--accent)}
+.cmp-row{display:flex;align-items:baseline;gap:16px;padding:21px 0;border-top:1px solid var(--line)}
+.cmp-label{font-family:var(--font-h);font-weight:600;font-size:18px;text-transform:uppercase;letter-spacing:.03em;color:var(--primary);flex:0 0 120px;line-height:1.3}
+.cmp-val{font-size:15.5px;line-height:1.45;color:var(--muted)}
+.cmp-div{background:linear-gradient(to bottom,transparent,rgba(212,43,43,.55) 30%,rgba(212,43,43,.55) 70%,transparent)}
+
+/* ============================================================
+   SLIDE 16 — FAZIT
+   ============================================================ */
+.fazit-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}
+.fazit-cards .card{padding:20px 24px}
+.fazit-cards .q{font-family:var(--font-h);font-weight:600;font-size:19px;text-transform:uppercase;letter-spacing:.03em;color:var(--primary);line-height:1.3}
+.fazit-cards .a{font-size:15px;line-height:1.5;color:var(--muted);margin-top:7px}
+.fazit-quote{font-family:var(--font-h);font-weight:600;font-size:50px;line-height:1.28;color:var(--primary);text-align:center}
+.fazit-strip{display:flex;justify-content:center;gap:14px;margin-top:30px;font-family:var(--font-m);font-size:10.5px;letter-spacing:.16em;color:var(--muted)}
+.fazit-strip .sep{color:var(--accent)}
+.fazit-close{margin-top:24px;text-align:center;font-size:14px;line-height:1.5;color:var(--muted)}
+</style>
+</head>
+<body tabindex="-1">
+
+<!-- ============ ICON SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 7h3l2-3h8l2 3h3v12H3z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+<symbol id="i-usb" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="20" rx="2"/><path d="M12 2v4M10 6h4M10 18h4M12 18v4"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8 16a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+<symbol id="i-gavel" viewBox="0 0 24 24"><path d="M14 4l6 6M12 6l6 6M4 20l7-7M3 21h9"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-tower" viewBox="0 0 24 24"><path d="M12 21V9M8 21l4-12 4 12M9 13h6"/><path d="M6 7a8 8 0 0 1 12 0M8.5 9.5a5 5 0 0 1 7 0"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7h4v6H7a4 4 0 0 1 0-8M17 7h4v6h-4a4 4 0 0 1 0-8"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 9v5M12 17h.01"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 7"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+</defs>
+</svg>
+
+<!-- ============ VIEWER ============ -->
+<div class="stage" id="stage">
+  <div class="frame" id="frame">
+    <div class="host" id="hostA"></div>
+    <div class="host" id="hostB"></div>
+    <div class="hit" aria-hidden="true">
+      <div class="zone left" id="zl" title="Zurück (←)"></div>
+      <div class="zone right" id="zr" title="Weiter (→)"></div>
+    </div>
+  </div>
+  <div class="hint">← → NAVIGIEREN · G ÜBERSICHT · F VOLLBILD</div>
+</div>
+
+<div class="overview" id="overview" aria-hidden="true"></div>
+
+<div class="bar">
+  <div class="title">DIE ZUKUNFT DER <span class="red">OPERATIVTECHNIK</span></div>
+  <div class="counter"><b id="cur">01</b> / <span id="tot">16</span></div>
+  <div class="progress"><div id="pbar"></div></div>
+  <div class="btns">
+    <button type="button" class="btn" id="prev" title="Zurück (←)" aria-label="Zurück">←</button>
+    <button type="button" class="btn" id="next" title="Weiter (→)" aria-label="Weiter">→</button>
+    <button type="button" class="btn" id="grid" title="Übersicht (G)" aria-label="Übersicht">▦</button>
+    <button type="button" class="btn" id="fs" title="Vollbild (F)" aria-label="Vollbild">⛶</button>
+  </div>
+</div>
+
+<!-- ============ SLIDE 01 :: COVER ============ -->
+<template id="t1">
+<div class="slide grain">
+  <div class="cover-left">
+    <div class="mono a-up">AKTE 2026 OT-NI</div>
+    <div class="spacer" style="flex:1.05"></div>
+    <div><span class="stamp a-stamp d2">STRENG VERTRAULICH</span></div>
+    <h1 data-ch class="cover-title">DIE ZUKUNFT DER OPERATIVTECHNIK</h1>
+    <div class="cover-sub a-up d6">DER POLIZEI NIEDERSACHSEN</div>
+    <p class="cover-lead a-up d7">Was Polizei dürfen soll — und was die freie Wirtschaft längst kann.</p>
+    <div class="spacer"></div>
+    <div class="mono a-up d8">WEITER MIT&nbsp;&nbsp;<span class="red" style="font-size:14px">→</span></div>
+  </div>
+  <div class="cover-right">
+    <img src="__IMG_COVER__" alt="Beobachtung im öffentlichen Raum">
+    <div class="radar-wrap" data-decor aria-hidden="true">
+      <svg viewBox="0 0 200 200" class="radar-svg">
+        <circle cx="100" cy="100" r="96" pathLength="1" class="svg-draw" fill="none" stroke="rgba(232,234,237,.28)" stroke-width=".7" style="animation-delay:.5s"/>
+        <circle cx="100" cy="100" r="64" pathLength="1" class="svg-draw" fill="none" stroke="rgba(232,234,237,.18)" stroke-width=".6" style="animation-delay:.8s"/>
+        <circle cx="100" cy="100" r="32" pathLength="1" class="svg-draw" fill="none" stroke="rgba(212,43,43,.45)" stroke-width=".6" style="animation-delay:1.1s"/>
+        <g class="radar-sweep">
+          <path d="M100 100 L100 4 A96 96 0 0 1 167 33 Z" fill="rgba(212,43,43,.14)"/>
+          <line x1="100" y1="4" x2="100" y2="100" stroke="rgba(212,43,43,.55)" stroke-width=".8"/>
+        </g>
+        <circle cx="100" cy="100" r="2.2" fill="#D42B2B"/>
+      </svg>
+    </div>
+  </div>
+</div>
+</template>
+
+<!-- ============ SLIDE 02 :: SECTION 01 + PRIVATE SPY ============ -->
+<template id="t2">
+<div class="slide grain">
+  <div class="sec-left">
+    <div class="sec-num a-zoom"><span class="big">01</span><span class="slash">/ 03</span></div>
+    <div class="sec-kicker a-up d2">SPIONAGETECHNIK</div>
+    <h1 data-ch class="sec-title">IM PRIVATEN BEREICH</h1>
+    <div class="sec-topics a-up d7">RECHTSRAHMEN <span class="sep">·</span> GADGETS</div>
+  </div>
+  <div class="sec-art">
+    <div class="spy-stage">
+      <svg viewBox="0 0 520 560" class="spy-svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1C2432"/><stop offset="1" stop-color="#0D121B"/>
+          </linearGradient>
+          <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#2A3342"/><stop offset="1" stop-color="#04060B"/>
+          </linearGradient>
+          <radialGradient id="vig" cx="50%" cy="45%" r="58%">
+            <stop offset="0" stop-color="rgba(212,43,43,.10)"/><stop offset="1" stop-color="rgba(11,14,20,0)"/>
+          </radialGradient>
+          <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+            <rect width="4" height="1" fill="rgba(232,234,237,.34)"/>
+          </pattern>
+          <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+        </defs>
+
+        <rect width="520" height="560" fill="url(#vig)"/>
+
+        <!-- radar rings -->
+        <g opacity=".9">
+          <circle cx="260" cy="300" r="212" fill="none" stroke="rgba(232,234,237,.10)" stroke-dasharray="2 7"/>
+          <circle cx="260" cy="300" r="158" fill="none" stroke="rgba(232,234,237,.07)"/>
+          <circle cx="260" cy="300" r="104" fill="none" stroke="rgba(212,43,43,.16)"/>
+          <g class="spy-sweep">
+            <path d="M260 300 L260 88 A212 212 0 0 1 374 126 Z" fill="rgba(212,43,43,.07)"/>
+          </g>
+        </g>
+
+        <!-- field of view -->
+        <path d="M334 388 L520 296 L520 490 Z" fill="rgba(212,43,43,.045)"/>
+        <path class="spy-fov-line" d="M334 388 L520 296" stroke="rgba(212,43,43,.38)"/>
+        <path class="spy-fov-line" d="M334 388 L520 490" stroke="rgba(212,43,43,.38)"/>
+
+        <!-- figure -->
+        <g class="spy-figure">
+          <path d="M104 560 C104 468 136 410 190 380 L238 358 L282 358 L330 380 C384 410 416 468 416 560 Z" fill="url(#coat)" stroke="rgba(232,234,237,.10)"/>
+          <path d="M214 366 L260 410 L306 366 L288 354 L232 354 Z" fill="#0A0E15" stroke="rgba(232,234,237,.10)"/>
+          <path d="M214 366 L244 470 L260 410 Z" fill="#0D121B" opacity=".8"/>
+          <path d="M306 366 L276 470 L260 410 Z" fill="#0D121B" opacity=".8"/>
+          <path d="M238 300 h44 v60 h-44 z" fill="#141A24"/>
+          <ellipse cx="260" cy="252" rx="55" ry="66" fill="#1A212D"/>
+          <ellipse cx="260" cy="207" rx="96" ry="19" fill="#080B11" stroke="rgba(232,234,237,.10)"/>
+          <path d="M196 207 C196 158 224 138 260 138 C296 138 324 158 324 207 Z" fill="#0F1520" stroke="rgba(232,234,237,.10)"/>
+          <path d="M196 199 h128 v-9 h-128 z" fill="rgba(212,43,43,.32)"/>
+          <path d="M202 205 C202 160 228 142 260 142" fill="none" stroke="rgba(232,234,237,.30)" stroke-width="2"/>
+          <path d="M208 338 C182 352 156 382 142 424" fill="none" stroke="rgba(232,234,237,.14)" stroke-width="2"/>
+          <g opacity=".5">
+            <circle cx="239" cy="248" r="13" fill="none" stroke="rgba(232,234,237,.38)" stroke-width="1.4"/>
+            <circle cx="283" cy="248" r="13" fill="none" stroke="rgba(232,234,237,.38)" stroke-width="1.4"/>
+            <path d="M252 248 h18" stroke="rgba(232,234,237,.38)" stroke-width="1.4"/>
+            <path d="M226 246 l-12 -4 M296 246 l12 -4" stroke="rgba(232,234,237,.25)" stroke-width="1.2"/>
+          </g>
+          <g class="spy-cam" transform="translate(300 384) rotate(-6)">
+            <rect x="-54" y="-32" width="108" height="68" rx="8" fill="#070A0F" stroke="rgba(232,234,237,.22)"/>
+            <rect x="-47" y="-25" width="26" height="18" rx="3" fill="#121925" stroke="rgba(232,234,237,.14)"/>
+            <circle cx="34" cy="4" r="25" fill="url(#lens)" stroke="rgba(232,234,237,.34)"/>
+            <circle cx="34" cy="4" r="16" fill="none" stroke="rgba(232,234,237,.16)"/>
+            <circle cx="34" cy="4" r="8" fill="#020409" stroke="rgba(212,43,43,.5)"/>
+            <circle class="spy-glint" cx="41" cy="-3" r="3.2" fill="#fff"/>
+            <circle class="spy-rec" cx="-40" cy="-18" r="3.4" fill="#D42B2B"/>
+            <text x="-32" y="-14" font-family="IBM Plex Mono, monospace" font-size="9" fill="#D42B2B" letter-spacing="1">REC</text>
+          </g>
+        </g>
+
+        <!-- smoke -->
+        <g class="spy-smoke" filter="url(#soft)" opacity=".55">
+          <ellipse cx="150" cy="486" rx="40" ry="14" fill="rgba(154,163,178,.18)"/>
+          <ellipse cx="196" cy="452" rx="28" ry="11" fill="rgba(154,163,178,.13)"/>
+          <ellipse cx="112" cy="520" rx="32" ry="12" fill="rgba(154,163,178,.12)"/>
+        </g>
+
+        <!-- scanlines + dust -->
+        <rect class="spy-scanlines" width="520" height="560" fill="url(#scan)" opacity=".12"/>
+        <g class="spy-dust" fill="rgba(232,234,237,.35)">
+          <circle cx="96" cy="180" r="1.4"/>
+          <circle cx="430" cy="210" r="1.1" style="animation-delay:1.2s"/>
+          <circle cx="380" cy="120" r="1.5" style="animation-delay:2.1s"/>
+          <circle cx="70" cy="360" r="1.2" style="animation-delay:.6s"/>
+          <circle cx="452" cy="410" r="1.3" style="animation-delay:1.8s"/>
+        </g>
+      </svg>
+      <div class="spy-live"><i></i>LIVE</div>
+      <div class="spy-label">EXHIBIT A — <span>PRIVATE SPY</span></div>
+    </div>
+  </div>
+</div>
+</template>
+
+<!-- ============ SLIDE 03 :: RECHTSRAHMEN: PRIVAT ============ -->
+<template id="t3">
+<div class="slide grain pad">
+  <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT</div>
+  <h1 class="h1 sm a-blur d1" style="margin-top:12px">Was Privatpersonen erlaubt ist —<br>und was strafbar wird</h1>
+
+  <div class="law-grid">
+    <div class="law-col">
+      <div class="law-card card a-inL d2">
+        <div class="tag">DSGVO</div>
+        <p>Rechtsgrundlage, Zweckbindung, Datenminimierung. Die Haushaltsausnahme gilt nur für den rein privaten Bereich (Art. 2 Abs. 2 lit.&nbsp;c).</p>
+      </div>
+      <div class="law-card card a-inL d3">
+        <div class="tag">§ 4 BDSG</div>
+        <p>Öffentlich zugängliche Räume: Videoüberwachung nur bei berechtigtem Interesse — und mit klarer Kennzeichnung.</p>
+      </div>
+      <div class="law-card card a-inL d4">
+        <div class="tag">§ 1004 &amp; § 823 BGB i. V. m. Art. 2 Abs. 12 GG</div>
+        <p>Allgemeines Persönlichkeitsrecht: Unterlassung und Schadensersatz, wenn heimlich aufgezeichnet wird.</p>
+      </div>
+      <div class="law-card card a-inL d5">
+        <div class="tag">§§ 22, 23 KunstUrhG</div>
+        <p>Recht am eigenen Bild: Bildnisse dürfen grundsätzlich nur mit Einwilligung verbreitet werden.</p>
+      </div>
+    </div>
+    <div class="law-col">
+      <div class="law-card card hot a-inR d3">
+        <div class="tag">§ 201 StGB</div>
+        <p>Vertraulichkeit des Wortes: Wer heimlich Ton aufnimmt, macht sich strafbar.</p>
+      </div>
+      <div class="law-card card hot a-inR d4">
+        <div class="tag">§ 201a StGB</div>
+        <p>Verletzung des höchstpersönlichen Lebensbereichs durch Bildaufnahmen.</p>
+      </div>
+      <div class="law-card card hot a-inR d5">
+        <div class="tag">§ 202a StGB</div>
+        <p>Ausspähen und Abfangen von Daten: auch Spyware und WLAN-Sniffing sind strafbar.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot law-foot a-up d7">
+    BDSG = Bundesdatenschutzgesetz · BGB = Bürgerliches Gesetzbuch · StGB = Strafgesetzbuch<br>
+    DSGVO = Datenschutz-Grundverordnung · KunstUrhG = Kunsturhebergesetz
+  </div>
+</div>
+</template>
+
+<!-- ============ SLIDE 04 :: TECHNIK: PRIVAT ============ -->
+<template id="t4">
+<div class="slide grain pad">
+  <div class="kick a-up"><span class="dash"></span>TECHNIK: PRIVAT</div>
+  <h1 class="h1 a-blur d1" style="margin-top:10px">Was Privatpersonen einsetzen können</h1>
+  <p class="lead a-up d2" style="margin-top:8px">Zwei Wege zur eigenen Überwachungstechnik — auf den nächsten Seiten im Detail.</p>
+
+  <div class="two-cards">
+    <div class="bigcard card a-inL d3">
+      <div class="watermark">01</div>
+      <div style="display:flex;align-items:center;gap:14px;position:relative">
+        <div class="icon-chip"><svg class="ic lg"><use href="#i-chip"/></svg></div>
+        <span class="pill">SEITE 05</span>
+      </div>
+      <h2>DIY-Projekte</h2>
+      <p>Selbst gebaut aus Maker-Komponenten: ESP32-CAM, WLAN-CSI-Radar, BadUSB. Der Weg vom Bausatz zum Überwachungswerkzeug.</p>
+      <div class="examples">
+        <div><b>ESP32-CAM</b><span>8–12 €</span></div>
+        <div><b>WLAN-CSI-Radar</b><span>25–40 €</span></div>
+        <div><b>BadUSB / O.MG</b><span>30–60 €</span></div>
+        <div><b>Raspberry Pi + Kali</b><span>60–90 €</span></div>
+      </div>
+      <div class="meta"><span class="chip">8–50 €</span><span class="chip">Bausatz</span><span class="chip">Open Source</span></div>
+      <div class="go">IN DETAIL<span class="ar">→</span></div>
+    </div>
+    <div class="bigcard card a-inR d4">
+      <div class="watermark">02</div>
+      <div style="display:flex;align-items:center;gap:14px;position:relative">
+        <div class="icon-chip"><svg class="ic lg"><use href="#i-cam"/></svg></div>
+        <span class="pill">SEITE 06</span>
+      </div>
+      <h2>Fertigware</h2>
+      <p>Kauf fertiger Geräte: getarnte Kameras, GSM-Wanzen, modifizierte AirTags. Bestellt in Minuten, geliefert in Tagen.</p>
+      <div class="examples">
+        <div><b>USB-Ladegerät 4K</b><span>30–80 €</span></div>
+        <div><b>GSM-Wanze</b><span>20–60 €</span></div>
+        <div><b>Modifizierter AirTag</b><span>40–70 €</span></div>
+        <div><b>KI-Diktiergerät</b><span>60–150 €</span></div>
+      </div>
+      <div class="meta"><span class="chip">20–150 €</span><span class="chip">Plug &amp; Play</span><span class="chip">Onlinehandel</span></div>
+      <div class="go">IN DETAIL<span class="ar">→</span></div>
+    </div>
+  </div>
+
+  <div class="bottom-note a-up d6">
+    <span class="dot"></span>
+    <span>Der Rechtsrahmen gilt trotzdem: <b>§§ 201, 201a, 202a StGB</b></span>
+  </div>
+</div>
+</template>

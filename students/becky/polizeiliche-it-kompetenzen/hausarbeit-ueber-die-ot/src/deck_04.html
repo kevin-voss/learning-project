@@ -1,5 +1,5 @@
 <!-- ============ SLIDE 13 :: INTERVIEW MIT OT ============ -->
-<template id="t13">
+<template id="t14">
 <div class="slide">
   <div class="int-photo">
     <img src="__IMG_POLICE__" alt="Einsatztechnik der Polizei">
@@ -53,7 +53,7 @@
 </template>
 
 <!-- ============ SLIDE 14 :: SECTION 03 ============ -->
-<template id="t14">
+<template id="t15">
 <div class="slide grain">
   <div class="bleed"><img src="__IMG_ALLEY__" alt=""></div>
   <div class="bleed-grad"></div>
@@ -73,7 +73,7 @@
 </template>
 
 <!-- ============ SLIDE 15 :: VERGLEICH ============ -->
-<template id="t15">
+<template id="t16">
 <div class="slide grain" style="padding:52px 72px 44px">
   <div class="kick a-up" style="color:var(--accent)">VERGLEICH</div>
   <h1 class="h1 xl a-blur d1" style="margin-top:8px">Staat vs. Markt</h1>
@@ -110,7 +110,7 @@
 </template>
 
 <!-- ============ SLIDE 16 :: FAZIT ============ -->
-<template id="t16">
+<template id="t17">
 <div class="slide grain" style="padding:52px 80px 44px">
   <div class="kick a-up" style="color:var(--accent)">FAZIT</div>
   <h1 class="h1 xl a-blur d1" style="margin-top:8px">Am Zahn der Zeit?</h1>
@@ -144,7 +144,7 @@
 /* ============================================================
    VIEWER ENGINE — double buffer, short crossfade, reliable keys
    ============================================================ */
-const TOTAL = 16;
+const TOTAL = 17;
 const TPL = Array.from({ length: TOTAL }, (_, i) => document.getElementById('t' + (i + 1)));
 const stage = document.getElementById('stage');
 const frame = document.getElementById('frame');
@@ -247,6 +247,14 @@ function mount(i, instant) {
   }, FADE_MS);
 }
 
+function revealNextOnCurrentSlide() {
+  const next = hosts[active].querySelector('[data-reveal-step][aria-hidden="true"]');
+  if (!next) return false;
+  next.classList.add('is-visible');
+  next.setAttribute('aria-hidden', 'false');
+  return true;
+}
+
 function go(n) {
   n = Number(n);
   if (!Number.isFinite(n)) return;
@@ -254,6 +262,7 @@ function go(n) {
   if (n === cur) return;
   if (overview.classList.contains('open')) closeOverview();
   if (busy) { queued = n; return; }
+  if (n === cur + 1 && revealNextOnCurrentSlide()) return;
   busy = true;
   queued = null;
   cur = n;

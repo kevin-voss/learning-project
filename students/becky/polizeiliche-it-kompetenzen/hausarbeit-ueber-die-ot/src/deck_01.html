@@ -7,7 +7,7 @@ TASK
 Rebuild this presentation as ONE self-contained HTML file (1280x720 fixed canvas),
 German language, classified-dossier aesthetic. The working reference implementation
 is this file itself: design tokens + all slide CSS live in the first <style>,
-all 16 slides live in <template id="t1"> ... <template id="t16">, the icon sprite
+all 17 slides live in <template id="t1"> ... <template id="t17">, the icon sprite
 sits at the top of <body>, and the viewer engine is the last <script>.
 
 TOPIC
@@ -15,7 +15,7 @@ TOPIC
 Aktenzeichen AKTE 2026 OT-NI, STRENG VERTRAULICH stamp, grain overlay.
 No citation style, no source footers anywhere.
 
-SLIDE ORDER (16)
+SLIDE ORDER (17)
  01 Cover: AKTE 2026 OT-NI / stamp / per-char title / DER POLIZEI NIEDERSACHSEN /
     noir photo right 42% with radar sweep.
  02 Section 01/03: small kicker SPIONAGETECHNIK, big header IM PRIVATEN BEREICH,
@@ -23,23 +23,24 @@ SLIDE ORDER (16)
  03 RECHTSRAHMEN: PRIVAT - "Was Privatpersonen erlaubt ist - und was strafbar
     wird": DSGVO, S 4 BDSG, S 1004 & 823 BGB i.V.m. Art. 2 Abs. 12 GG,
     SS 22, 23 KunstUrhG, S 201, 201a, 202a StGB + abbreviation footnote.
- 04 TECHNIK: PRIVAT - "Was Privatpersonen einsetzen koennen": two big cards
+ 04 RECHTSRAHMEN: PRIVAT - DSGVO-Ausnahme, berechtigtes Interesse, §§ 22-23 KunstUrhG und § 4 BDSG.
+ 05 TECHNIK: PRIVAT - "Was Privatpersonen einsetzen koennen": two big cards
     DIY-PROJEKTE (page 05) and FERTIGWARE (page 06), legal note.
- 05 DIY deep dive: table of 5 projects with function, price, legal risk.
- 06 Fertigware deep dive: 4 product cards + criminal-law warning banner.
- 07 Section 02/03: OPERATIVTECHNIK DER POLIZEI, topics RECHT - TECHNIK.
- 08 RECHTSRAHMEN: POLIZEI - "An Gesetze gebunden": overview of the four
+ 06 DIY deep dive: table of 5 projects with function, price, legal risk.
+ 07 Fertigware deep dive: 4 product cards + criminal-law warning banner.
+ 08 Section 02/03: OPERATIVTECHNIK DER POLIZEI, topics RECHT - TECHNIK.
+ 09 RECHTSRAHMEN: POLIZEI - "An Gesetze gebunden": overview of the four
     measures (akustisch, TKUE, Post, Mobilfunk) + principles strip.
- 09 MASSNAHME 01 - Akustische Wohnraumueberwachung, S 100c StPO, waveform.
- 10 MASSNAHME 02 - Telekommunikationsueberwachung (TKUE): S 100a, 100d, 100e
+ 10 MASSNAHME 01 - Akustische Wohnraumueberwachung, S 100c StPO, waveform.
+ 11 MASSNAHME 02 - Telekommunikationsueberwachung (TKUE): S 100a, 100d, 100e
     StPO, TKUV, TKG.
- 11 MASSNAHME 03 - Postbeschlagnahme und Auskunft, S 99 StPO, envelope art.
- 12 MASSNAHME 04 - Mobilfunk / IMSI-Catcher, S 100i StPO, network diagram.
- 13 Interview mit OT + "Technik heute - und morgen" (police photo, IM EINSATZ,
+ 12 MASSNAHME 03 - Postbeschlagnahme und Auskunft, S 99 StPO, envelope art.
+ 13 MASSNAHME 04 - Mobilfunk / IMSI-Catcher, S 100i StPO, network diagram.
+ 14 Interview mit OT + "Technik heute - und morgen" (police photo, IM EINSATZ,
     GEPLANT / DEBATTE).
- 14 Section 03/03: VERKNUEPFUNG & FAZIT (full-bleed photo, ping rings).
- 15 Vergleich: Staat vs. Markt (two columns + synthesis line).
- 16 Fazit "Am Zahn der Zeit?" (2 cards + hero quote).
+ 15 Section 03/03: VERKNUEPFUNG & FAZIT (full-bleed photo, ping rings).
+ 16 Vergleich: Staat vs. Markt (two columns + synthesis line).
+ 17 Fazit "Am Zahn der Zeit?" (2 cards + hero quote).
 
 DESIGN TOKENS
  --bg:#0B0E14  --bg2:#11161F  --panel:#151B26  --primary:#E8EAED
@@ -65,7 +66,7 @@ VIEWER ENGINE (last <script>)
    then transitions to inset(0) in 680ms; the old layer fades/blurs out. A
    .beam (white core, red glow) sweeps in the travel direction, synced to the
    clip edge. Controls: bottom buttons, arrow keys, space, page up/down,
-   home/end, G overview grid (16 live thumbs), F fullscreen, Esc. Progress
+   home/end, G overview grid (17 live thumbs), F fullscreen, Esc. Progress
    bar + 01/16 counter. Reduced-motion respected.
 ================================================================================
 -->
@@ -283,6 +284,7 @@ body:focus{outline:none}
 .cover-lead{font-size:18px;line-height:1.6;color:var(--muted);max-width:460px;margin-top:22px}
 .cover-right{position:absolute;right:0;top:0;bottom:0;width:42%;z-index:1}
 .cover-right img{width:100%;height:100%;object-fit:cover;display:block}
+.cover-case{position:absolute;top:42px;right:30px;z-index:3;padding:10px 12px;background:rgba(11,14,20,.78);border:1px solid rgba(232,234,237,.18);text-align:right}
 .cover-right::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--bg) 0%,rgba(11,14,20,.12) 34%,rgba(11,14,20,.22) 100%)}
 .radar-wrap{position:absolute;left:50%;top:50%;width:400px;height:400px;transform:translate(-50%,-50%);opacity:.85;z-index:2}
 .radar-svg{width:100%;height:100%;overflow:visible}
@@ -331,6 +333,35 @@ body:focus{outline:none}
 .law-card p{font-size:14.5px;line-height:1.45;color:var(--primary)}
 .law-card.hot{border-left:3px solid var(--accent);background:linear-gradient(180deg,rgba(212,43,43,.075),rgba(16,21,31,.96))}
 .law-foot{margin-top:10px}
+.law-lead{font-size:17px;line-height:1.45;color:var(--muted);max-width:980px;margin-top:10px}
+.law-split{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px;height:400px}
+.law-pane{display:flex;flex-direction:column;gap:12px;min-width:0}
+.law-pane-title{display:flex;align-items:center;gap:12px;margin:0;padding:0 0 10px;border-bottom:1px solid var(--line);font-family:var(--font-h);font-size:26px;line-height:1.1;color:var(--primary);letter-spacing:.02em;min-height:34px}
+.law-pane-title::before{content:"";width:4px;height:26px;background:var(--accent);flex:none}
+.law-pane .law-card{flex:1;padding:13px 18px}
+.law-pane .law-card p{font-size:14px;line-height:1.42}
+.reveal-on-next{visibility:hidden;opacity:0;pointer-events:none;--reveal-x:-18px;transform:translateX(var(--reveal-x));filter:blur(5px)}
+.law-pane-stgb.reveal-on-next{--reveal-x:18px}
+.reveal-on-next.is-visible{visibility:visible;pointer-events:auto;animation:lawSideIn .58s cubic-bezier(.2,.8,.2,1) both}
+.reveal-on-next.is-visible .law-pane-title{animation:lawItemIn .42s .08s cubic-bezier(.2,.8,.2,1) both}
+.reveal-on-next.is-visible .law-card{animation:lawItemIn .46s cubic-bezier(.2,.8,.2,1) both}
+.reveal-on-next.is-visible .law-card:nth-of-type(2){animation-delay:.14s}
+.reveal-on-next.is-visible .law-card:nth-of-type(3){animation-delay:.24s}
+.reveal-on-next.is-visible .law-card:nth-of-type(4){animation-delay:.34s}
+@keyframes lawSideIn{from{opacity:0;transform:translateX(var(--reveal-x));filter:blur(5px)}to{opacity:1;transform:translateX(0);filter:blur(0)}}
+@keyframes lawItemIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.ov-thumb .reveal-on-next{visibility:visible;opacity:1;pointer-events:none;transform:none;filter:none;animation:none}
+@media (prefers-reduced-motion:reduce){.reveal-on-next.is-visible,.reveal-on-next.is-visible .law-pane-title,.reveal-on-next.is-visible .law-card{animation:none;opacity:1;transform:none;filter:none}}
+
+.law-lead{font-size:17px;line-height:1.45;color:var(--muted);max-width:980px;margin-top:10px}
+.law-grid.exception-grid{height:410px;margin-top:18px}
+.surveillance-sweep{position:absolute;inset:0;width:1280px;height:720px;z-index:4;pointer-events:none}
+.surveillance-sweep svg{width:100%;height:100%;overflow:visible}
+.camera-body{transform-box:view-box;transform-origin:1137px 111px;transform:scale(.5)}
+.beam-glow{opacity:.7}
+.red-pendulum{filter:drop-shadow(0 0 6px var(--accent))}
+@media (prefers-reduced-motion:reduce){.beam-glow{opacity:.45}.red-pendulum animateTransform{display:none}}
+
 
 /* ============================================================
    SLIDE 04 — TECHNIK: PRIVAT (overview)
@@ -601,7 +632,7 @@ body:focus{outline:none}
 
 <div class="bar">
   <div class="title">DIE ZUKUNFT DER <span class="red">OPERATIVTECHNIK</span></div>
-  <div class="counter"><b id="cur">01</b> / <span id="tot">16</span></div>
+  <div class="counter"><b id="cur">01</b> / <span id="tot">17</span></div>
   <div class="progress"><div id="pbar"></div></div>
   <div class="btns">
     <button type="button" class="btn" id="prev" title="Zurück (←)" aria-label="Zurück">←</button>
@@ -615,16 +646,16 @@ body:focus{outline:none}
 <template id="t1">
 <div class="slide grain">
   <div class="cover-left">
-    <div class="mono a-up">AKTE 2026 OT-NI</div>
+
     <div class="spacer" style="flex:1.05"></div>
     <div><span class="stamp a-stamp d2">STRENG VERTRAULICH</span></div>
     <h1 data-ch class="cover-title">DIE ZUKUNFT DER OPERATIVTECHNIK</h1>
     <div class="cover-sub a-up d6">DER POLIZEI NIEDERSACHSEN</div>
-    <p class="cover-lead a-up d7">Was Polizei dürfen soll — und was die freie Wirtschaft längst kann.</p>
+    <p class="cover-lead a-up d7">Technologische Möglichkeiten, rechtliche Grenzen und operative Perspektiven für die Polizei Niedersachsen.</p>
     <div class="spacer"></div>
-    <div class="mono a-up d8">WEITER MIT&nbsp;&nbsp;<span class="red" style="font-size:14px">→</span></div>
   </div>
   <div class="cover-right">
+    <div class="mono cover-case a-up">AKTE 007 — LIZENZ ZUR ÜBERWACHUNG</div>
     <img src="__IMG_COVER__" alt="Beobachtung im öffentlichen Raum">
     <div class="radar-wrap" data-decor aria-hidden="true">
       <svg viewBox="0 0 200 200" class="radar-svg">
@@ -736,62 +767,128 @@ body:focus{outline:none}
         </g>
       </svg>
       <div class="spy-live"><i></i>LIVE</div>
-      <div class="spy-label">EXHIBIT A — <span>PRIVATE SPY</span></div>
+      <div class="spy-label">BEWEISSTÜCK A — <span>PRIVATDETEKTIV</span></div>
     </div>
   </div>
 </div>
 </template>
 
-<!-- ============ SLIDE 03 :: RECHTSRAHMEN: PRIVAT ============ -->
+<!-- ============ SLIDE 03 :: DAS RECHT AUF PRIVATSPHÄRE ============ -->
 <template id="t3">
 <div class="slide grain pad">
   <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT</div>
-  <h1 class="h1 sm a-blur d1" style="margin-top:12px">Was Privatpersonen erlaubt ist —<br>und was strafbar wird</h1>
+  <h1 class="h1 sm a-blur d1 law-title" style="margin-top:12px">Das allgemeine Persönlichkeitsrecht</h1>
+  <p class="law-lead a-up d2">Rechtlicher Schutz von Privatsphäre und informationeller Selbstbestimmung.</p>
 
-  <div class="law-grid">
-    <div class="law-col">
-      <div class="law-card card a-inL d2">
-        <div class="tag">DSGVO</div>
-        <p>Rechtsgrundlage, Zweckbindung, Datenminimierung. Die Haushaltsausnahme gilt nur für den rein privaten Bereich (Art. 2 Abs. 2 lit.&nbsp;c).</p>
+  <div class="shield-art shield-art-hero" aria-hidden="true"><svg viewBox="0 0 170 145" role="img">
+          <defs><filter id="shield-glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+          <circle class="shield-pulse" cx="98" cy="72" r="53" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".55"/>
+          <circle class="shield-pulse pulse-delay" cx="98" cy="72" r="43" fill="none" stroke="var(--accent)" stroke-width="1" opacity=".4"/>
+          <path class="shield-ray" d="M5 48h36q10 0 15-8l8-10" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <path class="shield-ray ray-delay" d="M4 68h36q11 0 17-2" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <path class="shield-ray ray-delay-2" d="M5 88h34q10 0 16 7l9 12" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M98 22 130 34v27c0 25-15 41-32 51-17-10-32-26-32-51V34z" fill="rgba(212,43,43,.12)" stroke="var(--primary)" stroke-width="2" filter="url(#shield-glow)"/>
+          <path d="M98 31 121 40v21c0 18-10 30-23 39-13-9-23-21-23-39V40z" fill="none" stroke="var(--accent)" stroke-width="1.3" opacity=".9"/>
+          <path class="shield-check" d="m84 63 10 10 19-22" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="shield-impact" cx="60" cy="66" r="4" fill="var(--accent)"/>
+        </svg></div>
+
+  <div class="law-split">
+    <section class="law-pane reveal-on-next" data-reveal-step="1" aria-hidden="true">
+      <h2 class="law-pane-title">VERFASSUNGSRECHT &amp; ZIVILRECHT</h2>
+      <div class="law-card card">
+        <div class="tag">GRUNDRECHTLICHER SCHUTZ</div>
+        <p>Aus Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG leitet das Bundesverfassungsgericht das allgemeine Persönlichkeitsrecht ab. Dazu gehört die informationelle Selbstbestimmung.</p>
       </div>
-      <div class="law-card card a-inL d3">
-        <div class="tag">§ 4 BDSG</div>
-        <p>Öffentlich zugängliche Räume: Videoüberwachung nur bei berechtigtem Interesse — und mit klarer Kennzeichnung.</p>
+      <div class="law-card card">
+        <div class="tag">RECHT AM EIGENEN BILD · §§ 22, 23 KUNSTURHG</div>
+        <p>Für Verbreitung und öffentliche Zurschaustellung ist grundsätzlich eine Einwilligung nötig. § 23 regelt Ausnahmen. Das bloße Anfertigen einer Aufnahme ist davon zu unterscheiden.</p>
       </div>
-      <div class="law-card card a-inL d4">
-        <div class="tag">§ 1004 &amp; § 823 BGB i. V. m. Art. 2 Abs. 12 GG</div>
-        <p>Allgemeines Persönlichkeitsrecht: Unterlassung und Schadensersatz, wenn heimlich aufgezeichnet wird.</p>
+    </section>
+
+    <section class="law-pane law-pane-stgb reveal-on-next" data-reveal-step="2" aria-hidden="true">
+      <h2 class="law-pane-title">STRAFRECHT · STGB</h2>
+      <div class="law-card card hot">
+        <div class="tag">§ 201 · SCHUTZ DES NICHTÖFFENTLICH GESPROCHENEN WORTES</div>
+        <p>Schützt vor unbefugter Aufnahme. Nichtöffentlich ist eine Äußerung, wenn sie nicht an die Allgemeinheit gerichtet und außerhalb eines abgegrenzten Zuhörerkreises nicht ohne Weiteres wahrnehmbar ist.</p>
       </div>
-      <div class="law-card card a-inL d5">
-        <div class="tag">§§ 22, 23 KunstUrhG</div>
-        <p>Recht am eigenen Bild: Bildnisse dürfen grundsätzlich nur mit Einwilligung verbreitet werden.</p>
+      <div class="law-card card hot">
+        <div class="tag">§ 201A · BILDAUFNAHMEN</div>
+        <p>Erfasst bestimmte unbefugte Bildaufnahmen in besonders geschützten Situationen und deren Weitergabe.</p>
       </div>
-    </div>
-    <div class="law-col">
-      <div class="law-card card hot a-inR d3">
-        <div class="tag">§ 201 StGB</div>
-        <p>Vertraulichkeit des Wortes: Wer heimlich Ton aufnimmt, macht sich strafbar.</p>
+      <div class="law-card card hot">
+        <div class="tag">§§ 202A–202C · DIGITALE DATEN</div>
+        <p>Regeln bestimmte Fälle des Ausspähens, Abfangens und Vorbereitens eines unbefugten Datenzugriffs.</p>
       </div>
-      <div class="law-card card hot a-inR d4">
-        <div class="tag">§ 201a StGB</div>
-        <p>Verletzung des höchstpersönlichen Lebensbereichs durch Bildaufnahmen.</p>
-      </div>
-      <div class="law-card card hot a-inR d5">
-        <div class="tag">§ 202a StGB</div>
-        <p>Ausspähen und Abfangen von Daten: auch Spyware und WLAN-Sniffing sind strafbar.</p>
-      </div>
-    </div>
+    </section>
   </div>
 
-  <div class="foot law-foot a-up d7">
-    BDSG = Bundesdatenschutzgesetz · BGB = Bürgerliches Gesetzbuch · StGB = Strafgesetzbuch<br>
-    DSGVO = Datenschutz-Grundverordnung · KunstUrhG = Kunsturhebergesetz
+  <div class="foot law-foot a-up d7">Zivilrechtliche Ansprüche bei Verletzungen: insbesondere Unterlassung (§ 1004 BGB analog) und gegebenenfalls Schadensersatz (§ 823 BGB).</div>
+</div>
+</template>
+
+<!-- ============ SLIDE 04 :: AUSNAHMEN UND ZULÄSSIGKEIT ============ -->
+<template id="t4">
+<div class="slide grain pad">
+  <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT</div>
+  <h1 class="h1 a-blur d1" style="margin-top:10px">Zulässige Datenerfassung</h1>
+  <p class="lead a-up d2" style="margin-top:8px">Ausnahmen und Grenzen</p>
+  <div class="surveillance-sweep" aria-hidden="true">
+    <svg viewBox="0 0 1280 720" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="surveillance-beam-fill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="var(--accent)" stop-opacity=".01"/>
+          <stop offset="1" stop-color="var(--accent)" stop-opacity=".075"/>
+        </linearGradient>
+        <clipPath id="surveillance-cone"><path d="M1137 111 0 720h1280z"/></clipPath>
+        <filter id="camera-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity=".45"/></filter>
+      </defs>
+      <path class="beam-glow" d="M1137 111 0 720h1280z" fill="url(#surveillance-beam-fill)"/>
+      <g clip-path="url(#surveillance-cone)">
+<g class="red-pendulum">
+          <animateTransform attributeName="transform" type="rotate" values="-61 1137 111;13 1137 111;-61 1137 111" dur="4s" repeatCount="indefinite"/>
+          <path d="M1137 111v1400" stroke="var(--accent)" stroke-width="10" opacity=".16"/>
+          <path d="M1137 111v1400" stroke="var(--accent)" stroke-width="3" opacity=".9"/>
+        </g>
+      </g>
+      <g class="camera-body" filter="url(#camera-shadow)" stroke-linecap="round" stroke-linejoin="round">
+        <!-- mounting plate and joint -->
+        <path d="M1223 23h34v48h-34z" fill="var(--panel)" stroke="var(--muted)" stroke-width="2"/>
+        <circle cx="1232" cy="33" r="2" fill="var(--muted)"/><circle cx="1248" cy="60" r="2" fill="var(--muted)"/>
+        <path d="M1223 53h-19l-26 20-16 8" fill="none" stroke="var(--muted)" stroke-width="8"/>
+        <circle cx="1182" cy="82" r="10" fill="var(--panel)" stroke="var(--muted)" stroke-width="2"/>
+        <!-- rounded surveillance dome, based on the supplied reference -->
+        <path d="M1082 85c0-48 23-72 55-72s56 24 56 72" fill="var(--primary)" stroke="var(--primary)" stroke-width="2"/>
+        <path d="M1082 83c0 39 24 66 55 66s56-27 56-66c-13 12-34 19-56 19s-43-7-55-19z" fill="var(--bg2)" stroke="var(--muted)" stroke-width="2"/>
+        <!-- optical lens at the front of the dome -->
+        <ellipse cx="1137" cy="111" rx="25" ry="23" fill="var(--bg)" stroke="var(--muted)" stroke-width="2"/>
+        <circle cx="1137" cy="111" r="16" fill="var(--panel)" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="1137" cy="111" r="9" fill="var(--bg)" stroke="var(--accent)" stroke-width="2"/>
+        <circle cx="1137" cy="111" r="3.5" fill="var(--accent)"/>
+        <circle cx="1105" cy="76" r="2.5" fill="var(--muted)"/><circle cx="1169" cy="76" r="2.5" fill="var(--muted)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="law-grid exception-grid">
+    <div class="law-col">
+      <h2 class="law-pane-title">DSGVO</h2>
+      <div class="law-card card a-inL d3"><div class="tag">ART. 2 ABS. 2 LIT. C · HAUSHALTSAUSNAHME</div><p>Die DSGVO gilt nicht für ausschließlich persönliche oder familiäre Tätigkeiten. Wird etwa öffentlicher Raum oder das Nachbargrundstück erfasst, kann die Ausnahme entfallen.</p></div>
+      <div class="law-card card a-inL d4"><div class="tag">ART. 6 ABS. 1 LIT. F · BERECHTIGTES INTERESSE</div><p>Kann eine Rechtsgrundlage sein, wenn die Verarbeitung erforderlich ist und die Rechte der betroffenen Personen nicht überwiegen.</p></div>
+      <div class="law-card card a-inL d5"><div class="tag">ART. 5 · DATENSCHUTZGRUNDSÄTZE</div><p>Zweckbindung, Datenminimierung, Transparenz und begrenzte Speicherung bleiben zu beachten.</p></div>
+      <div class="law-abbr">DSGVO = Datenschutz-Grundverordnung</div>
+    </div>
+    <div class="law-col">
+      <h2 class="law-pane-title">BDSG</h2>
+      <div class="law-card card a-inR d4"><div class="tag">VIDEOÜBERWACHUNG · § 4 BDSG</div><p>Die Datenschutzaufsicht zieht § 4 BDSG bei privaten Verantwortlichen nicht als Rechtsgrundlage heran. Maßgeblich ist insbesondere Art. 6 DSGVO.</p></div>
+      <div class="law-abbr">BDSG = Bundesdatenschutzgesetz</div>
+    </div>
   </div>
 </div>
 </template>
 
-<!-- ============ SLIDE 04 :: TECHNIK: PRIVAT ============ -->
-<template id="t4">
+<!-- ============ SLIDE 05 :: TECHNIK: PRIVAT ============ -->
+<!-- ============ SLIDE 05 :: TECHNIK: PRIVAT ============ -->
+<template id="t5">
 <div class="slide grain pad">
   <div class="kick a-up"><span class="dash"></span>TECHNIK: PRIVAT</div>
   <h1 class="h1 a-blur d1" style="margin-top:10px">Was Privatpersonen einsetzen können</h1>
@@ -802,7 +899,7 @@ body:focus{outline:none}
       <div class="watermark">01</div>
       <div style="display:flex;align-items:center;gap:14px;position:relative">
         <div class="icon-chip"><svg class="ic lg"><use href="#i-chip"/></svg></div>
-        <span class="pill">SEITE 05</span>
+        <span class="pill">SEITE 06</span>
       </div>
       <h2>DIY-Projekte</h2>
       <p>Selbst gebaut aus Maker-Komponenten: ESP32-CAM, WLAN-CSI-Radar, BadUSB. Der Weg vom Bausatz zum Überwachungswerkzeug.</p>
@@ -819,7 +916,7 @@ body:focus{outline:none}
       <div class="watermark">02</div>
       <div style="display:flex;align-items:center;gap:14px;position:relative">
         <div class="icon-chip"><svg class="ic lg"><use href="#i-cam"/></svg></div>
-        <span class="pill">SEITE 06</span>
+        <span class="pill">SEITE 07</span>
       </div>
       <h2>Fertigware</h2>
       <p>Kauf fertiger Geräte: getarnte Kameras, GSM-Wanzen, modifizierte AirTags. Bestellt in Minuten, geliefert in Tagen.</p>

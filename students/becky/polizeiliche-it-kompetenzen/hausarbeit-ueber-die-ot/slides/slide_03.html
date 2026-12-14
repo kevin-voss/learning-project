@@ -3,9 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1280, initial-scale=1">
-<title>Folie 03 — DIE ZUKUNFT DER OPERATIVTECHNIK</title>
+<title>Folie 03 — Grundrechte und Persönlichkeitsschutz</title>
 <link rel="stylesheet" href="../css/global.css">
-<style>html,body{width:1280px;height:720px;overflow:hidden;background:#0B0E14}</style>
+<style>html,body{width:1280px;height:720px;overflow:hidden;background:#0B0E14}.law-lead{font-size:17px;line-height:1.45;color:var(--muted);max-width:980px;margin-top:10px}.law-grid.exception-grid{height:410px;margin-top:18px}.law-lead{font-size:17px;line-height:1.45;color:var(--muted);max-width:980px;margin-top:10px}
+.law-split{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px;height:400px}
+.law-pane{display:flex;flex-direction:column;gap:12px;min-width:0}
+.law-pane-title{display:flex;align-items:center;gap:12px;margin:0;padding:0 0 10px;border-bottom:1px solid var(--line);font-family:var(--font-h);font-size:26px;line-height:1.1;color:var(--primary);letter-spacing:.02em;min-height:34px}
+.law-pane-title::before{content:"";width:4px;height:26px;background:var(--accent);flex:none}
+.law-pane .law-card{flex:1;padding:13px 18px}
+.law-pane .law-card p{font-size:14px;line-height:1.42}
+.reveal-on-next{visibility:hidden;opacity:0;pointer-events:none;--reveal-x:-18px;transform:translateX(var(--reveal-x));filter:blur(5px)}
+.law-pane-stgb.reveal-on-next{--reveal-x:18px}
+.reveal-on-next.is-visible{visibility:visible;pointer-events:auto;animation:lawSideIn .58s cubic-bezier(.2,.8,.2,1) both}
+.reveal-on-next.is-visible .law-pane-title{animation:lawItemIn .42s .08s cubic-bezier(.2,.8,.2,1) both}
+.reveal-on-next.is-visible .law-card{animation:lawItemIn .46s cubic-bezier(.2,.8,.2,1) both}
+.reveal-on-next.is-visible .law-card:nth-of-type(2){animation-delay:.14s}
+.reveal-on-next.is-visible .law-card:nth-of-type(3){animation-delay:.24s}
+.reveal-on-next.is-visible .law-card:nth-of-type(4){animation-delay:.34s}
+@keyframes lawSideIn{from{opacity:0;transform:translateX(var(--reveal-x));filter:blur(5px)}to{opacity:1;transform:translateX(0);filter:blur(0)}}
+@keyframes lawItemIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+@media (prefers-reduced-motion:reduce){.reveal-on-next.is-visible,.reveal-on-next.is-visible .law-pane-title,.reveal-on-next.is-visible .law-card{animation:none;opacity:1;transform:none;filter:none}}
+
+.shield-art{width:128px;height:118px;display:grid;place-items:center;overflow:visible}
+.shield-art svg{width:100%;height:100%;overflow:visible}
+.shield-art-hero{position:absolute;top:0;right:110px;width:230px;height:186px;z-index:3}
+.law-pane-stgb .law-pane-title{max-width:290px}
+.law-title,.law-lead{position:relative;z-index:3;max-width:850px}
+.shield-pulse{transform-origin:98px 72px;animation:shieldPulse 2.6s ease-in-out infinite}
+.pulse-delay{animation-delay:.45s}
+.shield-ray{stroke-dasharray:10 6;animation:rayFlow 1.4s linear infinite}
+.ray-delay{animation-delay:.28s}.ray-delay-2{animation-delay:.56s}
+.shield-check{stroke-dasharray:1;stroke-dashoffset:1;animation:shieldCheck .8s .2s ease-out forwards}
+.shield-impact{transform-origin:60px 66px;animation:impactPulse 1.4s ease-in-out infinite}
+@keyframes shieldPulse{0%,100%{opacity:.3;transform:scale(.9)}50%{opacity:.8;transform:scale(1.04)}}
+@keyframes rayFlow{to{stroke-dashoffset:-32}}
+@keyframes shieldCheck{to{stroke-dashoffset:0}}
+@keyframes impactPulse{0%,100%{opacity:.35;r:3px}50%{opacity:1;r:5px}}
+@media (prefers-reduced-motion:reduce){.shield-pulse,.shield-ray,.shield-check,.shield-impact{animation:none}}
+
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -42,47 +79,53 @@
 
 <div class="slide grain pad">
   <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT</div>
-  <h1 class="h1 sm a-blur d1" style="margin-top:12px">Was Privatpersonen erlaubt ist —<br>und was strafbar wird</h1>
+  <h1 class="h1 sm a-blur d1 law-title" style="margin-top:12px">Das allgemeine Persönlichkeitsrecht</h1>
+  <p class="law-lead a-up d2">Rechtlicher Schutz von Privatsphäre und informationeller Selbstbestimmung.</p>
 
-  <div class="law-grid">
-    <div class="law-col">
-      <div class="law-card card a-inL d2">
-        <div class="tag">DSGVO</div>
-        <p>Rechtsgrundlage, Zweckbindung, Datenminimierung. Die Haushaltsausnahme gilt nur für den rein privaten Bereich (Art. 2 Abs. 2 lit.&nbsp;c).</p>
+  <div class="shield-art shield-art-hero" aria-hidden="true"><svg viewBox="0 0 170 145" role="img">
+          <defs><filter id="shield-glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+          <circle class="shield-pulse" cx="98" cy="72" r="53" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".55"/>
+          <circle class="shield-pulse pulse-delay" cx="98" cy="72" r="43" fill="none" stroke="var(--accent)" stroke-width="1" opacity=".4"/>
+          <path class="shield-ray" d="M5 48h36q10 0 15-8l8-10" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <path class="shield-ray ray-delay" d="M4 68h36q11 0 17-2" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <path class="shield-ray ray-delay-2" d="M5 88h34q10 0 16 7l9 12" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M98 22 130 34v27c0 25-15 41-32 51-17-10-32-26-32-51V34z" fill="rgba(212,43,43,.12)" stroke="var(--primary)" stroke-width="2" filter="url(#shield-glow)"/>
+          <path d="M98 31 121 40v21c0 18-10 30-23 39-13-9-23-21-23-39V40z" fill="none" stroke="var(--accent)" stroke-width="1.3" opacity=".9"/>
+          <path class="shield-check" d="m84 63 10 10 19-22" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="shield-impact" cx="60" cy="66" r="4" fill="var(--accent)"/>
+        </svg></div>
+
+  <div class="law-split">
+    <section class="law-pane reveal-on-next is-visible" data-reveal-step="1" aria-hidden="false">
+      <h2 class="law-pane-title">VERFASSUNGSRECHT &amp; ZIVILRECHT</h2>
+      <div class="law-card card">
+        <div class="tag">GRUNDRECHTLICHER SCHUTZ</div>
+        <p>Aus Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG leitet das Bundesverfassungsgericht das allgemeine Persönlichkeitsrecht ab. Dazu gehört die informationelle Selbstbestimmung.</p>
       </div>
-      <div class="law-card card a-inL d3">
-        <div class="tag">§ 4 BDSG</div>
-        <p>Öffentlich zugängliche Räume: Videoüberwachung nur bei berechtigtem Interesse — und mit klarer Kennzeichnung.</p>
+      <div class="law-card card">
+        <div class="tag">RECHT AM EIGENEN BILD · §§ 22, 23 KUNSTURHG</div>
+        <p>Für Verbreitung und öffentliche Zurschaustellung ist grundsätzlich eine Einwilligung nötig. § 23 regelt Ausnahmen. Das bloße Anfertigen einer Aufnahme ist davon zu unterscheiden.</p>
       </div>
-      <div class="law-card card a-inL d4">
-        <div class="tag">§ 1004 &amp; § 823 BGB i. V. m. Art. 2 Abs. 12 GG</div>
-        <p>Allgemeines Persönlichkeitsrecht: Unterlassung und Schadensersatz, wenn heimlich aufgezeichnet wird.</p>
+    </section>
+
+    <section class="law-pane law-pane-stgb reveal-on-next is-visible" data-reveal-step="2" aria-hidden="false">
+      <h2 class="law-pane-title">STRAFRECHT · STGB</h2>
+      <div class="law-card card hot">
+        <div class="tag">§ 201 · SCHUTZ DES NICHTÖFFENTLICH GESPROCHENEN WORTES</div>
+        <p>Schützt vor unbefugter Aufnahme. Nichtöffentlich ist eine Äußerung, wenn sie nicht an die Allgemeinheit gerichtet und außerhalb eines abgegrenzten Zuhörerkreises nicht ohne Weiteres wahrnehmbar ist.</p>
       </div>
-      <div class="law-card card a-inL d5">
-        <div class="tag">§§ 22, 23 KunstUrhG</div>
-        <p>Recht am eigenen Bild: Bildnisse dürfen grundsätzlich nur mit Einwilligung verbreitet werden.</p>
+      <div class="law-card card hot">
+        <div class="tag">§ 201A · BILDAUFNAHMEN</div>
+        <p>Erfasst bestimmte unbefugte Bildaufnahmen in besonders geschützten Situationen und deren Weitergabe.</p>
       </div>
-    </div>
-    <div class="law-col">
-      <div class="law-card card hot a-inR d3">
-        <div class="tag">§ 201 StGB</div>
-        <p>Vertraulichkeit des Wortes: Wer heimlich Ton aufnimmt, macht sich strafbar.</p>
+      <div class="law-card card hot">
+        <div class="tag">§§ 202A–202C · DIGITALE DATEN</div>
+        <p>Regeln bestimmte Fälle des Ausspähens, Abfangens und Vorbereitens eines unbefugten Datenzugriffs.</p>
       </div>
-      <div class="law-card card hot a-inR d4">
-        <div class="tag">§ 201a StGB</div>
-        <p>Verletzung des höchstpersönlichen Lebensbereichs durch Bildaufnahmen.</p>
-      </div>
-      <div class="law-card card hot a-inR d5">
-        <div class="tag">§ 202a StGB</div>
-        <p>Ausspähen und Abfangen von Daten: auch Spyware und WLAN-Sniffing sind strafbar.</p>
-      </div>
-    </div>
+    </section>
   </div>
 
-  <div class="foot law-foot a-up d7">
-    BDSG = Bundesdatenschutzgesetz · BGB = Bürgerliches Gesetzbuch · StGB = Strafgesetzbuch<br>
-    DSGVO = Datenschutz-Grundverordnung · KunstUrhG = Kunsturhebergesetz
-  </div>
+  <div class="foot law-foot a-up d7">Zivilrechtliche Ansprüche bei Verletzungen: insbesondere Unterlassung (§ 1004 BGB analog) und gegebenenfalls Schadensersatz (§ 823 BGB).</div>
 </div>
 
 <script>

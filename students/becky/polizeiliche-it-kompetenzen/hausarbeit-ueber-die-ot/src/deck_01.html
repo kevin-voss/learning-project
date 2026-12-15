@@ -7,7 +7,7 @@ TASK
 Rebuild this presentation as ONE self-contained HTML file (1280x720 fixed canvas),
 German language, classified-dossier aesthetic. The working reference implementation
 is this file itself: design tokens + all slide CSS live in the first <style>,
-all 16 slides live in <template id="t1"> ... <template id="t16">, the icon sprite
+all 21 slides live in <template id="t1"> ... <template id="t21">, the icon sprite
 sits at the top of <body>, and the viewer engine is the last <script>.
 
 TOPIC
@@ -15,31 +15,13 @@ TOPIC
 Aktenzeichen AKTE 2026 OT-NI, STRENG VERTRAULICH stamp, grain overlay.
 No citation style, no source footers anywhere.
 
-SLIDE ORDER (16)
- 01 Cover: AKTE 2026 OT-NI / stamp / per-char title / DER POLIZEI NIEDERSACHSEN /
-    noir photo right 42% with radar sweep.
- 02 Section 01/03: small kicker SPIONAGETECHNIK, big header IM PRIVATEN BEREICH,
-    topics RECHTSRAHMEN - GADGETS, animated "PRIVATE SPY" SVG illustration right.
- 03 RECHTSRAHMEN: PRIVAT - "Was Privatpersonen erlaubt ist - und was strafbar
-    wird": DSGVO, S 4 BDSG, S 1004 & 823 BGB i.V.m. Art. 2 Abs. 12 GG,
-    SS 22, 23 KunstUrhG, S 201, 201a, 202a StGB + abbreviation footnote.
- 04 TECHNIK: PRIVAT - "Was Privatpersonen einsetzen koennen": two big cards
-    DIY-PROJEKTE (page 05) and FERTIGWARE (page 06), legal note.
- 05 DIY deep dive: table of 5 projects with function, price, legal risk.
- 06 Fertigware deep dive: 4 product cards + criminal-law warning banner.
- 07 Section 02/03: OPERATIVTECHNIK DER POLIZEI, topics RECHT - TECHNIK.
- 08 RECHTSRAHMEN: POLIZEI - "An Gesetze gebunden": overview of the four
-    measures (akustisch, TKUE, Post, Mobilfunk) + principles strip.
- 09 MASSNAHME 01 - Akustische Wohnraumueberwachung, S 100c StPO, waveform.
- 10 MASSNAHME 02 - Telekommunikationsueberwachung (TKUE): S 100a, 100d, 100e
-    StPO, TKUV, TKG.
- 11 MASSNAHME 03 - Postbeschlagnahme und Auskunft, S 99 StPO, envelope art.
- 12 MASSNAHME 04 - Mobilfunk / IMSI-Catcher, S 100i StPO, network diagram.
- 13 Interview mit OT + "Technik heute - und morgen" (police photo, IM EINSATZ,
-    GEPLANT / DEBATTE).
- 14 Section 03/03: VERKNUEPFUNG & FAZIT (full-bleed photo, ping rings).
- 15 Vergleich: Staat vs. Markt (two columns + synthesis line).
- 16 Fazit "Am Zahn der Zeit?" (2 cards + hero quote).
+SLIDE ORDER (21)
+ 01 Cover (with AI notice)  02 Warum gibt es die Operativtechnik?  03 Operativtechnik in Zahlen
+ 04 Section 01/03 (private spy)  05 RECHTSRAHMEN: PRIVAT  06 Zustimmung  07 TECHNIK: PRIVAT
+ 08 DIY  09 Fertigware  10 Section 02/03  11 RECHTSRAHMEN POLIZEI  12 MASSNAHME 01 (100c)
+ 13 MASSNAHME 02 (TKUE)  14 MASSNAHME 03 (Post)  15 MASSNAHME 04 (IMSI)
+ 16 Moeglichkeiten der Operativtechnik  17 Interview OT  18 Section 03/03
+ 19 Vergleich Staat vs. Markt  20 Fazit  21 Quellen
 
 DESIGN TOKENS
  --bg:#0B0E14  --bg2:#11161F  --panel:#151B26  --primary:#E8EAED
@@ -65,8 +47,8 @@ VIEWER ENGINE (last <script>)
    then transitions to inset(0) in 680ms; the old layer fades/blurs out. A
    .beam (white core, red glow) sweeps in the travel direction, synced to the
    clip edge. Controls: bottom buttons, arrow keys, space, page up/down,
-   home/end, G overview grid (16 live thumbs), F fullscreen, Esc. Progress
-   bar + 01/16 counter. Reduced-motion respected.
+   home/end, G overview grid (21 live thumbs), F fullscreen, Esc. Progress
+   bar + 01/21 counter. Reduced-motion respected.
 ================================================================================
 -->
 <html lang="de">
@@ -551,6 +533,37 @@ body:focus{outline:none}
 .fazit-strip{display:flex;justify-content:center;gap:14px;margin-top:30px;font-family:var(--font-m);font-size:10.5px;letter-spacing:.16em;color:var(--muted)}
 .fazit-strip .sep{color:var(--accent)}
 .fazit-close{margin-top:24px;text-align:center;font-size:14px;line-height:1.5;color:var(--muted)}
+/* ---- slides 02/03/06 additions ---- */
+.int-list.big{margin-top:22px;gap:20px}
+.int-list.big div{font-size:19px;line-height:1.35;align-items:flex-start;gap:14px}
+.int-list.big .bd{flex:none;width:12px;height:2px;background:var(--accent);margin-top:14px}
+.tk-card.roomy{padding:30px 28px;min-height:400px}
+.need-goal{padding:22px 28px}
+.need-goal p{font-family:var(--font-h);font-weight:500;font-size:22px;line-height:1.35;letter-spacing:.02em}
+.insight.five{grid-template-columns:1fr 1.6fr 1fr 1fr 1fr;gap:14px;margin-top:44px}
+.insight.four{grid-template-columns:repeat(4,1fr);gap:22px}
+.insight.five div{padding-left:16px}
+.insight.five b{font-size:44px;white-space:nowrap}
+.insight.five b small{font-size:20px;font-weight:600}
+.insight.five span{display:block;margin-top:12px;font-size:12px;line-height:1.5}
+.tl{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:14px;margin-top:16px}
+.tl .ar{font-family:var(--font-m);color:var(--accent);font-size:24px;align-self:center}
+.tl-step{padding:30px 28px;min-height:190px}
+.tl-step .tag{font-size:22px;letter-spacing:.08em}
+.tl-step p{font-size:19px;line-height:1.45;color:var(--primary);margin-top:14px}
+.fn{font-style:normal;color:var(--muted);font-size:.85em;margin-left:2px}
+.foot .fn{margin:0 4px 0 0}
+.prod-grid.three{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.prod.stack{flex-direction:column;min-height:215px;gap:16px;padding:26px 26px}
+.prod.stack h3{font-size:21px}
+.prod.stack p{font-size:15px;margin-top:8px}
+.src-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.src-col ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:9px}
+.src-col li{font-size:12.5px;line-height:1.45;color:var(--muted);padding-left:12px;position:relative}
+.src-col li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:1px;background:var(--accent)}
+.mod.compact{min-height:150px}
+.principles.wrap{gap:22px}
+.principles.wrap span{font-size:14px;line-height:1.5;letter-spacing:.03em;flex:0 1 auto;white-space:nowrap;text-align:center}
 </style>
 </head>
 <body tabindex="-1">
@@ -601,7 +614,7 @@ body:focus{outline:none}
 
 <div class="bar">
   <div class="title">DIE ZUKUNFT DER <span class="red">OPERATIVTECHNIK</span></div>
-  <div class="counter"><b id="cur">01</b> / <span id="tot">16</span></div>
+  <div class="counter"><b id="cur">01</b> / <span id="tot">21</span></div>
   <div class="progress"><div id="pbar"></div></div>
   <div class="btns">
     <button type="button" class="btn" id="prev" title="Zurück (←)" aria-label="Zurück">←</button>
@@ -620,8 +633,9 @@ body:focus{outline:none}
     <div><span class="stamp a-stamp d2">STRENG VERTRAULICH</span></div>
     <h1 data-ch class="cover-title">DIE ZUKUNFT DER OPERATIVTECHNIK</h1>
     <div class="cover-sub a-up d6">DER POLIZEI NIEDERSACHSEN</div>
-    <p class="cover-lead a-up d7">Was Polizei dürfen soll — und was die freie Wirtschaft längst kann.</p>
+    <p class="cover-lead a-up d7">Was Polizei dürfen soll. Und was die freie Wirtschaft längst kann.</p>
     <div class="spacer"></div>
+    <div class="mono a-up d8" style="font-size:10px;letter-spacing:.06em;line-height:1.6;text-transform:none;max-width:430px;margin-bottom:16px">KI-Hinweis: Diese Präsentation wurde mit Unterstützung von KI (Claude, Anthropic) erstellt.</div>
     <div class="mono a-up d8">WEITER MIT&nbsp;&nbsp;<span class="red" style="font-size:14px">→</span></div>
   </div>
   <div class="cover-right">
@@ -642,8 +656,96 @@ body:focus{outline:none}
 </div>
 </template>
 
-<!-- ============ SLIDE 02 :: SECTION 01 + PRIVATE SPY ============ -->
+<!-- ============ SLIDE 02 :: AUSGANGSLAGE: WARUM OPERATIVTECHNIK ============ -->
 <template id="t2">
+<div class="slide grain" style="padding:52px 72px 36px">
+  <div class="kick a-up"><span class="dash"></span>AUSGANGSLAGE</div>
+  <h1 class="h1 a-blur d1" style="margin-top:10px">Warum gibt es die Operativtechnik?</h1>
+
+  <div class="tk-grid" style="margin-top:36px">
+    <div class="tk-card roomy card  a-inL d2">
+      <div class="tag">WARUM</div>
+      <div class="int-list big">
+          <div><i class="bd"></i><span>Kriminalität wird digital</span></div>
+          <div><i class="bd"></i><span>Täter sind technisch besser ausgestattet</span></div>
+          <div><i class="bd"></i><span>Ermittlungen und Spezialeinsätze brauchen Technik</span></div>
+          <div><i class="bd"></i><span>Digitale Beweise müssen gesichert werden</span></div>
+      </div>
+    </div>
+    <div class="tk-card roomy card  a-up d3">
+      <div class="tag muted">PROBLEME FRÜHER</div>
+      <div class="int-list big">
+          <div><i class="bd"></i><span>Veraltete Technik</span></div>
+          <div><i class="bd"></i><span>Hoher manueller Ermittlungsaufwand</span></div>
+          <div><i class="bd"></i><span>Keine technische Spezialisierung</span></div>
+          <div><i class="bd"></i><span>Kaum Auswertungsmöglichkeiten</span></div>
+      </div>
+    </div>
+    <div class="tk-card roomy card accent glow a-inR d4">
+      <div class="tag">HERAUSFORDERUNGEN HEUTE</div>
+      <div class="int-list big">
+          <div><i class="bd"></i><span>Verschlüsselte Kommunikation</span></div>
+          <div><i class="bd"></i><span>KI und Deepfakes</span></div>
+          <div><i class="bd"></i><span>Wachsende Datenmengen</span></div>
+          <div><i class="bd"></i><span>Schneller technischer Wandel</span></div>
+          <div><i class="bd"></i><span>Datenschutz und rechtliche Grenzen</span></div>
+          <div><i class="bd"></i><span>IT-Fachkräftemangel</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="int-foot need-goal a-up d6" style="margin-top:32px">
+    <span class="tag">ZIEL</span>
+    <p>Technisch mit Tätern Schritt halten und Ermittlungen effizienter machen.</p>
+  </div>
+</div>
+</template>
+
+<!-- ============ SLIDE 03 :: AUSGANGSLAGE: OPERATIVTECHNIK IN ZAHLEN ============ -->
+<template id="t3">
+<div class="slide grain" style="padding:52px 72px 36px">
+  <div class="kick a-up"><span class="dash"></span>AUSGANGSLAGE NIEDERSACHSEN</div>
+  <h1 class="h1 a-blur d1" style="margin-top:10px">Operativtechnik in Zahlen</h1>
+
+  <div class="insight five four a-up d2">
+    <div><b style="color:var(--accent)">30.702</b><span>Cybercrime-Fälle 2025 <i class="fn">¹</i></span></div>
+    <div><b>306</b><span>Verfahren mit TKÜ (§ 100a StPO) 2025 <i class="fn">²</i></span></div>
+    <div><b>1.052</b><span>TKÜ-Erstanordnungen 2025 <i class="fn">²</i></span></div>
+    <div><b>9 / 2</b><span>Quellen-TKÜ angeordnet / durchgeführt <i class="fn">²</i></span></div>
+  </div>
+
+  <div class="tag muted a-up d3" style="margin-top:44px">HISTORIE</div>
+  <div class="tl">
+    <div class="tl-step card accent a-inL d4">
+      <div class="tag">2007 bis 2008</div>
+      <p>ca. 1 Mio. € für die Modernisierung der Operativtechnik <i class="fn">³</i></p>
+    </div>
+    <span class="ar a-pop d5">→</span>
+    <div class="tl-step card accent a-up d5">
+      <div class="tag">2009</div>
+      <p>Operativtechnik und Kommunikationsüberwachung: plus 3 auf 12 Stellen <i class="fn">³</i></p>
+    </div>
+    <span class="ar a-pop d6">→</span>
+    <div class="tl-step card accent a-inR d6">
+      <div class="tag">2025</div>
+      <p>13.392 Cybercrime-Inlandstaten, höchster Stand seit 5 Jahren <i class="fn">¹</i></p>
+    </div>
+  </div>
+
+  <div class="bottom-note a-up d7" style="margin-top:36px">
+    <span class="dot"></span>
+    <span><b>Quellen-TKÜ:</b> 9-mal angeordnet, nur 2-mal durchgeführt.</span>
+  </div>
+  <div class="foot a-up d7" style="margin-top:24px">
+    <i class="fn">¹</i> Nds. Ministerium für Inneres und Sport, Presseinformation vom 30.07.2026: „Cyberkriminalität in Niedersachsen bleibt auf hohem Niveau“<br>
+    <i class="fn">²</i> Landtag Niedersachsen, Drs. 19/11165 vom 17.07.2026 (Unterrichtung: Maßnahmen nach §§ 100a, 100b, 100g, 100k StPO 2025)<br>
+    <i class="fn">³</i> Nds. Ministerium für Inneres und Sport, Presseinformation vom 30.06.2009: „Zentralstelle für Internetkriminalität stärkt Schlagkraft gegen OK“
+  </div>
+</div>
+</template>
+
+<!-- ============ SLIDE 04 :: SECTION 01 + PRIVATE SPY ============ -->
+<template id="t4">
 <div class="slide grain">
   <div class="sec-left">
     <div class="sec-num a-zoom"><span class="big">01</span><span class="slash">/ 03</span></div>
@@ -736,17 +838,17 @@ body:focus{outline:none}
         </g>
       </svg>
       <div class="spy-live"><i></i>LIVE</div>
-      <div class="spy-label">EXHIBIT A — <span>PRIVATE SPY</span></div>
+      <div class="spy-label">EXHIBIT A · <span>PRIVATE SPY</span></div>
     </div>
   </div>
 </div>
 </template>
 
-<!-- ============ SLIDE 03 :: RECHTSRAHMEN: PRIVAT ============ -->
-<template id="t3">
+<!-- ============ SLIDE 05 :: RECHTSRAHMEN: PRIVAT ============ -->
+<template id="t5">
 <div class="slide grain pad">
   <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT</div>
-  <h1 class="h1 sm a-blur d1" style="margin-top:12px">Was Privatpersonen erlaubt ist —<br>und was strafbar wird</h1>
+  <h1 class="h1 sm a-blur d1" style="margin-top:12px">Was Privatpersonen erlaubt ist<br>und was strafbar wird</h1>
 
   <div class="law-grid">
     <div class="law-col">
@@ -756,10 +858,10 @@ body:focus{outline:none}
       </div>
       <div class="law-card card a-inL d3">
         <div class="tag">§ 4 BDSG</div>
-        <p>Öffentlich zugängliche Räume: Videoüberwachung nur bei berechtigtem Interesse — und mit klarer Kennzeichnung.</p>
+        <p>Öffentlich zugängliche Räume: Videoüberwachung nur bei berechtigtem Interesse und mit klarer Kennzeichnung.</p>
       </div>
       <div class="law-card card a-inL d4">
-        <div class="tag">§ 1004 &amp; § 823 BGB i. V. m. Art. 2 Abs. 12 GG</div>
+        <div class="tag">§ 1004 &amp; § 823 BGB, Art. 2 Abs. 1 i. V. m. Art. 1 Abs. 1 GG</div>
         <p>Allgemeines Persönlichkeitsrecht: Unterlassung und Schadensersatz, wenn heimlich aufgezeichnet wird.</p>
       </div>
       <div class="law-card card a-inL d5">
@@ -790,53 +892,57 @@ body:focus{outline:none}
 </div>
 </template>
 
-<!-- ============ SLIDE 04 :: TECHNIK: PRIVAT ============ -->
-<template id="t4">
-<div class="slide grain pad">
-  <div class="kick a-up"><span class="dash"></span>TECHNIK: PRIVAT</div>
-  <h1 class="h1 a-blur d1" style="margin-top:10px">Was Privatpersonen einsetzen können</h1>
-  <p class="lead a-up d2" style="margin-top:8px">Zwei Wege zur eigenen Überwachungstechnik — auf den nächsten Seiten im Detail.</p>
+<!-- ============ SLIDE 06 :: RECHTSRAHMEN: ZUSTIMMUNG ============ -->
+<template id="t6">
+<div class="slide grain" style="padding:52px 72px 36px">
+  <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT · MIT ZUSTIMMUNG</div>
+  <h1 class="h1 a-blur d1" style="margin-top:10px">Wann eine Zustimmung trägt</h1>
+  <p class="lead a-up d2" style="margin-top:6px">Mit wirksamer Einwilligung wird Aufzeichnen erlaubt (Art. 6 Abs. 1 lit. a DSGVO). Wirksam ist sie nur, wenn sie:</p>
 
-  <div class="two-cards">
-    <div class="bigcard card a-inL d3">
-      <div class="watermark">01</div>
-      <div style="display:flex;align-items:center;gap:14px;position:relative">
-        <div class="icon-chip"><svg class="ic lg"><use href="#i-chip"/></svg></div>
-        <span class="pill">SEITE 05</span>
+  <div class="mod-grid" style="margin-top:16px">
+    <div class="mod compact card a-inL d2">
+      <div class="n">01</div>
+      <div>
+        <h3>Freiwillig</h3>
+        <div class="tag" style="margin-top:4px">Art. 7 Abs. 4 DSGVO</div>
+        <p>Ohne Druck oder Abhängigkeit. Wer Nein sagt, darf keinen Nachteil haben.</p>
       </div>
-      <h2>DIY-Projekte</h2>
-      <p>Selbst gebaut aus Maker-Komponenten: ESP32-CAM, WLAN-CSI-Radar, BadUSB. Der Weg vom Bausatz zum Überwachungswerkzeug.</p>
-      <div class="examples">
-        <div><b>ESP32-CAM</b><span>8–12 €</span></div>
-        <div><b>WLAN-CSI-Radar</b><span>25–40 €</span></div>
-        <div><b>BadUSB / O.MG</b><span>30–60 €</span></div>
-        <div><b>Raspberry Pi + Kali</b><span>60–90 €</span></div>
-      </div>
-      <div class="meta"><span class="chip">8–50 €</span><span class="chip">Bausatz</span><span class="chip">Open Source</span></div>
-      <div class="go">IN DETAIL<span class="ar">→</span></div>
     </div>
-    <div class="bigcard card a-inR d4">
-      <div class="watermark">02</div>
-      <div style="display:flex;align-items:center;gap:14px;position:relative">
-        <div class="icon-chip"><svg class="ic lg"><use href="#i-cam"/></svg></div>
-        <span class="pill">SEITE 06</span>
+    <div class="mod compact card a-inR d3">
+      <div class="n">02</div>
+      <div>
+        <h3>Informiert</h3>
+        <div class="tag" style="margin-top:4px">Art. 4 Nr. 11 DSGVO</div>
+        <p>Die Person weiß, was aufgezeichnet wird, wozu und wie lange.</p>
       </div>
-      <h2>Fertigware</h2>
-      <p>Kauf fertiger Geräte: getarnte Kameras, GSM-Wanzen, modifizierte AirTags. Bestellt in Minuten, geliefert in Tagen.</p>
-      <div class="examples">
-        <div><b>USB-Ladegerät 4K</b><span>30–80 €</span></div>
-        <div><b>GSM-Wanze</b><span>20–60 €</span></div>
-        <div><b>Modifizierter AirTag</b><span>40–70 €</span></div>
-        <div><b>KI-Diktiergerät</b><span>60–150 €</span></div>
+    </div>
+    <div class="mod compact card a-inL d4">
+      <div class="n">03</div>
+      <div>
+        <h3>Vorher &amp; eindeutig</h3>
+        <div class="tag" style="margin-top:4px">Art. 7 Abs. 1 DSGVO</div>
+        <p>Vor der Aufnahme, durch Erklärung oder klare Handlung. Schweigen genügt nicht.</p>
       </div>
-      <div class="meta"><span class="chip">20–150 €</span><span class="chip">Plug &amp; Play</span><span class="chip">Onlinehandel</span></div>
-      <div class="go">IN DETAIL<span class="ar">→</span></div>
+    </div>
+    <div class="mod compact card a-inR d5">
+      <div class="n">04</div>
+      <div>
+        <h3>Widerrufbar</h3>
+        <div class="tag" style="margin-top:4px">Art. 7 Abs. 3 DSGVO</div>
+        <p>Jederzeit, ohne Begründung. Danach ist Schluss mit der Aufzeichnung.</p>
+      </div>
     </div>
   </div>
 
-  <div class="bottom-note a-up d6">
+  <div class="principles wrap a-up d6">
+    <span><b>Ton:</b> alle Beteiligten · § 201 StGB</span>
+    <span><b>Bild zeigen:</b> jede Person · § 22 KunstUrhG</span>
+    <span><b>Biometrie:</b> ausdrücklich · Art. 9 DSGVO</span>
+  </div>
+
+  <div class="bottom-note a-up d7" style="margin-top:14px">
     <span class="dot"></span>
-    <span>Der Rechtsrahmen gilt trotzdem: <b>§§ 201, 201a, 202a StGB</b></span>
+    <span>Zustimmung gilt nur für den, der sie gibt: <b>Besucher, Nachbarn und Passanten</b> müssen selbst zustimmen.</span>
   </div>
 </div>
 </template>

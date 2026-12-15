@@ -3,7 +3,7 @@ Latest version — complete package (offline)
 
 QUICK START (recommended)
 Open praesentation.html in a browser (double-click is fine).
-16 slides, fonts + images embedded — works fully offline / file://.
+21 slides, fonts + images embedded — works fully offline / file://.
 
 MULTI-FILE VERSION
 Open index.html (same folder). Loads slides/ via a local viewer.

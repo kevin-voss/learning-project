@@ -3,7 +3,7 @@ Latest version — complete package (offline)
 
 QUICK START (recommended)
 Open praesentation.html in a browser (double-click is fine).
-21 slides, fonts + images embedded — works fully offline / file://.
+22 slides, fonts + images embedded — works fully offline / file://.
 
 MULTI-FILE VERSION
 Open index.html (same folder). Loads slides/ via a local viewer.
@@ -27,8 +27,9 @@ src/                        source parts + portable build script
 
 REBUILD THE SINGLE FILE
 python3 src/build.py
-Reads src/deck_01..04.html and assets/, writes praesentation.html.
+Syncs the slide templates in src/deck_01..04.html from slides/,
+then inlines assets/ and writes praesentation.html.
 
 NOTE
-The two quotes on slide 13 are placeholders. Replace them with the
+The two quotes on slide 18 (Interview) are placeholders. Replace them with the
 real quotes from your OT interview before presenting.

@@ -1,13 +1,51 @@
 #!/usr/bin/env python3
-"""Rebuild praesentation.html from src/ + assets/ (portable, relative paths)."""
+"""Rebuild praesentation.html from slides/ + src/ + assets/ (portable, relative paths).
+
+Step 1 syncs the <template id="tN"> blocks in src/deck_01..04.html from
+slides/slide_NN.html (slides/ is the source of truth; CSS, viewer markup and
+engine in the deck files stay untouched). Step 2 inlines fonts and images and
+writes praesentation.html.
+"""
 import base64
+import glob
 import os
+import re
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'src')
 FONTS = os.path.join(BASE, 'assets', 'fonts')
 IMGS = os.path.join(BASE, 'assets', 'img')
 OUT = os.path.join(BASE, 'praesentation.html')
+SLIDES = os.path.join(BASE, 'slides')
+
+# Which templates live in which deck file (deck_01 = t1-t7, ...).
+CHUNKS = [(1, 7), (8, 12), (13, 17), (18, 22)]
+
+# Marker names for the <!-- SLIDE NN :: NAME --> comments.
+SLIDE_NAMES = {
+    1: 'COVER',
+    2: 'AUSGANGSLAGE: WARUM OPERATIVTECHNIK',
+    3: 'AUSGANGSLAGE: OPERATIVTECHNIK IN ZAHLEN',
+    4: 'SECTION 01 + PRIVATE SPY',
+    5: 'RECHTSRAHMEN: PERSÖNLICHKEITSRECHT',
+    6: 'RECHTSRAHMEN: ZULÄSSIGE DATENERFASSUNG',
+    7: 'RECHTSRAHMEN: ZUSTIMMUNG',
+    8: 'TECHNIK: PRIVAT',
+    9: 'DIY-PROJEKTE',
+    10: 'FERTIGWARE',
+    11: 'SECTION 02',
+    12: 'RECHTSRAHMEN POLIZEI',
+    13: 'AKUSTISCHE WOHNRAUMÜBERWACHUNG',
+    14: 'TKÜ',
+    15: 'POSTBESCHLAGNAHME',
+    16: 'IMSI-CATCHER',
+    17: 'MÖGLICHKEITEN DER OPERATIVTECHNIK',
+    18: 'INTERVIEW MIT OT',
+    19: 'SECTION 03',
+    20: 'VERGLEICH',
+    21: 'FAZIT',
+    22: 'QUELLEN',
+}
 
 FONT_MAP = {
     '__FONT_OSWALD_500__': 'Oswald-500-latin.woff2',
@@ -30,6 +68,52 @@ IMG_MAP = {
 def b64(path):
     with open(path, 'rb') as fh:
         return base64.b64encode(fh.read()).decode('ascii')
+
+
+def slide_body(n):
+    """Return the <div class="slide ...">...</div> markup of slides/slide_NN.html."""
+    with open(os.path.join(SLIDES, f'slide_{n:02d}.html'), encoding='utf-8') as fh:
+        text = fh.read()
+    start = text.index('<div class="slide')
+    end = text.index('\n<script>', start)
+    return text[start:end].rstrip('\n') + '\n'
+
+
+def sync_templates():
+    """Regenerate the template blocks in src/deck_0N.html from slides/."""
+    files = sorted(glob.glob(os.path.join(SLIDES, 'slide_[0-9][0-9].html')))
+    total = CHUNKS[-1][1]
+    if len(files) != total or set(SLIDE_NAMES) != set(range(1, total + 1)):
+        raise SystemExit(f'slides/ has {len(files)} slides, CHUNKS/SLIDE_NAMES expect {total}: update build.py')
+    for i, (first, last) in enumerate(CHUNKS, start=1):
+        path = os.path.join(SRC, f'deck_{i:02d}.html')
+        with open(path, encoding='utf-8') as fh:
+            text = fh.read()
+        start = text.find('<!-- ============ SLIDE ')
+        end = text.rfind('</template>\n')
+        if start < 0 or end < 0:
+            raise SystemExit(f'{path}: no template blocks found')
+        end += len('</template>\n')
+        blocks = [
+            f'<!-- ============ SLIDE {n:02d} :: {SLIDE_NAMES[n]} ============ -->\n'
+            f'<template id="t{n}">\n{slide_body(n)}</template>\n'
+            for n in range(first, last + 1)
+        ]
+        new = text[:start] + '\n'.join(blocks) + text[end:]
+        if new != text:
+            with open(path, 'w', encoding='utf-8') as fh:
+                fh.write(new)
+            print('synced', os.path.relpath(path, BASE), f't{first}-t{last}')
+    deck = ''.join(
+        open(os.path.join(SRC, f'deck_{i:02d}.html'), encoding='utf-8').read()
+        for i in range(1, 5)
+    )
+    m = re.search(r'const TOTAL = (\d+);', deck)
+    if not m or int(m.group(1)) != total:
+        raise SystemExit(f'src/deck_04.html: const TOTAL does not match {total} slides')
+
+
+sync_templates()
 
 
 html = ''.join(

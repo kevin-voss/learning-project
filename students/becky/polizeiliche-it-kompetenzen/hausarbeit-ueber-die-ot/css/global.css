@@ -511,3 +511,77 @@ body:focus{outline:none}
 .mod.compact{min-height:150px}
 .principles.wrap{gap:22px}
 .principles.wrap span{font-size:14px;line-height:1.5;letter-spacing:.03em;flex:0 1 auto;white-space:nowrap;text-align:center}
+
+/* ============================================================
+   REVIEW 12/2026 — PERSÖNLICHKEITSRECHT / DATENERFASSUNG (05, 06)
+   ============================================================ */
+.law-sub{font-size:17px;line-height:1.5;color:var(--muted);margin-top:4px}
+.law-grid.split{height:auto;margin-top:22px;gap:0 24px}
+.law-grid.split .law-col{height:452px;gap:12px}
+.law-grid.split.s6 .law-col{height:440px}
+.law-head{display:flex;align-items:center;gap:14px;font-family:var(--font-h);font-weight:600;font-size:25px;line-height:1.2;letter-spacing:.03em;text-transform:uppercase;color:var(--primary);padding-bottom:12px;margin-bottom:4px;border-bottom:1px solid var(--line);flex:none}
+.law-head::before{content:'';width:4px;height:28px;background:var(--accent);flex:none}
+.law-grid.split .law-card{padding:16px 24px;gap:7px}
+.law-grid.split .law-card p{font-size:15px;line-height:1.5}
+.law-card.solid{background:linear-gradient(180deg,#151B26,#10151F)}
+.law-note{font-family:var(--font-m);font-size:10.5px;letter-spacing:.04em;color:var(--muted);flex:none;margin-top:2px}
+.slide>.law-icon{position:absolute;top:28px;right:64px;width:230px;height:150px;z-index:2;pointer-events:none}
+.law-icon svg{width:100%;height:100%;overflow:visible}
+.law-icon .shield{filter:drop-shadow(0 0 14px rgba(212,43,43,.55))}
+.slide>.law-cam{position:absolute;inset:0;width:1280px;height:720px;z-index:1;pointer-events:none}
+
+/* ============================================================
+   REVIEW 12/2026 — AUSGANGSLAGE (02, 03)
+   ============================================================ */
+.insight.stat3{grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.insight.stat3 div{padding-left:16px}
+.insight.stat3 b{font-size:36px;white-space:nowrap}
+.insight.stat3 span{display:block;margin-top:8px;font-size:11px;line-height:1.5}
+.insight.stat3 span i{font-style:normal;color:var(--primary)}
+.src-line{margin-top:10px;font-size:10px}
+.tk-grid.why{margin-top:18px;gap:16px}
+.tk-card.why{padding:20px 22px;min-height:0}
+.int-list.mid{margin-top:14px;gap:11px}
+.int-list.mid div{font-size:15.5px;line-height:1.38;align-items:flex-start;gap:12px}
+.int-list.mid .bd{flex:none;width:10px;height:2px;background:var(--accent);margin-top:11px}
+.need-goal.compact{padding:14px 24px;margin-top:16px}
+.need-goal.compact p{font-size:19px}
+.goal-next{margin-left:auto;font-family:var(--font-m);font-size:11.5px;letter-spacing:.08em;color:var(--accent);white-space:nowrap}
+.zahl-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:22px;margin-top:30px}
+.zahl-left{display:flex;flex-direction:column;gap:18px}
+.zahl-block{padding:28px 28px}
+.zahl-nums{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.zahl-nums div{border-left:2px solid var(--accent);padding-left:14px}
+.zahl-nums b{display:block;font-family:var(--font-m);font-weight:600;font-size:54px;line-height:1.05;color:var(--primary)}
+.zahl-nums.sm b{font-size:40px}
+.zahl-nums span{display:block;margin-top:8px;font-family:var(--font-m);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.zahl-chart{padding:28px 28px;display:flex;flex-direction:column}
+.zahl-chart svg{display:block;width:100%;height:auto;margin:auto 0}
+.zahl-chart .cap{font-size:13px;line-height:1.45;color:var(--muted);margin-top:8px}
+.zahl-chart .foot{margin-top:4px}
+.zahl-def{margin-top:30px;font-family:var(--font-m);font-size:12px;letter-spacing:.06em;color:var(--primary)}
+.zahl-def .neq{color:var(--accent)}
+
+/* ============================================================
+   REVIEW 12/2026 — OT, VERGLEICH, FAZIT (17, 18, 20, 21, 22)
+   ============================================================ */
+.prod-grid.fw .prod{min-height:176px}
+.prod-grid.three.tight{margin-top:24px;gap:16px}
+.prod.row{min-height:146px;padding:24px 22px;gap:16px}
+.prod.row h3{font-size:19px}
+.prod.row p{font-size:14px;margin-top:6px}
+.chips.ot{align-items:center;margin-top:22px}
+.chips.ot .tag{margin-right:6px}
+.int-stats.two{grid-template-columns:repeat(2,1fr)}
+.cmp.tight{margin-top:26px}
+.cmp.tight .cmp-head{padding-bottom:8px}
+.cmp.tight .cmp-row{padding:16px 0;align-items:center}
+.cmp.tight .cmp-label{font-size:16px;flex:0 0 104px}
+.cmp.tight .cmp-val{font-size:14.5px;line-height:1.4}
+.invest{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:0 30px;margin-top:26px;padding:16px 22px;border:1px solid var(--line);border-radius:6px;background:rgba(21,27,38,.5)}
+.invest>div{border-left:2px solid var(--accent);padding-left:14px}
+.invest b{display:block;font-family:var(--font-m);font-weight:600;font-size:26px;line-height:1.1;color:var(--primary);white-space:nowrap}
+.invest span{display:block;margin-top:5px;font-family:var(--font-m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.invest p{font-size:12.5px;line-height:1.5;color:var(--muted)}
+.key-msg{margin-top:20px;padding:16px 26px}
+.key-msg p{font-family:var(--font-h);font-weight:500;font-size:19px;line-height:1.35;letter-spacing:.02em;color:var(--primary)}

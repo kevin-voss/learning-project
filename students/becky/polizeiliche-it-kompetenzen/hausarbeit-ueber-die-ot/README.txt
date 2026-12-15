@@ -31,5 +31,4 @@ Syncs the slide templates in src/deck_01..04.html from slides/,
 then inlines assets/ and writes praesentation.html.
 
 NOTE
-The two quotes on slide 18 (Interview) are placeholders. Replace them with the
-real quotes from your OT interview before presenting.
+Slide 18 (Wandel der Technik) uses fictitious example values, labelled as such.

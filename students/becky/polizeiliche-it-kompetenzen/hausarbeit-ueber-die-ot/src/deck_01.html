@@ -639,6 +639,50 @@ body:focus{outline:none}
 .invest p{font-size:12.5px;line-height:1.5;color:var(--muted)}
 .key-msg{margin-top:20px;padding:16px 26px}
 .key-msg p{font-family:var(--font-h);font-weight:500;font-size:19px;line-height:1.35;letter-spacing:.02em;color:var(--primary)}
+
+/* ============================================================
+   SOURCE FOOTER (all content slides)
+   ============================================================ */
+.slide>.src-foot{position:absolute;left:72px;right:72px;bottom:12px;z-index:3;font-family:var(--font-m);font-size:9.5px;letter-spacing:.03em;line-height:1.4;color:rgba(154,163,178,.82);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.src-foot sup,.imsi-steps sup{color:var(--accent);font-size:.8em}
+
+/* SLIDE 16 — IMSI (v2) */
+.imsi-grid{height:auto;align-items:start;gap:32px}
+.imsi-visual{flex-direction:column;align-items:stretch;padding:18px 20px 16px}
+.imsi-svg{width:100%;height:auto;max-height:300px}
+.imsi-lbl{font-family:var(--font-m);font-size:11px;letter-spacing:1.6px;fill:#E8EAED}
+.imsi-lbl.red{fill:#D42B2B}
+.imsi-sub{font-family:var(--font-m);font-size:10px;letter-spacing:.6px;fill:#9AA3B2}
+.imsi-steps{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
+.imsi-steps li{display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.35;color:var(--primary)}
+.imsi-steps b{flex:none;width:20px;height:20px;border-radius:50%;border:1px solid rgba(212,43,43,.7);color:var(--accent);font-family:var(--font-m);font-size:10.5px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.imsi-right .ac-block{padding:12px 0}
+.imsi-right .ac-block p{font-size:14px}
+
+/* SLIDE 18 — WANDEL DER TECHNIK */
+.tw-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:24px;margin-top:22px}
+.tw-funnel{padding:22px 26px 20px}
+.tw-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.tw-mock{font-family:var(--font-m);font-size:9.5px;letter-spacing:.14em;color:var(--muted);border:1px dashed rgba(154,163,178,.45);border-radius:3px;padding:3px 8px}
+.tw-row{display:grid;grid-template-columns:28px 226px 1fr 150px;align-items:center;gap:14px;padding:15px 0;border-top:1px solid rgba(232,234,237,.06)}
+.tw-n{font-family:var(--font-m);font-size:11px;color:var(--accent);letter-spacing:.1em}
+.tw-name{font-size:15px;color:var(--primary)}
+.tw-track{height:14px;background:rgba(232,234,237,.05);border-radius:2px;overflow:hidden}
+.tw-track i{display:block;height:100%;background:linear-gradient(90deg,rgba(212,43,43,.55),#D42B2B);border-radius:2px}
+.tw-val{font-family:var(--font-m);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.tw-val b{font-size:17px;font-weight:600;color:var(--primary);margin-right:8px;letter-spacing:0}
+.tw-crit{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.tw-crit .tag{margin-right:4px}
+.tw-crit .chip{padding:5px 9px;font-size:9.5px;letter-spacing:.08em}
+.tw-future{padding:22px 24px;display:flex;flex-direction:column}
+.tw-arrow{display:flex;align-items:center;gap:10px;margin-top:14px;font-family:var(--font-m);font-size:10px;letter-spacing:.16em;color:var(--muted)}
+.tw-arrow i{flex:1;height:2px;background:linear-gradient(90deg,rgba(232,234,237,.2),#D42B2B);position:relative}
+.tw-arrow i::after{content:'';position:absolute;right:-1px;top:-4px;border-left:7px solid #D42B2B;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.tw-list{display:flex;flex-direction:column;gap:18px;margin-top:22px}
+.tw-list div{display:flex;align-items:flex-start;gap:12px}
+.tw-list .ic{color:var(--accent);margin-top:2px}
+.tw-list span{font-size:14px;line-height:1.45;color:var(--muted)}
+.tw-list b{display:block;font-family:var(--font-h);font-weight:500;font-size:18px;letter-spacing:.02em;color:var(--primary)}
 </style>
 </head>
 <body tabindex="-1">
@@ -710,7 +754,7 @@ body:focus{outline:none}
     <div class="cover-sub a-up d6">DER POLIZEI NIEDERSACHSEN</div>
     <p class="cover-lead a-up d7">Technologische Möglichkeiten, rechtliche Grenzen und operative Perspektiven für die Polizei Niedersachsen</p>
     <div class="spacer"></div>
-    <div class="mono a-up d8" style="font-size:10px;letter-spacing:.06em;line-height:1.6;text-transform:none;max-width:430px;margin-bottom:16px">KI-Hinweis: Diese Präsentation wurde mit Unterstützung von KI (Claude, Anthropic) erstellt.</div>
+    <div class="mono a-up d8" style="font-size:10px;letter-spacing:.06em;text-transform:none;white-space:nowrap;margin-bottom:16px">Erstellt mit KI-Unterstützung.</div>
   </div>
   <div class="cover-right">
     <img src="../assets/img/cover.jpg" alt="Beobachtung im öffentlichen Raum">
@@ -814,26 +858,21 @@ body:focus{outline:none}
     </div>
 
     <div class="zahl-chart card a-inR d3">
-      <div class="tag muted">GEFAHRENABWEHR · §&nbsp;33a Nds.&nbsp;SOG · 2010–2014</div>
-      <svg viewBox="0 0 520 212" role="img" aria-label="Maßnahmen nach § 33a Nds. SOG 2010 bis 2014: 855, 1.253, 1.118, 1.188, 1.011">
+      <div class="tag muted">STRAFVERFOLGUNG · §&nbsp;100a StPO · VERFAHREN 2019–2025</div>
+      <svg viewBox="0 0 520 212" role="img" aria-label="Verfahren mit TKÜ nach § 100a StPO in Niedersachsen 2019 bis 2025: 360, 417, 584, 407, 303, 375, 306">
         <g stroke="rgba(232,234,237,.08)" stroke-width="1" stroke-dasharray="3 5">
-          <line x1="30" y1="40" x2="510" y2="40"/><line x1="30" y1="92" x2="510" y2="92"/><line x1="30" y1="144" x2="510" y2="144"/>
+          <line x1="20" y1="40" x2="510" y2="40"/><line x1="20" y1="92" x2="510" y2="92"/><line x1="20" y1="144" x2="510" y2="144"/>
         </g>
-        <line x1="30" y1="182" x2="510" y2="182" stroke="rgba(232,234,237,.22)" stroke-width="1"/>
-        <polyline points="60,155.7 165,52.2 270,87.3 375,69.1 480,115.1" pathLength="1" class="svg-draw" fill="none" stroke="rgba(212,43,43,.3)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" style="animation-delay:.6s"/>
-        <polyline points="60,155.7 165,52.2 270,87.3 375,69.1 480,115.1" pathLength="1" class="svg-draw" fill="none" stroke="#D42B2B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" style="animation-delay:.6s"/>
-        <g fill="#0B0E14" stroke="#E8EAED" stroke-width="2">
-          <circle cx="60" cy="155.7" r="5"/><circle cx="165" cy="52.2" r="5"/><circle cx="270" cy="87.3" r="5"/><circle cx="375" cy="69.1" r="5"/><circle cx="480" cy="115.1" r="5"/>
-        </g>
-        <g font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600" fill="#E8EAED" text-anchor="middle">
-          <text x="60" y="139">855</text><text x="165" y="36">1.253</text><text x="270" y="71">1.118</text><text x="375" y="53">1.188</text><text x="480" y="99">1.011</text>
-        </g>
-        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#9AA3B2" text-anchor="middle" letter-spacing="1">
-          <text x="60" y="203">2010</text><text x="165" y="203">2011</text><text x="270" y="203">2012</text><text x="375" y="203">2013</text><text x="480" y="203">2014</text>
-        </g>
+        <line x1="20" y1="182" x2="510" y2="182" stroke="rgba(232,234,237,.22)" stroke-width="1"/>
+        <polyline points="50.0,129.1 123.3,108.0 196.7,45.9 270.0,111.7 343.3,150.3 416.7,123.6 490.0,149.2" pathLength="1" class="svg-draw" fill="none" stroke="rgba(212,43,43,.3)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" style="animation-delay:.6s"/>
+        <polyline points="50.0,129.1 123.3,108.0 196.7,45.9 270.0,111.7 343.3,150.3 416.7,123.6 490.0,149.2" pathLength="1" class="svg-draw" fill="none" stroke="#D42B2B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" style="animation-delay:.6s"/>
+        <g fill="#0B0E14" stroke="#E8EAED" stroke-width="2"><circle cx="50.0" cy="129.1" r="5"/><circle cx="123.3" cy="108.0" r="5"/><circle cx="196.7" cy="45.9" r="5"/><circle cx="270.0" cy="111.7" r="5"/><circle cx="343.3" cy="150.3" r="5"/><circle cx="416.7" cy="123.6" r="5"/></g>
+        <circle cx="490.0" cy="149.2" r="6" fill="#D42B2B" stroke="#E8EAED" stroke-width="2"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#E8EAED" text-anchor="middle"><text x="50.0" y="115.1">360</text><text x="123.3" y="94.0">417</text><text x="196.7" y="31.9">584</text><text x="270.0" y="97.7">407</text><text x="343.3" y="136.3">303</text><text x="416.7" y="109.6">375</text><text x="490.0" y="135.2" fill="#D42B2B">306</text></g>
+        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#9AA3B2" text-anchor="middle" letter-spacing="1"><text x="50.0" y="203">2019</text><text x="123.3" y="203">2020</text><text x="196.7" y="203">2021</text><text x="270.0" y="203">2022</text><text x="343.3" y="203">2023</text><text x="416.7" y="203">2024</text><text x="490.0" y="203">2025</text></g>
       </svg>
-      <p class="cap">Eigene Zählgröße – nicht mit 2025 vergleichbar.</p>
-      <div class="foot">Quelle: Nds. Landtag, Drs. 17/4865, S.&nbsp;83–85</div>
+      <p class="cap">Verfahren mit angeordneter TKÜ in Niedersachsen. Höchstwert 2021 (584), 2025 bei 306.</p>
+      <div class="foot">Quellen: Bundesamt für Justiz, Übersicht TKÜ 2019–2024 (Spalte NI, Stand Dez.&nbsp;2026) · 2025: Drs.&nbsp;19/11165</div>
     </div>
   </div>
 
@@ -998,6 +1037,7 @@ body:focus{outline:none}
   </div>
 
   <div class="foot law-foot a-up d7" style="margin-top:12px">Zivilrechtliche Ansprüche bei Verletzungen: insbesondere Unterlassung (§&nbsp;1004 BGB analog) und gegebenenfalls Schadensersatz (§&nbsp;823 BGB).</div>
+  <div class="src-foot">Quellen: Art.&nbsp;1 Abs.&nbsp;1, Art.&nbsp;2 Abs.&nbsp;1 GG · §§&nbsp;22, 23 KunstUrhG · §§&nbsp;201, 201a, 202a–202c StGB · §§&nbsp;823, 1004 BGB</div>
 </div>
 </template>
 
@@ -1056,6 +1096,7 @@ body:focus{outline:none}
       <div class="law-note a-up d7">BDSG = Bundesdatenschutzgesetz</div>
     </div>
   </div>
+  <div class="src-foot">Quellen: Art.&nbsp;2 Abs.&nbsp;2 lit.&nbsp;c, Art.&nbsp;5, Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO · §&nbsp;4 BDSG · BfDI: Hinweise zur Videoüberwachung</div>
 </div>
 </template>
 
@@ -1111,5 +1152,6 @@ body:focus{outline:none}
     <span class="dot"></span>
     <span>Zustimmung gilt nur für den, der sie gibt: <b>Besucher, Nachbarn und Passanten</b> müssen selbst zustimmen.</span>
   </div>
+  <div class="src-foot">Quellen: Art.&nbsp;4 Nr.&nbsp;11, Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a, Art.&nbsp;7, Art.&nbsp;9 DSGVO · §&nbsp;201 StGB · §&nbsp;22 KunstUrhG</div>
 </div>
 </template>

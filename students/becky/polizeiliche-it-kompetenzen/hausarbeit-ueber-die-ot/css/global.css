@@ -585,3 +585,47 @@ body:focus{outline:none}
 .invest p{font-size:12.5px;line-height:1.5;color:var(--muted)}
 .key-msg{margin-top:20px;padding:16px 26px}
 .key-msg p{font-family:var(--font-h);font-weight:500;font-size:19px;line-height:1.35;letter-spacing:.02em;color:var(--primary)}
+
+/* ============================================================
+   SOURCE FOOTER (all content slides)
+   ============================================================ */
+.slide>.src-foot{position:absolute;left:72px;right:72px;bottom:12px;z-index:3;font-family:var(--font-m);font-size:9.5px;letter-spacing:.03em;line-height:1.4;color:rgba(154,163,178,.82);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.src-foot sup,.imsi-steps sup{color:var(--accent);font-size:.8em}
+
+/* SLIDE 16 — IMSI (v2) */
+.imsi-grid{height:auto;align-items:start;gap:32px}
+.imsi-visual{flex-direction:column;align-items:stretch;padding:18px 20px 16px}
+.imsi-svg{width:100%;height:auto;max-height:300px}
+.imsi-lbl{font-family:var(--font-m);font-size:11px;letter-spacing:1.6px;fill:#E8EAED}
+.imsi-lbl.red{fill:#D42B2B}
+.imsi-sub{font-family:var(--font-m);font-size:10px;letter-spacing:.6px;fill:#9AA3B2}
+.imsi-steps{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
+.imsi-steps li{display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.35;color:var(--primary)}
+.imsi-steps b{flex:none;width:20px;height:20px;border-radius:50%;border:1px solid rgba(212,43,43,.7);color:var(--accent);font-family:var(--font-m);font-size:10.5px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.imsi-right .ac-block{padding:12px 0}
+.imsi-right .ac-block p{font-size:14px}
+
+/* SLIDE 18 — WANDEL DER TECHNIK */
+.tw-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:24px;margin-top:22px}
+.tw-funnel{padding:22px 26px 20px}
+.tw-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.tw-mock{font-family:var(--font-m);font-size:9.5px;letter-spacing:.14em;color:var(--muted);border:1px dashed rgba(154,163,178,.45);border-radius:3px;padding:3px 8px}
+.tw-row{display:grid;grid-template-columns:28px 226px 1fr 150px;align-items:center;gap:14px;padding:15px 0;border-top:1px solid rgba(232,234,237,.06)}
+.tw-n{font-family:var(--font-m);font-size:11px;color:var(--accent);letter-spacing:.1em}
+.tw-name{font-size:15px;color:var(--primary)}
+.tw-track{height:14px;background:rgba(232,234,237,.05);border-radius:2px;overflow:hidden}
+.tw-track i{display:block;height:100%;background:linear-gradient(90deg,rgba(212,43,43,.55),#D42B2B);border-radius:2px}
+.tw-val{font-family:var(--font-m);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.tw-val b{font-size:17px;font-weight:600;color:var(--primary);margin-right:8px;letter-spacing:0}
+.tw-crit{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.tw-crit .tag{margin-right:4px}
+.tw-crit .chip{padding:5px 9px;font-size:9.5px;letter-spacing:.08em}
+.tw-future{padding:22px 24px;display:flex;flex-direction:column}
+.tw-arrow{display:flex;align-items:center;gap:10px;margin-top:14px;font-family:var(--font-m);font-size:10px;letter-spacing:.16em;color:var(--muted)}
+.tw-arrow i{flex:1;height:2px;background:linear-gradient(90deg,rgba(232,234,237,.2),#D42B2B);position:relative}
+.tw-arrow i::after{content:'';position:absolute;right:-1px;top:-4px;border-left:7px solid #D42B2B;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.tw-list{display:flex;flex-direction:column;gap:18px;margin-top:22px}
+.tw-list div{display:flex;align-items:flex-start;gap:12px}
+.tw-list .ic{color:var(--accent);margin-top:2px}
+.tw-list span{font-size:14px;line-height:1.45;color:var(--muted)}
+.tw-list b{display:block;font-family:var(--font-h);font-weight:500;font-size:18px;letter-spacing:.02em;color:var(--primary)}

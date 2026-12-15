@@ -21,9 +21,9 @@ FONT_MAP = {
     '__FONT_PLEX_600__': 'IBMPlexMono-600-latin.woff2',
 }
 IMG_MAP = {
-    '__IMG_COVER__': 'cover.jpg',
-    '__IMG_POLICE__': 'police.jpg',
-    '__IMG_ALLEY__': 'alley.jpg',
+    '../assets/img/cover.jpg': 'cover.jpg',
+    '../assets/img/police.jpg': 'police.jpg',
+    '../assets/img/alley.jpg': 'alley.jpg',
 }
 
 

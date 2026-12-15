@@ -2,10 +2,7 @@
 
 Part of [Exercise 92 · Conway's Game of Life](../README.md). New ideas you need: a living grid as `char[][]`, reading lines with `Scanner`. They are explained on the exercise page.
 
-| Folder | What it is |
-|--------|-----------|
-| [`my-solution/`](my-solution/README.md) | **Your desk.** Empty on purpose: you write `GameOfLife.java` yourself |
-| [`solution/`](solution/README.md) | The sample solution. Peek only when you are done |
+This folder holds the lecture draft `GameOfLife.java` and the input/output examples in `tests.json`. The examples describe the planned first task. The draft is still in progress.
 
 ## The task (from the sheet)
 
@@ -67,5 +64,3 @@ Output:
 - [ ] Every test example above gives the right answer.
 - [ ] You can point at `grid[0][0]` and `grid[rows-1][cols-1]` on your printed picture.
 - [ ] You can explain your code out loud in your own words.
-
-Next: [Task 92_2](../task-92-2-count-live-neighbors/README.md)

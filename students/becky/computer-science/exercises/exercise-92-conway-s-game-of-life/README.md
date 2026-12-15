@@ -31,32 +31,9 @@ These are the rules for this exercise sheet, written in English:
 
 You build the game in four steps: read a grid, count neighbours for one cell, compute the **next** grid once, then run many generations.
 
-## Tasks
+## Exercise status
 
-Do them in order: each one is a bit harder than the one before. Every task has its own folder with the task, a desk for your code (`my-solution/`) and the sample solution (`solution/`).
-
-<!-- index:start -->
-| Task | Topic | Status |
-|------|-------|--------|
-| 92_1 | [Read and print the grid](task-92-1-read-and-print-the-grid/README.md) | todo |
-| 92_2 | [Count live neighbors](task-92-2-count-live-neighbors/README.md) | todo |
-| 92_3 | [One generation step](task-92-3-one-generation-step/README.md) | todo |
-| 92_4 | [Run N generations](task-92-4-run-n-generations/README.md) | todo |
-<!-- index:end -->
-
-Status words: `todo` → `in progress` → `done`. Change them here when you finish a task (or let `/done` do it).
-
-## How to work
-
-1. Read this page to the end: it explains every new idea once, for all four tasks.
-2. Open the first task and read its `README.md`.
-3. Write your code in its `my-solution/` folder. That is your desk.
-4. Try every test example from the task's `README.md`.
-5. Only when you are done (or really stuck for a long time): look at `solution/`.
-
-In every task the file is called `GameOfLife.java`. Each step adds to the same program: copy your own finished file from the last task into the next `my-solution/` folder before you start.
-
-In Cursor you can ask for help at any time, without getting the answer: `/next` (where am I?), `/stuck` (stuck, red text or a new word), `/check` (is it right?), `/done` (finished). See [students/README.md](../../../../README.md#cursor-commands-for-students).
+The individual tasks were removed while the lecture example is being developed. The current [lecture work](Vorlesungs_Loesung/README.md) contains the Java draft and its test data. The four steps below describe the planned progression.
 
 ---
 
@@ -88,7 +65,7 @@ grid[1][1] = '#';   // alive in the middle
 grid[0][0] = '.';   // dead in the corner
 ```
 
-In task **92_1** you read how many rows and columns there are, then read each row as text, and print the grid with a space after every cell.
+In planned task **92_1** you read how many rows and columns there are, then read each row as text, and print the grid with a space after every cell.
 
 ### 2 · Eight neighbours (not nine)
 
@@ -97,7 +74,7 @@ In task **92_1** you read how many rows and columns there are, then read each ro
 
 For cell `(row, col)` loop `dr` from `-1` to `1` and `dc` from `-1` to `1`. Skip `dr == 0 && dc == 0`. Only count a neighbour when `row + dr` and `col + dc` are still inside the grid, and that cell is `#`.
 
-In task **92_2** you print one line: `live neighbors: ` and the number.
+In planned task **92_2** you print one line: `live neighbors: ` and the number.
 
 ### 3 · One generation (everyone at once)
 
@@ -106,7 +83,7 @@ In task **92_2** you print one line: `live neighbors: ` and the number.
 
 Build a **new** grid. For each cell, count neighbours on the **old** grid, apply the four life rules, write into the new grid. Then print the new grid.
 
-In task **92_3** you do exactly one generation.
+In planned task **92_3** you do exactly one generation.
 
 ### 4 · Many generations (time lapse)
 
@@ -115,7 +92,7 @@ In task **92_3** you do exactly one generation.
 
 Read an integer `generations`. Apply `nextGeneration` that many times (on a copy each time, not on the board while you are still reading it).
 
-In task **92_4** you print only the **final** grid.
+In planned task **92_4** you print only the **final** grid.
 
 ---
 

@@ -632,7 +632,9 @@ body:focus{outline:none}
 .diy-table{margin-top:44px}
 .diy-table .trow{grid-template-columns:34px 220px minmax(0,1fr) 100px 220px;padding-block:22px}
 .diy-note{margin-top:18px}
-.tk-flow{justify-content:center;gap:18px;margin-top:26px;font-size:16px}
+.overview-measures .mod{min-height:144px}
+.tk-example{margin:26px 0 0;text-align:center}
+.tk-flow{justify-content:center;gap:18px;margin-top:12px;font-size:16px}
 .tk-flow b{padding:13px 15px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
 .tk-flow .ar{font-size:22px}
 .market-grid{margin-top:36px}
@@ -646,13 +648,19 @@ body:focus{outline:none}
 .department-card h2,.conclusion h2{font-family:var(--font-h);font-size:24px;line-height:1.25}
 .department-card ul{padding-left:20px;margin-top:12px;color:var(--muted);font-size:15px;line-height:1.45}
 .department-card li+li{margin-top:5px}
+.department-foot{margin-top:12px;font-size:12px}
 .practice-grid{margin-top:28px}
 .practice-grid .department-card{min-height:180px}
-.conclusion{max-width:760px;margin:40px auto 0;padding:24px;text-align:center}
-.conclusion h2{font-size:32px}
-.conclusion p{margin-top:12px;color:var(--muted);font-size:19px}
-.conclusion-quote{margin:50px 0 0;text-align:center}
-.conclusion-quote figcaption{margin-top:20px;font-size:12px}
+.closing-content{
+  display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  align-items:center;gap:64px;min-height:436px;margin-top:28px
+}
+.conclusion{padding:36px}
+.conclusion h2{font-size:36px}
+.conclusion p{margin-top:16px;color:var(--muted);font-size:20px;line-height:1.55}
+.conclusion-quote{margin:0;text-align:left}
+.conclusion-quote .fazit-quote{font-size:42px;text-align:left}
+.conclusion-quote figcaption{margin-top:24px;font-size:13px;line-height:1.5}
 .bibliography{gap:16px}
 .bibliography .card{padding:22px}
 .bibliography .src-col li{font-size:15px}

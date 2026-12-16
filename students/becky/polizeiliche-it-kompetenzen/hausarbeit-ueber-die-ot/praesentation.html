@@ -684,7 +684,9 @@ body:focus{outline:none}
 .diy-table{margin-top:44px}
 .diy-table .trow{grid-template-columns:34px 220px minmax(0,1fr) 100px 220px;padding-block:22px}
 .diy-note{margin-top:18px}
-.tk-flow{justify-content:center;gap:18px;margin-top:26px;font-size:16px}
+.overview-measures .mod{min-height:144px}
+.tk-example{margin:26px 0 0;text-align:center}
+.tk-flow{justify-content:center;gap:18px;margin-top:12px;font-size:16px}
 .tk-flow b{padding:13px 15px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
 .tk-flow .ar{font-size:22px}
 .market-grid{margin-top:36px}
@@ -698,13 +700,19 @@ body:focus{outline:none}
 .department-card h2,.conclusion h2{font-family:var(--font-h);font-size:24px;line-height:1.25}
 .department-card ul{padding-left:20px;margin-top:12px;color:var(--muted);font-size:15px;line-height:1.45}
 .department-card li+li{margin-top:5px}
+.department-foot{margin-top:12px;font-size:12px}
 .practice-grid{margin-top:28px}
 .practice-grid .department-card{min-height:180px}
-.conclusion{max-width:760px;margin:40px auto 0;padding:24px;text-align:center}
-.conclusion h2{font-size:32px}
-.conclusion p{margin-top:12px;color:var(--muted);font-size:19px}
-.conclusion-quote{margin:50px 0 0;text-align:center}
-.conclusion-quote figcaption{margin-top:20px;font-size:12px}
+.closing-content{
+  display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  align-items:center;gap:64px;min-height:436px;margin-top:28px
+}
+.conclusion{padding:36px}
+.conclusion h2{font-size:36px}
+.conclusion p{margin-top:16px;color:var(--muted);font-size:20px;line-height:1.55}
+.conclusion-quote{margin:0;text-align:left}
+.conclusion-quote .fazit-quote{font-size:42px;text-align:left}
+.conclusion-quote figcaption{margin-top:24px;font-size:13px;line-height:1.5}
 .bibliography{gap:16px}
 .bibliography .card{padding:22px}
 .bibliography .src-col li{font-size:15px}
@@ -1119,11 +1127,6 @@ body:focus{outline:none}
     </div>
   </div>
 
-  <div class="principles wrap a-up d6">
-    <span><b>Bild zeigen:</b> jede Person · § 22 KunstUrhG</span>
-    <span><b>Biometrie:</b> ausdrücklich · Art. 9 DSGVO</span>
-  </div>
-
   <div class="src-foot">Quelle: <a href="https://www.gesetze-im-internet.de" target="_blank" rel="noopener">Gesetze im Internet</a></div>
 </div>
 </template>
@@ -1306,7 +1309,7 @@ body:focus{outline:none}
   <h1 class="h1 a-blur d1" style="margin-top:10px">An Gesetze gebunden</h1>
   <p class="lead a-up d2" style="margin-top:6px">Vier Maßnahmen, vier eigene Ermächtigungsgrundlagen.</p>
 
-  <div class="mod-grid">
+  <div class="mod-grid overview-measures">
     <div class="mod card a-inL d2">
       <div class="n">01</div>
       <div>
@@ -1341,12 +1344,13 @@ body:focus{outline:none}
     </div>
   </div>
 
-  <div class="principles a-up d6">
-    <span><b>Richtervorbehalt</b></span>
-    <span><b>Verhältnismäßigkeit</b></span>
-    <span><b>Kernbereich unantastbar</b></span>
-    <span><b>Kontrolle: Landtag &amp; LfDN</b></span>
-  </div>
+  <figure class="tk-example a-up d6">
+    <figcaption class="tag muted">Ablauf am Beispiel der TKÜ</figcaption>
+    <div class="flow tk-flow" role="group" aria-label="Ablauf der Telekommunikationsüberwachung">
+      <b>RICHTER</b><span class="ar">→</span><b>BESCHLUSS</b><span class="ar">→</span><b>PROVIDER</b><span class="ar">→</span><b>Schnittstelle OT</b><span class="ar">→</span><b>ERMITTLER</b>
+    </div>
+  </figure>
+
   <div class="src-foot">Quelle: <a href="https://www.gesetze-im-internet.de" target="_blank" rel="noopener">Gesetze im Internet</a></div>
 </div>
 </template>
@@ -1432,11 +1436,7 @@ body:focus{outline:none}
     </div>
   </div>
 
-  <div class="flow tk-flow a-up d6" role="group" aria-label="Ablauf der Telekommunikationsüberwachung">
-    <b>RICHTER</b><span class="ar">→</span><b>BESCHLUSS</b><span class="ar">→</span><b>PROVIDER</b><span class="ar">→</span><b>Schnittstelle OT</b><span class="ar">→</span><b>ERMITTLER</b>
-  </div>
-
-  <div class="bottom-note a-up d7" style="margin-top:10px">
+  <div class="bottom-note a-up d7" style="margin-top:24px">
     <span class="dot"></span>
     <span>Ende-zu-Ende-verschlüsselte Messenger sind für die TKÜ kaum zugänglich. Der Gesetzgeber sucht neue Wege.</span>
   </div>
@@ -1586,13 +1586,15 @@ body:focus{outline:none}
     <article class="card department-card a-up d2">
       <h2>Ortung</h2>
       <ul>
-        <li>Peiltechnik und Glas-Technik</li>
+        <li>Peiltechnik</li>
         <li>Gegenstände mit Ortungs- und Sprachübertragungstechnik</li>
-        <li>Optische Kräftedarstellung für BAO-Lagen</li>
+        <li>Optische Kräftedarstellung für BAO-Lagen<sup>1</sup></li>
       </ul>
+      <p class="foot department-foot"><sup>1</sup> BAO = Besondere Aufbauorganisation</p>
     </article>
     <article class="card department-card a-up d3">
       <h2><a href="https://universum.dev.cloud.polanet.de/" target="_blank" rel="noopener">Öffnungstechnik (ÖT)</a></h2>
+      <ul><li>Spezialisiert auf das unbemerkte Öffnen von Türen, Fenstern und Fahrzeugen.</li></ul>
     </article>
     <article class="card department-card a-up d4">
       <h2>Unbemanntes Luftfahrtsystem (ULS)</h2>
@@ -1660,7 +1662,10 @@ body:focus{outline:none}
     </article>
     <article class="card department-card accent a-inR d5">
       <h2>Zukunft</h2>
-      <ul><li>Eine deutschlandweite Vernetzung ist geplant.</li></ul>
+      <ul>
+        <li>Eine deutschlandweite Vernetzung ist geplant.</li>
+        <li>Das duale Studium der Verwaltungsinformatik soll dem Fachkräftemangel entgegenwirken.</li>
+      </ul>
     </article>
   </div>
   <div class="src-foot">Quelle: Notizen aus dem Vorpraktikum (LKA Niedersachsen, August 2026)</div>
@@ -1698,8 +1703,9 @@ body:focus{outline:none}
     <div class="cmp-col a-inL d2">
       <h2 class="cmp-head">Staat</h2>
       <div class="cmp-row"><span class="cmp-label">Recht</span><span class="cmp-val">Staatliches Handeln ist an Gesetz und Recht gebunden.</span></div>
-      <div class="cmp-row"><span class="cmp-label">Befugnisse</span><span class="cmp-val">Die Polizei hat gesetzlich geregelte Eingriffsbefugnisse.</span></div>
+      <div class="cmp-row"><span class="cmp-label">Befugnisse</span><span class="cmp-val">Die Polizei hat gesetzlich geregelte Sonderbefugnisse.</span></div>
       <div class="cmp-row"><span class="cmp-label">Ausgaben</span><span class="cmp-val">Ausgaben müssen begründet und in der Regel vorab im Haushalt eingeplant werden.</span></div>
+      <div class="cmp-row"><span class="cmp-label">Technik</span><span class="cmp-val">Der Einsatz von Operativtechnik ist an Rechtsgrundlagen gebunden.</span></div>
     </div>
 
     <div class="cmp-div" aria-hidden="true"></div>
@@ -1728,15 +1734,17 @@ body:focus{outline:none}
   <div class="kick a-up" style="color:var(--accent)">FAZIT</div>
   <h1 class="h1 xl a-blur d1" style="margin-top:8px">Am Zahn der Zeit?</h1>
 
-  <div class="card accent conclusion a-up d2">
-    <h2>Ja, im Rahmen der Möglichkeiten</h2>
-    <p>Die Operativtechnik entwickelt sich stetig weiter.</p>
-  </div>
+  <div class="closing-content">
+    <div class="card accent conclusion a-up d2">
+      <h2>Ja, im Rahmen der Möglichkeiten</h2>
+      <p>Die Operativtechnik entwickelt sich stetig weiter.</p>
+    </div>
 
-  <figure class="a-zoom d4 conclusion-quote">
-    <blockquote class="fazit-quote">„Nicht alles, was technisch möglich ist,<br>ist legitimierbar.“</blockquote>
-    <figcaption class="mono"><a href="https://www.lfd.niedersachsen.de/startseite/infothek/presseinformationen/datenschutzbeauftragter-mahnt-bei-polizeigesetz-novelle-nicht-alles-was-technisch-moglich-ist-ist-legitimierbar-249004.html" target="_blank" rel="noopener">LfD Niedersachsen · Pressemitteilung vom 26.02.2026</a></figcaption>
-  </figure>
+    <figure class="a-zoom d4 conclusion-quote">
+      <blockquote class="fazit-quote">„Nicht alles, was technisch möglich ist, ist legitimierbar.“</blockquote>
+      <figcaption class="mono"><a href="https://www.lfd.niedersachsen.de/startseite/infothek/presseinformationen/datenschutzbeauftragter-mahnt-bei-polizeigesetz-novelle-nicht-alles-was-technisch-moglich-ist-ist-legitimierbar-249004.html" target="_blank" rel="noopener">LfD Niedersachsen · Pressemitteilung vom 26.02.2026</a></figcaption>
+    </figure>
+  </div>
 </div>
 </template>
 

@@ -547,20 +547,6 @@ body:focus{outline:none}
 .need-goal.compact{padding:14px 24px;margin-top:16px}
 .need-goal.compact p{font-size:19px}
 .goal-next{margin-left:auto;font-family:var(--font-m);font-size:11.5px;letter-spacing:.08em;color:var(--accent);white-space:nowrap}
-.zahl-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:22px;margin-top:30px}
-.zahl-left{display:flex;flex-direction:column;gap:18px}
-.zahl-block{padding:28px 28px}
-.zahl-nums{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
-.zahl-nums div{border-left:2px solid var(--accent);padding-left:14px}
-.zahl-nums b{display:block;font-family:var(--font-m);font-weight:600;font-size:54px;line-height:1.05;color:var(--primary)}
-.zahl-nums.sm b{font-size:40px}
-.zahl-nums span{display:block;margin-top:8px;font-family:var(--font-m);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.zahl-chart{padding:28px 28px;display:flex;flex-direction:column}
-.zahl-chart svg{display:block;width:100%;height:auto;margin:auto 0}
-.zahl-chart .cap{font-size:13px;line-height:1.45;color:var(--muted);margin-top:8px}
-.zahl-chart .foot{margin-top:4px}
-.zahl-def{margin-top:30px;font-family:var(--font-m);font-size:12px;letter-spacing:.06em;color:var(--primary)}
-.zahl-def .neq{color:var(--accent)}
 
 /* ============================================================
    REVIEW 12/2026 — OT, VERGLEICH, FAZIT (17, 18, 20, 21, 22)
@@ -629,3 +615,45 @@ body:focus{outline:none}
 .tw-list .ic{color:var(--accent);margin-top:2px}
 .tw-list span{font-size:14px;line-height:1.45;color:var(--muted)}
 .tw-list b{display:block;font-family:var(--font-h);font-weight:500;font-size:18px;letter-spacing:.02em;color:var(--primary)}
+
+/* Source links and layouts shared by the standalone and multi-file decks */
+.slide a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.slide a:hover,.slide a:focus-visible{color:var(--primary)}
+.slide a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.household-grid{display:grid;grid-template-columns:1.04fr 1fr;gap:16px;margin-top:22px}
+.household-grid .card{padding:16px 20px}
+.household-grid table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.3}
+.household-grid caption{text-align:left;font-family:var(--font-h);font-size:21px;margin-bottom:8px}
+.household-grid th,.household-grid td{padding:5px 0;border-bottom:1px solid var(--line);text-align:left}
+.household-grid th[scope="row"]{font-weight:400;color:var(--muted)}
+.household-grid th[scope="col"]:not(:first-child),.household-grid td{text-align:right}
+.household-grid .foot{margin-top:9px}
+.diy-table,.diy-note{width:calc(100% - 64px);margin-inline:auto}
+.diy-table{margin-top:44px}
+.diy-table .trow{grid-template-columns:34px 220px minmax(0,1fr) 100px 220px;padding-block:22px}
+.diy-note{margin-top:18px}
+.tk-flow{justify-content:center;gap:18px;margin-top:26px;font-size:16px}
+.tk-flow b{padding:13px 15px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.tk-flow .ar{font-size:22px}
+.market-grid{margin-top:36px}
+.market-card{display:flex;flex-direction:column;min-height:320px;padding:24px}
+.market-card h2{font-family:var(--font-h);font-size:30px;margin:6px 0 18px}
+.market-price{font-family:var(--font-m);font-size:24px;font-weight:600}
+.market-card p{color:var(--muted);font-size:15px;line-height:1.5;margin:12px 0}
+.market-card .market-detail{font-size:13px;margin:2px 0 0}
+.market-card .market-source{margin:auto 0 0;padding-top:16px;font-size:13px}
+.department-card{padding:20px 24px}
+.department-card h2,.conclusion h2{font-family:var(--font-h);font-size:24px;line-height:1.25}
+.department-card ul{padding-left:20px;margin-top:12px;color:var(--muted);font-size:15px;line-height:1.45}
+.department-card li+li{margin-top:5px}
+.practice-grid{margin-top:28px}
+.practice-grid .department-card{min-height:180px}
+.conclusion{max-width:760px;margin:40px auto 0;padding:24px;text-align:center}
+.conclusion h2{font-size:32px}
+.conclusion p{margin-top:12px;color:var(--muted);font-size:19px}
+.conclusion-quote{margin:50px 0 0;text-align:center}
+.conclusion-quote figcaption{margin-top:20px;font-size:12px}
+.bibliography{gap:16px}
+.bibliography .card{padding:22px}
+.bibliography .src-col li{font-size:15px}
+.bibliography .tag:not(:first-child){margin-top:24px}

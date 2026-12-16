@@ -3,7 +3,7 @@ Latest version — complete package (offline)
 
 QUICK START (recommended)
 Open praesentation.html in a browser (double-click is fine).
-22 slides, fonts + images embedded — works fully offline / file://.
+21 slides, fonts + images embedded — works fully offline / file://.
 
 MULTI-FILE VERSION
 Open index.html (same folder). Loads slides/ via a local viewer.
@@ -28,7 +28,4 @@ src/                        source parts + portable build script
 REBUILD THE SINGLE FILE
 python3 src/build.py
 Syncs the slide templates in src/deck_01..04.html from slides/,
-then inlines assets/ and writes praesentation.html.
-
-NOTE
-Slide 18 (Wandel der Technik) uses fictitious example values, labelled as such.
+then inlines assets/ and writes praesentation.html and review.html.

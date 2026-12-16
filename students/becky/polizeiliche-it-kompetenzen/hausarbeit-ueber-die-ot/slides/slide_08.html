@@ -40,51 +40,65 @@
 </defs>
 </svg>
 
-<div class="slide grain pad">
-  <div class="kick a-up"><span class="dash"></span>TECHNIK: PRIVAT</div>
-  <h1 class="h1 a-blur d1" style="margin-top:10px">Technische Möglichkeiten</h1>
-  <p class="lead a-up d2" style="margin-top:8px">Zwei Wege zur eigenen Überwachungstechnik. Auf den nächsten Seiten im Detail.</p>
+<div class="slide grain" style="padding:52px 72px 36px">
+  <div class="kick a-up"><span class="dash"></span>TECHNIK: PRIVAT · 01/02 DIY-PROJEKTE</div>
+    <h1 class="h1 a-blur d1" style="margin-top:10px">Bauen statt kaufen</h1>
 
-  <div class="two-cards">
-    <div class="bigcard card a-inL d3">
-      <div class="watermark">01</div>
-      <div style="display:flex;align-items:center;gap:14px;position:relative">
-        <div class="icon-chip"><svg class="ic lg"><use href="#i-chip"/></svg></div>
-        <span class="pill">SEITE 09</span>
-      </div>
-      <h2>DIY-Projekte</h2>
-      <p>Selbst gebaut aus Maker-Komponenten: ESP32-CAM, WLAN-CSI-Radar, BadUSB. Der Weg vom Bausatz zum Überwachungswerkzeug.</p>
-      <div class="examples">
-        <div><b>ESP32-CAM</b><span>8–12 €</span></div>
-        <div><b>WLAN-CSI-Radar</b><span>25–40 €</span></div>
-        <div><b>BadUSB / O.MG</b><span>30–60 €</span></div>
-        <div><b>Raspberry Pi + Kali</b><span>60–90 €</span></div>
-      </div>
-      <div class="meta"><span class="chip">8–50 €</span><span class="chip">Bausatz</span><span class="chip">Open Source</span></div>
+  <div class="tbl diy-table">
+    <div class="trow head">
+      <span class="tag muted">#</span>
+      <span class="tag muted">PROJEKT</span>
+      <span class="tag muted">WAS ES KANN</span>
+      <span class="tag muted">PREIS (CA.)</span>
+      <span class="tag muted">RECHTLICHER HAKEN</span>
     </div>
-    <div class="bigcard card a-inR d4">
-      <div class="watermark">02</div>
-      <div style="display:flex;align-items:center;gap:14px;position:relative">
-        <div class="icon-chip"><svg class="ic lg"><use href="#i-cam"/></svg></div>
-        <span class="pill">SEITE 10</span>
-      </div>
-      <h2>Fertigware</h2>
-      <p>Kauf fertiger Geräte: getarnte Kameras, GSM-Wanzen, modifizierte AirTags. Bestellt in Minuten, geliefert in Tagen.</p>
-      <div class="examples">
-        <div><b>USB-Ladegerät 4K</b><span>30–80 €</span></div>
-        <div><b>GSM-Wanze</b><span>20–60 €</span></div>
-        <div><b>Modifizierter AirTag</b><span>40–70 €</span></div>
-        <div><b>KI-Diktiergerät</b><span>60–150 €</span></div>
-      </div>
-      <div class="meta"><span class="chip">20–150 €</span><span class="chip">Plug &amp; Play</span><span class="chip">Onlinehandel</span></div>
+
+    <div class="trow a-up d1">
+      <span class="idx">01</span>
+      <div style="display:flex;align-items:center;gap:10px"><svg class="ic" style="color:var(--accent)"><use href="#i-cam"/></svg><span class="pname">ESP32-CAM</span></div>
+      <span class="pdesc">Kameramodul mit WLAN</span>
+      <span class="price">8–12 €</span>
+      <span class="legal">§ 201a StGB bei heimlicher Bildaufnahme</span>
+    </div>
+
+    <div class="trow a-up d2">
+      <span class="idx">02</span>
+      <div style="display:flex;align-items:center;gap:10px"><svg class="ic" style="color:var(--accent)"><use href="#i-wifi"/></svg><span class="pname">WLAN-CSI-Radar</span></div>
+      <span class="pdesc">Bewegung und Atmung durch Wände, ohne Linse</span>
+      <span class="price">25–40 €</span>
+      <span class="legal">§ 201a StGB, DSGVO</span>
+    </div>
+
+    <div class="trow a-up d3">
+      <span class="idx">03</span>
+      <div style="display:flex;align-items:center;gap:10px"><svg class="ic" style="color:var(--accent)"><use href="#i-usb"/></svg><span class="pname">BadUSB / O.MG</span></div>
+      <span class="pdesc">Kann zum Aufzeichnen von Tastatureingaben missbraucht werden</span>
+      <span class="price">30–60 €</span>
+      <span class="legal">§ 202a StGB: Ausspähen von Daten</span>
+    </div>
+
+    <div class="trow a-up d4">
+      <span class="idx">04</span>
+      <div style="display:flex;align-items:center;gap:10px"><svg class="ic" style="color:var(--accent)"><use href="#i-chip"/></svg><span class="pname">Raspberry Pi + Kali</span></div>
+      <span class="pdesc">WLAN-Sniffing, Deauth-Angriffe, MitM-Tests</span>
+      <span class="price">60–90 €</span>
+      <span class="legal">§ 202a StGB, TKG</span>
+    </div>
+
+    <div class="trow a-up d5">
+      <span class="idx">05</span>
+      <div style="display:flex;align-items:center;gap:10px"><svg class="ic" style="color:var(--accent)"><use href="#i-radio"/></svg><span class="pname">Flipper Zero + Marauder</span></div>
+      <span class="pdesc">Protokolliert MAC-Adressen und Beacons automatisch</span>
+      <span class="price">120–180 €</span>
+      <span class="legal">§ 202a StGB, DSGVO</span>
     </div>
   </div>
 
-  <div class="bottom-note a-up d6">
+  <div class="bottom-note a-up d7 diy-note">
     <span class="dot"></span>
-    <span>Der Rechtsrahmen gilt trotzdem: <b>§§ 201, 201a, 202a StGB</b></span>
+    <span>Maker-Komponenten sind legal. Der Einsatz kippt schnell in die Strafbarkeit.</span>
   </div>
-  <div class="src-foot">Quellen: §§&nbsp;201, 201a, 202a StGB · Produktbeispiele und Preise mit Belegen auf Folie&nbsp;9 und 10</div>
+  <div class="src-foot">Quellen: <a href="https://www.gesetze-im-internet.de" target="_blank" rel="noopener">Gesetze im Internet</a> · <a href="https://soldered.com/blogs/learn/esp32-camera-guide" target="_blank" rel="noopener">Soldered Electronics · ESP32-CAM</a> · <a href="https://www.trendmicro.com/de_de/what-is/cyber-attack/keylogger.html" target="_blank" rel="noopener">Trend Micro · Keylogger</a> · DIY-Preise als Richtwerte</div>
 </div>
 
 <script>
@@ -128,5 +142,6 @@
 })();
 
 </script>
+<script src="../assets/slide-keys.js"></script>
 </body>
 </html>

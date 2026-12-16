@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Rebuild praesentation.html from slides/ + src/ + assets/ (portable, relative paths).
+"""Rebuild praesentation.html and review.html from slides/ + src/ + assets/ (portable, relative paths).
 
 Step 1 syncs the <template id="tN"> blocks in src/deck_01..04.html from
 slides/slide_NN.html (slides/ is the source of truth; CSS, viewer markup and
 engine in the deck files stay untouched). Step 2 inlines fonts and images and
-writes praesentation.html.
+writes both standalone viewers.
 """
 import base64
 import glob
@@ -15,36 +15,35 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'src')
 FONTS = os.path.join(BASE, 'assets', 'fonts')
 IMGS = os.path.join(BASE, 'assets', 'img')
-OUT = os.path.join(BASE, 'praesentation.html')
+OUTPUTS = ('praesentation.html', 'review.html')
 SLIDES = os.path.join(BASE, 'slides')
 
-# Which templates live in which deck file (deck_01 = t1-t7, ...).
-CHUNKS = [(1, 7), (8, 12), (13, 17), (18, 22)]
+# Which templates live in which deck file (deck_01 = t1-t6, ...).
+CHUNKS = [(1, 6), (7, 11), (12, 16), (17, 21)]
 
 # Marker names for the <!-- SLIDE NN :: NAME --> comments.
 SLIDE_NAMES = {
     1: 'COVER',
     2: 'AUSGANGSLAGE: WARUM OPERATIVTECHNIK',
-    3: 'AUSGANGSLAGE: OPERATIVTECHNIK IN ZAHLEN',
-    4: 'SECTION 01 + PRIVATE SPY',
-    5: 'RECHTSRAHMEN: PERSÖNLICHKEITSRECHT',
-    6: 'RECHTSRAHMEN: ZULÄSSIGE DATENERFASSUNG',
-    7: 'RECHTSRAHMEN: ZUSTIMMUNG',
-    8: 'TECHNIK: PRIVAT',
-    9: 'DIY-PROJEKTE',
-    10: 'FERTIGWARE',
-    11: 'SECTION 02',
-    12: 'RECHTSRAHMEN POLIZEI',
-    13: 'AKUSTISCHE WOHNRAUMÜBERWACHUNG',
-    14: 'TKÜ',
-    15: 'POSTBESCHLAGNAHME',
-    16: 'IMSI-CATCHER',
-    17: 'MÖGLICHKEITEN DER OPERATIVTECHNIK',
-    18: 'WANDEL DER TECHNIK',
-    19: 'SECTION 03',
-    20: 'VERGLEICH',
-    21: 'FAZIT',
-    22: 'QUELLEN',
+    3: 'SECTION 01 + PRIVATE SPY',
+    4: 'RECHTSRAHMEN: PERSÖNLICHKEITSRECHT',
+    5: 'RECHTSRAHMEN: ZULÄSSIGE DATENERFASSUNG',
+    6: 'RECHTSRAHMEN: ZUSTIMMUNG',
+    7: 'TECHNIK: PRIVAT',
+    8: 'DIY-PROJEKTE',
+    9: 'FERTIGWARE',
+    10: 'SECTION 02',
+    11: 'RECHTSRAHMEN POLIZEI',
+    12: 'AKUSTISCHE WOHNRAUMÜBERWACHUNG',
+    13: 'TKÜ',
+    14: 'POSTBESCHLAGNAHME',
+    15: 'IMSI-CATCHER',
+    16: 'MÖGLICHKEITEN DER OPERATIVTECHNIK',
+    17: 'WANDEL DER TECHNIK',
+    18: 'SECTION 03',
+    19: 'VERGLEICH',
+    20: 'FAZIT',
+    21: 'QUELLEN',
 }
 
 FONT_MAP = {
@@ -128,7 +127,8 @@ for token, filename in FONT_MAP.items():
 for token, filename in IMG_MAP.items():
     html = html.replace(token, 'data:image/jpeg;base64,' + b64(os.path.join(IMGS, filename)))
 
-with open(OUT, 'w', encoding='utf-8') as fh:
-    fh.write(html)
-
-print('written', OUT, f'{os.path.getsize(OUT) / 1024:.0f} KB')
+for filename in OUTPUTS:
+    output = os.path.join(BASE, filename)
+    with open(output, 'w', encoding='utf-8') as fh:
+        fh.write(html)
+    print('written', output, f'{os.path.getsize(output) / 1024:.0f} KB')

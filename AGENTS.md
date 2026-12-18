@@ -23,6 +23,24 @@ A learning site for complete beginners. **One path** in [`hub/path.mjs`](hub/pat
 | Students | `students/` | `<student>/<subject>/exercises/exercise-NN-…/task-NN-k-…/` (README, `tests.json`, `my-solution/`, `solution/`) · create with `/new-exercise` or `make new-exercise` · lecture quizzes in `<subject>/quizzes/` · create with `/new-quiz` or `make new-quiz` · rule `students.mdc` |
 | Learner memory | `docs/learner-memory/` | Long-term profile; skill `learner-memory` (recorded by `/done`) |
 
+## Chat commands
+
+When the user types a command below in chat, read and follow the matching file in `.cursor/commands/`. Treat any text after the command as its input. The user need not name the file or explain the workflow.
+
+| Command | Instruction file |
+|---------|------------------|
+| `/next` | `next.md` |
+| `/stuck` | `stuck.md` |
+| `/test` | `test.md` |
+| `/check` | `check.md` |
+| `/done` | `done.md` |
+| `/new-exercise` | `new-exercise.md` |
+| `/new-quiz` | `new-quiz.md` |
+| `/new-content` | `new-content.md` |
+| `/new-vorlesungsnotiz` | `new-vorlesungsnotiz.md` |
+
+For student commands, also read `.cursor/rules/tutor.mdc` and follow its tutoring rules. Ask only for information needed to identify the task or complete the command.
+
 ## Cursor
 
 - **Rules:** `.cursor/rules/` — `monorepo.mdc` (always on), `structure.mdc` (folder/line limits), `students.mdc` (`students/**`).

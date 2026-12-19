@@ -2,6 +2,8 @@
 
 Ein Ordner ist eine Vorlesung. Die Fragen stehen in `quiz.json`. Du öffnest die Vorlesung und beantwortest sie auf dieser Seite. Dieser Browser speichert deine Antworten.
 
+Nach „Prüfen“ erscheinen die passenden Folien unter der Erklärung. Klicke auf eine Folie, um sie in voller Größe zu öffnen. Wenn eine Frage nur teilweise auf den Folien behandelt wird, ist der Abschnitt als thematisch verwandt gekennzeichnet.
+
 <!-- index:start -->
 | Vorlesung | Thema | Fragen |
 |-----------|-------|--------|

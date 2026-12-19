@@ -37,7 +37,11 @@
           "why": "Das Gericht kann Normen für nichtig erklären."
         }
       ],
-      "explain": "Art. 93 Abs. 2 GG und § 2 BVerfGG regeln die Senate. Die sechs Richter aus obersten Bundesgerichten gehören zu den Voraussetzungen für die Richterwahl nach § 2 Abs. 3 BVerfGG, nicht zur Gesamtzahl."
+      "explain": "Art. 93 Abs. 2 GG und § 2 BVerfGG regeln die Senate. Die sechs Richter aus obersten Bundesgerichten gehören zu den Voraussetzungen für die Richterwahl nach § 2 Abs. 3 BVerfGG, nicht zur Gesamtzahl.",
+      "slidePages": [
+        123,
+        124
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,11 @@
           "why": "Art. 100 GG verlangt keinen Parteiantrag."
         }
       ],
-      "explain": "Art. 100 Abs. 1 GG verlangt bei entscheidungserheblicher Überzeugung von der Verfassungswidrigkeit die Vorlage. Bloße Zweifel reichen nicht."
+      "explain": "Art. 100 Abs. 1 GG verlangt bei entscheidungserheblicher Überzeugung von der Verfassungswidrigkeit die Vorlage. Bloße Zweifel reichen nicht.",
+      "slidePages": [
+        128
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q3",
@@ -111,7 +119,11 @@
           "why": "Die Verfassungsbeschwerde setzt die Behauptung eigener Rechtsverletzung voraus."
         }
       ],
-      "explain": "Art. 94 Abs. 1 Nr. 2 GG nennt ein Viertel der Mitglieder als Antragsberechtigte."
+      "explain": "Art. 94 Abs. 1 Nr. 2 GG nennt ein Viertel der Mitglieder als Antragsberechtigte.",
+      "slidePages": [
+        127
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +160,10 @@
           "why": "Die Bundesregierung ist nicht Wahlorgan."
         }
       ],
-      "explain": "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG."
+      "explain": "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG.",
+      "slidePages": [
+        123
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +200,12 @@
           "why": "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen."
         }
       ],
-      "explain": "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen."
+      "explain": "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen.",
+      "slidePages": [
+        130,
+        242
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q6",
@@ -222,7 +242,11 @@
           "why": "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen."
         }
       ],
-      "explain": "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen."
+      "explain": "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen.",
+      "slidePages": [
+        124
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

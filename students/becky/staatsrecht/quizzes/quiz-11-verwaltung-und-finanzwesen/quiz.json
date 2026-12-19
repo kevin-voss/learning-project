@@ -37,7 +37,11 @@
           "why": "Art. 83 GG sieht die Ausführung als eigene Angelegenheit vor."
         }
       ],
-      "explain": "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt."
+      "explain": "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt.",
+      "slidePages": [
+        199,
+        206
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,10 @@
           "why": "Die Rechtsaufsicht betrifft die Gesetzmäßigkeit."
         }
       ],
-      "explain": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht."
+      "explain": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht.",
+      "slidePages": [
+        201
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +118,10 @@
           "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Der Bundesrat muss zustimmen."
         }
       ],
-      "explain": "Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch."
+      "explain": "Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch.",
+      "slidePages": [
+        200
+      ]
     },
     {
       "id": "exam-q4",
@@ -148,7 +158,10 @@
           "why": "Eine Verwaltungsvorschrift genügt zur gesetzlichen Abweichung nicht."
         }
       ],
-      "explain": "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme."
+      "explain": "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme.",
+      "slidePages": [
+        200
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +198,10 @@
           "why": "Eine Verwaltungsvorschrift ersetzt das erforderliche Bundesgesetz nicht."
         }
       ],
-      "explain": "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates."
+      "explain": "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates.",
+      "slidePages": [
+        200
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +238,10 @@
           "why": "Auch die Gesetzmäßigkeit unterliegt der Aufsicht."
         }
       ],
-      "explain": "Art. 85 Abs. 4 GG erstreckt die Aufsicht auf Gesetzmäßigkeit und Zweckmäßigkeit."
+      "explain": "Art. 85 Abs. 4 GG erstreckt die Aufsicht auf Gesetzmäßigkeit und Zweckmäßigkeit.",
+      "slidePages": [
+        203
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +278,10 @@
           "why": "Art. 85 Abs. 3 GG nennt oberste Landesbehörden."
         }
       ],
-      "explain": "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet."
+      "explain": "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet.",
+      "slidePages": [
+        203
+      ]
     },
     {
       "id": "exam-q8",
@@ -296,7 +318,11 @@
           "why": "Der Bund kann Aufgaben mit eigenen Verwaltungsträgern erfüllen."
         }
       ],
-      "explain": "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz."
+      "explain": "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz.",
+      "slidePages": [
+        205
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q9",
@@ -333,7 +359,11 @@
           "why": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln."
         }
       ],
-      "explain": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln."
+      "explain": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln.",
+      "slidePages": [
+        196,
+        206
+      ]
     },
     {
       "id": "exam-q10",
@@ -370,7 +400,11 @@
           "why": "Finanzierung allein schafft keine Zuständigkeit."
         }
       ],
-      "explain": "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG."
+      "explain": "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG.",
+      "slidePages": [
+        207,
+        208
+      ]
     },
     {
       "id": "exam-q11",
@@ -407,7 +441,11 @@
           "why": "Die örtliche Bauaufsicht ist grundsätzlich eine Landes- oder Kommunalaufgabe."
         }
       ],
-      "explain": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+      "explain": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung.",
+      "slidePages": [
+        205
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q12",
@@ -444,7 +482,11 @@
           "why": "Ertragsberechtigung und Verwaltung können auseinanderfallen."
         }
       ],
-      "explain": "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen."
+      "explain": "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen.",
+      "slidePages": [
+        218
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q13",
@@ -481,7 +523,11 @@
           "why": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
         }
       ],
-      "explain": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+      "explain": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung.",
+      "slidePages": [
+        205
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q14",
@@ -518,7 +564,10 @@
           "why": "Abweichende Regelungen benötigen ein Bundesgesetz mit Zustimmung des Bundesrates."
         }
       ],
-      "explain": "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen."
+      "explain": "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen.",
+      "slidePages": [
+        202
+      ]
     },
     {
       "id": "exam-q15",
@@ -555,7 +604,10 @@
           "why": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt."
         }
       ],
-      "explain": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt."
+      "explain": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt.",
+      "slidePages": [
+        203
+      ]
     },
     {
       "id": "exam-q16",
@@ -592,7 +644,12 @@
           "why": "Ein Urteil des Bundesverfassungsgerichts ist nicht Voraussetzung."
         }
       ],
-      "explain": "Art. 84 Abs. 3 GG verlangt bei verweigerter Zustimmung der obersten Landesbehörde die Zustimmung des Bundesrates."
+      "explain": "Art. 84 Abs. 3 GG verlangt bei verweigerter Zustimmung der obersten Landesbehörde die Zustimmung des Bundesrates.",
+      "slidePages": [
+        201
+      ],
+      "slideRelated": true
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

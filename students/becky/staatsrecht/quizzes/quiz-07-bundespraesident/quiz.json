@@ -37,7 +37,10 @@
           "why": "Art. 54 GG sieht die Bundesversammlung vor."
         }
       ],
-      "explain": "Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter. Wahl und Amtszeit regelt Art. 54 GG, die Ausfertigung Art. 82 GG."
+      "explain": "Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter. Wahl und Amtszeit regelt Art. 54 GG, die Ausfertigung Art. 82 GG.",
+      "slidePages": [
+        110
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +77,11 @@
           "why": "Der dritte Wahlgang ist bereits erfolgt."
         }
       ],
-      "explain": "Art. 63 Abs. 4 Satz 3 GG eröffnet die Wahl zwischen Ernennung und Auflösung, wenn die Mehrheit der Mitglieder nicht erreicht ist."
+      "explain": "Art. 63 Abs. 4 Satz 3 GG eröffnet die Wahl zwischen Ernennung und Auflösung, wenn die Mehrheit der Mitglieder nicht erreicht ist.",
+      "slidePages": [
+        116
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q3",
@@ -111,7 +118,10 @@
           "why": "Art. 58 GG betrifft Anordnungen und Verfügungen."
         }
       ],
-      "explain": "Art. 58 GG enthält das Gegenzeichnungserfordernis und Ausnahmen, darunter Ernennung und Entlassung des Bundeskanzlers sowie die Auflösung nach Art. 63 GG."
+      "explain": "Art. 58 GG enthält das Gegenzeichnungserfordernis und Ausnahmen, darunter Ernennung und Entlassung des Bundeskanzlers sowie die Auflösung nach Art. 63 GG.",
+      "slidePages": [
+        111
+      ]
     },
     {
       "id": "exam-q4",
@@ -148,7 +158,11 @@
           "why": "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden."
         }
       ],
-      "explain": "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden."
+      "explain": "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden.",
+      "slidePages": [
+        109,
+        138
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +199,12 @@
           "why": "Art. 82 GG sieht den Bundespräsidenten vor."
         }
       ],
-      "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung und Verkündung. Die Gegenzeichnung folgt grundsätzlich aus Art. 58 GG."
+      "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung und Verkündung. Die Gegenzeichnung folgt grundsätzlich aus Art. 58 GG.",
+      "slidePages": [
+        112,
+        188
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q6",
@@ -222,7 +241,11 @@
           "why": "Die Amtszeit ist unabhängig von der Wahlperiode."
         }
       ],
-      "explain": "Art. 54 Abs. 2 GG regelt fünf Jahre und die einmalige anschließende Wiederwahl."
+      "explain": "Art. 54 Abs. 2 GG regelt fünf Jahre und die einmalige anschließende Wiederwahl.",
+      "slidePages": [
+        109
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q7",
@@ -259,7 +282,11 @@
           "why": "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl."
         }
       ],
-      "explain": "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl."
+      "explain": "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl.",
+      "slidePages": [
+        109
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

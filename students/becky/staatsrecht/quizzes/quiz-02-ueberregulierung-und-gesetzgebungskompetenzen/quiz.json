@@ -37,7 +37,11 @@
           "why": "Regionaler Bedarf schafft keine Kompetenz."
         }
       ],
-      "explain": "Art. 73 Abs. 1 Nr. 2 GG weist die Kompetenz ausschließlich dem Bund zu. Nach Art. 71 GG dürfen Länder nur bei ausdrücklicher Ermächtigung durch Bundesgesetz regeln."
+      "explain": "Art. 73 Abs. 1 Nr. 2 GG weist die Kompetenz ausschließlich dem Bund zu. Nach Art. 71 GG dürfen Länder nur bei ausdrücklicher Ermächtigung durch Bundesgesetz regeln.",
+      "slidePages": [
+        156,
+        160
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,10 @@
           "why": "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse."
         }
       ],
-      "explain": "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse."
+      "explain": "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse.",
+      "slidePages": [
+        161
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +118,11 @@
           "why": "Art. 71 GG betrifft die ausschließliche Gesetzgebung."
         }
       ],
-      "explain": "Art. 72 Abs. 1 GG lässt die Länder tätig werden, solange und soweit der Bund seine Zuständigkeit nicht durch Gesetz ausgeübt hat."
+      "explain": "Art. 72 Abs. 1 GG lässt die Länder tätig werden, solange und soweit der Bund seine Zuständigkeit nicht durch Gesetz ausgeübt hat.",
+      "slidePages": [
+        158,
+        159
+      ]
     },
     {
       "id": "exam-q4",
@@ -148,7 +159,10 @@
           "why": "Art. 72 Abs. 3 GG ist eine eigene Abweichungsregel."
         }
       ],
-      "explain": "Art. 72 Abs. 3 Satz 1 Nr. 1 GG erlaubt Abweichungen beim Jagdwesen ohne das Recht der Jagdscheine. Für das Verhältnis der Gesetze gilt Satz 3."
+      "explain": "Art. 72 Abs. 3 Satz 1 Nr. 1 GG erlaubt Abweichungen beim Jagdwesen ohne das Recht der Jagdscheine. Für das Verhältnis der Gesetze gilt Satz 3.",
+      "slidePages": [
+        162
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +199,10 @@
           "why": "Art. 50 GG regelt die Mitwirkung der Länder."
         }
       ],
-      "explain": "Art. 70 Abs. 1 GG enthält die Grundregel zugunsten der Länder. Bundeskompetenzen müssen sich aus dem Grundgesetz ergeben."
+      "explain": "Art. 70 Abs. 1 GG enthält die Grundregel zugunsten der Länder. Bundeskompetenzen müssen sich aus dem Grundgesetz ergeben.",
+      "slidePages": [
+        156
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +239,10 @@
           "why": "Materielle Konformität heilt formelle Mängel nicht."
         }
       ],
-      "explain": "Die Kompetenz gehört zur formellen Prüfung."
+      "explain": "Die Kompetenz gehört zur formellen Prüfung.",
+      "slidePages": [
+        155
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +279,12 @@
           "why": "Art. 50 und 51 GG betreffen die Ländervertretung im Bundesrat."
         }
       ],
-      "explain": "Art. 105 Abs. 1 GG weist Zölle und Finanzmonopole ausschließlich dem Bund zu. Art. 38 Abs. 3 GG weist die nähere Regelung der Bundestagswahl einem Bundesgesetz zu."
+      "explain": "Art. 105 Abs. 1 GG weist Zölle und Finanzmonopole ausschließlich dem Bund zu. Art. 38 Abs. 3 GG weist die nähere Regelung der Bundestagswahl einem Bundesgesetz zu.",
+      "slidePages": [
+        157,
+        160
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q8",
@@ -296,7 +321,10 @@
           "why": "Kostenersparnis begründet keine Kompetenz."
         }
       ],
-      "explain": "Bloße Zweckmäßigkeit genügt nicht."
+      "explain": "Bloße Zweckmäßigkeit genügt nicht.",
+      "slidePages": [
+        163
+      ]
     },
     {
       "id": "exam-q9",
@@ -333,7 +361,11 @@
           "why": "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung."
         }
       ],
-      "explain": "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung."
+      "explain": "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung.",
+      "slidePages": [
+        159,
+        161
+      ]
     },
     {
       "id": "exam-q10",
@@ -370,7 +402,11 @@
           "why": "Art. 72 Abs. 3 Satz 3 GG enthält eine Sonderregel."
         }
       ],
-      "explain": "Art. 72 Abs. 3 Satz 3 GG ordnet in diesen Bereichen den Vorrang des jeweils späteren Gesetzes an."
+      "explain": "Art. 72 Abs. 3 Satz 3 GG ordnet in diesen Bereichen den Vorrang des jeweils späteren Gesetzes an.",
+      "slidePages": [
+        162
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

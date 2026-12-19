@@ -66,6 +66,19 @@
 .quiz-explain h4 { margin: 0 0 var(--lp-s2); font-size: 16px; }
 .quiz-explain p { margin: 0; white-space: pre-wrap; }
 
+.quiz-slides { margin: 0 0 var(--lp-s4); }
+.quiz-slides h4 { margin: 0 0 var(--lp-s2); font-size: 16px; }
+.quiz-slide-note { margin: 0 0 var(--lp-s3); color: var(--lp-text-muted); }
+.quiz-slide { margin: 0 0 var(--lp-s3); }
+.quiz-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--lp-line);
+  border-radius: var(--lp-radius-sm);
+}
+.quiz-slide figcaption { margin-top: var(--lp-s1); color: var(--lp-text-muted); font-size: 14px; }
+
 .quiz-actions { display: flex; flex-wrap: wrap; gap: var(--lp-s3); }
 
 .quiz-actions button {

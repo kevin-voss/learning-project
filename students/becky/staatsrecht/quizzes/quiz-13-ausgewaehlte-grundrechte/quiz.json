@@ -37,7 +37,11 @@
           "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Achtungspflicht bindet alle staatliche Gewalt."
         }
       ],
-      "explain": "Eine festgestellte Menschenwürdeverletzung ist nicht durch Abwägung zu rechtfertigen. Art. 1 Abs. 1 GG bindet alle staatliche Gewalt."
+      "explain": "Eine festgestellte Menschenwürdeverletzung ist nicht durch Abwägung zu rechtfertigen. Art. 1 Abs. 1 GG bindet alle staatliche Gewalt.",
+      "slidePages": [
+        249,
+        250
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,10 @@
           "why": "Der postmortale Schutz folgt aus Art. 1 Abs. 1 GG."
         }
       ],
-      "explain": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung."
+      "explain": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung.",
+      "slidePages": [
+        248
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +118,12 @@
           "why": "Für andere Grundrechte ist die Wesensregel maßgeblich."
         }
       ],
-      "explain": "Menschenwürde knüpft an menschliches Dasein an. Andere Grundrechte können nach Art. 19 Abs. 3 GG auf inländische juristische Personen anwendbar sein."
+      "explain": "Menschenwürde knüpft an menschliches Dasein an. Andere Grundrechte können nach Art. 19 Abs. 3 GG auf inländische juristische Personen anwendbar sein.",
+      "slidePages": [
+        247,
+        248,
+        232
+      ]
     },
     {
       "id": "exam-q4",
@@ -148,7 +160,10 @@
           "why": "Art. 12 GG setzt einen Berufsbezug voraus."
         }
       ],
-      "explain": "Art. 2 Abs. 1 GG schützt grundsätzlich menschliches Handeln als Auffanggrundrecht."
+      "explain": "Art. 2 Abs. 1 GG schützt grundsätzlich menschliches Handeln als Auffanggrundrecht.",
+      "slidePages": [
+        251
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +200,10 @@
           "why": "Art. 5 und 8 GG schützen Kommunikation und Versammlungen."
         }
       ],
-      "explain": "Das allgemeine Persönlichkeitsrecht aus Art. 2 Abs. 1 und Art. 1 Abs. 1 GG schützt grundsätzlich die Entscheidung über die Preisgabe und Verwendung persönlicher Daten."
+      "explain": "Das allgemeine Persönlichkeitsrecht aus Art. 2 Abs. 1 und Art. 1 Abs. 1 GG schützt grundsätzlich die Entscheidung über die Preisgabe und Verwendung persönlicher Daten.",
+      "slidePages": [
+        255
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +240,11 @@
           "why": "Der Schutz richtet sich auf persönlichkeitsrelevante Systeme."
         }
       ],
-      "explain": "Das Grundrecht ist eine Ausprägung des allgemeinen Persönlichkeitsrechts. Erfasst sind Systeme, die umfassende Einblicke in die Persönlichkeit ermöglichen können."
+      "explain": "Das Grundrecht ist eine Ausprägung des allgemeinen Persönlichkeitsrechts. Erfasst sind Systeme, die umfassende Einblicke in die Persönlichkeit ermöglichen können.",
+      "slidePages": [
+        259,
+        260
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +281,10 @@
           "why": "Art. 14 GG schützt Eigentum."
         }
       ],
-      "explain": "Die Meinungsfreiheit schützt wertende Stellungnahmen. Grenzen ergeben sich insbesondere aus Art. 5 Abs. 2 GG."
+      "explain": "Die Meinungsfreiheit schützt wertende Stellungnahmen. Grenzen ergeben sich insbesondere aus Art. 5 Abs. 2 GG.",
+      "slidePages": [
+        265
+      ]
     },
     {
       "id": "exam-q8",
@@ -296,7 +321,11 @@
           "why": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab."
         }
       ],
-      "explain": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab."
+      "explain": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab.",
+      "slidePages": [
+        267,
+        268
+      ]
     },
     {
       "id": "exam-q9",
@@ -333,7 +362,11 @@
           "why": "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken."
         }
       ],
-      "explain": "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken."
+      "explain": "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken.",
+      "slidePages": [
+        269,
+        270
+      ]
     },
     {
       "id": "exam-q10",
@@ -370,7 +403,12 @@
           "why": "Art. 13 Abs. 2 GG enthält eine Ausnahme bei Gefahr im Verzug."
         }
       ],
-      "explain": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug."
+      "explain": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug.",
+      "slidePages": [
+        269,
+        270
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

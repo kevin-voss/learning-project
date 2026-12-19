@@ -37,7 +37,12 @@
           "why": "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung."
         }
       ],
-      "explain": "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung."
+      "explain": "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung.",
+      "slidePages": [
+        277,
+        278
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q2",
@@ -74,7 +79,10 @@
           "why": "Demokratische Legitimation verlangt Rückbindung an das Volk."
         }
       ],
-      "explain": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung."
+      "explain": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung.",
+      "slidePages": [
+        282
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +119,11 @@
           "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Wahl muss frei von Weisungen sein."
         }
       ],
-      "explain": "Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar."
+      "explain": "Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar.",
+      "slidePages": [
+        283
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +160,10 @@
           "why": "Das Minderheitenrecht betrifft parlamentarische Kontrolle."
         }
       ],
-      "explain": "Demokratie verlangt wirksame Möglichkeiten parlamentarischer Kontrolle. Einzelne Minderheitenrechte folgen aus konkreten Verfassungsnormen."
+      "explain": "Demokratie verlangt wirksame Möglichkeiten parlamentarischer Kontrolle. Einzelne Minderheitenrechte folgen aus konkreten Verfassungsnormen.",
+      "slidePages": [
+        284
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +200,10 @@
           "why": "Parteien wirken an der Willensbildung mit und sind keine Staatsorgane."
         }
       ],
-      "explain": "Parteien vermitteln politische Willensbildung und sind gesellschaftlich verankert. Art. 21 GG regelt ihre verfassungsrechtliche Stellung."
+      "explain": "Parteien vermitteln politische Willensbildung und sind gesellschaftlich verankert. Art. 21 GG regelt ihre verfassungsrechtliche Stellung.",
+      "slidePages": [
+        285
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +240,11 @@
           "why": "Die öffentliche Diskussion ersetzt parlamentarische Entscheidungen nicht."
         }
       ],
-      "explain": "Die freie öffentliche Diskussion ist für demokratische Willensbildung wesentlich. Art. 5 GG schützt auch kritische Meinungen."
+      "explain": "Die freie öffentliche Diskussion ist für demokratische Willensbildung wesentlich. Art. 5 GG schützt auch kritische Meinungen.",
+      "slidePages": [
+        286,
+        287
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +281,11 @@
           "why": "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen."
         }
       ],
-      "explain": "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen."
+      "explain": "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen.",
+      "slidePages": [
+        288,
+        290
+      ]
     },
     {
       "id": "exam-q8",
@@ -296,7 +322,12 @@
           "why": "Das Gewaltmonopol hebt die Rechtsbindung nicht auf."
         }
       ],
-      "explain": "Das Gewaltmonopol steht in Verbindung mit rechtsstaatlicher Bindung. Gesetzliche Ausnahmen wie Notwehr bleiben möglich."
+      "explain": "Das Gewaltmonopol steht in Verbindung mit rechtsstaatlicher Bindung. Gesetzliche Ausnahmen wie Notwehr bleiben möglich.",
+      "slidePages": [
+        292,
+        294
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q9",
@@ -333,7 +364,11 @@
           "why": "Parteiverbote unterliegen dem Verfahren nach Art. 21 GG."
         }
       ],
-      "explain": "Art. 21 Abs. 2 und 4 GG regelt etwa das Parteiverbot und die Zuständigkeit des Bundesverfassungsgerichts."
+      "explain": "Art. 21 Abs. 2 und 4 GG regelt etwa das Parteiverbot und die Zuständigkeit des Bundesverfassungsgerichts.",
+      "slidePages": [
+        295,
+        297
+      ]
     },
     {
       "id": "exam-q10",
@@ -370,7 +405,10 @@
           "why": "Eine Zweidrittelmehrheit macht eine Vorschrift nicht zum Kernprinzip."
         }
       ],
-      "explain": "Das Bundesverfassungsgericht konzentriert den Begriff auf die für den freiheitlichen Verfassungsstaat unentbehrlichen Grundprinzipien."
+      "explain": "Das Bundesverfassungsgericht konzentriert den Begriff auf die für den freiheitlichen Verfassungsstaat unentbehrlichen Grundprinzipien.",
+      "slidePages": [
+        296
+      ]
     },
     {
       "id": "exam-q11",
@@ -407,7 +445,11 @@
           "why": "Wahlgeräte erzwingen nicht schon als solche eine bestimmte Stimme."
         }
       ],
-      "explain": "Die Öffentlichkeit folgt aus den demokratischen und rechtsstaatlichen Verfassungsgrundsätzen. Das BVerfG beanstandete 2009 die fehlende hinreichende öffentliche Kontrolle, nicht § 35 BWahlG als solchen."
+      "explain": "Die Öffentlichkeit folgt aus den demokratischen und rechtsstaatlichen Verfassungsgrundsätzen. Das BVerfG beanstandete 2009 die fehlende hinreichende öffentliche Kontrolle, nicht § 35 BWahlG als solchen.",
+      "slidePages": [
+        62
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q12",
@@ -444,7 +486,12 @@
           "why": "Die Ausgestaltung und öffentliche Kontrolle sind entscheidend."
         }
       ],
-      "explain": "Das BVerfG hielt § 35 BWahlG grundsätzlich für vereinbar mit der Öffentlichkeit der Wahl. Das Wahlgeheimnis bleibt gewahrt."
+      "explain": "Das BVerfG hielt § 35 BWahlG grundsätzlich für vereinbar mit der Öffentlichkeit der Wahl. Das Wahlgeheimnis bleibt gewahrt.",
+      "slidePages": [
+        62
+      ],
+      "slideRelated": true
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

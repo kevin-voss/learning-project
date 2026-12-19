@@ -37,7 +37,12 @@
           "why": "Die Bundesversammlung dient der Wahl des Bundespräsidenten."
         }
       ],
-      "explain": "Der Gemeinsame Ausschuss übernimmt nur bei Vorliegen der besonderen Voraussetzungen des Art. 115e GG die Stellung beider Organe."
+      "explain": "Der Gemeinsame Ausschuss übernimmt nur bei Vorliegen der besonderen Voraussetzungen des Art. 115e GG die Stellung beider Organe.",
+      "slidePages": [
+        134,
+        135,
+        136
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +79,10 @@
           "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Bundestagsmitglieder bestimmt der Bundestag nach Fraktionsstärke."
         }
       ],
-      "explain": "Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch."
+      "explain": "Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch.",
+      "slidePages": [
+        133
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +119,11 @@
           "why": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor."
         }
       ],
-      "explain": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden."
+      "explain": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden.",
+      "slidePages": [
+        137
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +160,10 @@
           "why": "Die Landesparlamente wählen ebenso viele Mitglieder wie der Bundestag hat."
         }
       ],
-      "explain": "Art. 54 Abs. 3 GG regelt die Zusammensetzung. Die Bundesversammlung wählt den Bundespräsidenten."
+      "explain": "Art. 54 Abs. 3 GG regelt die Zusammensetzung. Die Bundesversammlung wählt den Bundespräsidenten.",
+      "slidePages": [
+        138
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +200,11 @@
           "why": "Die Ebenen gehören zur vertikalen Gewaltenteilung."
         }
       ],
-      "explain": "Die funktionale Gliederung in Legislative, Exekutive und Judikative wird durch die bundesstaatliche Machtverteilung ergänzt."
+      "explain": "Die funktionale Gliederung in Legislative, Exekutive und Judikative wird durch die bundesstaatliche Machtverteilung ergänzt.",
+      "slidePages": [
+        55,
+        315
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +241,12 @@
           "why": "Die Legitimation kann über verfassungsrechtliche Verfahren vermittelt werden."
         }
       ],
-      "explain": "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung."
+      "explain": "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung.",
+      "slidePages": [
+        139,
+        288,
+        290
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +283,11 @@
           "why": "Die Mindestzahl bezieht sich auf die Mitglieder des Gemeinsamen Ausschusses."
         }
       ],
-      "explain": "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses."
+      "explain": "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses.",
+      "slidePages": [
+        134
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q8",
@@ -296,7 +324,12 @@
           "why": "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen."
         }
       ],
-      "explain": "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen."
+      "explain": "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen.",
+      "slidePages": [
+        135
+      ],
+      "slideRelated": true
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

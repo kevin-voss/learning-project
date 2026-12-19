@@ -6,6 +6,11 @@ Layout: [`students.mdc`](../rules/students.mdc). The player already exists (`hub
 
 Subjects that already have a shelf: `students/becky/staatsrecht/` (Staatsrecht), `students/becky/verwaltungshandeln/` (Verwaltungshandeln).
 
+For Staatsrecht, also read and follow
+[`staatsrecht-quiz.mdc`](../rules/staatsrecht-quiz.mdc). Its five-option
+`exam-q1` format and slide references take precedence over the generic
+example below.
+
 ## 1. Collect (ask only for what is missing)
 
 - **Student** (e.g. `becky`) and **subject** slug (e.g. `staatsrecht`)
@@ -98,7 +103,7 @@ The parent writes the files. Sub-agents do not.
 | Lecture `README.md` | Picture of the main idea, a few sentences on what the lecture is about, words to know, source line (the PDF is not stored here). Replace every `TODO`. No questions in this file |
 | `quiz.json` | The questions below |
 
-Aim for **8–12** questions. Fewer only when the lecture is short. One idea per question. Use the figures: ask about them in words. Do not copy images into the repo.
+Aim for **8–12** questions. Fewer only when the lecture is short. One idea per question. Use the figures: ask about them in words. For general quizzes, keep page images out of the repo. For Staatsrecht, render the referenced PDF pages as WebP assets under `hub/quiz/slides/` as described in the Staatsrecht rule and `hub/quiz/scripts/README.md`. Keep the original PDF outside the repo.
 
 ```json
 {
@@ -132,7 +137,12 @@ Aim for **8–12** questions. Fewer only when the lecture is short. One idea per
 - No `TODO` left in the lecture README.
 - `quiz.json` has no empty `prompt`, `why`, or `explain`.
 - `make site` reports 0 broken links.
-- The PDF and the page images are not in the git status.
+- The original PDF and temporary page images are not in the git status. For
+  Staatsrecht, referenced WebP slide assets may appear under `hub/quiz/slides/`.
+- For Staatsrecht, verify `slideSource`, every `slidePages` reference and
+  `slideRelated` against the PDF. Generate missing referenced images as
+  described in `hub/quiz/scripts/README.md`, then run
+  `node --test hub/quiz/slides.test.mjs`.
 
 ## 6. Reply
 

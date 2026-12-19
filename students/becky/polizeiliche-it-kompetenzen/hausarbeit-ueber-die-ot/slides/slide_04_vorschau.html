@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280, initial-scale=1">
+<title>Folie 04 — Ausnahmen und Zulässigkeit</title>
+<link rel="stylesheet" href="../css/global.css">
+<style>html,body{width:1280px;height:720px;overflow:hidden;background:#0B0E14}.law-lead{font-size:17px;line-height:1.45;color:var(--muted);max-width:980px;margin-top:10px}.law-grid.exception-grid{height:410px;margin-top:18px}
+.law-pane-title{display:flex;align-items:center;gap:12px;margin:0;padding:0 0 10px;border-bottom:1px solid var(--line);font-family:var(--font-h);font-size:26px;line-height:1.1;color:var(--primary);letter-spacing:.02em;min-height:34px}
+.law-pane-title::before{content:"";width:4px;height:26px;background:var(--accent);flex:none}
+.law-abbr{margin-top:0;font-size:11px;line-height:1.4;color:var(--muted)}
+.law-grid.exception-grid{height:410px;margin-top:18px}
+.law-col{display:flex;flex-direction:column;gap:11px}
+.law-abbr{margin-top:0;font-size:11px;line-height:1.4;color:var(--muted)}
+.law-col{display:flex;flex-direction:column;gap:11px}
+
+.surveillance-sweep{position:absolute;inset:0;width:1280px;height:720px;z-index:4;pointer-events:none}
+.surveillance-sweep svg{width:100%;height:100%;overflow:visible}
+.camera-body{transform-box:view-box;transform-origin:1137px 111px;transform:scale(.5)}
+.beam-glow{opacity:.7}
+.red-pendulum{filter:drop-shadow(0 0 6px var(--accent))}
+@media (prefers-reduced-motion:reduce){.beam-glow{opacity:.45}.red-pendulum animateTransform{display:none}}
+
+</style>
+</head>
+<body>
+<div class="slide grain pad">
+  <div class="kick a-up"><span class="dash"></span>RECHTSRAHMEN: PRIVAT</div>
+  <h1 class="h1 a-blur d1" style="margin-top:10px">Zulässige Datenerfassung</h1>
+  <p class="lead a-up d2" style="margin-top:8px">Ausnahmen und Grenzen</p>
+  <div class="surveillance-sweep" aria-hidden="true">
+    <svg viewBox="0 0 1280 720" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="surveillance-beam-fill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="var(--accent)" stop-opacity=".01"/>
+          <stop offset="1" stop-color="var(--accent)" stop-opacity=".075"/>
+        </linearGradient>
+        <clipPath id="surveillance-cone"><path d="M1137 111 0 720h1280z"/></clipPath>
+        <filter id="camera-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity=".45"/></filter>
+      </defs>
+      <path class="beam-glow" d="M1137 111 0 720h1280z" fill="url(#surveillance-beam-fill)"/>
+      <g clip-path="url(#surveillance-cone)">
+<g class="red-pendulum">
+          <animateTransform attributeName="transform" type="rotate" values="-61 1137 111;13 1137 111;-61 1137 111" dur="4s" repeatCount="indefinite"/>
+          <path d="M1137 111v1400" stroke="var(--accent)" stroke-width="10" opacity=".16"/>
+          <path d="M1137 111v1400" stroke="var(--accent)" stroke-width="3" opacity=".9"/>
+        </g>
+      </g>
+      <g class="camera-body" filter="url(#camera-shadow)" stroke-linecap="round" stroke-linejoin="round">
+        <!-- mounting plate and joint -->
+        <path d="M1223 23h34v48h-34z" fill="var(--panel)" stroke="var(--muted)" stroke-width="2"/>
+        <circle cx="1232" cy="33" r="2" fill="var(--muted)"/><circle cx="1248" cy="60" r="2" fill="var(--muted)"/>
+        <path d="M1223 53h-19l-26 20-16 8" fill="none" stroke="var(--muted)" stroke-width="8"/>
+        <circle cx="1182" cy="82" r="10" fill="var(--panel)" stroke="var(--muted)" stroke-width="2"/>
+        <!-- rounded surveillance dome, based on the supplied reference -->
+        <path d="M1082 85c0-48 23-72 55-72s56 24 56 72" fill="var(--primary)" stroke="var(--primary)" stroke-width="2"/>
+        <path d="M1082 83c0 39 24 66 55 66s56-27 56-66c-13 12-34 19-56 19s-43-7-55-19z" fill="var(--bg2)" stroke="var(--muted)" stroke-width="2"/>
+        <!-- optical lens at the front of the dome -->
+        <ellipse cx="1137" cy="111" rx="25" ry="23" fill="var(--bg)" stroke="var(--muted)" stroke-width="2"/>
+        <circle cx="1137" cy="111" r="16" fill="var(--panel)" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="1137" cy="111" r="9" fill="var(--bg)" stroke="var(--accent)" stroke-width="2"/>
+        <circle cx="1137" cy="111" r="3.5" fill="var(--accent)"/>
+        <circle cx="1105" cy="76" r="2.5" fill="var(--muted)"/><circle cx="1169" cy="76" r="2.5" fill="var(--muted)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="law-grid exception-grid">
+    <div class="law-col">
+      <h2 class="law-pane-title">DSGVO</h2>
+      <div class="law-card card a-inL d3"><div class="tag">ART. 2 ABS. 2 LIT. C · HAUSHALTSAUSNAHME</div><p>Die DSGVO gilt nicht für ausschließlich persönliche oder familiäre Tätigkeiten. Wird etwa öffentlicher Raum oder das Nachbargrundstück erfasst, kann die Ausnahme entfallen.</p></div>
+      <div class="law-card card a-inL d4"><div class="tag">ART. 6 ABS. 1 LIT. F · BERECHTIGTES INTERESSE</div><p>Kann eine Rechtsgrundlage sein, wenn die Verarbeitung erforderlich ist und die Rechte der betroffenen Personen nicht überwiegen.</p></div>
+      <div class="law-card card a-inL d5"><div class="tag">ART. 5 · DATENSCHUTZGRUNDSÄTZE</div><p>Zweckbindung, Datenminimierung, Transparenz und begrenzte Speicherung bleiben zu beachten.</p></div>
+      <div class="law-abbr">DSGVO = Datenschutz-Grundverordnung</div>
+    </div>
+    <div class="law-col">
+      <h2 class="law-pane-title">BDSG</h2>
+      <div class="law-card card a-inR d4"><div class="tag">VIDEOÜBERWACHUNG · § 4 BDSG</div><p>Die Datenschutzaufsicht zieht § 4 BDSG bei privaten Verantwortlichen nicht als Rechtsgrundlage heran. Maßgeblich ist insbesondere Art. 6 DSGVO.</p></div>
+      <div class="law-abbr">BDSG = Bundesdatenschutzgesetz</div>
+    </div>
+  </div>
+</div>
+
+<script>
+
+(function(){
+  var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) return;
+  document.querySelectorAll('[data-ch]').forEach(function(el){
+    var words = el.textContent.trim().split(/\s+/);
+    el.textContent = '';
+    var i = 0;
+    words.forEach(function(w, wi){
+      var ws = document.createElement('span');
+      ws.style.display = 'inline-block';
+      ws.style.whiteSpace = 'nowrap';
+      Array.from(w).forEach(function(c){
+        var s = document.createElement('span');
+        s.className = 'ch';
+        s.style.animationDelay = (0.34 + 0.038 * i).toFixed(2) + 's';
+        s.textContent = c;
+        ws.appendChild(s);
+        i++;
+      });
+      el.appendChild(ws);
+      if (wi < words.length - 1) el.appendChild(document.createTextNode(' '));
+    });
+  });
+  document.querySelectorAll('[data-chars]').forEach(function(el){
+    var txt = el.textContent;
+    var base = parseFloat(el.dataset.delay || 0);
+    var step = parseFloat(el.dataset.step || 0.03);
+    el.textContent = '';
+    Array.from(txt).forEach(function(c, i){
+      var s = document.createElement('span');
+      s.className = 'ch';
+      s.style.animationDelay = (base + i * step).toFixed(3) + 's';
+      s.innerHTML = (c === ' ') ? '&nbsp;' : c;
+      el.appendChild(s);
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

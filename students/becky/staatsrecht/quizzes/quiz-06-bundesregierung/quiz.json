@@ -37,7 +37,10 @@
           "why": "Satz 3 betrifft Meinungsverschiedenheiten zwischen Ministern."
         }
       ],
-      "explain": "Art. 65 Satz 2 GG regelt die Ressortleitung."
+      "explain": "Art. 65 Satz 2 GG regelt die Ressortleitung.",
+      "slidePages": [
+        98
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +77,10 @@
           "why": "Der Bundestagspräsident leitet das Parlament."
         }
       ],
-      "explain": "Art. 65 Satz 3 GG weist Meinungsverschiedenheiten zwischen Bundesministern der Bundesregierung zur Entscheidung zu."
+      "explain": "Art. 65 Satz 3 GG weist Meinungsverschiedenheiten zwischen Bundesministern der Bundesregierung zur Entscheidung zu.",
+      "slidePages": [
+        98
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +117,11 @@
           "why": "Der Bundesrat wählt den Kanzler nicht."
         }
       ],
-      "explain": "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln."
+      "explain": "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln.",
+      "slidePages": [
+        93
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +158,11 @@
           "why": "Die Mehrheit der Mitglieder ist erforderlich."
         }
       ],
-      "explain": "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen."
+      "explain": "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen.",
+      "slidePages": [
+        96
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q5",
@@ -185,7 +199,11 @@
           "why": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten."
         }
       ],
-      "explain": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten."
+      "explain": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten.",
+      "slidePages": [
+        92
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q6",
@@ -222,7 +240,12 @@
           "why": "Der Kanzler wird nicht automatisch entlassen."
         }
       ],
-      "explain": "Art. 68 Abs. 1 GG eröffnet die Auflösung innerhalb von 21 Tagen auf Vorschlag des Kanzlers. Das Recht erlischt bei Wahl eines neuen Kanzlers mit Mitgliedermehrheit."
+      "explain": "Art. 68 Abs. 1 GG eröffnet die Auflösung innerhalb von 21 Tagen auf Vorschlag des Kanzlers. Das Recht erlischt bei Wahl eines neuen Kanzlers mit Mitgliedermehrheit.",
+      "slidePages": [
+        96,
+        116
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q7",
@@ -259,7 +282,11 @@
           "why": "Der Kanzler schlägt vor, der Präsident ernennt."
         }
       ],
-      "explain": "Art. 64 Abs. 1 GG regelt Ernennung und Entlassung auf Vorschlag des Bundeskanzlers."
+      "explain": "Art. 64 Abs. 1 GG regelt Ernennung und Entlassung auf Vorschlag des Bundeskanzlers.",
+      "slidePages": [
+        93
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

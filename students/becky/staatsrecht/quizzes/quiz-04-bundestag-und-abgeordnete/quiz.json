@@ -37,7 +37,11 @@
           "why": "Immunität erfasst grundsätzlich auch auß parlamentarische Straftaten."
         }
       ],
-      "explain": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Die Genehmigung kann durch den Bundestag erteilt werden. Bei Ergreifung bei der Tat oder im Laufe des folgenden Tages gilt die Ausnahme des Abs. 2."
+      "explain": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Die Genehmigung kann durch den Bundestag erteilt werden. Bei Ergreifung bei der Tat oder im Laufe des folgenden Tages gilt die Ausnahme des Abs. 2.",
+      "slidePages": [
+        72,
+        73
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,11 @@
           "why": "Art. 46 Abs. 1 GG schützt Abstimmungen."
         }
       ],
-      "explain": "Art. 46 Abs. 1 GG nimmt verleumderische Beleidigungen ausdrücklich vom Schutz aus. Indemnität wirkt grundsätzlich dauerhaft."
+      "explain": "Art. 46 Abs. 1 GG nimmt verleumderische Beleidigungen ausdrücklich vom Schutz aus. Indemnität wirkt grundsätzlich dauerhaft.",
+      "slidePages": [
+        72
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q3",
@@ -111,7 +119,11 @@
           "why": "Zehn von 21 sind keine Mehrheit."
         }
       ],
-      "explain": "Nach § 67 Abs. 1 GO-BT muss die Mehrheit der Ausschussmitglieder anwesend sein. Bei 21 sind das mindestens 11."
+      "explain": "Nach § 67 Abs. 1 GO-BT muss die Mehrheit der Ausschussmitglieder anwesend sein. Bei 21 sind das mindestens 11.",
+      "slidePages": [
+        68
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +160,12 @@
           "why": "Die Minister leiten ihre Ressorts nach Art. 65 GG."
         }
       ],
-      "explain": "Ausschüsse bereiten parlamentarische Arbeit fachlich vor."
+      "explain": "Ausschüsse bereiten parlamentarische Arbeit fachlich vor.",
+      "slidePages": [
+        67,
+        100
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q5",
@@ -185,7 +202,10 @@
           "why": "Art. 42 Abs. 2 Satz 1 GG bestimmt grundsätzlich die Mehrheit der abgegebenen Stimmen. Enthaltungen zählen bei der Ermittlung von Ja- und Nein-Mehrheit nicht mit."
         }
       ],
-      "explain": "Art. 42 Abs. 2 Satz 1 GG bestimmt grundsätzlich die Mehrheit der abgegebenen Stimmen. Enthaltungen zählen bei der Ermittlung von Ja- und Nein-Mehrheit nicht mit."
+      "explain": "Art. 42 Abs. 2 Satz 1 GG bestimmt grundsätzlich die Mehrheit der abgegebenen Stimmen. Enthaltungen zählen bei der Ermittlung von Ja- und Nein-Mehrheit nicht mit.",
+      "slidePages": [
+        69
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +242,10 @@
           "why": "Art. 38 Abs. 1 Satz 2 GG schützt das freie Mandat. Fraktionsdisziplin kann politisch wirken, begründet aber keine rechtliche Weisungsbindung."
         }
       ],
-      "explain": "Art. 38 Abs. 1 Satz 2 GG schützt das freie Mandat. Fraktionsdisziplin kann politisch wirken, begründet aber keine rechtliche Weisungsbindung."
+      "explain": "Art. 38 Abs. 1 Satz 2 GG schützt das freie Mandat. Fraktionsdisziplin kann politisch wirken, begründet aber keine rechtliche Weisungsbindung.",
+      "slidePages": [
+        71
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +282,12 @@
           "why": "Art. 44 Abs. 1 GG schützt die Viertelminderheit."
         }
       ],
-      "explain": "Art. 44 Abs. 1 GG schützt die Viertelminderheit."
+      "explain": "Art. 44 Abs. 1 GG schützt die Viertelminderheit.",
+      "slidePages": [
+        58,
+        284
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q8",
@@ -296,7 +324,10 @@
           "why": "Private Äußerungen sind nicht von Art. 46 Abs. 1 GG erfasst."
         }
       ],
-      "explain": "Art. 46 Abs. 1 GG schützt Abstimmungen und parlamentarische Äußerungen dauerhaft. Verleumderische Beleidigungen sind ausgenommen."
+      "explain": "Art. 46 Abs. 1 GG schützt Abstimmungen und parlamentarische Äußerungen dauerhaft. Verleumderische Beleidigungen sind ausgenommen.",
+      "slidePages": [
+        72
+      ]
     },
     {
       "id": "exam-q9",
@@ -333,7 +364,13 @@
           "why": "Der Bundestag kann die Aussetzung verlangen."
         }
       ],
-      "explain": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen."
+      "explain": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
+      "slidePages": [
+        72,
+        73
+      ],
+      "slideRelated": true
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

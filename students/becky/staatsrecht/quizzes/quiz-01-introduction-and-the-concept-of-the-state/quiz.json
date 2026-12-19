@@ -37,7 +37,12 @@
           "why": "Art. 38 GG enthält selbst Verfassungsrecht."
         }
       ],
-      "explain": "Das Bundeswahlgesetz konkretisiert Art. 38 GG durch einfaches Bundesrecht."
+      "explain": "Das Bundeswahlgesetz konkretisiert Art. 38 GG durch einfaches Bundesrecht.",
+      "slidePages": [
+        29,
+        60
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q2",
@@ -74,7 +79,12 @@
           "why": "Die Norm hat Verfassungsrang im Land."
         }
       ],
-      "explain": "Die Vorschrift steht in der Landesverfassung."
+      "explain": "Die Vorschrift steht in der Landesverfassung.",
+      "slidePages": [
+        29,
+        47
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q3",
@@ -111,7 +121,12 @@
           "why": "Eine Satzung beruht auf autonomer Selbstverwaltung."
         }
       ],
-      "explain": "Art. 80 GG ermöglicht Rechtsverordnungen aufgrund gesetzlicher Ermächtigung."
+      "explain": "Art. 80 GG ermöglicht Rechtsverordnungen aufgrund gesetzlicher Ermächtigung.",
+      "slidePages": [
+        103,
+        189
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +163,11 @@
           "why": "Parlament und Grenze ersetzen die Staatsgewalt nicht."
         }
       ],
-      "explain": "Jellinek bestimmt den Staat durch Gebiet, Volk und eine darauf bezogene Staatsgewalt."
+      "explain": "Jellinek bestimmt den Staat durch Gebiet, Volk und eine darauf bezogene Staatsgewalt.",
+      "slidePages": [
+        34,
+        35
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +204,11 @@
           "why": "Dauerhafte Bewohner sprechen hier für ein Staatsvolk."
         }
       ],
-      "explain": "Eine künstliche Plattform begründet kein eigenes Staatsgebiet."
+      "explain": "Eine künstliche Plattform begründet kein eigenes Staatsgebiet.",
+      "slidePages": [
+        35,
+        36
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +245,10 @@
           "why": "Originäre Staatsgewalt ist eigenständig und nicht von einer übergeordneten innerstaatlichen Gewalt abgeleitet."
         }
       ],
-      "explain": "Originäre Staatsgewalt ist eigenständig und nicht von einer übergeordneten innerstaatlichen Gewalt abgeleitet."
+      "explain": "Originäre Staatsgewalt ist eigenständig und nicht von einer übergeordneten innerstaatlichen Gewalt abgeleitet.",
+      "slidePages": [
+        35
+      ]
     },
     {
       "id": "exam-q7",
@@ -259,7 +285,11 @@
           "why": "Das Staatsvolk entfällt durch fehlende Anerkennung nicht."
         }
       ],
-      "explain": "Die Anerkennung wirkt grundsätzlich deklaratorisch. Staatlichkeit und Anerkennung sind getrennt zu beurteilen."
+      "explain": "Die Anerkennung wirkt grundsätzlich deklaratorisch. Staatlichkeit und Anerkennung sind getrennt zu beurteilen.",
+      "slidePages": [
+        38
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

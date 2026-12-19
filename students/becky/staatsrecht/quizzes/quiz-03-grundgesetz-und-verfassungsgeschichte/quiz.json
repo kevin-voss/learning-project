@@ -37,7 +37,11 @@
           "why": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat."
         }
       ],
-      "explain": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat."
+      "explain": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat.",
+      "slidePages": [
+        69
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,13 @@
           "why": "Organisationsdetails sind nicht generell unabänderlich."
         }
       ],
-      "explain": "Art. 79 Abs. 3 GG schützt unter anderem die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung."
+      "explain": "Art. 79 Abs. 3 GG schützt unter anderem die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung.",
+      "slidePages": [
+        277,
+        321,
+        322
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q3",
@@ -111,7 +121,11 @@
           "why": "Das Gesetz erlaubte auch Abweichungen von der Verfassung."
         }
       ],
-      "explain": "Das Gesetz eröffnete der Reichsregierung eigene Gesetzgebung."
+      "explain": "Das Gesetz eröffnete der Reichsregierung eigene Gesetzgebung.",
+      "slidePages": [
+        41
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +162,12 @@
           "why": "Art. 144 GG sah die Annahme durch Ländervertretungen vor."
         }
       ],
-      "explain": "Art. 144 Abs. 1 GG verlangte die Annahme durch die Volksvertretungen in zwei Dritteln der beteiligten Länder."
+      "explain": "Art. 144 Abs. 1 GG verlangte die Annahme durch die Volksvertretungen in zwei Dritteln der beteiligten Länder.",
+      "slidePages": [
+        42,
+        43
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q5",
@@ -185,7 +204,11 @@
           "why": "Art. 20 Abs. 2 GG regelt die Ausübung der Staatsgewalt."
         }
       ],
-      "explain": "Art. 38 Abs. 1 Satz 1 GG nennt die allgemeine, unmittelbare, freie, gleiche und geheime Wahl."
+      "explain": "Art. 38 Abs. 1 Satz 1 GG nennt die allgemeine, unmittelbare, freie, gleiche und geheime Wahl.",
+      "slidePages": [
+        60
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

@@ -37,7 +37,10 @@
           "why": "Art. 51 Abs. 3 GG verlangt einheitliche Stimmabgabe je Land. Die Mitglieder gehören den Landesregierungen an."
         }
       ],
-      "explain": "Art. 51 Abs. 3 GG verlangt einheitliche Stimmabgabe je Land. Die Mitglieder gehören den Landesregierungen an."
+      "explain": "Art. 51 Abs. 3 GG verlangt einheitliche Stimmabgabe je Land. Die Mitglieder gehören den Landesregierungen an.",
+      "slidePages": [
+        87
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +77,10 @@
           "why": "Art. 51 Abs. 2 GG sieht höchstens sechs vor."
         }
       ],
-      "explain": "Art. 51 Abs. 2 GG gibt Ländern mit mehr als sieben Millionen Einwohnern sechs Stimmen. Die Staffelung ist nicht proportional."
+      "explain": "Art. 51 Abs. 2 GG gibt Ländern mit mehr als sieben Millionen Einwohnern sechs Stimmen. Die Staffelung ist nicht proportional.",
+      "slidePages": [
+        84
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +117,12 @@
           "why": "Art. 51 Abs. 3 Satz 2 GG erlaubt nur einheitliche Stimmabgabe. Ein offener Widerspruch verhindert eine gültige einheitliche Abstimmung."
         }
       ],
-      "explain": "Art. 51 Abs. 3 Satz 2 GG erlaubt nur einheitliche Stimmabgabe. Ein offener Widerspruch verhindert eine gültige einheitliche Abstimmung."
+      "explain": "Art. 51 Abs. 3 Satz 2 GG erlaubt nur einheitliche Stimmabgabe. Ein offener Widerspruch verhindert eine gültige einheitliche Abstimmung.",
+      "slidePages": [
+        87,
+        89
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +159,12 @@
           "why": "Zwei Drittel sind nicht die allgemeine Regel."
         }
       ],
-      "explain": "Art. 52 Abs. 3 Satz 1 GG verlangt grundsätzlich die Mehrheit der Stimmen des Bundesrates. Enthaltungen helfen daher nicht, die Mehrheit zu erreichen."
+      "explain": "Art. 52 Abs. 3 Satz 1 GG verlangt grundsätzlich die Mehrheit der Stimmen des Bundesrates. Enthaltungen helfen daher nicht, die Mehrheit zu erreichen.",
+      "slidePages": [
+        88,
+        89
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q5",
@@ -185,7 +201,10 @@
           "why": "Bundesminister sind keine Bundesratsmitglieder kraft Amtes."
         }
       ],
-      "explain": "Art. 51 Abs. 1 GG bestimmt, dass Landesregierungen ihre Mitglieder in den Bundesrat entsenden und abberufen."
+      "explain": "Art. 51 Abs. 1 GG bestimmt, dass Landesregierungen ihre Mitglieder in den Bundesrat entsenden und abberufen.",
+      "slidePages": [
+        87
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +241,11 @@
           "why": "Weisungen kommen von der Landesregierung."
         }
       ],
-      "explain": "Art. 51 Abs. 1 GG knüpft die Mitgliedschaft an die Landesregierung. Die einheitliche Stimmabgabe setzt Abstimmung innerhalb des Landes voraus."
+      "explain": "Art. 51 Abs. 1 GG knüpft die Mitgliedschaft an die Landesregierung. Die einheitliche Stimmabgabe setzt Abstimmung innerhalb des Landes voraus.",
+      "slidePages": [
+        87
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

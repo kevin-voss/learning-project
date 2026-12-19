@@ -11,6 +11,12 @@ export function questionProblem(question) {
   if (typeof question.id !== 'string' || !question.id.trim()) return 'needs an id'
   if (typeof question.prompt !== 'string' || !question.prompt.trim()) return 'needs a prompt'
   if (typeof question.explain !== 'string' || !question.explain.trim()) return 'needs an explain'
+  if (question.slidePages != null && (!Array.isArray(question.slidePages) || !question.slidePages.length ||
+    question.slidePages.some((page) => !Number.isSafeInteger(page) || page < 1) ||
+    new Set(question.slidePages).size !== question.slidePages.length)) return 'has invalid slide pages'
+  if (question.slideRelated != null && (typeof question.slideRelated !== 'boolean' || !question.slidePages?.length)) {
+    return 'has invalid slide coverage'
+  }
   if (!Array.isArray(question.options) || question.options.length < 2) return 'needs at least two options'
   const ids = new Set()
   let correct = 0
@@ -29,6 +35,15 @@ export function questionProblem(question) {
   if (!correct) return 'needs a right option'
   if (!wrong) return 'needs a wrong option'
   return ''
+}
+
+// Slide images are grouped in sets of five to keep asset folders small.
+export function slideImageUrl(source, page) {
+  if (typeof source !== 'string' || !/^[a-z0-9-]+$/.test(source) ||
+    !Number.isSafeInteger(page) || page < 1) return ''
+  const first = Math.floor((page - 1) / 5) * 5 + 1
+  const number = (value) => String(value).padStart(3, '0')
+  return `/hub/quiz/slides/${source}/${number(first)}-${number(first + 4)}/page-${number(page)}.webp`
 }
 
 export function grade(question, picks) {
@@ -122,6 +137,9 @@ function boot() {
     }
     const problems = raw.flatMap((question, index) => {
       const problem = questionProblem(question)
+      if (!problem && question.slidePages && !slideImageUrl(quiz.slideSource, question.slidePages[0])) {
+        return [`Frage ${index + 1}: needs a valid slide source`]
+      }
       return problem ? [`Frage ${index + 1}: ${problem}`] : []
     })
     if (problems.length) {
@@ -139,6 +157,7 @@ function boot() {
       item,
       title: typeof quiz.title === 'string' && quiz.title.trim() ? quiz.title.trim() : item.title,
       questions,
+      slideSource: quiz.slideSource,
       cursor: cursor === -1 ? questions.length : cursor,
       fromSummary: false,
     }
@@ -202,6 +221,29 @@ function boot() {
       const more = el('div', 'quiz-explain')
       more.append(el('h4', null, 'Mehr dazu'), el('p', null, question.explain))
       player.append(more)
+      if (question.slidePages?.length) {
+        const slides = el('section', 'quiz-slides')
+        slides.append(el('h4', null, question.slideRelated
+          ? 'Thematisch verwandte Vorlesungsfolien' : 'Passende Vorlesungsfolien'))
+        if (question.slideRelated) {
+          slides.append(el('p', 'quiz-slide-note', 'Diese Folien behandeln das Thema. Die konkrete Einzelheit steht dort nicht ausdrücklich.'))
+        }
+        for (const page of question.slidePages) {
+          const figure = el('figure', 'quiz-slide')
+          const link = el('a')
+          link.href = slideImageUrl(current.slideSource, page)
+          link.target = '_blank'
+          link.rel = 'noopener'
+          const image = el('img')
+          image.src = link.href
+          image.alt = `Vorlesungsfolie ${page}`
+          image.loading = 'lazy'
+          link.append(image)
+          figure.append(link, el('figcaption', null, `Folie ${page} · Bild für Großansicht öffnen`))
+          slides.append(figure)
+        }
+        player.append(slides)
+      }
     }
 
     const actions = el('div', 'quiz-actions')

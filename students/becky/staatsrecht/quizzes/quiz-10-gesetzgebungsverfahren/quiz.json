@@ -37,7 +37,10 @@
           "why": "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat."
         }
       ],
-      "explain": "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat."
+      "explain": "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat.",
+      "slidePages": [
+        169
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +77,11 @@
           "why": "Die reguläre Frist beträgt sechs Wochen und kann verlängert werden."
         }
       ],
-      "explain": "Art. 76 Abs. 2 Satz 4 GG ermöglicht die verkürzte Frist. Für Grundgesetzänderungen und Übertragungen von Hoheitsrechten gelten besondere Regeln."
+      "explain": "Art. 76 Abs. 2 Satz 4 GG ermöglicht die verkürzte Frist. Für Grundgesetzänderungen und Übertragungen von Hoheitsrechten gelten besondere Regeln.",
+      "slidePages": [
+        171
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q3",
@@ -111,7 +118,12 @@
           "why": "Der Gesetzesbeschluss steht dem Bundestag zu, die Ausfertigung dem Bundespräsidenten."
         }
       ],
-      "explain": "Art. 77 Abs. 1 GG weist den Gesetzesbeschluss dem Bundestag zu. Die weitere Beteiligung des Bundesrates hängt vom Gesetz ab."
+      "explain": "Art. 77 Abs. 1 GG weist den Gesetzesbeschluss dem Bundestag zu. Die weitere Beteiligung des Bundesrates hängt vom Gesetz ab.",
+      "slidePages": [
+        177,
+        179
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q4",
@@ -148,7 +160,10 @@
           "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Beteiligung richtet sich nach dem Grundgesetz."
         }
       ],
-      "explain": "Die Ausführung durch die Länder begründet für sich keine Zustimmungspflicht. Diese muss sich aus einer besonderen Vorschrift des GG ergeben."
+      "explain": "Die Ausführung durch die Länder begründet für sich keine Zustimmungspflicht. Diese muss sich aus einer besonderen Vorschrift des GG ergeben.",
+      "slidePages": [
+        179
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +200,11 @@
           "why": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen."
         }
       ],
-      "explain": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen."
+      "explain": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen.",
+      "slidePages": [
+        181,
+        184
+      ]
     },
     {
       "id": "exam-q6",
@@ -222,7 +241,11 @@
           "why": "Über den Änderungsvorschlag beschließt der Bundestag erneut."
         }
       ],
-      "explain": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages."
+      "explain": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages.",
+      "slidePages": [
+        184
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q7",
@@ -259,7 +282,11 @@
           "why": "Die Verkündung folgt der Ausfertigung."
         }
       ],
-      "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt."
+      "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt.",
+      "slidePages": [
+        188,
+        189
+      ]
     },
     {
       "id": "exam-q8",
@@ -296,7 +323,11 @@
           "why": "Im Bundesrat sind Stimmen der Länder maßgeblich, nicht einzelne Mitglieder."
         }
       ],
-      "explain": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen."
+      "explain": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen.",
+      "slidePages": [
+        69
+      ],
+      "slideRelated": true
     },
     {
       "id": "exam-q9",
@@ -333,7 +364,11 @@
           "why": "Auch der Bundestag darf die Einberufung verlangen."
         }
       ],
-      "explain": "Bei Zustimmungsgesetzen können neben dem Bundesrat auch Bundestag und Bundesregierung die Einberufung verlangen."
+      "explain": "Bei Zustimmungsgesetzen können neben dem Bundesrat auch Bundestag und Bundesregierung die Einberufung verlangen.",
+      "slidePages": [
+        181
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

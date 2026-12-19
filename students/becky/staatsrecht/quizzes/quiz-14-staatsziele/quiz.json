@@ -37,7 +37,11 @@
           "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Staatsziele können bei der Abwägung Bedeutung gewinnen."
         }
       ],
-      "explain": "Staatsziele verpflichten den Staat objektivrechtlich. Ein unmittelbarer Anspruch auf eine bestimmte Maßnahme folgt daraus regelmäßig nicht."
+      "explain": "Staatsziele verpflichten den Staat objektivrechtlich. Ein unmittelbarer Anspruch auf eine bestimmte Maßnahme folgt daraus regelmäßig nicht.",
+      "slidePages": [
+        273,
+        274
+      ]
     },
     {
       "id": "exam-q2",
@@ -74,7 +78,10 @@
           "why": "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich."
         }
       ],
-      "explain": "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich."
+      "explain": "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich.",
+      "slidePages": [
+        273
+      ]
     },
     {
       "id": "exam-q3",
@@ -111,7 +118,10 @@
           "why": "Art. 20a GG kann als Verfassungsgut Bedeutung gewinnen."
         }
       ],
-      "explain": "Der Schutzauftrag kann Eingriffe rechtfertigen helfen. Die betroffenen Grundrechte und die Verhältnismäßigkeit bleiben zu prüfen."
+      "explain": "Der Schutzauftrag kann Eingriffe rechtfertigen helfen. Die betroffenen Grundrechte und die Verhältnismäßigkeit bleiben zu prüfen.",
+      "slidePages": [
+        274
+      ]
     },
     {
       "id": "exam-q4",
@@ -148,7 +158,10 @@
           "why": "Art. 20a GG gewährt grundsätzlich keinen Anspruch auf eine bestimmte Anlage."
         }
       ],
-      "explain": "Der objektive Schutzauftrag lässt regelmäßig Spielraum bei der Wahl der Mittel. Grundrechte können daneben subjektive Schutzpositionen begründen."
+      "explain": "Der objektive Schutzauftrag lässt regelmäßig Spielraum bei der Wahl der Mittel. Grundrechte können daneben subjektive Schutzpositionen begründen.",
+      "slidePages": [
+        274
+      ]
     },
     {
       "id": "exam-q5",
@@ -185,7 +198,12 @@
           "why": "Die Norm bindet neben Gerichten auch die anderen Gewalten."
         }
       ],
-      "explain": "Art. 20a GG nennt Gesetzgebung, vollziehende Gewalt und Rechtsprechung mit ihren jeweiligen Bindungen."
+      "explain": "Art. 20a GG nennt Gesetzgebung, vollziehende Gewalt und Rechtsprechung mit ihren jeweiligen Bindungen.",
+      "slidePages": [
+        273,
+        274
+      ]
     }
-  ]
+  ],
+  "slideSource": "staatsrecht"
 }

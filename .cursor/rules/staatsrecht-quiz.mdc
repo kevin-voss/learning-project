@@ -1,0 +1,36 @@
+---
+description: Format and source requirements for new Staatsrecht quiz questions
+globs: students/**/staatsrecht/quizzes/**
+alwaysApply: false
+---
+
+# Staatsrecht quiz questions
+
+Follow the existing `exam-q` questions in the Staatsrecht quizzes. Use
+`/new-quiz` or `make new-quiz` to scaffold a lecture, then fill its `quiz.json`.
+
+- Write in German. Ask one exam-relevant rule, distinction or short case per
+  question. Keep the legal terms and citations as used in the lecture.
+- Use sequential IDs `exam-q1`, `exam-q2`, … and five options with IDs
+  `a` through `e`. Normally exactly one option is correct. Use multiple
+  correct options only for a question that asks for all applicable answers.
+- Make distractors plausible legal mistakes. Give every option a `why` that
+  explains its correctness in the context of the prompt. For a question asking
+  for the false statement, mark that statement as correct to select and explain
+  why. Add an `explain` that teaches the rule and its application in short
+  sentences.
+- Set the quiz-level `slideSource` to `staatsrecht` for the existing
+  Staatsrecht lecture PDF. Give every question a nonempty `slidePages` list
+  of distinct, positive, one-based PDF page numbers. Check the actual pages
+  against the question and explanation.
+- Set `slideRelated: true` when the referenced pages cover the topic but do
+  not explicitly support the specific detail asked. Omit it or use `false`
+  when the detail is directly supported. Never invent page references. If the
+  source PDF changes, use a matching source. Render referenced pages as WebP
+  assets under `hub/quiz/slides/` using the matching PDF and the script in
+  `hub/quiz/scripts/README.md`. These assets belong in the repository. Keep the
+  original PDF and temporary images outside the repository.
+- Run the scaffold command again to check the quiz and update the index. Run
+  `make site` and the slide tests in `hub/quiz/slides.test.mjs` to verify
+  references and images. Review the legal accuracy and direct or related
+  coverage against the PDF as well.

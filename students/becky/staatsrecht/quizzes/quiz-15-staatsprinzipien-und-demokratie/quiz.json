@@ -1,0 +1,450 @@
+{
+  "id": "staatsrecht-15",
+  "title": "Staatsprinzipien und Demokratie",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zum Verhältnis von Staatsprinzipien und Verfassungsänderung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 79 Abs. 3 GG erlaubt die Abschaffung der Demokratie bei einstimmigem Beschluss.",
+          "correct": false,
+          "why": "Auch Einstimmigkeit hebt die Ewigkeitsklausel nicht auf."
+        },
+        {
+          "id": "b",
+          "text": "Art. 79 Abs. 3 GG schützt nur die Gliederung in Länder, nicht die Grundsätze aus Art. 20 GG.",
+          "correct": false,
+          "why": "Die Grundsätze aus Art. 1 und 20 GG sind ebenfalls geschützt."
+        },
+        {
+          "id": "c",
+          "text": "Art. 79 Abs. 3 GG schützt lediglich die Geschäftsordnung des Bundestages vor Änderungen.",
+          "correct": false,
+          "why": "Die Geschäftsordnung ist nicht Schutzgegenstand der Ewigkeitsklausel."
+        },
+        {
+          "id": "d",
+          "text": "Art. 79 Abs. 3 GG schützt jede einzelne Ausgestaltung aller Grundrechte unverändert.",
+          "correct": false,
+          "why": "Art. 79 Abs. 3 GG schützt Grundsätze, nicht jede Einzelausgestaltung."
+        },
+        {
+          "id": "e",
+          "text": "Art. 79 Abs. 3 GG schützt unter anderem die Grundsätze aus Art. 1 und 20 GG.",
+          "correct": true,
+          "why": "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung."
+        }
+      ],
+      "explain": "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Welche Aussage zur Volkssouveränität ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Staatsgewalt geht vom Parlament aus, das keiner Rückbindung an den Volkswillen bedarf.",
+          "correct": false,
+          "why": "Das Grundgesetz verlangt nicht für jede Entscheidung eine Abstimmung."
+        },
+        {
+          "id": "b",
+          "text": "Nur die Gesetzgebung, nicht die Verwaltung, bedarf einer demokratischen Legitimation.",
+          "correct": false,
+          "why": "Art. 20 Abs. 2 GG führt die Staatsgewalt auf das Volk zurück."
+        },
+        {
+          "id": "c",
+          "text": "Der Bundestag darf seine Legitimation unabhängig vom Volk aus seiner eigenen Stellung begründen.",
+          "correct": false,
+          "why": "Auch die Verwaltung braucht demokratische Legitimation."
+        },
+        {
+          "id": "d",
+          "text": "Alle Staatsgewalt geht vom Volk aus und wird in den Formen des Art. 20 Abs. 2 GG ausgeübt.",
+          "correct": true,
+          "why": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung."
+        },
+        {
+          "id": "e",
+          "text": "Jede staatliche Entscheidung muss durch eine unmittelbare Volksabstimmung bestätigt werden.",
+          "correct": false,
+          "why": "Demokratische Legitimation verlangt Rückbindung an das Volk."
+        }
+      ],
+      "explain": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Aussage zu den Wahlgrundsätzen des Art. 38 Abs. 1 Satz 1 GG ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Wahl der Abgeordneten erfolgt allgemein und unmittelbar.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 38 Abs. 1 Satz 1 GG verlangt unmittelbare Wahl."
+        },
+        {
+          "id": "b",
+          "text": "Die Abgeordneten werden mittelbar gewählt.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar."
+        },
+        {
+          "id": "c",
+          "text": "Die Wahl der Abgeordneten erfolgt gleich und geheim.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Stimmen haben grundsätzlich gleichen Zählwert."
+        },
+        {
+          "id": "d",
+          "text": "Die Wahl der Abgeordneten erfolgt frei und gleich.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Öffentlichkeit ersetzt die geheime Stimmabgabe nicht."
+        },
+        {
+          "id": "e",
+          "text": "Die Wahl der Abgeordneten erfolgt geheim und unmittelbar.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Wahl muss frei von Weisungen sein."
+        }
+      ],
+      "explain": "Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Eine parlamentarische Mehrheit möchte sämtliche Kontrollrechte der Opposition abschaffen. Welcher Grundsatz ist besonders betroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Garantie einer bestimmten Sitzverteilung in der Bundesversammlung nach Art. 54 GG.",
+          "correct": false,
+          "why": "Die Bundesversammlung wählt den Bundespräsidenten."
+        },
+        {
+          "id": "b",
+          "text": "Die gleiche Behandlung der Länder bei der Stimmenabgabe im Bundesrat nach Art. 51 GG.",
+          "correct": false,
+          "why": "Die Stimmenabgabe im Bundesrat betrifft die Länder."
+        },
+        {
+          "id": "c",
+          "text": "Der demokratische Minderheitenschutz als Ergänzung des Mehrheitsprinzips im Parlament.",
+          "correct": true,
+          "why": "Demokratie verlangt wirksame Möglichkeiten parlamentarischer Kontrolle. Einzelne Minderheitenrechte folgen aus konkreten Verfassungsnormen."
+        },
+        {
+          "id": "d",
+          "text": "Die kommunale Selbstverwaltung nach Art. 28 Abs. 2 GG und ihre institutionelle Sicherung.",
+          "correct": false,
+          "why": "Kommunale Selbstverwaltung betrifft die Gemeinden."
+        },
+        {
+          "id": "e",
+          "text": "Die bundesstaatliche Verteilung der Gesetzgebungskompetenzen zwischen Bund und Ländern.",
+          "correct": false,
+          "why": "Das Minderheitenrecht betrifft parlamentarische Kontrolle."
+        }
+      ],
+      "explain": "Demokratie verlangt wirksame Möglichkeiten parlamentarischer Kontrolle. Einzelne Minderheitenrechte folgen aus konkreten Verfassungsnormen."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Welche Aussage zur Rolle politischer Parteien ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ersetzen bei jeder parlamentarischen Entscheidung die gewählten Abgeordneten.",
+          "correct": false,
+          "why": "Abgeordnete behalten ihr freies Mandat."
+        },
+        {
+          "id": "b",
+          "text": "Sie nehmen die politische Willensbildung ausschließlich durch verbindliche staatliche Entscheidungen wahr.",
+          "correct": false,
+          "why": "Die Willensbildung erfolgt auch gesellschaftlich und öffentlich."
+        },
+        {
+          "id": "c",
+          "text": "Sie sind als staatliche Behörden den Weisungen der Bundesregierung unterworfen.",
+          "correct": false,
+          "why": "Parteien sind keinen Weisungen der Bundesregierung unterworfen."
+        },
+        {
+          "id": "d",
+          "text": "Sie wirken nach Art. 21 Abs. 1 GG an der politischen Willensbildung des Volkes mit.",
+          "correct": true,
+          "why": "Parteien vermitteln politische Willensbildung und sind gesellschaftlich verankert. Art. 21 GG regelt ihre verfassungsrechtliche Stellung."
+        },
+        {
+          "id": "e",
+          "text": "Sie üben als Staatsorgane sämtliche Staatsgewalt anstelle des Volkes aus.",
+          "correct": false,
+          "why": "Parteien wirken an der Willensbildung mit und sind keine Staatsorgane."
+        }
+      ],
+      "explain": "Parteien vermitteln politische Willensbildung und sind gesellschaftlich verankert. Art. 21 GG regelt ihre verfassungsrechtliche Stellung."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Warum hat die Meinungsfreiheit für die Demokratie besonderes Gewicht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie schützt nur Äußerungen, die bereits von einer Mehrheit der Bevölkerung unterstützt werden.",
+          "correct": false,
+          "why": "Kritische Minderheitsmeinungen sind ebenfalls geschützt."
+        },
+        {
+          "id": "b",
+          "text": "Sie verpflichtet die Bevölkerung zur Zustimmung zu demokratischen Mehrheitsentscheidungen.",
+          "correct": false,
+          "why": "Meinungsfreiheit schützt auch Ablehnung von Mehrheitsentscheidungen."
+        },
+        {
+          "id": "c",
+          "text": "Sie ermöglicht öffentliche Auseinandersetzung und trägt zur politischen Willensbildung bei.",
+          "correct": true,
+          "why": "Die freie öffentliche Diskussion ist für demokratische Willensbildung wesentlich. Art. 5 GG schützt auch kritische Meinungen."
+        },
+        {
+          "id": "d",
+          "text": "Sie gewährt den politischen Parteien ein Monopol auf öffentliche politische Stellungnahmen.",
+          "correct": false,
+          "why": "Auch Einzelne können öffentlich Stellung nehmen."
+        },
+        {
+          "id": "e",
+          "text": "Sie macht parlamentarische Mehrheitsentscheidungen bei öffentlicher Kritik rechtlich entbehrlich.",
+          "correct": false,
+          "why": "Die öffentliche Diskussion ersetzt parlamentarische Entscheidungen nicht."
+        }
+      ],
+      "explain": "Die freie öffentliche Diskussion ist für demokratische Willensbildung wesentlich. Art. 5 GG schützt auch kritische Meinungen."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Eine Behörde wird durch gesetzlich geregelte Ernennung besetzt. Welche Aussage zur Legitimation trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Ernennung genügt auch ohne jede Rückbindung des Amtsträgers an den Volkswillen.",
+          "correct": false,
+          "why": "Die Bestellung braucht demokratische Rückbindung."
+        },
+        {
+          "id": "b",
+          "text": "Demokratische Legitimation setzt stets die unmittelbare Wahl aller Behördenmitglieder voraus.",
+          "correct": false,
+          "why": "Nicht jeder Amtsträger muss unmittelbar gewählt werden."
+        },
+        {
+          "id": "c",
+          "text": "Eine Ernennung vermittelt nur dann Legitimation, wenn zuvor eine unmittelbare Volkswahl stattgefunden hat.",
+          "correct": false,
+          "why": "Mittelbare personelle Legitimation ist möglich."
+        },
+        {
+          "id": "d",
+          "text": "Die Bindung der Verwaltung an Gesetze ist für ihre demokratische Legitimation ohne Bedeutung.",
+          "correct": false,
+          "why": "Gesetzesbindung trägt zur sachlich-inhaltlichen Legitimation bei."
+        },
+        {
+          "id": "e",
+          "text": "Demokratische Legitimation kann durch Bestellung und rechtliche Bindungen vermittelt werden.",
+          "correct": true,
+          "why": "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen."
+        }
+      ],
+      "explain": "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen."
+    },
+    {
+      "id": "exam-q8",
+      "prompt": "Welche Aussage zum staatlichen Gewaltmonopol ist zutreffend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Gewaltmonopol erlaubt Behörden den Einsatz von Gewalt ohne gesetzliche Grundlage.",
+          "correct": false,
+          "why": "Auch staatliches Handeln braucht eine Rechtsgrundlage."
+        },
+        {
+          "id": "b",
+          "text": "Jede Person darf staatliche Entscheidungen nach eigenem Ermessen gewaltsam durchsetzen.",
+          "correct": false,
+          "why": "Die Durchsetzung staatlicher Entscheidungen ist grundsätzlich staatlichen Stellen zugeordnet."
+        },
+        {
+          "id": "c",
+          "text": "Das Gewaltmonopol schließt gesetzlich geregelte Ausnahmen wie die Notwehr grundsätzlich aus.",
+          "correct": false,
+          "why": "Gesetzlich geregelte Ausnahmen sind möglich."
+        },
+        {
+          "id": "d",
+          "text": "Physische Gewalt ist grundsätzlich staatlichen Stellen vorbehalten, mit gesetzlichen Ausnahmen.",
+          "correct": true,
+          "why": "Das Gewaltmonopol steht in Verbindung mit rechtsstaatlicher Bindung. Gesetzliche Ausnahmen wie Notwehr bleiben möglich."
+        },
+        {
+          "id": "e",
+          "text": "Das Gewaltmonopol erlaubt jede hoheitliche Maßnahme unabhängig von ihrer rechtlichen Bindung.",
+          "correct": false,
+          "why": "Das Gewaltmonopol hebt die Rechtsbindung nicht auf."
+        }
+      ],
+      "explain": "Das Gewaltmonopol steht in Verbindung mit rechtsstaatlicher Bindung. Gesetzliche Ausnahmen wie Notwehr bleiben möglich."
+    },
+    {
+      "id": "exam-q9",
+      "prompt": "Welche Aussage zur wehrhaften Demokratie ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Grundgesetz enthält rechtlich geregelte Instrumente zum Schutz der freiheitlichen demokratischen Grundordnung.",
+          "correct": true,
+          "why": "Art. 21 Abs. 2 und 4 GG regelt etwa das Parteiverbot und die Zuständigkeit des Bundesverfassungsgerichts."
+        },
+        {
+          "id": "b",
+          "text": "Der Schutz der Demokratie erlaubt Eingriffe ohne die dafür erforderliche Rechtsgrundlage.",
+          "correct": false,
+          "why": "Auch Demokratieschutz unterliegt rechtlichen Bindungen."
+        },
+        {
+          "id": "c",
+          "text": "Jede Kritik an der Verfassung führt unmittelbar zum Verlust von Grundrechten.",
+          "correct": false,
+          "why": "Verfassungskritik führt nicht automatisch zum Grundrechtsverlust."
+        },
+        {
+          "id": "d",
+          "text": "Das Bundesverfassungsgericht kann jede verfassungsändernde Mehrheit durch ein Parteiverbot ersetzen.",
+          "correct": false,
+          "why": "Das Parteiverbot ersetzt keine Verfassungsänderung."
+        },
+        {
+          "id": "e",
+          "text": "Jede Behörde kann eine missliebige Partei ohne das vorgesehene Verfahren verbieten.",
+          "correct": false,
+          "why": "Parteiverbote unterliegen dem Verfahren nach Art. 21 GG."
+        }
+      ],
+      "explain": "Art. 21 Abs. 2 und 4 GG regelt etwa das Parteiverbot und die Zuständigkeit des Bundesverfassungsgerichts."
+    },
+    {
+      "id": "exam-q10",
+      "prompt": "Welche Aussage zur freiheitlichen demokratischen Grundordnung im Sinne der neueren Parteiverbotsrechtsprechung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausschließlich die föderale Ordnung und das Steuerrecht bestimmen ihre zentralen Grundelemente.",
+          "correct": false,
+          "why": "Die Kernprinzipien reichen über Föderalismus und Steuerrecht hinaus."
+        },
+        {
+          "id": "b",
+          "text": "Jede einzelne Regel des Grundgesetzes gehört in unveränderlicher Form zu ihrer Ordnung.",
+          "correct": false,
+          "why": "Nicht jede GG-Regel gehört zur freiheitlichen demokratischen Grundordnung."
+        },
+        {
+          "id": "c",
+          "text": "Menschenwürde, Demokratie und Rechtsstaatlichkeit zählen zu ihren zentralen Grundelementen.",
+          "correct": true,
+          "why": "Das Bundesverfassungsgericht konzentriert den Begriff auf die für den freiheitlichen Verfassungsstaat unentbehrlichen Grundprinzipien."
+        },
+        {
+          "id": "d",
+          "text": "Die unveränderliche Ausgestaltung aller Verfassungsorgane bildet ihren wesentlichen Inhalt.",
+          "correct": false,
+          "why": "Die Organisation der Verfassungsorgane ist nicht in jeder Einzelheit unveränderlich."
+        },
+        {
+          "id": "e",
+          "text": "Jede Vorschrift, deren Änderung eine Zweidrittelmehrheit benötigt, zählt zu ihren Grundelementen.",
+          "correct": false,
+          "why": "Eine Zweidrittelmehrheit macht eine Vorschrift nicht zum Kernprinzip."
+        }
+      ],
+      "explain": "Das Bundesverfassungsgericht konzentriert den Begriff auf die für den freiheitlichen Verfassungsstaat unentbehrlichen Grundprinzipien."
+    },
+    {
+      "id": "exam-q11",
+      "prompt": "Welchen Wahlgrundsatz berührt § 35 BWahlG durch die Zulassung von Wahlgeräten besonders in der Diskussion um die Entscheidung des BVerfG von 2009?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Öffentlichkeit der Wahl, insbesondere die Nachprüfbarkeit wesentlicher Wahlschritte.",
+          "correct": true,
+          "why": "Die Öffentlichkeit folgt aus den demokratischen und rechtsstaatlichen Verfassungsgrundsätzen. Das BVerfG beanstandete 2009 die fehlende hinreichende öffentliche Kontrolle, nicht § 35 BWahlG als solchen."
+        },
+        {
+          "id": "b",
+          "text": "Die Unmittelbarkeit der Wahl, weil Geräte zwischen Wähler und Abgeordneten treten.",
+          "correct": false,
+          "why": "Die Unmittelbarkeit betrifft die Wahl ohne zwischengeschaltete Wahlmänner."
+        },
+        {
+          "id": "c",
+          "text": "Die Gleichheit der Wahl, weil § 35 BWahlG unterschiedliche Stimmengewichte vorsieht.",
+          "correct": false,
+          "why": "Die Entscheidung betraf die öffentliche Nachprüfbarkeit."
+        },
+        {
+          "id": "d",
+          "text": "Die Allgemeinheit der Wahl, weil Geräte das Wahlalter festlegen.",
+          "correct": false,
+          "why": "Das Wahlalter bestimmt nicht die Allgemeinheit der technischen Stimmabgabe."
+        },
+        {
+          "id": "e",
+          "text": "Die Wahlfreiheit, weil Geräte stets eine bestimmte Stimmabgabe erzwingen.",
+          "correct": false,
+          "why": "Wahlgeräte erzwingen nicht schon als solche eine bestimmte Stimme."
+        }
+      ],
+      "explain": "Die Öffentlichkeit folgt aus den demokratischen und rechtsstaatlichen Verfassungsgrundsätzen. Das BVerfG beanstandete 2009 die fehlende hinreichende öffentliche Kontrolle, nicht § 35 BWahlG als solchen."
+    },
+    {
+      "id": "exam-q12",
+      "prompt": "Welche Aussage zur Entscheidung des BVerfG über Wahlgeräte von 2009 ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine technische Zulassung genügt stets als Ersatz für die öffentliche Überprüfbarkeit.",
+          "correct": false,
+          "why": "Die technische Zulassung ersetzt die öffentliche Nachprüfung nicht."
+        },
+        {
+          "id": "b",
+          "text": "Wesentliche Schritte der Wahl müssen grundsätzlich ohne besondere Sachkenntnis überprüfbar sein.",
+          "correct": true,
+          "why": "Das BVerfG hielt § 35 BWahlG grundsätzlich für vereinbar mit der Öffentlichkeit der Wahl. Das Wahlgeheimnis bleibt gewahrt."
+        },
+        {
+          "id": "c",
+          "text": "Die öffentliche Kontrolle darf stets vollständig auf technische Sachverständige übertragen werden.",
+          "correct": false,
+          "why": "Die Kontrolle muss grundsätzlich auch ohne technische Spezialkenntnisse möglich sein."
+        },
+        {
+          "id": "d",
+          "text": "Der Grundsatz der Öffentlichkeit verlangt die Offenlegung der individuellen Stimmabgabe.",
+          "correct": false,
+          "why": "Die Öffentlichkeit betrifft den Wahlvorgang unter Wahrung des Wahlgeheimnisses."
+        },
+        {
+          "id": "e",
+          "text": "Die Nutzung jedes Wahlgeräts ist unabhängig von seiner Ausgestaltung verfassungswidrig.",
+          "correct": false,
+          "why": "Die Ausgestaltung und öffentliche Kontrolle sind entscheidend."
+        }
+      ],
+      "explain": "Das BVerfG hielt § 35 BWahlG grundsätzlich für vereinbar mit der Öffentlichkeit der Wahl. Das Wahlgeheimnis bleibt gewahrt."
+    }
+  ]
+}

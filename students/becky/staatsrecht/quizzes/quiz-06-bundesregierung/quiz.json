@@ -1,0 +1,265 @@
+{
+  "id": "staatsrecht-06",
+  "title": "Bundesregierung",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Wie heißt das Prinzip der selbständigen und eigenverantwortlichen Ressortleitung innerhalb der Richtlinien des Kanzlers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unterrichtungspflicht, Art. 65 Satz 4 GG",
+          "correct": false,
+          "why": "Satz 4 betrifft die Unterrichtung des Präsidenten."
+        },
+        {
+          "id": "b",
+          "text": "Richtlinienkompetenz, Art. 65 Satz 1 GG",
+          "correct": false,
+          "why": "Satz 1 betrifft die Richtlinien des Kanzlers."
+        },
+        {
+          "id": "c",
+          "text": "Ernennung der Minister, Art. 64 Abs. 1 GG",
+          "correct": false,
+          "why": "Art. 64 GG betrifft die Ministerernennung."
+        },
+        {
+          "id": "d",
+          "text": "Ressortprinzip, Art. 65 Satz 2 GG",
+          "correct": true,
+          "why": "Art. 65 Satz 2 GG regelt die Ressortleitung."
+        },
+        {
+          "id": "e",
+          "text": "Kollegialprinzip, Art. 65 Satz 3 GG",
+          "correct": false,
+          "why": "Satz 3 betrifft Meinungsverschiedenheiten zwischen Ministern."
+        }
+      ],
+      "explain": "Art. 65 Satz 2 GG regelt die Ressortleitung."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Zwei Bundesminister streiten über eine Ressortfrage. Wer entscheidet nach dem Grundgesetz über ihre Meinungsverschiedenheit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundesrat in öffentlicher Sitzung.",
+          "correct": false,
+          "why": "Der Bundesrat entscheidet keine Kabinettsstreitigkeiten."
+        },
+        {
+          "id": "b",
+          "text": "Der Vermittlungsausschuss beider Organe.",
+          "correct": false,
+          "why": "Der Vermittlungsausschuss vermittelt in der Gesetzgebung."
+        },
+        {
+          "id": "c",
+          "text": "Die Bundesregierung als Kollegium.",
+          "correct": true,
+          "why": "Art. 65 Satz 3 GG weist Meinungsverschiedenheiten zwischen Bundesministern der Bundesregierung zur Entscheidung zu."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundespräsident allein.",
+          "correct": false,
+          "why": "Der Bundespräsident entscheidet den Ressortstreit nicht."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundestagspräsident allein.",
+          "correct": false,
+          "why": "Der Bundestagspräsident leitet das Parlament."
+        }
+      ],
+      "explain": "Art. 65 Satz 3 GG weist Meinungsverschiedenheiten zwischen Bundesministern der Bundesregierung zur Entscheidung zu."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Im zweiten Wahlabschnitt des Art. 63 GG wird binnen 14 Tagen ein Kanzler gewählt. Welche Mehrheit ist erforderlich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Mehrheit der Mitglieder des Bundestages.",
+          "correct": true,
+          "why": "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln."
+        },
+        {
+          "id": "b",
+          "text": "Zwei Drittel der Mitglieder des Bundestages.",
+          "correct": false,
+          "why": "Die Mitgliederzahl ist maßgeblich."
+        },
+        {
+          "id": "c",
+          "text": "Die Mehrheit der anwesenden Mitglieder.",
+          "correct": false,
+          "why": "Die Stimmenmehrheit der Anwesenden genügt nicht."
+        },
+        {
+          "id": "d",
+          "text": "Die Mehrheit der abgegebenen Stimmen.",
+          "correct": false,
+          "why": "Art. 63 Abs. 3 GG verlangt die Mitgliedermehrheit."
+        },
+        {
+          "id": "e",
+          "text": "Die Mehrheit der Mitglieder des Bundesrates.",
+          "correct": false,
+          "why": "Der Bundesrat wählt den Kanzler nicht."
+        }
+      ],
+      "explain": "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Wie kann der Bundestag nach Art. 67 GG einen Bundeskanzler ablösen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er wählt mit Mitgliedermehrheit einen Nachfolger und ersucht den Präsidenten um Entlassung.",
+          "correct": true,
+          "why": "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen."
+        },
+        {
+          "id": "b",
+          "text": "Er ersucht mit Mitgliedermehrheit ohne Nachfolger um Entlassung.",
+          "correct": false,
+          "why": "Art. 67 GG verlangt die Wahl eines Nachfolgers."
+        },
+        {
+          "id": "c",
+          "text": "Er beantragt mit Mitgliedermehrheit die Auflösung durch den Präsidenten.",
+          "correct": false,
+          "why": "Die Auflösung folgt unter Voraussetzungen aus Art. 68 GG."
+        },
+        {
+          "id": "d",
+          "text": "Er spricht mit Stimmenmehrheit das Misstrauen aus und verlangt die Entlassung.",
+          "correct": false,
+          "why": "Ein bloßes Misstrauensvotum genügt nicht."
+        },
+        {
+          "id": "e",
+          "text": "Er wählt mit Stimmenmehrheit einen Nachfolger ohne weiteres Verfahren.",
+          "correct": false,
+          "why": "Die Mehrheit der Mitglieder ist erforderlich."
+        }
+      ],
+      "explain": "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Welche Pflicht trifft den Bundeskanzler gegenüber dem Bundespräsidenten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er legt ihm sämtliche Kabinettsbeschlüsse zur Genehmigung vor.",
+          "correct": false,
+          "why": "Kabinettsbeschlüsse bedürfen keiner solchen Genehmigung."
+        },
+        {
+          "id": "b",
+          "text": "Er überträgt ihm die Richtlinien der Politik zur verbindlichen Entscheidung.",
+          "correct": false,
+          "why": "Die Richtlinien bestimmt der Kanzler."
+        },
+        {
+          "id": "c",
+          "text": "Er bedarf für jede Ressortentscheidung der vorherigen Zustimmung des Präsidenten.",
+          "correct": false,
+          "why": "Eine allgemeine Zustimmungspflicht folgt aus Art. 65 GG nicht."
+        },
+        {
+          "id": "d",
+          "text": "Er kann ihn durch eine Vertrauensfrage zur Auflösung des Bundesrates verpflichten.",
+          "correct": false,
+          "why": "Art. 68 GG betrifft den Bundestag."
+        },
+        {
+          "id": "e",
+          "text": "Er unterrichtet ihn über die Politik und die Geschäftsführung der Bundesminister.",
+          "correct": true,
+          "why": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten."
+        }
+      ],
+      "explain": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Der Kanzler stellt die Vertrauensfrage. Die Mehrheit der Mitglieder des Bundestages stimmt nicht zu. Welche Folge für den Bundestag ist möglich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundespräsident kann auf Vorschlag des Kanzlers binnen 21 Tagen auflösen.",
+          "correct": true,
+          "why": "Art. 68 Abs. 1 GG eröffnet die Auflösung innerhalb von 21 Tagen auf Vorschlag des Kanzlers. Das Recht erlischt bei Wahl eines neuen Kanzlers mit Mitgliedermehrheit."
+        },
+        {
+          "id": "b",
+          "text": "Der Kanzler verliert automatisch sein Amt.",
+          "correct": false,
+          "why": "Die Niederlage beendet das Kanzleramt nicht automatisch."
+        },
+        {
+          "id": "c",
+          "text": "Der Bundestag ist automatisch am selben Tag aufgelöst.",
+          "correct": false,
+          "why": "Art. 68 GG ordnet keine automatische Auflösung an."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundesrat kann ohne Vorschlag den Bundestag auflösen.",
+          "correct": false,
+          "why": "Der Bundesrat besitzt dieses Auflösungsrecht nicht."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundespräsident muss den Kanzler sofort entlassen.",
+          "correct": false,
+          "why": "Der Kanzler wird nicht automatisch entlassen."
+        }
+      ],
+      "explain": "Art. 68 Abs. 1 GG eröffnet die Auflösung innerhalb von 21 Tagen auf Vorschlag des Kanzlers. Das Recht erlischt bei Wahl eines neuen Kanzlers mit Mitgliedermehrheit."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Welche Aussage zur Ernennung der Bundesminister trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundesrat ernennt sie auf Vorschlag des Kanzlers.",
+          "correct": false,
+          "why": "Der Bundesrat ernennt die Minister nicht."
+        },
+        {
+          "id": "b",
+          "text": "Der Bundespräsident ernennt sie auf Vorschlag des Bundeskanzlers.",
+          "correct": true,
+          "why": "Art. 64 Abs. 1 GG regelt Ernennung und Entlassung auf Vorschlag des Bundeskanzlers."
+        },
+        {
+          "id": "c",
+          "text": "Der Präsident ernennt sie nach eigener politischer Auswahl.",
+          "correct": false,
+          "why": "Der Präsident ist an den Vorschlag gebunden."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundestag wählt sie mit der Mehrheit seiner Mitglieder.",
+          "correct": false,
+          "why": "Der Bundestag wählt die Minister nicht."
+        },
+        {
+          "id": "e",
+          "text": "Der Kanzler ernennt sie ohne Mitwirkung des Präsidenten.",
+          "correct": false,
+          "why": "Der Kanzler schlägt vor, der Präsident ernennt."
+        }
+      ],
+      "explain": "Art. 64 Abs. 1 GG regelt Ernennung und Entlassung auf Vorschlag des Bundeskanzlers."
+    }
+  ]
+}

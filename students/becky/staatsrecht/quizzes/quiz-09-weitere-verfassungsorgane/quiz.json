@@ -1,0 +1,302 @@
+{
+  "id": "staatsrecht-09",
+  "title": "Weitere Verfassungsorgane",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Im Verteidigungsfall können Bundestag und Bundesrat nicht rechtzeitig zusammentreten. Welche Aussage trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Vermittlungsausschuss übernimmt nach Art. 77 GG die Stellung beider Verfassungsorgane.",
+          "correct": false,
+          "why": "Art. 77 GG regelt die Vermittlung im Gesetzgebungsverfahren."
+        },
+        {
+          "id": "b",
+          "text": "Der Gemeinsame Ausschuss übernimmt bereits bei Feststellung des Spannungsfalls die Stellung beider Organe.",
+          "correct": false,
+          "why": "Der Spannungsfall allein löst Art. 115e GG nicht aus."
+        },
+        {
+          "id": "c",
+          "text": "Die Bundesregierung übernimmt nach Feststellung des Verteidigungsfalls die Befugnisse beider Organe.",
+          "correct": false,
+          "why": "Die Bundesregierung erhält diese Ersatzbefugnis nicht."
+        },
+        {
+          "id": "d",
+          "text": "Unter den Voraussetzungen des Art. 115e GG kann der Gemeinsame Ausschuss ihre Stellung einnehmen.",
+          "correct": true,
+          "why": "Der Gemeinsame Ausschuss übernimmt nur bei Vorliegen der besonderen Voraussetzungen des Art. 115e GG die Stellung beider Organe."
+        },
+        {
+          "id": "e",
+          "text": "Die Bundesversammlung übernimmt bei Verhinderung beider Organe die Gesetzgebung des Bundes.",
+          "correct": false,
+          "why": "Die Bundesversammlung dient der Wahl des Bundespräsidenten."
+        }
+      ],
+      "explain": "Der Gemeinsame Ausschuss übernimmt nur bei Vorliegen der besonderen Voraussetzungen des Art. 115e GG die Stellung beider Organe."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Welche Aussage zur Zusammensetzung des Gemeinsamen Ausschusses ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bundestag und Bundesrat stellen jeweils die Hälfte der Mitglieder.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch."
+        },
+        {
+          "id": "b",
+          "text": "Die Bundestagsmitglieder werden vom Bundestag entsprechend dem Stärkeverhältnis der Fraktionen bestimmt.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Länder sind durch Bundesratsmitglieder vertreten."
+        },
+        {
+          "id": "c",
+          "text": "Zwei Drittel der Mitglieder stammen aus dem Bundestag.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Verteilung lautet zwei Drittel zu einem Drittel."
+        },
+        {
+          "id": "d",
+          "text": "Ein Drittel der Mitglieder stammt aus dem Bundesrat.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Diese Verteilung entspricht Art. 53a Abs. 1 GG."
+        },
+        {
+          "id": "e",
+          "text": "Die Länder werden durch Mitglieder des Bundesrates vertreten.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Bundestagsmitglieder bestimmt der Bundestag nach Fraktionsstärke."
+        }
+      ],
+      "explain": "Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Aussage zum Vermittlungsausschuss ist vollständig richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er besteht aus Mitgliedern der Bundesversammlung und des Bundesrates.",
+          "correct": false,
+          "why": "Die Bundesversammlung ist ein anderes Organ."
+        },
+        {
+          "id": "b",
+          "text": "Er besteht aus Mitgliedern des Bundestages und der Bundesregierung.",
+          "correct": false,
+          "why": "Die Bundesregierung ist nicht Mitglied des Vermittlungsausschusses."
+        },
+        {
+          "id": "c",
+          "text": "Er besteht aus den Ministerpräsidenten und dem Bundespräsidenten.",
+          "correct": false,
+          "why": "Die Bundesversammlung und Ministerpräsidenten bilden dieses Gremium nicht."
+        },
+        {
+          "id": "d",
+          "text": "Mitglieder beider Organe, die Bundesratsmitglieder ohne Weisung.",
+          "correct": true,
+          "why": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden."
+        },
+        {
+          "id": "e",
+          "text": "Er besteht aus je einem Mitglied jeder Landesregierung und dem Bundeskanzler.",
+          "correct": false,
+          "why": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor."
+        }
+      ],
+      "explain": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Welche Aussage zur Bundesversammlung ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bundestagsmitglieder und ebenso viele von den Landesparlamenten Gewählte.",
+          "correct": true,
+          "why": "Art. 54 Abs. 3 GG regelt die Zusammensetzung. Die Bundesversammlung wählt den Bundespräsidenten."
+        },
+        {
+          "id": "b",
+          "text": "Bundestagsmitglieder und sämtliche Mitglieder des Bundesrates in gemeinsamer Sitzung.",
+          "correct": false,
+          "why": "Der Bundesrat bildet die Bundesversammlung nicht."
+        },
+        {
+          "id": "c",
+          "text": "Bundestagsmitglieder und ebenso viele von den Landesregierungen entsandte Mitglieder.",
+          "correct": false,
+          "why": "Die Landesparlamente wählen die zusätzlichen Mitglieder."
+        },
+        {
+          "id": "d",
+          "text": "Bundestagsmitglieder und ebenso viele von den Ministerpräsidenten benannte Mitglieder.",
+          "correct": false,
+          "why": "Art. 54 Abs. 3 GG sieht die Wahl durch die Landesparlamente vor."
+        },
+        {
+          "id": "e",
+          "text": "Mitglieder des Bundesrates und ebenso viele von der Bundesregierung gewählte Mitglieder.",
+          "correct": false,
+          "why": "Die Landesparlamente wählen ebenso viele Mitglieder wie der Bundestag hat."
+        }
+      ],
+      "explain": "Art. 54 Abs. 3 GG regelt die Zusammensetzung. Die Bundesversammlung wählt den Bundespräsidenten."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Welche Aussage zur Gewaltenteilung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Horizontal wird Macht zwischen Parlament und Ländern, vertikal zwischen Regierung und Gerichten verteilt.",
+          "correct": false,
+          "why": "Gerichte und Parlamente gehören zur funktionalen Gliederung."
+        },
+        {
+          "id": "b",
+          "text": "Horizontal werden Staatsfunktionen, vertikal wird staatliche Macht zwischen Bund und Ländern verteilt.",
+          "correct": true,
+          "why": "Die funktionale Gliederung in Legislative, Exekutive und Judikative wird durch die bundesstaatliche Machtverteilung ergänzt."
+        },
+        {
+          "id": "c",
+          "text": "Horizontal werden Bundesorgane nach Ebenen, vertikal die Staatsfunktionen der Länder verteilt.",
+          "correct": false,
+          "why": "Die horizontale Teilung betrifft Funktionen."
+        },
+        {
+          "id": "d",
+          "text": "Horizontal werden Gesetzgebung und Verwaltung auf Bund und Länder verteilt, vertikal Gerichte und Parlamente.",
+          "correct": false,
+          "why": "Die Ebenen werden vertikal unterschieden, die Funktionen horizontal."
+        },
+        {
+          "id": "e",
+          "text": "Horizontal wird Macht zwischen Bund und Ländern, vertikal werden Staatsfunktionen verteilt.",
+          "correct": false,
+          "why": "Die Ebenen gehören zur vertikalen Gewaltenteilung."
+        }
+      ],
+      "explain": "Die funktionale Gliederung in Legislative, Exekutive und Judikative wird durch die bundesstaatliche Machtverteilung ergänzt."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Welche Aussage zur demokratischen Legitimation ist am ehesten zutreffend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Für die Legitimation staatlichen Handelns genügt die Bestellung durch ein beliebiges Staatsorgan.",
+          "correct": false,
+          "why": "Die Bestellung muss selbst demokratisch legitimiert sein."
+        },
+        {
+          "id": "b",
+          "text": "Demokratische Legitimation der Verwaltung ergibt sich aus der Kontrolle durch die Gerichte.",
+          "correct": false,
+          "why": "Gerichtliche Kontrolle ersetzt die Rückbindung an das Volk nicht."
+        },
+        {
+          "id": "c",
+          "text": "Auch mittelbare Legitimationsketten können staatliches Handeln legitimieren.",
+          "correct": true,
+          "why": "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung."
+        },
+        {
+          "id": "d",
+          "text": "Die Wahl des Bundestages vermittelt den Organen der Länder die demokratische Legitimation.",
+          "correct": false,
+          "why": "Auch die Länder haben eigene demokratische Legitimationszusammenhänge."
+        },
+        {
+          "id": "e",
+          "text": "Staatliches Handeln muss unmittelbar auf die Wahl jedes einzelnen Amtsträgers zurückgehen.",
+          "correct": false,
+          "why": "Die Legitimation kann über verfassungsrechtliche Verfahren vermittelt werden."
+        }
+      ],
+      "explain": "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Welche Mehrheit benötigt der Gemeinsame Ausschuss bei der Feststellung des Verteidigungsfalls nach Art. 115a Abs. 2 GG?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zwei Drittel seiner Mitglieder, mindestens die Mehrheit der Bundesratsstimmen.",
+          "correct": false,
+          "why": "Die besondere Mehrheit und die Voraussetzungen des Art. 115a Abs. 2 GG sind maßgeblich."
+        },
+        {
+          "id": "b",
+          "text": "Zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit seiner Mitglieder.",
+          "correct": true,
+          "why": "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses."
+        },
+        {
+          "id": "c",
+          "text": "Die Mehrheit seiner Mitglieder, mindestens zwei Drittel der Bundestagsmitglieder.",
+          "correct": false,
+          "why": "Die Mehrheit allein reicht ohne Zweidrittelmehrheit der abgegebenen Stimmen nicht."
+        },
+        {
+          "id": "d",
+          "text": "Die Mehrheit der abgegebenen Stimmen ohne weitere Mindestzahl.",
+          "correct": false,
+          "why": "Die Norm verlangt mindestens die Mitgliedermehrheit."
+        },
+        {
+          "id": "e",
+          "text": "Die Feststellung setzt die besonderen Voraussetzungen des Art. 115a Abs. 2 GG voraus.",
+          "correct": false,
+          "why": "Die Mindestzahl bezieht sich auf die Mitglieder des Gemeinsamen Ausschusses."
+        }
+      ],
+      "explain": "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses."
+    },
+    {
+      "id": "exam-q8",
+      "prompt": "Welche Rechtsfolge kann die Feststellung des Spannungsfalls nach Art. 80a GG haben?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Länder verlieren für die Dauer des Spannungsfalls ihre Zuständigkeit zur Gesetzesausführung.",
+          "correct": false,
+          "why": "Die Kompetenzordnung des Vollzugs wird dadurch nicht pauschal aufgehoben."
+        },
+        {
+          "id": "b",
+          "text": "Der Gemeinsame Ausschuss übernimmt die Stellung von Bundestag und Bundesrat bei der Gesetzgebung.",
+          "correct": false,
+          "why": "Der Ersatz der Organe setzt den Verteidigungsfall und Art. 115e GG voraus."
+        },
+        {
+          "id": "c",
+          "text": "Die Bundesregierung erhält die Befugnis, Bundesgesetze ohne Beteiligung des Bundestages zu ändern.",
+          "correct": false,
+          "why": "Art. 80a GG gibt der Bundesregierung keine allgemeine Änderungsbefugnis."
+        },
+        {
+          "id": "d",
+          "text": "Die Feststellung setzt die Grundrechte außer Kraft, deren Einschränkung im Verteidigungsfall möglich ist.",
+          "correct": false,
+          "why": "Art. 80a GG setzt Grundrechte nicht außer Kraft."
+        },
+        {
+          "id": "e",
+          "text": "Art. 80a GG erlaubt unter den dort genannten Voraussetzungen die Anwendung bestimmter dafür vorgesehener Rechtsvorschriften.",
+          "correct": true,
+          "why": "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen."
+        }
+      ],
+      "explain": "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen."
+    }
+  ]
+}

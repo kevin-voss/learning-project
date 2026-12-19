@@ -1,0 +1,598 @@
+{
+  "id": "staatsrecht-11",
+  "title": "Verwaltung und Finanzwesen",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Ein Bundesgesetz enthält keine besondere Regel über seinen Vollzug. Welche Aussage trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grundsätzlich führen die Länder es als eigene Angelegenheit aus.",
+          "correct": true,
+          "why": "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt."
+        },
+        {
+          "id": "b",
+          "text": "Grundsätzlich vollziehen es die obersten Bundesbehörden selbst.",
+          "correct": false,
+          "why": "Auftragsverwaltung erfordert eine besondere Grundlage."
+        },
+        {
+          "id": "c",
+          "text": "Die Länder vollziehen es nur bei ausdrücklicher Ermächtigung im Einzelgesetz.",
+          "correct": false,
+          "why": "Der Bundesrat ist kein allgemeines Vollzugsorgan."
+        },
+        {
+          "id": "d",
+          "text": "Grundsätzlich bestimmt der Bundesrat im Einzelfall die Vollzugsbehörde.",
+          "correct": false,
+          "why": "Bundeseigene Verwaltung folgt nicht aus jedem Bundesgesetz."
+        },
+        {
+          "id": "e",
+          "text": "Grundsätzlich führen die Länder es im Auftrag des Bundes aus.",
+          "correct": false,
+          "why": "Art. 83 GG sieht die Ausführung als eigene Angelegenheit vor."
+        }
+      ],
+      "explain": "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Ein Landesministerium vollzieht ein Bundesgesetz als eigene Angelegenheit. Welche Aufsicht steht dem Bund grundsätzlich zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er kann jede Einzelentscheidung durch Weisung ersetzen.",
+          "correct": false,
+          "why": "Die Zweckmäßigkeit ist grundsätzlich Gegenstand der Auftragsverwaltung."
+        },
+        {
+          "id": "b",
+          "text": "Er kann rechtmäßige Landesentscheidungen aus politischen Gründen stets aufheben.",
+          "correct": false,
+          "why": "Die Aufsicht erstreckt sich auf den Gesetzesvollzug."
+        },
+        {
+          "id": "c",
+          "text": "Er prüft im Rahmen der Rechtsaufsicht nach Art. 84 Abs. 3 GG die rechtmäßige Ausführung der Gesetze.",
+          "correct": true,
+          "why": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht."
+        },
+        {
+          "id": "d",
+          "text": "Er darf nur die Haushaltsführung des Landes kontrollieren.",
+          "correct": false,
+          "why": "Eine allgemeine Weisungsbefugnis besteht hier nicht."
+        },
+        {
+          "id": "e",
+          "text": "Er prüft regelmäßig auch die Zweckmäßigkeit jeder Entscheidung.",
+          "correct": false,
+          "why": "Die Rechtsaufsicht betrifft die Gesetzmäßigkeit."
+        }
+      ],
+      "explain": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Aussage zu allgemeinen Verwaltungsvorschriften bei landeseigener Ausführung ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie betreffen den Vollzug von Bundesgesetzen durch die Länder.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Vorschrift verlangt keine Zustimmung des Bundestages."
+        },
+        {
+          "id": "b",
+          "text": "Die Zustimmung des Bundestages ist nach Art. 84 Abs. 2 GG nicht vorgesehen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Eine Zustimmung des Bundesrates ist erforderlich."
+        },
+        {
+          "id": "c",
+          "text": "Art. 84 Abs. 2 GG weist die Befugnis der Bundesregierung zu.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 84 Abs. 2 GG weist die Befugnis der Bundesregierung zu."
+        },
+        {
+          "id": "d",
+          "text": "Die Bundesregierung kann allgemeine Verwaltungsvorschriften ohne Zustimmung des Bundesrates erlassen.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundesrat muss ihrem Erlass zustimmen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Der Bundesrat muss zustimmen."
+        }
+      ],
+      "explain": "Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Ein Bundesgesetz regelt das Verwaltungsverfahren der Länder bei landeseigener Ausführung. Welche Aussage trifft grundsätzlich zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Länder können nur durch Verwaltungsvorschrift abweichen.",
+          "correct": false,
+          "why": "Art. 84 Abs. 1 Satz 2 GG erlaubt abweichende Landesgesetze."
+        },
+        {
+          "id": "b",
+          "text": "Die Länder können nur abweichen, wenn der Bundesrat dem Landesgesetz zustimmt.",
+          "correct": false,
+          "why": "Ein Zustimmungserfordernis der Bundesregierung sieht die Grundregel nicht vor."
+        },
+        {
+          "id": "c",
+          "text": "Die Länder können davon durch Gesetz abweichende Regelungen treffen.",
+          "correct": true,
+          "why": "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme."
+        },
+        {
+          "id": "d",
+          "text": "Die Länder dürfen nur mit Zustimmung der Bundesregierung abweichen.",
+          "correct": false,
+          "why": "Die Länder dürfen grundsätzlich gesetzlich abweichen."
+        },
+        {
+          "id": "e",
+          "text": "Die Länder dürfen von bundesrechtlichen Verfahrensregeln nie abweichen.",
+          "correct": false,
+          "why": "Eine Verwaltungsvorschrift genügt zur gesetzlichen Abweichung nicht."
+        }
+      ],
+      "explain": "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Wann kann der Bund ausnahmsweise das Verwaltungsverfahren ohne Abweichungsmöglichkeit der Länder regeln?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung mit Zustimmung des Bundestages.",
+          "correct": false,
+          "why": "Die Zustimmung des Bundesrates ist erforderlich."
+        },
+        {
+          "id": "b",
+          "text": "Bei einer bundesweiten Verwaltungsaufgabe durch eine allgemeine Verwaltungsvorschrift der Bundesregierung.",
+          "correct": false,
+          "why": "Finanzierung allein begründet die Ausnahme nicht."
+        },
+        {
+          "id": "c",
+          "text": "Bei einem erheblichen Finanzierungsanteil des Bundes mit Zustimmung der betroffenen Landesregierung.",
+          "correct": false,
+          "why": "Der besondere Bedarf und die Zustimmung des Bundesrates sind nötig."
+        },
+        {
+          "id": "d",
+          "text": "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung mit Zustimmung des Bundesrates.",
+          "correct": true,
+          "why": "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates."
+        },
+        {
+          "id": "e",
+          "text": "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung ohne Zustimmung des Bundesrates.",
+          "correct": false,
+          "why": "Eine Verwaltungsvorschrift ersetzt das erforderliche Bundesgesetz nicht."
+        }
+      ],
+      "explain": "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Ein Land führt ein Bundesgesetz im Auftrag des Bundes aus. Wie weit reicht die Bundesaufsicht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie umfasst Gesetzmäßigkeit und Zweckmäßigkeit der Ausführung.",
+          "correct": true,
+          "why": "Art. 85 Abs. 4 GG erstreckt die Aufsicht auf Gesetzmäßigkeit und Zweckmäßigkeit."
+        },
+        {
+          "id": "b",
+          "text": "Sie umfasst nur die Zweckmäßigkeit, soweit der Bundesrat zustimmt.",
+          "correct": false,
+          "why": "Die Aufsicht ist nicht auf Zweckmäßigkeit begrenzt."
+        },
+        {
+          "id": "c",
+          "text": "Sie umfasst ausschließlich die Gesetzmäßigkeit der Ausführung.",
+          "correct": false,
+          "why": "Art. 85 Abs. 4 GG erfasst auch die Zweckmäßigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Sie umfasst ausschließlich die Finanzierung der Landesbehörden.",
+          "correct": false,
+          "why": "Die Aufsicht umfasst mehr als die Finanzierung."
+        },
+        {
+          "id": "e",
+          "text": "Sie umfasst ausschließlich die Einhaltung der Haushaltsvorschriften des Bundes.",
+          "correct": false,
+          "why": "Auch die Gesetzmäßigkeit unterliegt der Aufsicht."
+        }
+      ],
+      "explain": "Art. 85 Abs. 4 GG erstreckt die Aufsicht auf Gesetzmäßigkeit und Zweckmäßigkeit."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "An wen sind Weisungen des Bundes bei der Auftragsverwaltung grundsätzlich zu richten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An die jeweils zuständige Gemeinde.",
+          "correct": false,
+          "why": "Weisungen richten sich an Behörden, nicht an den Landtag."
+        },
+        {
+          "id": "b",
+          "text": "An die obersten Landesbehörden.",
+          "correct": true,
+          "why": "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet."
+        },
+        {
+          "id": "c",
+          "text": "An den Bundesrat als Vertretung der Länder.",
+          "correct": false,
+          "why": "Eine Gemeinde ist nicht der reguläre Adressat."
+        },
+        {
+          "id": "d",
+          "text": "An die Landesparlamente, sofern das Gesetz zustimmungspflichtig ist.",
+          "correct": false,
+          "why": "Der Bundesrat ist nicht Adressat dieser Weisungen."
+        },
+        {
+          "id": "e",
+          "text": "An den Landtag des ausführenden Landes.",
+          "correct": false,
+          "why": "Art. 85 Abs. 3 GG nennt oberste Landesbehörden."
+        }
+      ],
+      "explain": "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet."
+    },
+    {
+      "id": "exam-q8",
+      "prompt": "Welche Aussage beschreibt bundeseigene Verwaltung zutreffend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Länder nehmen die Verwaltungsaufgabe durch Bundesbehörden unter ihrer Rechtsaufsicht wahr.",
+          "correct": false,
+          "why": "Der Bundesrat führt Zustimmungsgesetze nicht aus."
+        },
+        {
+          "id": "b",
+          "text": "Der Bund nimmt die Verwaltungsaufgabe durch Landesbehörden als eigene Angelegenheit der Länder wahr.",
+          "correct": false,
+          "why": "Nicht jedes Bundesgesetz wird durch Bundesbehörden vollzogen."
+        },
+        {
+          "id": "c",
+          "text": "Der Bund nimmt die ihm zugewiesene Verwaltungsaufgabe durch eigene Verwaltungsträger wahr.",
+          "correct": true,
+          "why": "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundesrat nimmt die Verwaltungsaufgabe durch die Vertreter der Länder gemeinsam wahr.",
+          "correct": false,
+          "why": "Die Länder können auch als eigene Angelegenheit vollziehen."
+        },
+        {
+          "id": "e",
+          "text": "Der Bund nimmt die Verwaltungsaufgabe durch Landesbehörden nach seinen Weisungen wahr.",
+          "correct": false,
+          "why": "Der Bund kann Aufgaben mit eigenen Verwaltungsträgern erfüllen."
+        }
+      ],
+      "explain": "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz."
+    },
+    {
+      "id": "exam-q9",
+      "prompt": "Was bedeutet die Inkongruenz von Gesetzgebungs- und Verwaltungskompetenz?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Zuständigkeit für den Erlass einer Norm richtet sich nach der Finanzierung ihrer Ausführung.",
+          "correct": false,
+          "why": "Gesetzgebung und Vollzug fallen häufig auseinander."
+        },
+        {
+          "id": "b",
+          "text": "Die Zuständigkeit für den Vollzug einer Norm bestimmt grundsätzlich die Zuständigkeit für ihren Erlass.",
+          "correct": false,
+          "why": "Die Länder können Bundesgesetze ausführen."
+        },
+        {
+          "id": "c",
+          "text": "Die Zuständigkeit für den Vollzug einer Norm richtet sich nach der Verteilung ihrer Steuererträge.",
+          "correct": false,
+          "why": "Die Vollzugszuständigkeit bestimmt nicht automatisch die Gesetzgebung."
+        },
+        {
+          "id": "d",
+          "text": "Die Zuständigkeit für den Erlass einer Norm umfasst grundsätzlich auch die Zuständigkeit für ihren Vollzug.",
+          "correct": false,
+          "why": "Art. 70 ff. und Art. 83 ff. GG folgen unterschiedlichen Regeln."
+        },
+        {
+          "id": "e",
+          "text": "Die Zuständigkeit für den Erlass einer Norm bestimmt nicht automatisch die Zuständigkeit für ihren Vollzug.",
+          "correct": true,
+          "why": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln."
+        }
+      ],
+      "explain": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln."
+    },
+    {
+      "id": "exam-q10",
+      "prompt": "Eine Behörde des Bundes übernimmt gemeinsam mit einer Landesbehörde eine Entscheidung. Welcher Maßstab ist zuerst zu prüfen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ob der Bundesrat der einzelnen Entscheidung mit der Mehrheit seiner Stimmen zugestimmt hat.",
+          "correct": false,
+          "why": "Die gemeinsame Wahrnehmung braucht eine tragfähige Kompetenzgrundlage."
+        },
+        {
+          "id": "b",
+          "text": "Ob die Kompetenzordnung eine gemeinsame Aufgabenwahrnehmung durch Bund und Länder zulässt.",
+          "correct": true,
+          "why": "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG."
+        },
+        {
+          "id": "c",
+          "text": "Ob die Zuständigkeit für die Gesetzgebung bei dem finanzierenden Verwaltungsträger liegt.",
+          "correct": false,
+          "why": "Ein Bundestagsbeschluss genügt dafür nicht ohne Kompetenzgrundlage."
+        },
+        {
+          "id": "d",
+          "text": "Ob die Landesbehörde die Entscheidung aus ihrem Haushalt vollständig finanzieren kann.",
+          "correct": false,
+          "why": "Eine Bundesratsmehrheit ersetzt diese Grundlage nicht."
+        },
+        {
+          "id": "e",
+          "text": "Ob der Bundestag beide Behörden zur gemeinsamen Wahrnehmung im Einzelfall angewiesen hat.",
+          "correct": false,
+          "why": "Finanzierung allein schafft keine Zuständigkeit."
+        }
+      ],
+      "explain": "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG."
+    },
+    {
+      "id": "exam-q11",
+      "prompt": "Welche Zuordnung nennt ein Beispiel für bundeseigene Verwaltung nach dem GG?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Landespolizei nach Art. 85 GG.",
+          "correct": false,
+          "why": "Die Landespolizei gehört nicht zur bundeseigenen Verwaltung."
+        },
+        {
+          "id": "b",
+          "text": "Der Auswärtige Dienst nach Art. 87 Abs. 1 GG.",
+          "correct": true,
+          "why": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+        },
+        {
+          "id": "c",
+          "text": "Die allgemeine Schulverwaltung nach Art. 87 GG.",
+          "correct": false,
+          "why": "Die allgemeine Schulverwaltung gehört grundsätzlich den Ländern."
+        },
+        {
+          "id": "d",
+          "text": "Die Landesjustizverwaltung nach Art. 87 GG.",
+          "correct": false,
+          "why": "Die Landesjustizverwaltung wird nicht in Art. 87 GG dem Bund zugewiesen."
+        },
+        {
+          "id": "e",
+          "text": "Die örtliche Bauaufsicht nach Art. 83 GG.",
+          "correct": false,
+          "why": "Die örtliche Bauaufsicht ist grundsätzlich eine Landes- oder Kommunalaufgabe."
+        }
+      ],
+      "explain": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+    },
+    {
+      "id": "exam-q12",
+      "prompt": "Welche Aussage zur Finanzverfassung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Zuständigkeit für die Steuerverwaltung liegt beim jeweiligen Gesetzgeber der Steuer.",
+          "correct": false,
+          "why": "Die Ertragsberechtigung verleiht keine Gesetzgebungskompetenz."
+        },
+        {
+          "id": "b",
+          "text": "Die Zuständigkeit für die Steuerverwaltung folgt aus der Zuständigkeit für den Steuerertrag.",
+          "correct": false,
+          "why": "Art. 105, 106 und 108 GG regeln verschiedene Zuständigkeiten."
+        },
+        {
+          "id": "c",
+          "text": "Die Zuständigkeit für den Steuerertrag umfasst die Befugnis zur eigenständigen Gesetzgebung.",
+          "correct": false,
+          "why": "Die Verteilung des Ertrags folgt eigenen Regeln."
+        },
+        {
+          "id": "d",
+          "text": "Steuergesetzgebung, Steuerertrag und Steuerverwaltung sind getrennt zu prüfen.",
+          "correct": true,
+          "why": "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen."
+        },
+        {
+          "id": "e",
+          "text": "Die Zuständigkeit für die Steuergesetzgebung entscheidet über die Verteilung des Steuerertrags.",
+          "correct": false,
+          "why": "Ertragsberechtigung und Verwaltung können auseinanderfallen."
+        }
+      ],
+      "explain": "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen."
+    },
+    {
+      "id": "exam-q13",
+      "prompt": "Welche Zuordnung nennt zwei Bereiche bundeseigener Verwaltung nach Art. 87 Abs. 1 GG?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kommunale Bauaufsicht und allgemeine Schulverwaltung.",
+          "correct": false,
+          "why": "Die Bundesfinanzverwaltung ist bundeseigen, die Landespolizei nicht."
+        },
+        {
+          "id": "b",
+          "text": "Landespolizei und kommunale Bauaufsicht.",
+          "correct": false,
+          "why": "Der Auswärtige Dienst ist bundeseigen, die allgemeine Schulverwaltung nicht."
+        },
+        {
+          "id": "c",
+          "text": "Landespolizei und Bundesfinanzverwaltung.",
+          "correct": false,
+          "why": "Die Landespolizei und kommunale Bauaufsicht fallen grundsätzlich in die Landeszuständigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Auswärtiger Dienst und allgemeine Schulverwaltung.",
+          "correct": false,
+          "why": "Kommunale Bauaufsicht und Schulverwaltung sind keine bundeseigenen Aufgaben."
+        },
+        {
+          "id": "e",
+          "text": "Auswärtiger Dienst und Bundesfinanzverwaltung.",
+          "correct": true,
+          "why": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+        }
+      ],
+      "explain": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+    },
+    {
+      "id": "exam-q14",
+      "prompt": "Ein Land vollzieht ein Bundesgesetz im Auftrag des Bundes. Wer trägt grundsätzlich die Verantwortung für die Einrichtung der Behörden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Land, soweit nicht die Bundesregierung durch Verwaltungsvorschrift etwas anderes bestimmt.",
+          "correct": false,
+          "why": "Der Bundesrat errichtet die Landesbehörden nicht durch Beschluss."
+        },
+        {
+          "id": "b",
+          "text": "Der Bund, soweit nicht eine Vereinbarung mit den betroffenen Gemeinden etwas anderes bestimmt.",
+          "correct": false,
+          "why": "Art. 85 Abs. 1 GG weist die Einrichtung grundsätzlich den Ländern zu."
+        },
+        {
+          "id": "c",
+          "text": "Das Land, soweit nicht Bundesgesetze mit Zustimmung des Bundesrates etwas anderes bestimmen.",
+          "correct": true,
+          "why": "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundesrat, soweit nicht der Bundestag die Behördeneinrichtung durch Gesetz regelt.",
+          "correct": false,
+          "why": "Die Einrichtung steht nicht allgemein dem Bund zu."
+        },
+        {
+          "id": "e",
+          "text": "Die Gemeinden, soweit nicht das Land mit Zustimmung des Bundesrates etwas anderes bestimmt.",
+          "correct": false,
+          "why": "Abweichende Regelungen benötigen ein Bundesgesetz mit Zustimmung des Bundesrates."
+        }
+      ],
+      "explain": "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen."
+    },
+    {
+      "id": "exam-q15",
+      "prompt": "Welche Aussage zur Bundesauftragsverwaltung ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Landesbehörden unterliegen der Rechtsaufsicht des Bundes ohne eine allgemeine Weisungsbefugnis.",
+          "correct": false,
+          "why": "Art. 85 Abs. 3 GG sieht die Weisungsbefugnis vor."
+        },
+        {
+          "id": "b",
+          "text": "Die Bundesbehörden übernehmen die Ausführung, während die Landesbehörden die Aufsicht führen.",
+          "correct": false,
+          "why": "Die bloße Rechtsaufsicht kennzeichnet landeseigenen Vollzug."
+        },
+        {
+          "id": "c",
+          "text": "Die Landesbehörden handeln bei der Ausführung unter der Fachaufsicht des Bundesrates.",
+          "correct": false,
+          "why": "Die Weisungsbefugnis liegt bei obersten Bundesbehörden."
+        },
+        {
+          "id": "d",
+          "text": "Die Landesbehörden unterliegen den Weisungen der jeweiligen Landesparlamente im Einzelfall.",
+          "correct": false,
+          "why": "Die Länder führen die Aufgaben weiterhin aus."
+        },
+        {
+          "id": "e",
+          "text": "Die Landesbehörden unterliegen der Weisungsbefugnis der zuständigen obersten Bundesbehörden.",
+          "correct": true,
+          "why": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt."
+        }
+      ],
+      "explain": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt."
+    },
+    {
+      "id": "exam-q16",
+      "prompt": "Die oberste Landesbehörde verweigert die Zustimmung zur Entsendung eines Bundesbeauftragten zu einer nachgeordneten Behörde. Was verlangt Art. 84 Abs. 3 GG?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Zustimmung des Bundesrates.",
+          "correct": true,
+          "why": "Art. 84 Abs. 3 GG verlangt bei verweigerter Zustimmung der obersten Landesbehörde die Zustimmung des Bundesrates."
+        },
+        {
+          "id": "b",
+          "text": "Eine Entscheidung des Bundestages über die Zweckmäßigkeit.",
+          "correct": false,
+          "why": "Der Bundestag entscheidet nicht über diese Entsendung."
+        },
+        {
+          "id": "c",
+          "text": "Die Zustimmung des Landtags.",
+          "correct": false,
+          "why": "Der Landtag ist nicht das zustimmungsberechtigte Organ."
+        },
+        {
+          "id": "d",
+          "text": "Die Zustimmung des Bundespräsidenten.",
+          "correct": false,
+          "why": "Der Bundespräsident ist hierfür nicht zuständig."
+        },
+        {
+          "id": "e",
+          "text": "Ein vorheriges Urteil des Bundesverfassungsgerichts.",
+          "correct": false,
+          "why": "Ein Urteil des Bundesverfassungsgerichts ist nicht Voraussetzung."
+        }
+      ],
+      "explain": "Art. 84 Abs. 3 GG verlangt bei verweigerter Zustimmung der obersten Landesbehörde die Zustimmung des Bundesrates."
+    }
+  ]
+}

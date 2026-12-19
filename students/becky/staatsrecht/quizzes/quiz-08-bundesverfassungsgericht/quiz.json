@@ -1,0 +1,228 @@
+{
+  "id": "staatsrecht-08",
+  "title": "Bundesverfassungsgericht",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zum Bundesverfassungsgericht ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es besteht aus sechs Richtern oberster Bundesgerichte.",
+          "correct": true,
+          "why": "Art. 93 Abs. 2 GG und § 2 BVerfGG regeln die Senate. Die sechs Richter aus obersten Bundesgerichten gehören zu den Voraussetzungen für die Richterwahl nach § 2 Abs. 3 BVerfGG, nicht zur Gesamtzahl."
+        },
+        {
+          "id": "b",
+          "text": "Es entscheidet über konkrete Normenkontrollen nach Art. 100 GG.",
+          "correct": false,
+          "why": "Art. 100 Abs. 1 GG regelt konkrete Normenkontrolle."
+        },
+        {
+          "id": "c",
+          "text": "Es besteht aus zwei Senaten mit jeweils acht Richtern.",
+          "correct": false,
+          "why": "Art. 93 Abs. 2 GG sieht zwei Senate vor."
+        },
+        {
+          "id": "d",
+          "text": "Seine Richter sind bei ihrer Rechtsprechung unabhängig.",
+          "correct": false,
+          "why": "Art. 97 Abs. 1 GG gewährleistet richterliche Unabhängigkeit."
+        },
+        {
+          "id": "e",
+          "text": "Es kann verfassungswidriges Bundesrecht für nichtig erklären.",
+          "correct": false,
+          "why": "Das Gericht kann Normen für nichtig erklären."
+        }
+      ],
+      "explain": "Art. 93 Abs. 2 GG und § 2 BVerfGG regeln die Senate. Die sechs Richter aus obersten Bundesgerichten gehören zu den Voraussetzungen für die Richterwahl nach § 2 Abs. 3 BVerfGG, nicht zur Gesamtzahl."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Ein Gericht hält ein nachkonstitutionelles förmliches Bundesgesetz für verfassungswidrig. Auf dessen Gültigkeit kommt es entscheidend an. Wie handelt es?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aussetzung und Vorlage an das Bundesverfassungsgericht.",
+          "correct": true,
+          "why": "Art. 100 Abs. 1 GG verlangt bei entscheidungserheblicher Überzeugung von der Verfassungswidrigkeit die Vorlage. Bloße Zweifel reichen nicht."
+        },
+        {
+          "id": "b",
+          "text": "Es verwirft das Gesetz selbst und entscheidet ohne Vorlage.",
+          "correct": false,
+          "why": "Fachgerichte dürfen förmliche nachkonstitutionelle Gesetze nicht selbst verwerfen."
+        },
+        {
+          "id": "c",
+          "text": "Es beantragt beim Bundespräsidenten die Aufhebung des Gesetzes.",
+          "correct": false,
+          "why": "Der Bundespräsident hebt das Gesetz nicht auf Antrag des Gerichts auf."
+        },
+        {
+          "id": "d",
+          "text": "Es legt die Frage dem Bundesrat zur Entscheidung vor.",
+          "correct": false,
+          "why": "Der Bundesrat entscheidet nicht über die Vorlage."
+        },
+        {
+          "id": "e",
+          "text": "Es setzt das Verfahren nur auf Antrag einer Partei aus.",
+          "correct": false,
+          "why": "Art. 100 GG verlangt keinen Parteiantrag."
+        }
+      ],
+      "explain": "Art. 100 Abs. 1 GG verlangt bei entscheidungserheblicher Überzeugung von der Verfassungswidrigkeit die Vorlage. Bloße Zweifel reichen nicht."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Ein Viertel der Bundestagsmitglieder hält ein Bundesgesetz für nichtig. Welches Verfahren ermöglicht eine Prüfung ohne konkreten Rechtsstreit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abstrakte Normenkontrolle",
+          "correct": true,
+          "why": "Art. 94 Abs. 1 Nr. 2 GG nennt ein Viertel der Mitglieder als Antragsberechtigte."
+        },
+        {
+          "id": "b",
+          "text": "Bund-Länder-Streit",
+          "correct": false,
+          "why": "Der Bund-Länder-Streit betrifft Rechte und Pflichten der Ebenen."
+        },
+        {
+          "id": "c",
+          "text": "Konkrete Normenkontrolle",
+          "correct": false,
+          "why": "Die konkrete Normenkontrolle setzt ein gerichtliches Verfahren voraus."
+        },
+        {
+          "id": "d",
+          "text": "Organstreitverfahren",
+          "correct": false,
+          "why": "Der Organstreit betrifft Rechte und Pflichten von Beteiligten."
+        },
+        {
+          "id": "e",
+          "text": "Verfassungsbeschwerde",
+          "correct": false,
+          "why": "Die Verfassungsbeschwerde setzt die Behauptung eigener Rechtsverletzung voraus."
+        }
+      ],
+      "explain": "Art. 94 Abs. 1 Nr. 2 GG nennt ein Viertel der Mitglieder als Antragsberechtigte."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Welche Aussage zur Richterwahl am Bundesverfassungsgericht trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jeder Senat wird vollständig vom Bundestag gewählt.",
+          "correct": false,
+          "why": "Beide Senate werden von beiden Wahlorganen besetzt."
+        },
+        {
+          "id": "b",
+          "text": "Alle Richter werden durch den Bundespräsidenten frei ausgewählt.",
+          "correct": false,
+          "why": "Der Präsident ernennt, die Wahl erfolgt durch Bundestag und Bundesrat."
+        },
+        {
+          "id": "c",
+          "text": "Die Länderparlamente wählen sämtliche Richter unmittelbar.",
+          "correct": false,
+          "why": "Auch der Bundesrat wählt Richter."
+        },
+        {
+          "id": "d",
+          "text": "Je zur Hälfte Bundestag und Bundesrat.",
+          "correct": true,
+          "why": "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG."
+        },
+        {
+          "id": "e",
+          "text": "Die Bundesregierung wählt die Richter auf Vorschlag der Senate.",
+          "correct": false,
+          "why": "Die Bundesregierung ist nicht Wahlorgan."
+        }
+      ],
+      "explain": "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Eine Person sieht sich durch einen Behördenbescheid in einem Grundrecht verletzt. Welche Aussage zur Verfassungsbeschwerde trifft grundsätzlich zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Beschwerde ersetzt grundsätzlich das Verfahren vor den Fachgerichten.",
+          "correct": false,
+          "why": "Fachgerichtlicher Rechtsschutz geht grundsätzlich vor."
+        },
+        {
+          "id": "b",
+          "text": "Die Beschwerde kann nur von einem Verfassungsorgan erhoben werden.",
+          "correct": false,
+          "why": "Auch einzelne Personen können Beschwerde erheben."
+        },
+        {
+          "id": "c",
+          "text": "Die Beschwerde richtet sich ausschließlich gegen Gesetze des Bundes.",
+          "correct": false,
+          "why": "Beschwerden können sich gegen unterschiedliche Akte öffentlicher Gewalt richten."
+        },
+        {
+          "id": "d",
+          "text": "Die Beschwerde setzt stets die Zustimmung der zuständigen Behörde voraus.",
+          "correct": false,
+          "why": "Eine Behördenzustimmung ist nicht erforderlich."
+        },
+        {
+          "id": "e",
+          "text": "Grundsätzlich nach Erschöpfung des Rechtswegs.",
+          "correct": true,
+          "why": "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen."
+        }
+      ],
+      "explain": "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Welche Aussage zur Amtszeit der Mitglieder des Bundesverfassungsgerichts trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zehn Jahre ohne eine gesetzliche Altersgrenze für die Mitglieder.",
+          "correct": false,
+          "why": "Art. 93 Abs. 3 GG bestimmt zwölf Jahre und eine Altersgrenze."
+        },
+        {
+          "id": "b",
+          "text": "Lebenslang bis zur freiwilligen Aufgabe des Richteramtes.",
+          "correct": false,
+          "why": "Art. 93 Abs. 3 GG sieht keine lebenslange Amtszeit vor."
+        },
+        {
+          "id": "c",
+          "text": "Bis zum Ende der Wahlperiode des jeweils wählenden Bundestages.",
+          "correct": false,
+          "why": "Die Wahlperiode des Bundestages bestimmt die Amtszeit nicht."
+        },
+        {
+          "id": "d",
+          "text": "Acht Jahre mit einmaliger Wiederwahl bis zum 68. Geburtstag.",
+          "correct": false,
+          "why": "Art. 93 Abs. 3 GG schließt Wiederwahl aus und bestimmt zwölf Jahre."
+        },
+        {
+          "id": "e",
+          "text": "Zwölf Jahre, längstens bis Monatsende beim 68. Geburtstag.",
+          "correct": true,
+          "why": "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen."
+        }
+      ],
+      "explain": "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen."
+    }
+  ]
+}

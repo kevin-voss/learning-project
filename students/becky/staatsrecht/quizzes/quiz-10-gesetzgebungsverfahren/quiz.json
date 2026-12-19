@@ -1,0 +1,339 @@
+{
+  "id": "staatsrecht-10",
+  "title": "Gesetzgebungsverfahren",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zur Gesetzesinitiative des Bundes ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bundesregierung, Landesregierungen und Bundesrat können Gesetzesvorlagen einbringen.",
+          "correct": false,
+          "why": "Landesregierungen bringen Vorlagen über den Bundesrat ein."
+        },
+        {
+          "id": "b",
+          "text": "Bundestagspräsident, Bundesregierung und Bundesversammlung können Gesetzesvorlagen einbringen.",
+          "correct": false,
+          "why": "Der Bundestagspräsident und die Bundesversammlung sind dort nicht genannt."
+        },
+        {
+          "id": "c",
+          "text": "Bundesrat, Bundesverfassungsgericht und Bundestag können Gesetzesvorlagen einbringen.",
+          "correct": false,
+          "why": "Das Bundesverfassungsgericht besitzt dieses Initiativrecht nicht."
+        },
+        {
+          "id": "d",
+          "text": "Bundesregierung, Bundespräsident und Bundesrat können Gesetzesvorlagen einbringen.",
+          "correct": false,
+          "why": "Der Bundespräsident hat kein eigenes Initiativrecht nach Art. 76 Abs. 1 GG."
+        },
+        {
+          "id": "e",
+          "text": "Gesetzesvorlagen können die Bundesregierung, die Mitte des Bundestages und der Bundesrat einbringen.",
+          "correct": true,
+          "why": "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat."
+        }
+      ],
+      "explain": "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Die Bundesregierung legt einen besonders dringlichen Entwurf vor. Welche Aussage zur ersten Beteiligung des Bundesrates trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nach drei Wochen ist die Zuleitung an den Bundestag bei besonderer Dringlichkeit möglich.",
+          "correct": true,
+          "why": "Art. 76 Abs. 2 Satz 4 GG ermöglicht die verkürzte Frist. Für Grundgesetzänderungen und Übertragungen von Hoheitsrechten gelten besondere Regeln."
+        },
+        {
+          "id": "b",
+          "text": "Nach drei Wochen darf die Bundesregierung den Entwurf mit Zustimmung des Bundespräsidenten verkünden.",
+          "correct": false,
+          "why": "Eine Verkündung setzt das Gesetzgebungsverfahren voraus."
+        },
+        {
+          "id": "c",
+          "text": "Nach drei Wochen kann der Entwurf unabhängig von seiner Dringlichkeit dem Bundestag zugeleitet werden.",
+          "correct": false,
+          "why": "Die Verkürzung setzt die besondere Eilbezeichnung voraus."
+        },
+        {
+          "id": "d",
+          "text": "Nach drei Wochen kann der Bundesrat die Vorlage anstelle der Bundesregierung dem Bundestag zuleiten.",
+          "correct": false,
+          "why": "Die Bundesregierung leitet ihre Vorlage dem Bundestag zu."
+        },
+        {
+          "id": "e",
+          "text": "Nach sechs Wochen muss auch bei besonders dringlichen Vorlagen die Stellungnahme abgewartet werden.",
+          "correct": false,
+          "why": "Die reguläre Frist beträgt sechs Wochen und kann verlängert werden."
+        }
+      ],
+      "explain": "Art. 76 Abs. 2 Satz 4 GG ermöglicht die verkürzte Frist. Für Grundgesetzänderungen und Übertragungen von Hoheitsrechten gelten besondere Regeln."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Ein Entwurf wurde im Bundestag beraten. Welche Aussage zum Gesetzesbeschluss trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Bundesregierung beschließt das Gesetz nach Beratung durch Bundestag und Bundesrat selbst.",
+          "correct": false,
+          "why": "Die Bundesregierung bringt Vorlagen ein, beschließt das Gesetz aber nicht."
+        },
+        {
+          "id": "b",
+          "text": "Den Gesetzesbeschluss fasst der Bundestag; die Beteiligung des Bundesrates richtet sich nach dem Grundgesetz.",
+          "correct": true,
+          "why": "Art. 77 Abs. 1 GG weist den Gesetzesbeschluss dem Bundestag zu. Die weitere Beteiligung des Bundesrates hängt vom Gesetz ab."
+        },
+        {
+          "id": "c",
+          "text": "Der Bundespräsident beschließt das Gesetz nach Abschluss der Beratungen im Bundestag.",
+          "correct": false,
+          "why": "Der Bundespräsident fertigt aus, beschließt aber das Gesetz nicht."
+        },
+        {
+          "id": "d",
+          "text": "Bundestag und Bundesrat beschließen jedes Bundesgesetz in einer gemeinsamen Abstimmung.",
+          "correct": false,
+          "why": "Das GG sieht keine gemeinsame Abstimmung beider Organe vor."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundesrat beschließt das Gesetz; der Bundestag entscheidet anschließend über dessen Ausfertigung.",
+          "correct": false,
+          "why": "Der Gesetzesbeschluss steht dem Bundestag zu, die Ausfertigung dem Bundespräsidenten."
+        }
+      ],
+      "explain": "Art. 77 Abs. 1 GG weist den Gesetzesbeschluss dem Bundestag zu. Die weitere Beteiligung des Bundesrates hängt vom Gesetz ab."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Welche Aussage zur Zustimmungspflicht eines Bundesgesetzes ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jedes von den Ländern vollzogene Bundesgesetz ist ein Zustimmungsgesetz.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Die Ausführung durch die Länder begründet für sich keine Zustimmungspflicht. Diese muss sich aus einer besonderen Vorschrift des GG ergeben."
+        },
+        {
+          "id": "b",
+          "text": "Ohne besondere Zustimmungspflicht liegt grundsätzlich ein Einspruchsgesetz vor.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Ohne Zustimmungspflicht gilt grundsätzlich das Einspruchsverfahren."
+        },
+        {
+          "id": "c",
+          "text": "Eine Stellungnahme des Bundesrates allein begründet keine Zustimmungspflicht.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Eine Stellungnahme löst keine Zustimmungspflicht aus."
+        },
+        {
+          "id": "d",
+          "text": "Eine besondere Vorschrift des GG kann die Zustimmung verlangen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Zustimmungspflicht folgt aus einer besonderen GG-Norm."
+        },
+        {
+          "id": "e",
+          "text": "Die Beteiligung des Bundesrates richtet sich nach den Vorschriften des GG.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Beteiligung richtet sich nach dem Grundgesetz."
+        }
+      ],
+      "explain": "Die Ausführung durch die Länder begründet für sich keine Zustimmungspflicht. Diese muss sich aus einer besonderen Vorschrift des GG ergeben."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Der Bundesrat erhebt nach Abschluss des Vermittlungsverfahrens Einspruch gegen ein Einspruchsgesetz. Was gilt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundestag kann einen mit Zweidrittelmehrheit erhobenen Einspruch mit der Mehrheit seiner Mitglieder zurückweisen.",
+          "correct": false,
+          "why": "Bei Zweidritteleinspruch gelten erhöhte Anforderungen an die Zurückweisung."
+        },
+        {
+          "id": "b",
+          "text": "Der Bundespräsident kann den Einspruch bei der Ausfertigung des Gesetzes durch Gegenzeichnung aufheben.",
+          "correct": false,
+          "why": "Gegenzeichnung ersetzt die Zurückweisung nicht."
+        },
+        {
+          "id": "c",
+          "text": "Der Einspruch kann durch einen erneuten Gesetzesbeschluss des Bundesrates zurückgewiesen werden.",
+          "correct": false,
+          "why": "Der Bundesrat kann seinen Einspruch nicht auf diesem Weg zurückweisen."
+        },
+        {
+          "id": "d",
+          "text": "Der Einspruch kann durch eine einfache Mehrheit der abgegebenen Bundestagsstimmen zurückgewiesen werden.",
+          "correct": false,
+          "why": "Eine einfache Mehrheit reicht nur unter den Voraussetzungen des Art. 77 Abs. 4 GG."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundestag kann den Einspruch mit der nach Art. 77 Abs. 4 GG erforderlichen Mehrheit zurückweisen.",
+          "correct": true,
+          "why": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen."
+        }
+      ],
+      "explain": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Der Vermittlungsausschuss schlägt eine Änderung des Gesetzesbeschlusses vor. Welche Folge sieht das GG vor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Vorschlag ersetzt unmittelbar den Gesetzesbeschluss.",
+          "correct": false,
+          "why": "Der Vorschlag wird nicht unmittelbar Gesetz."
+        },
+        {
+          "id": "b",
+          "text": "Die Bundesregierung entscheidet anstelle des Bundestages über die Änderung.",
+          "correct": false,
+          "why": "Die Bundesregierung ersetzt den erneuten Beschluss nicht."
+        },
+        {
+          "id": "c",
+          "text": "Die Bundesregierung muss den Vorschlag unverändert übernehmen.",
+          "correct": false,
+          "why": "Die Ausfertigung liegt beim Bundespräsidenten."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundestag beschließt über die Änderung erneut.",
+          "correct": true,
+          "why": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundesrat muss den Vorschlag als Gesetz ausfertigen.",
+          "correct": false,
+          "why": "Über den Änderungsvorschlag beschließt der Bundestag erneut."
+        }
+      ],
+      "explain": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Welche Aussage zur Ausfertigung eines Bundesgesetzes trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nach der Gegenzeichnung wird das verfassungsgemäß zustande gekommene Gesetz vom Bundestagspräsidenten ausgefertigt und verkündet.",
+          "correct": false,
+          "why": "Die Ausfertigung steht dem Bundespräsidenten zu."
+        },
+        {
+          "id": "b",
+          "text": "Nach der Gegenzeichnung wird das verfassungsgemäß zustande gekommene Gesetz vom Bundespräsidenten ausgefertigt und im Bundesgesetzblatt verkündet.",
+          "correct": true,
+          "why": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt."
+        },
+        {
+          "id": "c",
+          "text": "Nach der Zustimmung des Bundesrates wird das Gesetz von der Bundesregierung ausgefertigt und im Bundesgesetzblatt verkündet.",
+          "correct": false,
+          "why": "Der Bundestagspräsident fertigt Bundesgesetze nicht aus."
+        },
+        {
+          "id": "d",
+          "text": "Nach der Ausfertigung durch den Bundesrat wird das Gesetz vom Bundespräsidenten gegengezeichnet und verkündet.",
+          "correct": false,
+          "why": "Die Bundesregierung übernimmt die Ausfertigung nicht selbst."
+        },
+        {
+          "id": "e",
+          "text": "Nach der Verkündung durch den Bundestagspräsidenten wird das Gesetz vom Bundespräsidenten ausgefertigt.",
+          "correct": false,
+          "why": "Die Verkündung folgt der Ausfertigung."
+        }
+      ],
+      "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt."
+    },
+    {
+      "id": "exam-q8",
+      "prompt": "Welche Mehrheit verlangt eine Änderung des Grundgesetzes grundsätzlich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Mehrheit der Bundestagsmitglieder und zwei Drittel der Bundesratsstimmen genügen.",
+          "correct": false,
+          "why": "Eine einfache Stimmenmehrheit im Bundesrat genügt nicht."
+        },
+        {
+          "id": "b",
+          "text": "Zwei Drittel der abgegebenen Bundestagsstimmen und die Mehrheit des Bundesrates.",
+          "correct": false,
+          "why": "Die Mehrheit der abgegebenen Stimmen genügt im Bundestag nicht."
+        },
+        {
+          "id": "c",
+          "text": "Zwei Drittel der Bundestagsmitglieder und zwei Drittel der Stimmen des Bundesrates.",
+          "correct": true,
+          "why": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen."
+        },
+        {
+          "id": "d",
+          "text": "Die Mehrheit der Bundestagsmitglieder und zwei Drittel der Bundesratsmitglieder.",
+          "correct": false,
+          "why": "Der Bundesrat muss mit zwei Dritteln seiner Stimmen zustimmen."
+        },
+        {
+          "id": "e",
+          "text": "Zwei Drittel der Bundestagsmitglieder und die Mehrheit der Stimmen des Bundesrates.",
+          "correct": false,
+          "why": "Im Bundesrat sind Stimmen der Länder maßgeblich, nicht einzelne Mitglieder."
+        }
+      ],
+      "explain": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen."
+    },
+    {
+      "id": "exam-q9",
+      "prompt": "Der Bundesrat lehnt ein Zustimmungsgesetz ab. Wer kann nach Art. 77 Abs. 2 Satz 4 GG ebenfalls den Vermittlungsausschuss anrufen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur Bundestag und Bundespräsident gemeinsam.",
+          "correct": false,
+          "why": "Der Bundespräsident kann den Ausschuss nicht anrufen."
+        },
+        {
+          "id": "b",
+          "text": "Bundestag und Bundespräsident.",
+          "correct": false,
+          "why": "Der Bundespräsident ist nicht anrufungsberechtigt."
+        },
+        {
+          "id": "c",
+          "text": "Nur der Bundespräsident.",
+          "correct": false,
+          "why": "Neben dem Bundesrat sind Bundestag und Bundesregierung berechtigt."
+        },
+        {
+          "id": "d",
+          "text": "Bundestag und Bundesregierung.",
+          "correct": true,
+          "why": "Bei Zustimmungsgesetzen können neben dem Bundesrat auch Bundestag und Bundesregierung die Einberufung verlangen."
+        },
+        {
+          "id": "e",
+          "text": "Nur die Bundesregierung.",
+          "correct": false,
+          "why": "Auch der Bundestag darf die Einberufung verlangen."
+        }
+      ],
+      "explain": "Bei Zustimmungsgesetzen können neben dem Bundesrat auch Bundestag und Bundesregierung die Einberufung verlangen."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "staatsrecht-03",
+  "title": "Grundgesetz und Verfassungsgeschichte",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zur Verfassungsänderung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 79 Abs. 2 GG verlangt eine Mehrheit der Mitglieder beider Organe.",
+          "correct": false,
+          "why": "Art. 79 Abs. 2 GG zählt Mitglieder und Bundesratsstimmen."
+        },
+        {
+          "id": "b",
+          "text": "Art. 79 Abs. 2 GG verlangt drei Viertel der Bundesratsstimmen.",
+          "correct": false,
+          "why": "Im Bundesrat sind zwei Drittel der Stimmen erforderlich."
+        },
+        {
+          "id": "c",
+          "text": "Art. 79 Abs. 2 GG verlangt zwei Drittel der abgegebenen Bundestagsstimmen allein.",
+          "correct": false,
+          "why": "Die Mitgliedermehrheit im Bundestag ist erforderlich."
+        },
+        {
+          "id": "d",
+          "text": "Art. 79 Abs. 2 GG verlangt zwei Drittel der Länderparlamente.",
+          "correct": false,
+          "why": "Die Landtage stimmen über die GG-Änderung nicht unmittelbar ab."
+        },
+        {
+          "id": "e",
+          "text": "Erforderlich sind je zwei Drittel der Bundestagsmitglieder und Bundesratsstimmen.",
+          "correct": true,
+          "why": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat."
+        }
+      ],
+      "explain": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Welche Änderung wäre selbst bei den erforderlichen Mehrheiten nach Art. 79 GG unzulässig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Änderung der Zahl der Bundestagsmitglieder durch Gesetz im Verfassungsrahmen.",
+          "correct": false,
+          "why": "Die Mitgliederzahl des Bundestages ist nicht als solche nach Art. 79 Abs. 3 GG geschützt."
+        },
+        {
+          "id": "b",
+          "text": "Eine Änderung, welche die Mitwirkung der Länder bei der Gesetzgebung grundsätzlich beseitigt.",
+          "correct": true,
+          "why": "Art. 79 Abs. 3 GG schützt unter anderem die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung."
+        },
+        {
+          "id": "c",
+          "text": "Eine Änderung der Frist für die Vorlage des Bundeshaushalts.",
+          "correct": false,
+          "why": "Die Haushaltsfrist fällt nicht als solche unter Art. 79 Abs. 3 GG."
+        },
+        {
+          "id": "d",
+          "text": "Eine Änderung der Amtszeit des Bundespräsidenten unter Wahrung geschützter Grundsätze.",
+          "correct": false,
+          "why": "Die Amtszeit ist nicht unveränderlich geschützt."
+        },
+        {
+          "id": "e",
+          "text": "Eine Änderung der Zahl der Mitglieder eines Verfassungsorgans ohne Eingriff in Art. 79 Abs. 3 GG.",
+          "correct": false,
+          "why": "Organisationsdetails sind nicht generell unabänderlich."
+        }
+      ],
+      "explain": "Art. 79 Abs. 3 GG schützt unter anderem die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Veränderung bewirkte das Ermächtigungsgesetz von 1933 für die Gesetzgebung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Reichstag erhielt das alleinige Gesetzgebungsrecht.",
+          "correct": false,
+          "why": "Der Reichstag verlor tatsächlich an Einfluss."
+        },
+        {
+          "id": "b",
+          "text": "Die Reichsregierung erhielt nur Verordnungsbefugnisse im bisherigen Rahmen.",
+          "correct": false,
+          "why": "Die Befugnis ging über gewöhnliche Verordnungsermächtigungen hinaus."
+        },
+        {
+          "id": "c",
+          "text": "Die Reichsregierung konnte auch ohne Reichstag Gesetze beschließen.",
+          "correct": true,
+          "why": "Das Gesetz eröffnete der Reichsregierung eigene Gesetzgebung."
+        },
+        {
+          "id": "d",
+          "text": "Der Reichsrat übernahm die Gesetzgebung der Reichsregierung.",
+          "correct": false,
+          "why": "Die Befugnis wurde der Reichsregierung eingeräumt."
+        },
+        {
+          "id": "e",
+          "text": "Verfassungsänderungen blieben dem regulären Verfahren vorbehalten.",
+          "correct": false,
+          "why": "Das Gesetz erlaubte auch Abweichungen von der Verfassung."
+        }
+      ],
+      "explain": "Das Gesetz eröffnete der Reichsregierung eigene Gesetzgebung."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Welche Aussage zum Inkrafttreten des Grundgesetzes 1949 trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der erste Bundestag beschloss es mit einfacher Mehrheit.",
+          "correct": false,
+          "why": "Der erste Bundestag bestand bei der Annahme noch nicht."
+        },
+        {
+          "id": "b",
+          "text": "Eine bundesweite Volksabstimmung war zwingend erforderlich.",
+          "correct": false,
+          "why": "Eine bundesweite Volksabstimmung war nicht vorgeschrieben."
+        },
+        {
+          "id": "c",
+          "text": "Die Volksvertretungen der Länder nahmen es nach Art. 144 GG an.",
+          "correct": true,
+          "why": "Art. 144 Abs. 1 GG verlangte die Annahme durch die Volksvertretungen in zwei Dritteln der beteiligten Länder."
+        },
+        {
+          "id": "d",
+          "text": "Alle Landtage mussten es einstimmig annehmen.",
+          "correct": false,
+          "why": "Zwei Drittel der beteiligten Länder genügten."
+        },
+        {
+          "id": "e",
+          "text": "Die Bundesregierung setzte es ohne Beteiligung der Länder in Kraft.",
+          "correct": false,
+          "why": "Art. 144 GG sah die Annahme durch Ländervertretungen vor."
+        }
+      ],
+      "explain": "Art. 144 Abs. 1 GG verlangte die Annahme durch die Volksvertretungen in zwei Dritteln der beteiligten Länder."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Welche Vorschrift enthält die Wahlgrundsätze für den Bundestag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 54 Abs. 1 GG.",
+          "correct": false,
+          "why": "Art. 54 GG regelt die Bundesversammlung."
+        },
+        {
+          "id": "b",
+          "text": "Art. 50 GG.",
+          "correct": false,
+          "why": "Art. 50 GG regelt den Bundesrat."
+        },
+        {
+          "id": "c",
+          "text": "Art. 38 Abs. 1 Satz 1 GG.",
+          "correct": true,
+          "why": "Art. 38 Abs. 1 Satz 1 GG nennt die allgemeine, unmittelbare, freie, gleiche und geheime Wahl."
+        },
+        {
+          "id": "d",
+          "text": "Art. 21 Abs. 1 Satz 1 GG.",
+          "correct": false,
+          "why": "Art. 21 GG regelt Parteien."
+        },
+        {
+          "id": "e",
+          "text": "Art. 20 Abs. 2 Satz 2 GG.",
+          "correct": false,
+          "why": "Art. 20 Abs. 2 GG regelt die Ausübung der Staatsgewalt."
+        }
+      ],
+      "explain": "Art. 38 Abs. 1 Satz 1 GG nennt die allgemeine, unmittelbare, freie, gleiche und geheime Wahl."
+    }
+  ]
+}

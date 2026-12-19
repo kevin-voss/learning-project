@@ -1,0 +1,376 @@
+{
+  "id": "staatsrecht-13",
+  "title": "Ausgewählte Grundrechte",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zur Menschenwürde ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Öffentliche Interessen rechtfertigen eine Verletzung der Menschenwürde.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Eine festgestellte Menschenwürdeverletzung ist nicht durch Abwägung zu rechtfertigen. Art. 1 Abs. 1 GG bindet alle staatliche Gewalt."
+        },
+        {
+          "id": "b",
+          "text": "Art. 1 Abs. 1 GG verpflichtet die staatliche Gewalt auch zum Schutz der Menschenwürde.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 1 Abs. 1 GG enthält auch eine Schutzpflicht."
+        },
+        {
+          "id": "c",
+          "text": "Die Menschenwürde steht jedem Menschen unabhängig von seiner Staatsangehörigkeit zu.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Menschenwürde steht jedem Menschen zu."
+        },
+        {
+          "id": "d",
+          "text": "Die Menschenwürde ist einer Abwägung mit anderen öffentlichen Interessen entzogen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Menschenwürde ist einer Interessenabwägung entzogen."
+        },
+        {
+          "id": "e",
+          "text": "Art. 1 Abs. 1 GG verpflichtet alle staatliche Gewalt zur Achtung der Menschenwürde.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Achtungspflicht bindet alle staatliche Gewalt."
+        }
+      ],
+      "explain": "Eine festgestellte Menschenwürdeverletzung ist nicht durch Abwägung zu rechtfertigen. Art. 1 Abs. 1 GG bindet alle staatliche Gewalt."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Eine staatliche Stelle setzt den Namen eines Verstorbenen grober Herabwürdigung aus. Welche Aussage trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Menschenwürde kann nur von lebenden Angehörigen des Staates geschützt werden.",
+          "correct": false,
+          "why": "Der Würdeschutz hängt nicht von deutscher Staatsangehörigkeit ab."
+        },
+        {
+          "id": "b",
+          "text": "Der Schutz der Menschenwürde kann nach Art. 1 Abs. 1 GG auch nach dem Tod fortwirken.",
+          "correct": true,
+          "why": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung."
+        },
+        {
+          "id": "c",
+          "text": "Ein Schutz ist nur möglich, wenn der Verstorbene deutscher Staatsangehöriger war.",
+          "correct": false,
+          "why": "Der Würdeschutz kann über den Tod hinauswirken."
+        },
+        {
+          "id": "d",
+          "text": "Mit dem Tod entfällt jeder verfassungsrechtliche Schutz der Persönlichkeit.",
+          "correct": false,
+          "why": "Das allgemeine Persönlichkeitsrecht Lebender besteht nicht unverändert fort."
+        },
+        {
+          "id": "e",
+          "text": "Das allgemeine Persönlichkeitsrecht besteht unverändert als Grundrecht des Verstorbenen fort.",
+          "correct": false,
+          "why": "Der postmortale Schutz folgt aus Art. 1 Abs. 1 GG."
+        }
+      ],
+      "explain": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Aussage zur Grundrechtsfähigkeit einer GmbH ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 1 Abs. 1 GG schützt sie allein wegen ihrer Rechtsfähigkeit.",
+          "correct": false,
+          "why": "Rechtsfähigkeit allein vermittelt keine Menschenwürde."
+        },
+        {
+          "id": "b",
+          "text": "Art. 19 Abs. 3 GG schließt alle juristischen Personen vom Grundrechtsschutz aus.",
+          "correct": false,
+          "why": "Art. 19 Abs. 3 GG ermöglicht Grundrechtsschutz für juristische Personen."
+        },
+        {
+          "id": "c",
+          "text": "Art. 1 Abs. 1 GG gilt für sie wie für jede natürliche Person.",
+          "correct": false,
+          "why": "Menschenwürde setzt menschliches Dasein voraus."
+        },
+        {
+          "id": "d",
+          "text": "Art. 1 Abs. 1 GG ist ihrem Wesen nach grundsätzlich nicht auf sie anwendbar.",
+          "correct": true,
+          "why": "Menschenwürde knüpft an menschliches Dasein an. Andere Grundrechte können nach Art. 19 Abs. 3 GG auf inländische juristische Personen anwendbar sein."
+        },
+        {
+          "id": "e",
+          "text": "Art. 19 Abs. 3 GG verleiht ihr sämtliche Grundrechte ohne Einschränkung.",
+          "correct": false,
+          "why": "Für andere Grundrechte ist die Wesensregel maßgeblich."
+        }
+      ],
+      "explain": "Menschenwürde knüpft an menschliches Dasein an. Andere Grundrechte können nach Art. 19 Abs. 3 GG auf inländische juristische Personen anwendbar sein."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Eine Person möchte eine alltägliche Tätigkeit ausüben, für die kein spezielleres Grundrecht greift. Welches Recht kommt grundsätzlich in Betracht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Wahlrecht aus Art. 38 Abs. 1 GG bei jeder privaten Entscheidung.",
+          "correct": false,
+          "why": "Art. 38 GG betrifft insbesondere die Bundestagswahl."
+        },
+        {
+          "id": "b",
+          "text": "Die Wohnungsfreiheit aus Art. 13 GG unabhängig vom Wohnungsbezug.",
+          "correct": false,
+          "why": "Art. 13 GG schützt die räumliche Privatsphäre."
+        },
+        {
+          "id": "c",
+          "text": "Art. 2 Abs. 1 GG schützt die allgemeine Handlungsfreiheit.",
+          "correct": true,
+          "why": "Art. 2 Abs. 1 GG schützt grundsätzlich menschliches Handeln als Auffanggrundrecht."
+        },
+        {
+          "id": "d",
+          "text": "Die Eigentumsfreiheit aus Art. 14 GG schützt jede private Entscheidung.",
+          "correct": false,
+          "why": "Art. 14 GG schützt vermögenswerte Rechtspositionen."
+        },
+        {
+          "id": "e",
+          "text": "Die Berufsfreiheit aus Art. 12 Abs. 1 GG unabhängig von einer beruflichen Tätigkeit.",
+          "correct": false,
+          "why": "Art. 12 GG setzt einen Berufsbezug voraus."
+        }
+      ],
+      "explain": "Art. 2 Abs. 1 GG schützt grundsätzlich menschliches Handeln als Auffanggrundrecht."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Welche Normen bilden die Grundlage des Rechts auf informationelle Selbstbestimmung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG.",
+          "correct": true,
+          "why": "Das allgemeine Persönlichkeitsrecht aus Art. 2 Abs. 1 und Art. 1 Abs. 1 GG schützt grundsätzlich die Entscheidung über die Preisgabe und Verwendung persönlicher Daten."
+        },
+        {
+          "id": "b",
+          "text": "Art. 12 Abs. 1 in Verbindung mit Art. 14 Abs. 1 GG.",
+          "correct": false,
+          "why": "Art. 12 und 14 GG schützen Beruf und Eigentum."
+        },
+        {
+          "id": "c",
+          "text": "Art. 10 Abs. 1 in Verbindung mit Art. 13 Abs. 1 GG.",
+          "correct": false,
+          "why": "Art. 10 und 13 GG schützen Kommunikation und Wohnung."
+        },
+        {
+          "id": "d",
+          "text": "Art. 1 Abs. 1 und Art. 3 Abs. 1 GG bilden die ausdrückliche Datenschutzgarantie.",
+          "correct": false,
+          "why": "Die Grundlage ist Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG."
+        },
+        {
+          "id": "e",
+          "text": "Art. 5 Abs. 1 in Verbindung mit Art. 8 Abs. 1 GG.",
+          "correct": false,
+          "why": "Art. 5 und 8 GG schützen Kommunikation und Versammlungen."
+        }
+      ],
+      "explain": "Das allgemeine Persönlichkeitsrecht aus Art. 2 Abs. 1 und Art. 1 Abs. 1 GG schützt grundsätzlich die Entscheidung über die Preisgabe und Verwendung persönlicher Daten."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Welche Aussage beschreibt das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es gilt ausschließlich für die Veröffentlichung bereits öffentlich zugänglicher Daten.",
+          "correct": false,
+          "why": "Es schützt nicht nur öffentlich zugängliche Daten."
+        },
+        {
+          "id": "b",
+          "text": "Es schützt persönlichkeitsrelevante IT-Systeme vor bestimmten staatlichen Zugriffen.",
+          "correct": true,
+          "why": "Das Grundrecht ist eine Ausprägung des allgemeinen Persönlichkeitsrechts. Erfasst sind Systeme, die umfassende Einblicke in die Persönlichkeit ermöglichen können."
+        },
+        {
+          "id": "c",
+          "text": "Es schützt sämtliche technischen Geräte unabhängig von ihrem Persönlichkeitsbezug gleich stark.",
+          "correct": false,
+          "why": "Das IT-Grundrecht setzt einen besonderen Persönlichkeitsbezug voraus."
+        },
+        {
+          "id": "d",
+          "text": "Es ersetzt bei jeder Kommunikation den Schutz aus Art. 10 GG.",
+          "correct": false,
+          "why": "Art. 10 GG bleibt für laufende Kommunikation bedeutsam."
+        },
+        {
+          "id": "e",
+          "text": "Es schützt nur Daten, die bereits in einem öffentlichen Register stehen.",
+          "correct": false,
+          "why": "Der Schutz richtet sich auf persönlichkeitsrelevante Systeme."
+        }
+      ],
+      "explain": "Das Grundrecht ist eine Ausprägung des allgemeinen Persönlichkeitsrechts. Erfasst sind Systeme, die umfassende Einblicke in die Persönlichkeit ermöglichen können."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Eine Bürgerin äußert eine scharfe wertende Kritik an einem Gesetz. Welches Grundrecht ist für die Äußerung vorrangig zu prüfen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Versammlungsfreiheit aus Art. 8 GG auch ohne Zusammenkunft.",
+          "correct": false,
+          "why": "Art. 8 GG betrifft die Teilnahme an Versammlungen."
+        },
+        {
+          "id": "b",
+          "text": "Die Berufsfreiheit aus Art. 12 Abs. 1 GG unabhängig vom Beruf.",
+          "correct": false,
+          "why": "Art. 12 GG setzt berufliche Betätigung voraus."
+        },
+        {
+          "id": "c",
+          "text": "Sie schützt ausschließlich wahre Tatsachenbehauptungen unabhängig von Wertungen.",
+          "correct": false,
+          "why": "Art. 5 Abs. 1 Satz 1 GG schützt die wertende Äußerung."
+        },
+        {
+          "id": "d",
+          "text": "Die Meinungsfreiheit aus Art. 5 Abs. 1 Satz 1 GG schützt die wertende Äußerung.",
+          "correct": true,
+          "why": "Die Meinungsfreiheit schützt wertende Stellungnahmen. Grenzen ergeben sich insbesondere aus Art. 5 Abs. 2 GG."
+        },
+        {
+          "id": "e",
+          "text": "Die Eigentumsfreiheit aus Art. 14 GG wegen der Gesetzeskritik.",
+          "correct": false,
+          "why": "Art. 14 GG schützt Eigentum."
+        }
+      ],
+      "explain": "Die Meinungsfreiheit schützt wertende Stellungnahmen. Grenzen ergeben sich insbesondere aus Art. 5 Abs. 2 GG."
+    },
+    {
+      "id": "exam-q8",
+      "prompt": "Welche Aussage zum Schutzbereich des Art. 10 GG trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er schützt die räumliche Privatsphäre gegenüber dem Betreten einer Wohnung.",
+          "correct": false,
+          "why": "Art. 13 GG schützt die Wohnung."
+        },
+        {
+          "id": "b",
+          "text": "Er schützt personenbezogene Daten nach Abschluss jedes Kommunikationsvorgangs umfassend.",
+          "correct": false,
+          "why": "Der Briefschutz ist nicht auf Handschrift oder Inland beschränkt."
+        },
+        {
+          "id": "c",
+          "text": "Er schützt die Verbreitung gedruckter Zeitungen gegenüber staatlichen Vertriebsverboten.",
+          "correct": false,
+          "why": "Art. 5 GG schützt die Verbreitung von Zeitungen."
+        },
+        {
+          "id": "d",
+          "text": "Er schützt die Äußerung wertender Stellungnahmen in öffentlich zugänglichen Medien.",
+          "correct": false,
+          "why": "Art. 5 GG schützt insbesondere die Meinungsäußerung."
+        },
+        {
+          "id": "e",
+          "text": "Art. 10 GG schützt die Vertraulichkeit laufender Telekommunikation.",
+          "correct": true,
+          "why": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab."
+        }
+      ],
+      "explain": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab."
+    },
+    {
+      "id": "exam-q9",
+      "prompt": "Eine Behörde betritt gegen den Willen des Bewohners dessen Wohnung. Welches Grundrecht ist besonders betroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die allgemeine Gleichheit aus Art. 3 Abs. 1 GG allein wegen des Betretens.",
+          "correct": false,
+          "why": "Art. 3 GG betrifft Gleichbehandlung."
+        },
+        {
+          "id": "b",
+          "text": "Die Meinungsfreiheit aus Art. 5 GG wegen der behördlichen Maßnahme.",
+          "correct": false,
+          "why": "Art. 5 GG betrifft unter anderem Meinungsäußerungen."
+        },
+        {
+          "id": "c",
+          "text": "Die Versammlungsfreiheit ist bei jedem Betreten einer Wohnung betroffen.",
+          "correct": false,
+          "why": "Art. 13 GG schützt vor staatlichen Zugriffen auf die Wohnung."
+        },
+        {
+          "id": "d",
+          "text": "Die Freizügigkeit aus Art. 11 GG wegen jeder Ortsveränderung.",
+          "correct": false,
+          "why": "Art. 11 GG schützt die Freizügigkeit."
+        },
+        {
+          "id": "e",
+          "text": "Art. 13 GG schützt die räumliche Privatsphäre der Wohnung.",
+          "correct": true,
+          "why": "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken."
+        }
+      ],
+      "explain": "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken."
+    },
+    {
+      "id": "exam-q10",
+      "prompt": "Welche Aussage zum Richtervorbehalt bei Wohnungsdurchsuchungen ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grundsätzlich ist eine richterliche Anordnung auch bei Gefahr im Verzug ohne Ausnahme erforderlich.",
+          "correct": false,
+          "why": "Der Wohnungsstatus entfällt nicht allein wegen zeitweiser Nutzung."
+        },
+        {
+          "id": "b",
+          "text": "Grundsätzlich genügt die Anordnung der zuständigen Behörde, wenn die Wohnung nicht dauerhaft bewohnt wird.",
+          "correct": false,
+          "why": "Art. 13 Abs. 2 GG sieht grundsätzlich den Richter vor."
+        },
+        {
+          "id": "c",
+          "text": "Der Richter ordnet an, bei Gefahr im Verzug auch gesetzlich bestimmte Organe.",
+          "correct": true,
+          "why": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug."
+        },
+        {
+          "id": "d",
+          "text": "Grundsätzlich ordnet die Staatsanwaltschaft die Durchsuchung an, der Richter nur bei Gefahr im Verzug.",
+          "correct": false,
+          "why": "Der Richtervorbehalt gilt grundsätzlich, die Ausnahme bei Gefahr im Verzug."
+        },
+        {
+          "id": "e",
+          "text": "Grundsätzlich ordnet der Richter die Durchsuchung an, bei Gefahr im Verzug der Bundesrat.",
+          "correct": false,
+          "why": "Art. 13 Abs. 2 GG enthält eine Ausnahme bei Gefahr im Verzug."
+        }
+      ],
+      "explain": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug."
+    }
+  ]
+}

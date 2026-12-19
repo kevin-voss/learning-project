@@ -1,0 +1,265 @@
+{
+  "id": "staatsrecht-07",
+  "title": "Bundespräsident",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zum Bundespräsidenten ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bei Verhinderung vertritt ihn der Präsident des Bundestages.",
+          "correct": true,
+          "why": "Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter. Wahl und Amtszeit regelt Art. 54 GG, die Ausfertigung Art. 82 GG."
+        },
+        {
+          "id": "b",
+          "text": "Er fertigt verfassungsgemäß zustande gekommene Bundesgesetze aus.",
+          "correct": false,
+          "why": "Art. 82 GG regelt Ausfertigung und Verkündung."
+        },
+        {
+          "id": "c",
+          "text": "Er kann einmal unmittelbar wiedergewählt werden.",
+          "correct": false,
+          "why": "Eine anschließende Wiederwahl ist einmal zulässig."
+        },
+        {
+          "id": "d",
+          "text": "Seine Amtszeit beträgt fünf Jahre.",
+          "correct": false,
+          "why": "Art. 54 Abs. 2 GG bestimmt fünf Jahre."
+        },
+        {
+          "id": "e",
+          "text": "Er wird von der Bundesversammlung gewählt.",
+          "correct": false,
+          "why": "Art. 54 GG sieht die Bundesversammlung vor."
+        }
+      ],
+      "explain": "Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter. Wahl und Amtszeit regelt Art. 54 GG, die Ausfertigung Art. 82 GG."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Welche Aussage trifft zu, wenn ein im letzten Wahlgang nach Art. 63 Abs. 4 GG Gewählter nur die meisten Stimmen erhält?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundespräsident muss ihn innerhalb von sieben Tagen ernennen.",
+          "correct": false,
+          "why": "Bei Mitgliedermehrheit muss er ernennen, hier besteht Wahlrecht."
+        },
+        {
+          "id": "b",
+          "text": "Der Präsident darf binnen sieben Tagen ernennen oder auflösen.",
+          "correct": true,
+          "why": "Art. 63 Abs. 4 Satz 3 GG eröffnet die Wahl zwischen Ernennung und Auflösung, wenn die Mehrheit der Mitglieder nicht erreicht ist."
+        },
+        {
+          "id": "c",
+          "text": "Der Bundesrat entscheidet über seine Ernennung mit Stimmenmehrheit.",
+          "correct": false,
+          "why": "Art. 63 Abs. 4 GG sieht keine Bundesratswahl vor."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundespräsident muss den Bundestag unverzüglich auflösen.",
+          "correct": false,
+          "why": "Die Auflösung ist eine Möglichkeit."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundestag muss innerhalb von 14 Tagen erneut abstimmen.",
+          "correct": false,
+          "why": "Der dritte Wahlgang ist bereits erfolgt."
+        }
+      ],
+      "explain": "Art. 63 Abs. 4 Satz 3 GG eröffnet die Wahl zwischen Ernennung und Auflösung, wenn die Mehrheit der Mitglieder nicht erreicht ist."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Aussage zur Gegenzeichnung ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Ernennung des Bundeskanzlers bedarf stets der Gegenzeichnung des Vorgängers.",
+          "correct": false,
+          "why": "Die Ernennung des Kanzlers ist ausgenommen."
+        },
+        {
+          "id": "b",
+          "text": "Der Bundesrat zeichnet die Ausfertigung jedes Bundesgesetzes gegen.",
+          "correct": false,
+          "why": "Der Bundesrat zeichnet nicht gegen."
+        },
+        {
+          "id": "c",
+          "text": "Eine Auflösung nach Art. 63 GG bedarf stets der Gegenzeichnung.",
+          "correct": false,
+          "why": "Die Auflösung nach Art. 63 ist ausgenommen."
+        },
+        {
+          "id": "d",
+          "text": "Kanzler oder zuständiger Minister zeichnen grundsätzlich gegen.",
+          "correct": true,
+          "why": "Art. 58 GG enthält das Gegenzeichnungserfordernis und Ausnahmen, darunter Ernennung und Entlassung des Bundeskanzlers sowie die Auflösung nach Art. 63 GG."
+        },
+        {
+          "id": "e",
+          "text": "Jede Äußerung des Bundespräsidenten bedarf der Gegenzeichnung des Kanzlers.",
+          "correct": false,
+          "why": "Art. 58 GG betrifft Anordnungen und Verfügungen."
+        }
+      ],
+      "explain": "Art. 58 GG enthält das Gegenzeichnungserfordernis und Ausnahmen, darunter Ernennung und Entlassung des Bundeskanzlers sowie die Auflösung nach Art. 63 GG."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Welche Zusammensetzung hat die Bundesversammlung nach Art. 54 Abs. 3 GG?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bundestagsmitglieder und sämtliche Mitglieder des Bundesrates.",
+          "correct": false,
+          "why": "Der Bundesrat gehört nicht vollständig zur Bundesversammlung."
+        },
+        {
+          "id": "b",
+          "text": "Alle Mitglieder von Bundestag und Landtagen gemeinsam.",
+          "correct": false,
+          "why": "Nicht alle Landtagsmitglieder nehmen teil."
+        },
+        {
+          "id": "c",
+          "text": "Bundesminister und ebenso viele von den Ländern entsandte Mitglieder.",
+          "correct": false,
+          "why": "Bundesminister bilden nicht ihre erste Hälfte."
+        },
+        {
+          "id": "d",
+          "text": "Bundestagspräsident und die Präsidenten der Landesparlamente.",
+          "correct": false,
+          "why": "Die Präsidenten der Landtage bilden sie nicht."
+        },
+        {
+          "id": "e",
+          "text": "Bundestagsmitglieder und ebenso viele gewählte Ländervertreter.",
+          "correct": true,
+          "why": "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden."
+        }
+      ],
+      "explain": "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Welche Aussage zur Ausfertigung eines Bundesgesetzes ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundespräsident muss vor der Ausfertigung eine Volksabstimmung veranlassen.",
+          "correct": false,
+          "why": "Eine Volksabstimmung ist nicht vorgeschrieben."
+        },
+        {
+          "id": "b",
+          "text": "Der Bundespräsident fertigt das Gesetz nach Gegenzeichnung aus und verkündet es im Bundesgesetzblatt.",
+          "correct": true,
+          "why": "Art. 82 Abs. 1 GG regelt Ausfertigung und Verkündung. Die Gegenzeichnung folgt grundsätzlich aus Art. 58 GG."
+        },
+        {
+          "id": "c",
+          "text": "Der Bundesrat fertigt es nach Abschluss des Vermittlungsverfahrens aus.",
+          "correct": false,
+          "why": "Der Bundesrat fertigt sie nicht aus."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundestagspräsident verkündet es unmittelbar nach der Schlussabstimmung.",
+          "correct": false,
+          "why": "Der Bundestagspräsident verkündet Bundesgesetze nicht."
+        },
+        {
+          "id": "e",
+          "text": "Die Bundesregierung verkündet es ohne weitere Beteiligung des Bundespräsidenten.",
+          "correct": false,
+          "why": "Art. 82 GG sieht den Bundespräsidenten vor."
+        }
+      ],
+      "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung und Verkündung. Die Gegenzeichnung folgt grundsätzlich aus Art. 58 GG."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Welche Aussage zur Amtszeit des Bundespräsidenten trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie beträgt fünf Jahre; einmalige anschließende Wiederwahl ist zulässig.",
+          "correct": true,
+          "why": "Art. 54 Abs. 2 GG regelt fünf Jahre und die einmalige anschließende Wiederwahl."
+        },
+        {
+          "id": "b",
+          "text": "Sie endet zwingend mit jeder Kanzlerwahl.",
+          "correct": false,
+          "why": "Eine Kanzlerwahl beendet die Amtszeit nicht."
+        },
+        {
+          "id": "c",
+          "text": "Sie beträgt sechs Jahre ohne Möglichkeit der Wiederwahl.",
+          "correct": false,
+          "why": "Art. 54 Abs. 2 GG sieht fünf Jahre vor."
+        },
+        {
+          "id": "d",
+          "text": "Sie beträgt vier Jahre mit unbegrenzter unmittelbarer Wiederwahl.",
+          "correct": false,
+          "why": "Vier Jahre entsprechen nicht Art. 54 GG."
+        },
+        {
+          "id": "e",
+          "text": "Sie entspricht stets der Wahlperiode des Bundestages.",
+          "correct": false,
+          "why": "Die Amtszeit ist unabhängig von der Wahlperiode."
+        }
+      ],
+      "explain": "Art. 54 Abs. 2 GG regelt fünf Jahre und die einmalige anschließende Wiederwahl."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Welche Aussage zur Wahl durch die Bundesversammlung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Im dritten Wahlgang ist eine Zweidrittelmehrheit erforderlich.",
+          "correct": false,
+          "why": "Im dritten Wahlgang genügt die höchste Stimmenzahl."
+        },
+        {
+          "id": "b",
+          "text": "Im ersten Wahlgang genügt die Mehrheit der Anwesenden.",
+          "correct": false,
+          "why": "Im ersten Wahlgang gilt die Mitgliedermehrheit."
+        },
+        {
+          "id": "c",
+          "text": "Die Wahl bedarf zusätzlich der Zustimmung des Bundesrates.",
+          "correct": false,
+          "why": "Eine Bundesratszustimmung ist nicht vorgesehen."
+        },
+        {
+          "id": "d",
+          "text": "In jedem Wahlgang genügt die relative Mehrheit.",
+          "correct": false,
+          "why": "Relative Mehrheit genügt erst nach zwei erfolglosen Wahlgängen."
+        },
+        {
+          "id": "e",
+          "text": "In den ersten beiden Wahlgängen ist die Mehrheit ihrer Mitglieder nötig.",
+          "correct": true,
+          "why": "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl."
+        }
+      ],
+      "explain": "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl."
+    }
+  ]
+}

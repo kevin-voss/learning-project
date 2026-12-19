@@ -1,0 +1,191 @@
+{
+  "id": "staatsrecht-14",
+  "title": "Staatsziele",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Welche Aussage zu Staatszielen ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Staatsziele verpflichten den Staat zur Verfolgung eines verfassungsrechtlich festgelegten Ziels.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Staatsziele verpflichten den Staat objektivrechtlich."
+        },
+        {
+          "id": "b",
+          "text": "Ein Staatsziel vermittelt jeder Person unmittelbar einen Anspruch auf eine bestimmte staatliche Maßnahme.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Staatsziele verpflichten den Staat objektivrechtlich. Ein unmittelbarer Anspruch auf eine bestimmte Maßnahme folgt daraus regelmäßig nicht."
+        },
+        {
+          "id": "c",
+          "text": "Staatsziele lassen bei der Wahl geeigneter Maßnahmen regelmäßig Gestaltungsspielraum.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Bei der Umsetzung besteht regelmäßig Gestaltungsspielraum."
+        },
+        {
+          "id": "d",
+          "text": "Art. 20a GG enthält einen verfassungsrechtlichen Schutzauftrag an staatliche Organe.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 20a GG enthält einen verfassungsrechtlichen Schutzauftrag."
+        },
+        {
+          "id": "e",
+          "text": "Staatsziele können bei der Rechtfertigung grundrechtlicher Eingriffe Bedeutung gewinnen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Staatsziele können bei der Abwägung Bedeutung gewinnen."
+        }
+      ],
+      "explain": "Staatsziele verpflichten den Staat objektivrechtlich. Ein unmittelbarer Anspruch auf eine bestimmte Maßnahme folgt daraus regelmäßig nicht."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Welche Aussage zu Art. 20a GG ist zutreffend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 20a GG verpflichtet nur den Bund zum Schutz der Tiere und künftiger Generationen.",
+          "correct": false,
+          "why": "Die Norm bindet den Staat und nennt künftige Generationen."
+        },
+        {
+          "id": "b",
+          "text": "Art. 20a GG bindet ausschließlich die Länder beim Schutz der natürlichen Lebensgrundlagen.",
+          "correct": false,
+          "why": "Art. 20a GG bindet Bund und Länder nach ihren Zuständigkeiten."
+        },
+        {
+          "id": "c",
+          "text": "Art. 20a GG schützt die wirtschaftliche Nutzung natürlicher Ressourcen als Staatsziel.",
+          "correct": false,
+          "why": "Die Norm schützt Lebensgrundlagen und Tiere."
+        },
+        {
+          "id": "d",
+          "text": "Art. 20a GG gibt jeder Person einen Anspruch auf eine bestimmte Umweltmaßnahme.",
+          "correct": false,
+          "why": "Ein Anspruch auf eine bestimmte Maßnahme folgt regelmäßig nicht."
+        },
+        {
+          "id": "e",
+          "text": "Art. 20a GG verpflichtet den Staat zum Schutz der natürlichen Lebensgrundlagen und der Tiere.",
+          "correct": true,
+          "why": "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich."
+        }
+      ],
+      "explain": "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Ein Gesetz beschränkt eine grundrechtliche Freiheit zum Schutz der Umwelt. Welche Rolle kann Art. 20a GG spielen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 20a GG geht bei einem Konflikt grundsätzlich jedem Freiheitsrecht vor.",
+          "correct": false,
+          "why": "Umweltschutz hat keinen pauschalen Vorrang."
+        },
+        {
+          "id": "b",
+          "text": "Art. 20a GG verpflichtet zur Berücksichtigung des Umweltschutzes ausschließlich in der Gesetzgebung.",
+          "correct": false,
+          "why": "Art. 20a GG bindet auch Verwaltung und Rechtsprechung."
+        },
+        {
+          "id": "c",
+          "text": "Umweltschutz kann nach Art. 20a GG als Verfassungsgut in die Abwägung eingehen.",
+          "correct": true,
+          "why": "Der Schutzauftrag kann Eingriffe rechtfertigen helfen. Die betroffenen Grundrechte und die Verhältnismäßigkeit bleiben zu prüfen."
+        },
+        {
+          "id": "d",
+          "text": "Art. 20a GG erlaubt Einschränkungen ohne Prüfung der Verhältnismäßigkeit.",
+          "correct": false,
+          "why": "Die Verhältnismäßigkeit bleibt zu prüfen."
+        },
+        {
+          "id": "e",
+          "text": "Art. 20a GG hat für die verfassungsrechtliche Rechtfertigung von Freiheitseingriffen keine Bedeutung.",
+          "correct": false,
+          "why": "Art. 20a GG kann als Verfassungsgut Bedeutung gewinnen."
+        }
+      ],
+      "explain": "Der Schutzauftrag kann Eingriffe rechtfertigen helfen. Die betroffenen Grundrechte und die Verhältnismäßigkeit bleiben zu prüfen."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Eine Person verlangt allein aus Art. 20a GG den Bau einer bestimmten Schutzanlage. Welche Aussage trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 20a GG verpflichtet die Gerichte zur unmittelbaren Errichtung der Schutzanlage.",
+          "correct": false,
+          "why": "Gerichte müssen Schutzanlagen nicht selbst errichten."
+        },
+        {
+          "id": "b",
+          "text": "Art. 20a GG gibt bei jeder Umweltgefährdung einen Anspruch auf eine konkrete staatliche Maßnahme.",
+          "correct": false,
+          "why": "Nicht jede Gefährdung begründet einen konkreten Individualanspruch."
+        },
+        {
+          "id": "c",
+          "text": "Art. 20a GG begründet einen Anspruch auf die kostengünstigste geeignete Schutzanlage.",
+          "correct": false,
+          "why": "Ein Anspruch auf die kostengünstigste Anlage folgt daraus nicht."
+        },
+        {
+          "id": "d",
+          "text": "Art. 20a GG begründet grundsätzlich keinen Anspruch auf den Bau genau dieser Anlage.",
+          "correct": true,
+          "why": "Der objektive Schutzauftrag lässt regelmäßig Spielraum bei der Wahl der Mittel. Grundrechte können daneben subjektive Schutzpositionen begründen."
+        },
+        {
+          "id": "e",
+          "text": "Art. 20a GG begründet für jede betroffene Person einen Anspruch auf die gewünschte Anlage.",
+          "correct": false,
+          "why": "Art. 20a GG gewährt grundsätzlich keinen Anspruch auf eine bestimmte Anlage."
+        }
+      ],
+      "explain": "Der objektive Schutzauftrag lässt regelmäßig Spielraum bei der Wahl der Mittel. Grundrechte können daneben subjektive Schutzpositionen begründen."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Eine Behörde meint, Art. 20a GG binde nur den Gesetzgeber. Welche Aussage trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Auch Verwaltung und Gerichte sind nach Maßgabe des Art. 20a GG an den Schutzauftrag gebunden.",
+          "correct": true,
+          "why": "Art. 20a GG nennt Gesetzgebung, vollziehende Gewalt und Rechtsprechung mit ihren jeweiligen Bindungen."
+        },
+        {
+          "id": "b",
+          "text": "Art. 20a GG bindet die Bundesbehörden, während die Länder eigene Staatsziele bestimmen.",
+          "correct": false,
+          "why": "Auch die Länder sind an das Grundgesetz gebunden."
+        },
+        {
+          "id": "c",
+          "text": "Art. 20a GG bindet die Gesetzgebung unmittelbar, schließt aber eine Bindung der Verwaltung aus.",
+          "correct": false,
+          "why": "Art. 20a GG bindet die vollziehende Gewalt ebenfalls."
+        },
+        {
+          "id": "d",
+          "text": "Art. 20a GG bindet ausschließlich den Gesetzgeber bei der Verabschiedung von Gesetzen.",
+          "correct": false,
+          "why": "Art. 20a GG bindet auch Verwaltung und Gerichte."
+        },
+        {
+          "id": "e",
+          "text": "Art. 20a GG bindet nur die Gerichte bei der Auslegung von Rechtsvorschriften.",
+          "correct": false,
+          "why": "Die Norm bindet neben Gerichten auch die anderen Gewalten."
+        }
+      ],
+      "explain": "Art. 20a GG nennt Gesetzgebung, vollziehende Gewalt und Rechtsprechung mit ihren jeweiligen Bindungen."
+    }
+  ]
+}

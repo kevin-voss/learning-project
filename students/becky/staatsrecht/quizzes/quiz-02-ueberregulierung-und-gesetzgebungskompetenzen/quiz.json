@@ -3,376 +3,374 @@
   "title": "Überregulierung und Gesetzgebungskompetenzen",
   "questions": [
     {
-      "id": "q1",
-      "prompt": "In einer Behörde dauert jede Entscheidung Monate, weil sie mehrere Hierarchiestufen durchläuft. Welche Dimension der Bürokratiekritik trifft das?",
+      "id": "exam-q1",
+      "prompt": "Ein Land will ein Gesetz zur Staatsangehörigkeit erlassen. Eine bundesgesetzliche Ermächtigung liegt nicht vor. Welche Aussage trifft zu?",
       "options": [
         {
           "id": "a",
-          "text": "Zu viel Staat. Die Staatsquote ist zu hoch.",
+          "text": "Der Bundesrat kann dem Land die Befugnis durch Beschluss übertragen.",
           "correct": false,
-          "why": "Die Staatsquote meint den Umfang staatlicher Aufgaben. Eine langsame Hierarchie ist etwas anderes."
+          "why": "Ein Bundesratsbeschluss ersetzt kein Bundesgesetz."
         },
         {
           "id": "b",
-          "text": "Zu viel Regulierung. Materielle Standards oder Dokumentationspflichten sind zu hoch.",
+          "text": "Das Land darf regeln, wenn sein Gesetz dem Bundesrecht nicht widerspricht.",
           "correct": false,
-          "why": "Das wäre die zweite Dimension, etwa ein strengerer Umweltstandard oder eine neue Informationspflicht."
+          "why": "Widerspruchsfreiheit ersetzt keine Ermächtigung."
         },
         {
           "id": "c",
-          "text": "Zu viel bürokratische Organisation. Hierarchie und langsame Bearbeitung sind genau diese Dimension.",
+          "text": "Das Land besitzt hierfür keine Gesetzgebungsbefugnis.",
           "correct": true,
-          "why": "Die Vorlesung zählt übertriebene Hierarchie, Unpersönlichkeit und fehlende Dienstleistungsorientierung hierher."
+          "why": "Art. 73 Abs. 1 Nr. 2 GG weist die Kompetenz ausschließlich dem Bund zu. Nach Art. 71 GG dürfen Länder nur bei ausdrücklicher Ermächtigung durch Bundesgesetz regeln."
         },
         {
           "id": "d",
-          "text": "Einfluss des EU-Rechts. Jede langsame Behörde geht auf eine Richtlinie zurück.",
+          "text": "Das Land darf regeln, solange der Bund noch nicht gehandelt hat.",
           "correct": false,
-          "why": "EU-Recht ist ein Regulierungstreiber, keine der drei Dimensionen der Bürokratiekritik."
+          "why": "Bei ausschließlicher Kompetenz gilt Art. 71 GG."
+        },
+        {
+          "id": "e",
+          "text": "Das Land darf bei regionalem Bedarf selbst regeln.",
+          "correct": false,
+          "why": "Regionaler Bedarf schafft keine Kompetenz."
         }
       ],
-      "explain": "Die Kritik an Gesetzen und ihrem Vollzug teilt die Vorlesung in drei Dimensionen. Zu viel Staat meint den Umfang der Aufgaben und die Staatsquote. Zu viel Regulierung meint materielle Standards, etwa Umwelt- oder Verbraucherschutz, und die administrative Ebene mit Dokumentations- und Informationspflichten. Zu viel bürokratische Organisation meint die Arbeitsweise: Hierarchie, Tempo, Unpersönlichkeit. In der Klausur ordnest du das Beispiel zuerst einer Dimension zu."
+      "explain": "Art. 73 Abs. 1 Nr. 2 GG weist die Kompetenz ausschließlich dem Bund zu. Nach Art. 71 GG dürfen Länder nur bei ausdrücklicher Ermächtigung durch Bundesgesetz regeln."
     },
     {
-      "id": "q2",
-      "prompt": "Ein Bundesland hat keine Seilbahn. Trotzdem braucht es ein Seilbahngesetz. Welcher Regulierungstreiber erklärt das?",
+      "id": "exam-q2",
+      "prompt": "Der Bund will das Recht der Wirtschaft nach Art. 74 Abs. 1 Nr. 11 GG regeln. Welche zusätzliche Voraussetzung ist für seine Kompetenz zu prüfen?",
       "options": [
         {
           "id": "a",
-          "text": "Wohlstand und Komplexität. Neue Themen wie Stallbrände oder das SGB XIV erzeugen das Gesetz.",
+          "text": "Der Bund muss die Ausführung des Gesetzes selbst übernehmen.",
           "correct": false,
-          "why": "Wohlstand erklärt neue Schutzgesetze aus dem eigenen Bedarf. Hier zwingt eine EU-Richtlinie jedes Land, auch ohne Seilbahn."
+          "why": "Gesetzgebung und Verwaltung sind getrennt zu prüfen."
         },
         {
           "id": "b",
-          "text": "Einfluss des EU-Rechts. Die Richtlinie 2000/9/EG verlangt ein Seilbahngesetz in jedem Land, unabhängig vom lokalen Bedarf.",
-          "correct": true,
-          "why": "Die Richtlinie über Seilbahnen für den Personenverkehr verpflichtet alle Länder, auch wo keine Seilbahn steht."
+          "text": "Die Mehrheit aller Landtage muss zuvor zustimmen.",
+          "correct": false,
+          "why": "Eine Zustimmung aller Landtage verlangt Art. 72 Abs. 2 GG nicht."
         },
         {
           "id": "c",
-          "text": "Spezialisten gegen Generalisten. Verbände verhindern eine Liberalisierung, wie bei der Handwerksordnung.",
+          "text": "Die Länder müssen auf ihre Gesetzgebung verzichten.",
           "correct": false,
-          "why": "Das ist der Treiber bei der Handwerksordnung und den Architektenverbänden, nicht bei der Seilbahn-Richtlinie."
+          "why": "Ein Verzicht der Länder ist keine Voraussetzung."
         },
         {
           "id": "d",
-          "text": "Die One in One out-Regel. Eine neue Belastung verlangt bis zum Ende der Legislatur eine Entlastung.",
+          "text": "Ein vorausgegangenes Landesgesetz muss ausdrücklich aufgehoben sein.",
           "correct": false,
-          "why": "One in One out ist ein Werkzeug gegen neue Belastung. Es erklärt nicht, warum das Seilbahngesetz entsteht."
+          "why": "Ein früheres Landesgesetz muss nicht bestehen."
+        },
+        {
+          "id": "e",
+          "text": "Eine bundesgesetzliche Regelung muss nach Art. 72 Abs. 2 GG erforderlich sein.",
+          "correct": true,
+          "why": "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse."
         }
       ],
-      "explain": "Regulierung wächst aus mehreren Treibern. Komplexität und Wohlstand bringen neue Themen, in der Vorlesung etwa Stallbrände oder das Recht der Sozialen Entschädigung (SGB XIV). EU-Recht zwingt dazu, bisher freie Felder zu regeln: die Richtlinie 2000/9/EG führt in jedem Land zu einem Seilbahngesetz. Ein dritter Treiber ist die Überlegenheit der Spezialisten, sichtbar an der Handwerksordnung. In der Klausur nennst du den Treiber, der zum Beispiel passt."
+      "explain": "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse."
     },
     {
-      "id": "q3",
-      "prompt": "Eine neue Regelung bringt eine Zusatzbelastung. Was verlangt die One in One out-Regel?",
+      "id": "exam-q3",
+      "prompt": "Ein Land erlässt ein Gesetz zu einer Materie der konkurrierenden Gesetzgebung. Der Bund hat noch keine Regelung getroffen. Was gilt grundsätzlich?",
       "options": [
         {
           "id": "a",
-          "text": "Das Gesetz tritt von selbst außer Kraft. So endet § 9 Dopinghilfegesetz mit Ablauf des Jahres 2007.",
+          "text": "Das Land darf erst nach Ablauf einer Bundesratsfrist handeln.",
           "correct": false,
-          "why": "Das ist die Befristung von Gesetzen. One in One out hebt das neue Gesetz nicht nach einem festen Datum auf."
+          "why": "Art. 72 Abs. 1 GG nennt keine Wartefrist."
         },
         {
           "id": "b",
-          "text": "Bis zum Ende der Legislaturperiode muss eine gleichwertige Entlastung folgen, durch Streichung einer Regelung.",
-          "correct": true,
-          "why": "Jede Zusatzbelastung braucht bis zum Ende der Legislatur einen Ausgleich in gleicher Höhe."
+          "text": "Der Bundesrat muss die Zuständigkeit auf das Land übertragen.",
+          "correct": false,
+          "why": "Der Bundesrat überträgt diese Kompetenz nicht."
         },
         {
           "id": "c",
-          "text": "Bestehende Gesetze werden auf Aufhebung durchgesehen. Eine neue Belastung braucht dann keinen Ausgleich.",
-          "correct": false,
-          "why": "Das ist das Normen-Screening. Es prüft den Bestand. Es ersetzt nicht den Ausgleich für eine neue Belastung."
+          "text": "Das Land darf nach Art. 72 Abs. 1 GG gesetzgeberisch tätig werden.",
+          "correct": true,
+          "why": "Art. 72 Abs. 1 GG lässt die Länder tätig werden, solange und soweit der Bund seine Zuständigkeit nicht durch Gesetz ausgeübt hat."
         },
         {
           "id": "d",
-          "text": "Der Bundestag erhält nur eine Schätzung des Erfüllungsaufwands. Eine Gegenbelastung ist nicht nötig.",
+          "text": "Die Kompetenz liegt von Beginn an ausschließlich beim Bund.",
           "correct": false,
-          "why": "Die Schätzung macht den Aufwand sichtbar. Die Bürokratiebremse verlangt zusätzlich die Entlastung."
+          "why": "Art. 72 Abs. 1 GG regelt konkurrierende Kompetenz."
+        },
+        {
+          "id": "e",
+          "text": "Das Land braucht eine ausdrückliche Ermächtigung des Bundes.",
+          "correct": false,
+          "why": "Art. 71 GG betrifft die ausschließliche Gesetzgebung."
         }
       ],
-      "explain": "Vier Werkzeuge stellt die Vorlesung nebeneinander. Die Befristung lässt ein Gesetz von selbst enden, Beispiel § 9 Dopinghilfegesetz mit Ablauf des Jahres 2007. One in One out knüpft an den Erfüllungsaufwand an: neue Belastung, gleichwertige Streichung bis zum Ende der Legislaturperiode. Den Aufwand zu schätzen informiert den Bundestag, setzt aber keine Obergrenze. Normen-Screening durchsucht alte Gesetze auf Streichung, etwa im Entwurf des Dritten Bürokratieentlastungsgesetzes. In der Klausur beschreibst du den Mechanismus, nicht nur das Ziel „weniger Bürokratie“."
+      "explain": "Art. 72 Abs. 1 GG lässt die Länder tätig werden, solange und soweit der Bund seine Zuständigkeit nicht durch Gesetz ausgeübt hat."
     },
     {
-      "id": "q4",
-      "prompt": "Was ist Erfüllungsaufwand nach § 2 Abs. 1 des Normenkontrollratsgesetzes (NKRG)?",
+      "id": "exam-q4",
+      "prompt": "Der Bund regelt das Jagdwesen. Ein Land will später von einer Regelung abweichen. Welche Aussage trifft grundsätzlich zu?",
       "options": [
         {
           "id": "a",
-          "text": "Nur die Geldstrafe, die ein Unternehmen zahlt, wenn es eine Vorschrift missachtet.",
+          "text": "Das Land kann auch die Regelung der Jagdscheine frei abändern.",
           "correct": false,
-          "why": "Gemeint ist der Aufwand der Befolgung, nicht die Sanktion für einen Verstoß."
+          "why": "Das Recht der Jagdscheine ist ausgenommen."
         },
         {
           "id": "b",
-          "text": "Nur Zeit und Kosten der Wirtschaft. Bürger und Behörden bleiben außen vor.",
+          "text": "Eine abschließende Bundesregelung schließt jede Abweichung aus.",
           "correct": false,
-          "why": "Die Wirtschaft ist ein Adressat. § 2 Abs. 1 NKRG nennt daneben Bürgerinnen und Bürger und die öffentliche Verwaltung."
+          "why": "Art. 72 Abs. 3 GG erlaubt gerade bestimmte Abweichungen."
         },
         {
           "id": "c",
-          "text": "Der gesamte messbare Zeitaufwand und die Kosten, die Bürgerinnen und Bürgern, der Wirtschaft und der öffentlichen Verwaltung durch die Befolgung einer bundesrechtlichen Vorschrift entstehen.",
+          "text": "Abweichungen sind außer beim Recht der Jagdscheine möglich.",
           "correct": true,
-          "why": "Die Legaldefinition umfasst alle drei Adressaten und sowohl Zeit als auch Kosten."
+          "why": "Art. 72 Abs. 3 Satz 1 Nr. 1 GG erlaubt Abweichungen beim Jagdwesen ohne das Recht der Jagdscheine. Für das Verhältnis der Gesetze gilt Satz 3."
         },
         {
           "id": "d",
-          "text": "Die Einsparung an Betriebskosten über die Lebensdauer einer Anlage, wie in der Begründung zum Gebäudeenergiegesetz.",
+          "text": "Die Abweichung ist nur mit Zustimmung aller Länder zulässig.",
           "correct": false,
-          "why": "Das GEG stellt solchen Einsparungen den Aufwand gegenüber. Die Einsparung selbst ist nicht der Erfüllungsaufwand."
+          "why": "Eine Zustimmung aller Länder ist nicht vorgesehen."
+        },
+        {
+          "id": "e",
+          "text": "Jede Abweichung bedarf einer Ermächtigung nach Art. 71 GG.",
+          "correct": false,
+          "why": "Art. 72 Abs. 3 GG ist eine eigene Abweichungsregel."
         }
       ],
-      "explain": "§ 2 Abs. 1 NKRG definiert den Erfüllungsaufwand als den gesamten messbaren Zeitaufwand und die Kosten aus der Befolgung einer bundesrechtlichen Vorschrift. Die Adressaten sind Bürgerinnen und Bürger, die Wirtschaft und die öffentliche Verwaltung. Die One in One out-Regel hängt an diesem Aufwand. Schätzungen dazu legt die Regierung dem Bundestag vor. Am Gebäudeenergiegesetz zeigt die Vorlesung, dass die Zahlen stark von Annahmen abhängen, besonders bei den behaupteten Einsparungen. Wer nur die Wirtschaft nennt, lässt zwei Adressaten weg."
+      "explain": "Art. 72 Abs. 3 Satz 1 Nr. 1 GG erlaubt Abweichungen beim Jagdwesen ohne das Recht der Jagdscheine. Für das Verhältnis der Gesetze gilt Satz 3."
     },
     {
-      "id": "q5",
-      "prompt": "Ein Land erlässt ein Gesetz ohne Gesetzgebungskompetenz. Inhaltlich verstößt es nicht gegen Grundrechte. Was folgt?",
+      "id": "exam-q5",
+      "prompt": "Eine Materie ist im Grundgesetz keinem Bundeskompetenztitel zugeordnet. Wer darf grundsätzlich Gesetze erlassen?",
       "options": [
         {
           "id": "a",
-          "text": "Das Gesetz ist materiell verfassungswidrig. Die falsche Ebene ist ein Inhaltsfehler.",
+          "text": "Bund und Länder jeweils nach Art. 73 GG.",
           "correct": false,
-          "why": "Materiell ist die sachlich-inhaltliche Zulässigkeit. Die fehlende Zuständigkeit gehört zu den formellen Voraussetzungen."
+          "why": "Art. 73 GG zählt Bundeskompetenzen auf."
         },
         {
           "id": "b",
-          "text": "Das Gesetz ist schon aus formellen Gründen verfassungswidrig und nichtig. Zuständigkeit ist eine formelle Voraussetzung.",
-          "correct": true,
-          "why": "Formell sind Verfahren, Zuständigkeit und Form. Ein verfassungswidriges Gesetz ist nichtig."
+          "text": "Der Bund nach Art. 31 GG.",
+          "correct": false,
+          "why": "Art. 31 GG regelt Normvorrang."
         },
         {
           "id": "c",
-          "text": "Die Behörde wendet das Gesetz an. Die Kompetenz wird erst geprüft, wenn der Bund klagt.",
+          "text": "Der Bund nach Art. 72 Abs. 1 GG.",
           "correct": false,
-          "why": "Klagt ein Bürger gegen eine Maßnahme auf dieser Norm, kann die Kompetenzfrage schon im Vollzug relevant werden."
+          "why": "Art. 72 Abs. 1 GG setzt einen Bundeskompetenztitel voraus."
         },
         {
           "id": "d",
-          "text": "Das Gesetz gilt, bis der Landtag es aufhebt. Nichtigkeit gibt es nur bei einem Grundrechtsverstoß.",
+          "text": "Die Länder nach Art. 70 Abs. 1 GG.",
+          "correct": true,
+          "why": "Art. 70 Abs. 1 GG enthält die Grundregel zugunsten der Länder. Bundeskompetenzen müssen sich aus dem Grundgesetz ergeben."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundesrat nach Art. 50 GG.",
           "correct": false,
-          "why": "Die Vorlesung nennt das verfassungswidrige Gesetz nichtig. Der Grundrechtsverstoß ist der materielle Fall, nicht der einzige."
+          "why": "Art. 50 GG regelt die Mitwirkung der Länder."
         }
       ],
-      "explain": "Formelle Voraussetzungen sind Verfahren, Zuständigkeit und Form. Materielle Voraussetzungen sind die sachlich-inhaltliche Zulässigkeit, etwa ein Grundrecht. Fehlt die Gesetzgebungskompetenz, ist das Gesetz formell verfassungswidrig, auch wenn der Inhalt sonst hält. Ein verfassungswidriges Gesetz ist nichtig. Im Vollzug wird das praktisch, wenn jemand gegen eine behördliche Maßnahme klagt, die auf dieser Norm beruht. Gesetzgebungskompetenz heißt hier Verbandskompetenz: welche Ebene mit Staatsqualität das Gesetz erlassen, ändern oder aufheben darf."
+      "explain": "Art. 70 Abs. 1 GG enthält die Grundregel zugunsten der Länder. Bundeskompetenzen müssen sich aus dem Grundgesetz ergeben."
     },
     {
-      "id": "q6",
-      "prompt": "Womit beginnt die Prüfung, wer ein Gesetz erlassen darf?",
+      "id": "exam-q6",
+      "prompt": "Ein Land erlässt ohne Gesetzgebungskompetenz ein Gesetz. Sein Inhalt ist grundrechtskonform. Welche Bewertung trifft zu?",
       "options": [
         {
           "id": "a",
-          "text": "Mit dem Bund als Regel. Die meisten Gesetze sind Bundesgesetze, also ist der Bund der Ausgangspunkt.",
+          "text": "Formell verfassungsgemäß wegen grundrechtskonformen Inhalts",
           "correct": false,
-          "why": "Dass die Praxis meist den Bund zeigt, folgt aus den Ausnahmen. Die rechtliche Grundregel bleibt Art. 70 Abs. 1 GG."
+          "why": "Der Inhalt heilt den Kompetenzmangel nicht."
         },
         {
           "id": "b",
-          "text": "Mit Art. 70 Abs. 1 GG: Die Länder haben das Recht der Gesetzgebung, soweit das Grundgesetz dem Bund die Befugnis nicht verleiht.",
-          "correct": true,
-          "why": "Das ist die Grundregel der Kompetenzverteilung. Bund und Ausnahmen prüfst du danach."
+          "text": "Bis zur Beanstandung durch den Bund formell verfassungsgemäß",
+          "correct": false,
+          "why": "Der Mangel hängt nicht von einer Beanstandung ab."
         },
         {
           "id": "c",
-          "text": "Mit Art. 72 Abs. 2 GG. Jede Materie braucht eine Erforderlichkeit für gleichwertige Lebensverhältnisse.",
-          "correct": false,
-          "why": "Art. 72 Abs. 2 GG gilt nur in der Bedingungs-Kompetenz, nicht als Start jeder Prüfung."
+          "text": "Formell verfassungswidrig wegen fehlender Kompetenz",
+          "correct": true,
+          "why": "Die Kompetenz gehört zur formellen Prüfung."
         },
         {
           "id": "d",
-          "text": "Mit Art. 73 GG als Liste der Länderkompetenzen.",
+          "text": "Materiell verfassungswidrig wegen fehlender Kompetenz",
           "correct": false,
-          "why": "Art. 73 GG ist ein Katalog der ausschließlichen Gesetzgebung des Bundes, nicht der Länder."
+          "why": "Die Zuständigkeit ist eine formelle Voraussetzung."
+        },
+        {
+          "id": "e",
+          "text": "Materiell verfassungsgemäß und deshalb insgesamt wirksam",
+          "correct": false,
+          "why": "Materielle Konformität heilt formelle Mängel nicht."
         }
       ],
-      "explain": "Art. 70 Abs. 1 GG ist der Start: die Länder sind zuständig, soweit das Grundgesetz dem Bund nichts verleiht. Die Antwort steht oft in Art. 70 bis 74 GG, aber nicht immer. Daneben gibt es Sonderregeln, etwa Art. 21 Abs. 5 GG zum Parteienrecht und Art. 105 GG zu Finanzmonopolen, Zöllen und Steuern, und ungeschriebene Kompetenzen. Dass die meisten Gesetze trotzdem vom Bund kommen, liegt an den Ausnahmen in Art. 71, 73 GG und Art. 72, 74 GG."
+      "explain": "Die Kompetenz gehört zur formellen Prüfung."
     },
     {
-      "id": "q7",
-      "prompt": "Die Staatsangehörigkeit steht im Katalog der ausschließlichen Gesetzgebung (Art. 73 GG). Ein Land erlässt dazu ein Gesetz. Ein Bundesgesetz ermächtigt das Land nicht. Was gilt?",
+      "id": "exam-q7",
+      "prompt": "Welches Normenpaar enthält außerhalb des Art. 73 GG ausschließliche Gesetzgebungszuweisungen an den Bund?",
       "options": [
         {
           "id": "a",
-          "text": "Das Land darf regeln, solange der Bund noch kein Gesetz erlassen hat.",
+          "text": "Art. 28 Abs. 2 und Art. 42 Abs. 2 GG.",
           "correct": false,
-          "why": "Soweit und solange ist die konkurrierende Gesetzgebung. Bei der ausschließlichen Kompetenz ist von vornherein nur der Bund zuständig."
+          "why": "Art. 28 Abs. 2 GG schützt Selbstverwaltung, Art. 42 Abs. 2 GG regelt Abstimmungen."
         },
         {
           "id": "b",
-          "text": "Nur der Bund ist zuständig (Art. 71 und Art. 73 GG). Die Länder dürfen nur gesetzgeben, wenn ein Bundesgesetz sie ausdrücklich ermächtigt (Art. 71 Abs. 1 GG).",
-          "correct": true,
-          "why": "Ausschließlich heißt Allein-Kompetenz des Bundes. Ohne ausdrückliche Ermächtigung bleibt das Land draußen."
+          "text": "Art. 70 Abs. 1 und Art. 83 GG.",
+          "correct": false,
+          "why": "Art. 70 Abs. 1 GG enthält die Ländergrundregel, Art. 83 GG den Vollzug."
         },
         {
           "id": "c",
-          "text": "Art. 72 Abs. 3 GG gibt den Ländern eine Abweichungskompetenz für jede Materie des Art. 73 GG.",
+          "text": "Art. 72 Abs. 1 und Art. 105 Abs. 2 GG.",
           "correct": false,
-          "why": "Die Abweichung steht in Art. 72 Abs. 3 GG und gilt für bestimmte konkurrierende Materien, nicht für den Katalog des Art. 73 GG."
+          "why": "Art. 72 Abs. 1 und Art. 105 Abs. 2 GG regeln konkurrierende Kompetenzen."
         },
         {
           "id": "d",
-          "text": "Art. 70 GG macht die Staatsangehörigkeit zu Länderrecht, weil sie nicht in Art. 74 GG steht.",
+          "text": "Art. 105 Abs. 1 und Art. 38 Abs. 3 GG.",
+          "correct": true,
+          "why": "Art. 105 Abs. 1 GG weist Zölle und Finanzmonopole ausschließlich dem Bund zu. Art. 38 Abs. 3 GG weist die nähere Regelung der Bundestagswahl einem Bundesgesetz zu."
+        },
+        {
+          "id": "e",
+          "text": "Art. 50 und Art. 51 Abs. 2 GG.",
           "correct": false,
-          "why": "Art. 73 GG verleiht die Materie dem Bund. Dann greift die Grundregel des Art. 70 GG nicht mehr zugunsten des Landes."
+          "why": "Art. 50 und 51 GG betreffen die Ländervertretung im Bundesrat."
         }
       ],
-      "explain": "Bei der ausschließlichen Gesetzgebung (Art. 71 und Art. 73 GG) ist allein der Bund zuständig. Er kann die Länder im Bundesgesetz ermächtigen. Die Folie zum Prüfungsweg nennt diese Ermächtigung Art. 71 Abs. 1 GG. Ohne sie ist ein Landesgesetz kompetenzwidrig. Im Auszug des Art. 73 GG stehen unter anderem die auswärtigen Angelegenheiten, die Staatsangehörigkeit, Pass-, Melde- und Ausweiswesen, die Währung und das Atomrecht. Straßenverkehr und Jagdwesen stehen nicht in diesem Katalog."
+      "explain": "Art. 105 Abs. 1 GG weist Zölle und Finanzmonopole ausschließlich dem Bund zu. Art. 38 Abs. 3 GG weist die nähere Regelung der Bundestagswahl einem Bundesgesetz zu."
     },
     {
-      "id": "q8",
-      "prompt": "Der Bund will das Straßenverkehrsrecht regeln. Die Vorlesung nennt das eine Bedingungs-Kompetenz. Was muss zusätzlich vorliegen?",
+      "id": "exam-q8",
+      "prompt": "Wann kommt eine Bundeskompetenz kraft Natur der Sache in Betracht?",
       "options": [
         {
           "id": "a",
-          "text": "Nichts weiter. Wie beim Bürgerlichen Recht darf der Bund ohne zusätzliche Voraussetzung gesetzgeben.",
+          "text": "Wenn der Bund die Durchführung finanziert.",
           "correct": false,
-          "why": "Bürgerliches Recht, Arbeitsrecht und Flüchtlingsrecht sind die bedingungslose Kompetenz (Art. 72 Abs. 1, Art. 74 GG). Straßenverkehr ist es nicht."
+          "why": "Die Finanzierung begründet keine Gesetzgebungskompetenz."
         },
         {
           "id": "b",
-          "text": "Eine bundesgesetzliche Regelung muss erforderlich sein, um gleichwertige Lebensverhältnisse herzustellen oder die Rechts- oder Wirtschaftseinheit zu wahren (Art. 72 Abs. 2 GG).",
-          "correct": true,
-          "why": "Das ist die Bedingungs-Kompetenz nach Art. 72 Abs. 2 und Art. 74 GG. Straßenverkehr steht in dieser Gruppe."
+          "text": "Wenn mehrere Länder dieselbe Regelung bevorzugen.",
+          "correct": false,
+          "why": "Der Wunsch der Länder überträgt keine Kompetenz."
         },
         {
           "id": "c",
-          "text": "Die Länder müssen den Bund vorher ermächtigen.",
-          "correct": false,
-          "why": "Eine Ermächtigung der Länder durch den Bund gibt es bei der ausschließlichen Kompetenz, und sie läuft in die andere Richtung."
+          "text": "Wenn die Materie begriffsnotwendig eine einheitliche Bundesregelung verlangt.",
+          "correct": true,
+          "why": "Bloße Zweckmäßigkeit genügt nicht."
         },
         {
           "id": "d",
-          "text": "Straßenverkehr ist ausschließliche Bundeskompetenz nach Art. 73 GG. Eine Erforderlichkeit gibt es dort nicht.",
+          "text": "Wenn der Bundesrat eine Landesregelung ablehnt.",
           "correct": false,
-          "why": "Die Vorlesung stellt Straßenverkehr zur konkurrierenden Bedingungs-Kompetenz, nicht in den Allein-Katalog des Art. 73 GG."
+          "why": "Eine Ablehnung schafft keinen Kompetenztitel."
+        },
+        {
+          "id": "e",
+          "text": "Wenn eine Bundesregelung die Verwaltungskosten senkt.",
+          "correct": false,
+          "why": "Kostenersparnis begründet keine Kompetenz."
         }
       ],
-      "explain": "Die konkurrierende Gesetzgebung hat in der Vorlesung drei Varianten. Die Bedingungs-Kompetenz (Art. 72 Abs. 2, Art. 74 GG) erlaubt dem Bund ein Gesetz nur, soweit es für gleichwertige Lebensverhältnisse oder für die Rechts- oder Wirtschaftseinheit erforderlich ist. Beispiele: Teile des Ausländer- und Wirtschaftsrechts, Krankenhaus-, Lebensmittel-, Tierschutz- und Straßenverkehrsrecht. Die bedingungslose Kompetenz (Art. 72 Abs. 1, Art. 74 GG) braucht diese Hürde nicht, etwa beim Bürgerlichen Recht. Die Abweichungs-Kompetenz (Art. 72 Abs. 3 GG) ist die dritte Variante."
+      "explain": "Bloße Zweckmäßigkeit genügt nicht."
     },
     {
-      "id": "q9",
-      "prompt": "§ 33a Abs. 1 Nr. 2 und 3 Nds. SOG in der Fassung vom 11.12.2003 erlaubte Telekommunikationsüberwachung zur Verfolgung von Straftaten. Das BVerfG hielt das für kompetenzwidrig (Urt. v. 27.07.2005 – 1 BvR 668/04). Warum?",
+      "id": "exam-q9",
+      "prompt": "Der Bund hat eine Materie der konkurrierenden Gesetzgebung teilweise geregelt. Welche Aussage gilt grundsätzlich für die Länder?",
       "options": [
         {
           "id": "a",
-          "text": "Schon das Bestehen der StPO sperrt jedes Landesrecht zur Überwachung, auch wo die StPO die Frage nicht abschließend regelt.",
+          "text": "Die Länder benötigen eine Ermächtigung nach Art. 71 GG.",
           "correct": false,
-          "why": "Eine sachliche Sperre braucht die abschließende Reichweite. Nicht jedes Bundesgesetz verdrängt jede Landesregel zum selben Wort."
+          "why": "Art. 71 GG ist hier nicht einschlägig."
         },
         {
           "id": "b",
-          "text": "Die StPO regelt die Telekommunikationsüberwachung zur Strafverfolgung abschließend. Das ist eine sachliche Kompetenzsperre.",
-          "correct": true,
-          "why": "Das Bundesrecht deckt diese Materie abschließend. Das Land durfte daneben keine eigene Verfolgungsbefugnis schaffen."
+          "text": "Die Länder dürfen Bundesrecht stets widersprechen.",
+          "correct": false,
+          "why": "Abweichungen sind nur unter besonderen Voraussetzungen möglich."
         },
         {
           "id": "c",
-          "text": "Landespolizeirecht ist ausschließliche Bundeskompetenz nach Art. 73 GG. Das Nds. SOG war deshalb von Anfang an unzulässig.",
+          "text": "Die Länder verlieren ihre Kompetenz erst nach Zustimmung des Bundesrates.",
           "correct": false,
-          "why": "Die Länder haben die Polizei nach Art. 70 GG, Gesetz ist das NPOG. Der Bund hat dazu nur einzelne Titel, etwa Art. 73 Abs. 1 Nr. 10 GG."
+          "why": "Die Kompetenz hängt nicht von einem Bundesratsbeschluss ab."
         },
         {
           "id": "d",
-          "text": "Das Gesetz ist materiell verfassungswidrig, weil Überwachung immer ein Grundrecht bricht. Die Kompetenz ist egal.",
+          "text": "Jede Teilregelung sperrt stets die gesamte Materie.",
           "correct": false,
-          "why": "Das BVerfG stützt dieses Beispiel auf die abschließende StPO, also auf die Kompetenz, nicht auf einen pauschalen Grundrechtsverstoß."
+          "why": "Eine Teilregelung sperrt nur im Umfang der Ausübung."
+        },
+        {
+          "id": "e",
+          "text": "Sie dürfen regeln, soweit der Bund seine Kompetenz nicht ausgeübt hat.",
+          "correct": true,
+          "why": "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung."
         }
       ],
-      "explain": "Hat der Bund ein Gesetz erlassen, liest du das Wort „soweit“. Ist das Bundesrecht nicht abschließend, darf das Land noch ergänzen. Ist es abschließend, liegt eine sachliche Kompetenzsperre vor. So beim Nds. SOG: die StPO regelt die Telekommunikationsüberwachung zur Strafverfolgung abschließend. „Solange“ in Art. 72 Abs. 1 GG ist die andere Sperre, die zeitliche: sie dauert, solange das Bundesgesetz besteht. Die beiden Sperren tauschst du in der Klausur nicht."
+      "explain": "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung."
     },
     {
-      "id": "q10",
-      "prompt": "Ein Land will die Nationalhymne durch Landesgesetz festlegen. Welche Kompetenz nennt die Vorlesung?",
+      "id": "exam-q10",
+      "prompt": "Bundes- und Landesgesetz weichen im Bereich des Art. 72 Abs. 3 GG voneinander ab. Welche Regel gilt im Verhältnis beider Gesetze?",
       "options": [
         {
           "id": "a",
-          "text": "Annexkompetenz des Bundes, weil die Hymne eine Nebenfrage des Straßenverkehrsrechts ist.",
-          "correct": false,
-          "why": "Annex heißt: eine schon bestehende Bundeskompetenz zieht eine sachlich dazugehörige Materie mit. Die Hymne hängt nicht am Straßenverkehr."
+          "text": "Das jeweils spätere Gesetz geht vor.",
+          "correct": true,
+          "why": "Art. 72 Abs. 3 Satz 3 GG ordnet in diesen Bereichen den Vorrang des jeweils späteren Gesetzes an."
         },
         {
           "id": "b",
-          "text": "Kompetenz kraft Natur der Sache beim Bund. Für Bundesflagge, Bundeswappen und Nationalhymne ist nur ein Bundesgesetz sinnvoll.",
-          "correct": true,
-          "why": "Das ist die ungeschriebene Bundeskompetenz, wenn die Sache ein einheitliches Bundesgesetz verlangt."
+          "text": "Landesrecht geht stets vor.",
+          "correct": false,
+          "why": "Auch das Landesgesetz kann später sein."
         },
         {
           "id": "c",
-          "text": "Art. 70 GG gibt das Recht dem Land, weil Art. 73 GG die Hymne nicht auflistet.",
+          "text": "Die ältere Regelung bleibt maßgeblich.",
           "correct": false,
-          "why": "Fehlt ein Katalogtitel, prüfst du noch die ungeschriebenen Kompetenzen. Hier ist ein Landesgesetz gerade nicht sinnvoll."
+          "why": "Maßgeblich ist die zeitliche Reihenfolge zugunsten des späteren Gesetzes."
         },
         {
           "id": "d",
-          "text": "Abweichungskompetenz nach Art. 72 Abs. 3 GG. Das spätere Landesgesetz geht vor.",
+          "text": "Der Bundesrat entscheidet über den Vorrang.",
           "correct": false,
-          "why": "Abweichen darf das Land nur in den Bereichen des Art. 72 Abs. 3 GG. Die Nationalhymne steht dort nicht."
+          "why": "Der Vorrang folgt aus dem Grundgesetz."
+        },
+        {
+          "id": "e",
+          "text": "Bundesrecht geht ausnahmslos vor.",
+          "correct": false,
+          "why": "Art. 72 Abs. 3 Satz 3 GG enthält eine Sonderregel."
         }
       ],
-      "explain": "Ungeschriebene Gesetzgebungskompetenz des Bundes hat zwei Gestalten. Kraft Natur der Sache, wenn nur ein Bundesgesetz sinnvoll ist: Flagge, Wappen, Hymne. Als Annex oder wegen Sachzusammenhangs, wenn der Bund eine Materie schon regeln darf und eine andere Frage sachlich dazugehört, etwa Wahlwerbung im Rundfunk wegen des Parteienrechts oder Werbeanlagen an Straßen wegen des Straßenverkehrsrechts. Trifft keines von beiden zu, bleibt es beim Land. Die Mitregelung muss sachlich dazugehören."
-    },
-    {
-      "id": "q11",
-      "prompt": "Der Bundestag erlässt ein Vereinsgesetz. Ein Land hält es für verfassungswidrig, weil nicht dargelegt wurde, dass die Herstellung gleichwertiger Lebensverhältnisse im Bundesgebiet oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse eine bundesgesetzliche Regelung erforderlich macht. Welche Norm trifft diese Rüge?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Art. 71 GG. Vereinsrecht ist ausschließliche Bundeskompetenz und braucht keine Erforderlichkeit.",
-          "correct": false,
-          "why": "Die Rüge benutzt die Formel der Erforderlichkeit. Die steht nicht bei der Allein-Kompetenz des Art. 71 GG."
-        },
-        {
-          "id": "b",
-          "text": "Art. 72 Abs. 2 GG. Das ist die Erforderlichkeit der Bedingungs-Kompetenz.",
-          "correct": true,
-          "why": "Gleichwertige Lebensverhältnisse und Rechts- oder Wirtschaftseinheit sind die Gründe, unter denen der Bund in dieser Variante gesetzgeben darf."
-        },
-        {
-          "id": "c",
-          "text": "Art. 70 Abs. 1 GG. Das Land rügt, dass der Bund überhaupt ein Gesetz erlassen hat.",
-          "correct": false,
-          "why": "Art. 70 Abs. 1 GG ist die Grundregel. Die Rüge setzt voraus, dass eine Bundeskompetenz nur bei Erforderlichkeit besteht."
-        },
-        {
-          "id": "d",
-          "text": "Art. 72 Abs. 3 GG. Das Land will vom Vereinsgesetz abweichen.",
-          "correct": false,
-          "why": "Abweichung ist eine andere Variante. Der Text des Landes spricht von Erforderlichkeit, nicht von einem späteren Landesgesetz."
-        }
-      ],
-      "explain": "Aufgabe 11 legt die Formel auf den Tisch, ohne den Artikel zu nennen. Du erkennst sie aus der Bedingungs-Kompetenz: Art. 72 Abs. 2 GG. Der Bund darf dort nur gesetzgeben, wenn und soweit die Herstellung gleichwertiger Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit eine bundesgesetzliche Regelung erforderlich macht. Die Rüge des Landes zielt darauf, dass diese Erforderlichkeit im Zusammenhang mit dem Erlass nicht dargelegt wurde. Beim Bürgerlichen Recht wäre das die falsche Hürde, weil dort die bedingungslose Kompetenz gilt."
-    },
-    {
-      "id": "q12",
-      "prompt": "Der Landtag erlässt ein Jagdgesetz. Ein Jäger hält es für verfassungswidrig, weil der Bund von seiner Kompetenz für das Jagdwesen aus Art. 74 Abs. 1 Nr. 28 GG abschließend Gebrauch gemacht habe. Was gilt für die Abweichung?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Der Jäger hat in jedem Fall recht. Abschließendes Bundesrecht sperrt das Land. Art. 31 GG kennt hier keine Ausnahme.",
-          "correct": false,
-          "why": "Bei der Abweichungskompetenz gilt nicht pauschal „Bundesrecht bricht Landesrecht“. Art. 72 Abs. 3 S. 3 GG stellt auf das spätere Gesetz ab."
-        },
-        {
-          "id": "b",
-          "text": "Für das Jagdwesen, ausgenommen das Recht der Jagdscheine, dürfen die Länder nach Art. 72 Abs. 3 S. 1 Nr. 1 GG vom Bundesjagdgesetz abweichen. Es gilt das spätere Gesetz (Art. 72 Abs. 3 S. 3 GG).",
-          "correct": true,
-          "why": "Jagdwesen ist konkurrierend und abweichungsfähig. Die Jagdscheine nimmt die Norm von der Abweichung aus."
-        },
-        {
-          "id": "c",
-          "text": "Jagdwesen ist ausschließliche Bundeskompetenz. Jedes Landes-Jagdgesetz ist kompetenzwidrig.",
-          "correct": false,
-          "why": "Art. 74 Abs. 1 Nr. 28 GG ist konkurrierende Gesetzgebung. Ausschließlich wäre ein Titel des Art. 73 GG."
-        },
-        {
-          "id": "d",
-          "text": "Die Länder dürfen auch das Recht der Jagdscheine abweichend regeln. Die Ausnahme betrifft nur die Raumordnung.",
-          "correct": false,
-          "why": "Art. 72 Abs. 3 S. 1 Nr. 1 GG nimmt das Recht der Jagdscheine ausdrücklich aus. Raumordnung ist ein weiteres Beispiel, keine Ersatzausnahme."
-        }
-      ],
-      "explain": "Das Jagdwesen fällt unter Art. 74 Abs. 1 Nr. 28 GG, also unter die konkurrierende Gesetzgebung. Hat der Bund abschließend geregelt, scheitert ein widersprechendes Landesgesetz sonst an der sachlichen Kompetenzsperre. Beim Jagdwesen kommt Art. 72 Abs. 3 S. 1 Nr. 1 GG dazu: die Länder dürfen abweichen, das Recht der Jagdscheine aber nicht. Erlassen Bund und Land nacheinander Regeln, gilt nach Art. 72 Abs. 3 S. 3 GG das spätere Gesetz. Dieselbe Abweichungsgruppe nennt die Vorlesung noch für Raumordnung sowie für Hochschulzulassung und Hochschulabschlüsse. Den Jäger prüfst du also nicht mit Art. 31 GG als automatischem Vorrang des Bundes."
+      "explain": "Art. 72 Abs. 3 Satz 3 GG ordnet in diesen Bereichen den Vorrang des jeweils späteren Gesetzes an."
     }
   ]
 }

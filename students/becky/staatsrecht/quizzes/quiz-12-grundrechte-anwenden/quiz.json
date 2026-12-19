@@ -1,0 +1,635 @@
+{
+  "id": "staatsrecht-12",
+  "title": "Grundrechte anwenden",
+  "questions": [
+    {
+      "id": "exam-q1",
+      "prompt": "Eine Behörde untersagt einer Person eine öffentliche Meinungsäußerung. Welche Prüfungsfolge ist bei einem klassischen Freiheitseingriff sachgerecht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rechtfertigung, Schutzbereich und anschließend Gesetzeszweck.",
+          "correct": false,
+          "why": "Die Zuständigkeit eines Gerichts ersetzt die Grundrechtsprüfung nicht."
+        },
+        {
+          "id": "b",
+          "text": "Schutzbereich, Eingriff und verfassungsrechtliche Rechtfertigung.",
+          "correct": true,
+          "why": "Zunächst sind persönlicher und sachlicher Schutzbereich zu prüfen, dann Eingriff und Rechtfertigung."
+        },
+        {
+          "id": "c",
+          "text": "Eingriff, Zuständigkeit des Gerichts und Verfassungsänderung.",
+          "correct": false,
+          "why": "Die Rechtfertigung folgt auf Schutzbereich und Eingriff."
+        },
+        {
+          "id": "d",
+          "text": "Schutzbereich, Verfassungsänderung und anschließend Rechtsweg.",
+          "correct": false,
+          "why": "Der Rechtsweg ist ein eigenständiges Zulässigkeitsthema."
+        },
+        {
+          "id": "e",
+          "text": "Schutzbereich, Rechtsweg und anschließend demokratische Legitimation.",
+          "correct": false,
+          "why": "Die Rechtfertigung wird nach dem Eingriff geprüft."
+        }
+      ],
+      "explain": "Zunächst sind persönlicher und sachlicher Schutzbereich zu prüfen, dann Eingriff und Rechtfertigung."
+    },
+    {
+      "id": "exam-q2",
+      "prompt": "Welche Frage betrifft den personellen Schutzbereich eines Grundrechts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ob ein milderes Mittel denselben Zweck gleich wirksam erreichen könnte.",
+          "correct": false,
+          "why": "Ein milderes Mittel wird bei der Erforderlichkeit geprüft."
+        },
+        {
+          "id": "b",
+          "text": "Ob die betroffene Person Trägerin des Grundrechts sein kann.",
+          "correct": true,
+          "why": "Der personale Schutzbereich betrifft das Wer. Der sachliche Schutzbereich betrifft das geschützte Gut oder Verhalten."
+        },
+        {
+          "id": "c",
+          "text": "Ob die staatliche Maßnahme einen legitimen Zweck verfolgt.",
+          "correct": false,
+          "why": "Die Zweckprüfung gehört zur Rechtfertigung."
+        },
+        {
+          "id": "d",
+          "text": "Ob die konkrete Handlung von der geschützten Freiheit erfasst ist.",
+          "correct": false,
+          "why": "Die sachliche Reichweite betrifft das geschützte Verhalten."
+        },
+        {
+          "id": "e",
+          "text": "Ob die Maßnahme zur Zweckerreichung geeignet ist.",
+          "correct": false,
+          "why": "Die Geeignetheit ist Teil der Verhältnismäßigkeit."
+        }
+      ],
+      "explain": "Der personale Schutzbereich betrifft das Wer. Der sachliche Schutzbereich betrifft das geschützte Gut oder Verhalten."
+    },
+    {
+      "id": "exam-q3",
+      "prompt": "Welche Aussage zu inländischen juristischen Personen trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie sind grundrechtsfähig, soweit ihre Mitglieder deutsche Staatsangehörige sind.",
+          "correct": false,
+          "why": "Art. 19 Abs. 3 GG stellt auf die wesensmäßige Anwendbarkeit ab."
+        },
+        {
+          "id": "b",
+          "text": "Sie sind grundrechtsfähig, soweit die betroffenen Rechte natürliche Personen schützen.",
+          "correct": false,
+          "why": "Der Schutz natürlicher Personen ist gerade ein Grund für fehlende Anwendbarkeit."
+        },
+        {
+          "id": "c",
+          "text": "Sie sind grundrechtsfähig, soweit sie öffentliche Aufgaben für den Staat erfüllen.",
+          "correct": false,
+          "why": "Staatliche Aufgabenerfüllung begründet grundsätzlich keine Grundrechtsfähigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Sie sind grundrechtsfähig, soweit sie ihren Sitz außerhalb Deutschlands haben.",
+          "correct": false,
+          "why": "Art. 19 Abs. 3 GG nennt inländische juristische Personen."
+        },
+        {
+          "id": "e",
+          "text": "Sie sind grundrechtsfähig, soweit das Grundrecht seinem Wesen nach anwendbar ist.",
+          "correct": true,
+          "why": "Art. 19 Abs. 3 GG enthält die Wesensregel. Menschenwürde setzt menschliches Dasein voraus."
+        }
+      ],
+      "explain": "Art. 19 Abs. 3 GG enthält die Wesensregel. Menschenwürde setzt menschliches Dasein voraus."
+    },
+    {
+      "id": "exam-q4",
+      "prompt": "Ein Zivilgericht entscheidet über einen Streit zwischen Privaten. Welche Wirkung können Grundrechte entfalten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie verpflichten beide Parteien stets unmittelbar wie eine Behörde.",
+          "correct": false,
+          "why": "Private sind grundsätzlich nicht wie staatliche Organe unmittelbar gebunden."
+        },
+        {
+          "id": "b",
+          "text": "Sie ersetzen die einschlägigen Vorschriften des Privatrechts unmittelbar.",
+          "correct": false,
+          "why": "Die einschlägigen Privatrechtsnormen bleiben anwendbar."
+        },
+        {
+          "id": "c",
+          "text": "Sie bindet den Gesetzgeber unmittelbar, Gerichte dagegen nur mittelbar.",
+          "correct": false,
+          "why": "Gerichte sind selbst unmittelbar an Grundrechte gebunden."
+        },
+        {
+          "id": "d",
+          "text": "Sie wirken über die gerichtliche Auslegung des Privatrechts mittelbar.",
+          "correct": true,
+          "why": "Die mittelbare Drittwirkung folgt aus der Bedeutung der Grundrechte für die gesamte Rechtsordnung. Gerichte sind selbst nach Art. 1 Abs. 3 GG gebunden."
+        },
+        {
+          "id": "e",
+          "text": "Sie bleiben bei privatrechtlichen Streitigkeiten vollständig außer Betracht.",
+          "correct": false,
+          "why": "Grundrechte wirken über die Auslegung des Privatrechts auch auf private Streitigkeiten."
+        }
+      ],
+      "explain": "Die mittelbare Drittwirkung folgt aus der Bedeutung der Grundrechte für die gesamte Rechtsordnung. Gerichte sind selbst nach Art. 1 Abs. 3 GG gebunden."
+    },
+    {
+      "id": "exam-q5",
+      "prompt": "Eine Behörde veröffentlicht eine Warnung, die den Absatz eines Betriebs erheblich beeinträchtigt. Welche Aussage ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine öffentliche Warnung ist wegen ihrer Informationsform stets grundrechtsneutral.",
+          "correct": false,
+          "why": "Auch Informationen können grundrechtlich relevant sein."
+        },
+        {
+          "id": "b",
+          "text": "Eine staatliche Warnung ist nur bei falschen Tatsachenbehauptungen grundrechtlich relevant.",
+          "correct": false,
+          "why": "Auch zutreffende Informationen können grundrechtlich relevant sein."
+        },
+        {
+          "id": "c",
+          "text": "Wirtschaftliche Folgen staatlicher Information sind immer rechtswidrig.",
+          "correct": false,
+          "why": "Grundrechtliche Relevanz bedeutet noch keine Rechtswidrigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Ein Eingriff liegt nur bei einem förmlichen Verbot gegenüber dem Betrieb vor.",
+          "correct": false,
+          "why": "Der Eingriff kann auch faktisch oder mittelbar erfolgen."
+        },
+        {
+          "id": "e",
+          "text": "Auch mittelbare oder tatsächliche Beeinträchtigungen können als Grundrechtseingriff relevant sein.",
+          "correct": true,
+          "why": "Der moderne Eingriffsbegriff kann auch mittelbare und faktische Wirkungen erfassen. Zurechnung und Intensität sind im Einzelfall zu prüfen."
+        }
+      ],
+      "explain": "Der moderne Eingriffsbegriff kann auch mittelbare und faktische Wirkungen erfassen. Zurechnung und Intensität sind im Einzelfall zu prüfen."
+    },
+    {
+      "id": "exam-q6",
+      "prompt": "Eine Person stimmt einer Untersuchung nach verständlicher Aufklärung freiwillig zu. Welche Aussage ist zutreffend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Einwilligung schließt bei jedem Grundrecht eine spätere Prüfung aus.",
+          "correct": false,
+          "why": "Die Wirkung einer Einwilligung hängt vom betroffenen Grundrecht ab."
+        },
+        {
+          "id": "b",
+          "text": "Eine Einwilligung bleibt auch bei fehlender Aufklärung stets in vollem Umfang wirksam.",
+          "correct": false,
+          "why": "Fehlende Aufklärung kann die Einwilligung unwirksam machen."
+        },
+        {
+          "id": "c",
+          "text": "Eine Einwilligung kann fehlende Freiwilligkeit durch eine schriftliche Erklärung ersetzen.",
+          "correct": false,
+          "why": "Schriftform ersetzt Freiwilligkeit nicht."
+        },
+        {
+          "id": "d",
+          "text": "Eine wirksame Einwilligung kann bei einem verfügbaren Schutz einen Eingriff ausschließen.",
+          "correct": true,
+          "why": "Einwilligungsfähigkeit, Freiwilligkeit, Kenntnis und Disponibilität sind entscheidend. Die genaue Einordnung hängt vom Grundrecht ab."
+        },
+        {
+          "id": "e",
+          "text": "Eine wirksame Einwilligung setzt bei jedem Grundrecht eine richterliche Genehmigung voraus.",
+          "correct": false,
+          "why": "Eine richterliche Genehmigung ist nicht generell erforderlich."
+        }
+      ],
+      "explain": "Einwilligungsfähigkeit, Freiwilligkeit, Kenntnis und Disponibilität sind entscheidend. Die genaue Einordnung hängt vom Grundrecht ab."
+    },
+    {
+      "id": "exam-q7",
+      "prompt": "Ein vorbehaltlos gewährleistetes Grundrecht kollidiert mit einem anderen Verfassungsgut. Welche Aussage trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Verwaltungsvorschrift kann den fehlenden Gesetzesvorbehalt selbstständig ersetzen.",
+          "correct": false,
+          "why": "Eine Verwaltungsvorschrift schafft keine eigenständige Schranke."
+        },
+        {
+          "id": "b",
+          "text": "Kollidierendes Verfassungsrecht kann eine verhältnismäßige Begrenzung rechtfertigen.",
+          "correct": true,
+          "why": "Verfassungsimmanente Schranken beruhen auf kollidierendem Verfassungsrecht. Die Begrenzung muss insbesondere verhältnismäßig sein."
+        },
+        {
+          "id": "c",
+          "text": "Ein einfaches Gesetz kann ohne verfassungsrechtlichen Bezug jede Begrenzung rechtfertigen.",
+          "correct": false,
+          "why": "Ein einfaches Gesetz braucht einen Bezug zu kollidierendem Verfassungsrecht."
+        },
+        {
+          "id": "d",
+          "text": "Ein vorbehaltloses Grundrecht kann bei keinem Konflikt mit anderem Verfassungsrecht begrenzt werden.",
+          "correct": false,
+          "why": "Kollidierendes Verfassungsrecht kann eine Begrenzung erlauben."
+        },
+        {
+          "id": "e",
+          "text": "Ein öffentliches Interesse hat bei jeder Kollision mit einem vorbehaltlosen Grundrecht Vorrang.",
+          "correct": false,
+          "why": "Ein öffentliches Interesse hat nicht pauschal Vorrang."
+        }
+      ],
+      "explain": "Verfassungsimmanente Schranken beruhen auf kollidierendem Verfassungsrecht. Die Begrenzung muss insbesondere verhältnismäßig sein."
+    },
+    {
+      "id": "exam-q8",
+      "prompt": "Zwei Maßnahmen erreichen denselben legitimen Zweck gleich gut. Eine greift weniger stark in das Grundrecht ein. Was folgt grundsätzlich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beide Maßnahmen sind wegen gleicher Wirksamkeit angemessen.",
+          "correct": false,
+          "why": "Gleiche Wirksamkeit entscheidet noch nicht über die Angemessenheit."
+        },
+        {
+          "id": "b",
+          "text": "Die stärker belastende Maßnahme ist bereits ungeeignet.",
+          "correct": false,
+          "why": "Die stärker belastende Maßnahme kann durchaus geeignet sein."
+        },
+        {
+          "id": "c",
+          "text": "Die stärker belastende Maßnahme ist nicht erforderlich.",
+          "correct": true,
+          "why": "Erforderlichkeit verlangt das Fehlen eines gleich wirksamen, milderen Mittels."
+        },
+        {
+          "id": "d",
+          "text": "Die stärker belastende Maßnahme ist erforderlich, sobald sie gesetzlich vorgesehen ist.",
+          "correct": false,
+          "why": "Eine gesetzliche Regelung ersetzt die Erforderlichkeitsprüfung nicht."
+        },
+        {
+          "id": "e",
+          "text": "Der Zweck verliert durch die mildere Maßnahme seine Legitimität.",
+          "correct": false,
+          "why": "Der legitime Zweck bleibt durch ein milderes Mittel unberührt."
+        }
+      ],
+      "explain": "Erforderlichkeit verlangt das Fehlen eines gleich wirksamen, milderen Mittels."
+    },
+    {
+      "id": "exam-q9",
+      "prompt": "Eine Maßnahme ist geeignet und erforderlich, belastet die Betroffenen aber außer Verhältnis zum Zweck. Welche Prüfung scheitert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Angemessenheit.",
+          "correct": true,
+          "why": "Die Angemessenheit verlangt eine Abwägung zwischen Eingriffsgewicht und Bedeutung des verfolgten Zwecks."
+        },
+        {
+          "id": "b",
+          "text": "Der personelle Schutzbereich.",
+          "correct": false,
+          "why": "Der personelle Schutzbereich betrifft die Grundrechtsberechtigung."
+        },
+        {
+          "id": "c",
+          "text": "Die Erforderlichkeit, weil die Maßnahme eine Belastung verursacht.",
+          "correct": false,
+          "why": "Die Belastung allein lässt die Erforderlichkeit unberührt."
+        },
+        {
+          "id": "d",
+          "text": "Die Erforderlichkeit.",
+          "correct": false,
+          "why": "Die Erforderlichkeit ist nach der Fallannahme gegeben."
+        },
+        {
+          "id": "e",
+          "text": "Die Geeignetheit.",
+          "correct": false,
+          "why": "Die Geeignetheit ist nach der Fallannahme gegeben."
+        }
+      ],
+      "explain": "Die Angemessenheit verlangt eine Abwägung zwischen Eingriffsgewicht und Bedeutung des verfolgten Zwecks."
+    },
+    {
+      "id": "exam-q10",
+      "prompt": "Welche Aussage bezeichnet eine grundrechtliche Schutzpflicht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Staat muss ausschließlich eigene Eingriffe in die geschützte Freiheit unterlassen.",
+          "correct": false,
+          "why": "Das Unterlassen eigener Eingriffe beschreibt die Abwehrfunktion."
+        },
+        {
+          "id": "b",
+          "text": "Der Staat muss jede von Betroffenen gewünschte Leistung in gleicher Höhe bereitstellen.",
+          "correct": false,
+          "why": "Die Bereitstellung gewünschter Leistungen ist nicht generell geschuldet."
+        },
+        {
+          "id": "c",
+          "text": "Der Staat muss grundrechtlich geschützte Güter vor bestimmten Gefährdungen, etwa durch Private, angemessen schützen.",
+          "correct": true,
+          "why": "Schutzpflichten verpflichten den Staat zum angemessenen Schutz, etwa vor Übergriffen Dritter. Bei der Wahl der Mittel besteht regelmäßig Spielraum."
+        },
+        {
+          "id": "d",
+          "text": "Der Staat muss bei Gefahren stets genau die von Betroffenen verlangte Maßnahme ergreifen.",
+          "correct": false,
+          "why": "Bei der Wahl der Schutzmittel besteht regelmäßig Spielraum."
+        },
+        {
+          "id": "e",
+          "text": "Der Staat muss jede Gefährdung geschützter Güter unabhängig von den Umständen vollständig beseitigen.",
+          "correct": false,
+          "why": "Angemessener Schutz ist geschuldet, vollständige Gefahrenbeseitigung regelmäßig nicht."
+        }
+      ],
+      "explain": "Schutzpflichten verpflichten den Staat zum angemessenen Schutz, etwa vor Übergriffen Dritter. Bei der Wahl der Mittel besteht regelmäßig Spielraum."
+    },
+    {
+      "id": "exam-q11",
+      "prompt": "Welche Aussage über grundrechtliche Schutzpflichten ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bei der Wahl geeigneter Schutzmaßnahmen besteht regelmäßig Spielraum.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Bei der Wahl der Schutzmittel besteht regelmäßig Spielraum."
+        },
+        {
+          "id": "b",
+          "text": "Der Staat muss jede Gefahr für ein geschütztes Gut vollständig ausschließen.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher auszuwählen. Schutzpflichten verlangen angemessenen Schutz. Eine vollständige Beseitigung jeder Gefahr ist regelmäßig nicht geschuldet."
+        },
+        {
+          "id": "c",
+          "text": "Der Staat muss ein angemessenes Schutzniveau gewährleisten.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Ein angemessenes Schutzniveau ist erforderlich."
+        },
+        {
+          "id": "d",
+          "text": "Schutzpflichten können sich etwa auf Gefährdungen durch Private beziehen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Gefährdungen durch Private können eine Schutzpflicht auslösen."
+        },
+        {
+          "id": "e",
+          "text": "Schutzpflichten beruhen auf der objektivrechtlichen Bedeutung von Grundrechten.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Schutzpflichten sind in der objektivrechtlichen Bedeutung der Grundrechte begründet."
+        }
+      ],
+      "explain": "Schutzpflichten verlangen angemessenen Schutz. Eine vollständige Beseitigung jeder Gefahr ist regelmäßig nicht geschuldet."
+    },
+    {
+      "id": "exam-q12",
+      "prompt": "Welche Aussage zur institutionellen Garantie trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie schützt den Kern bestimmter rechtlich ausgestalteter Einrichtungen wie Ehe und Familie.",
+          "correct": true,
+          "why": "Institutionelle Garantien sichern etwa Ehe und Familie in ihrer verfassungsrechtlichen Bedeutung."
+        },
+        {
+          "id": "b",
+          "text": "Sie schützt die unveränderte Ausgestaltung jeder historisch bestehenden Einrichtung.",
+          "correct": false,
+          "why": "Die konkrete Ausgestaltung darf sich ändern."
+        },
+        {
+          "id": "c",
+          "text": "Sie schützt staatliche Einrichtungen vor jeder organisatorischen Veränderung.",
+          "correct": false,
+          "why": "Die Garantie schützt den Kern bestimmter Einrichtungen."
+        },
+        {
+          "id": "d",
+          "text": "Sie schützt jede private Einrichtung vor staatlicher gesetzlicher Regelung.",
+          "correct": false,
+          "why": "Nicht jede private Einrichtung ist institutionell garantiert."
+        },
+        {
+          "id": "e",
+          "text": "Sie schützt individuelle Zahlungsansprüche unabhängig von der gesetzlichen Ausgestaltung.",
+          "correct": false,
+          "why": "Individuelle Zahlungsansprüche sind keine institutionelle Garantie."
+        }
+      ],
+      "explain": "Institutionelle Garantien sichern etwa Ehe und Familie in ihrer verfassungsrechtlichen Bedeutung."
+    },
+    {
+      "id": "exam-q13",
+      "prompt": "Welche Zuordnung von Grundrechten zu ihrer hauptsächlichen Schutzrichtung ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 5 Abs. 1 GG ist ein Justizrecht, Art. 3 Abs. 1 GG ein Freiheitsrecht.",
+          "correct": false,
+          "why": "Art. 5 Abs. 1 GG ist kein Justizrecht und Art. 3 Abs. 1 GG kein Freiheitsrecht."
+        },
+        {
+          "id": "b",
+          "text": "Art. 5 Abs. 1 GG ist ein Justizrecht, Art. 3 Abs. 1 GG ein Gleichheitsrecht.",
+          "correct": false,
+          "why": "Art. 5 Abs. 1 GG ist kein Justizrecht."
+        },
+        {
+          "id": "c",
+          "text": "Art. 5 Abs. 1 GG ist ein Gleichheitsrecht, Art. 3 Abs. 1 GG ein Freiheitsrecht.",
+          "correct": false,
+          "why": "Art. 5 Abs. 1 GG schützt die Meinungsfreiheit."
+        },
+        {
+          "id": "d",
+          "text": "Art. 5 Abs. 1 GG ist ein Freiheitsrecht, Art. 3 Abs. 1 GG ein Gleichheitsrecht.",
+          "correct": true,
+          "why": "Art. 5 Abs. 1 GG schützt insbesondere die Meinungsfreiheit. Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz."
+        },
+        {
+          "id": "e",
+          "text": "Art. 5 Abs. 1 GG ist ein Gleichheitsrecht, Art. 3 Abs. 1 GG ein Justizrecht.",
+          "correct": false,
+          "why": "Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz."
+        }
+      ],
+      "explain": "Art. 5 Abs. 1 GG schützt insbesondere die Meinungsfreiheit. Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz."
+    },
+    {
+      "id": "exam-q14",
+      "prompt": "Welche Zuordnung nennt ein Justizgrundrecht und ein Gleichheitsgrundrecht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 103 Abs. 1 GG und Art. 5 Abs. 1 GG.",
+          "correct": false,
+          "why": "Art. 5 Abs. 1 GG ist ein Freiheitsrecht."
+        },
+        {
+          "id": "b",
+          "text": "Art. 2 Abs. 1 GG und Art. 3 Abs. 1 GG.",
+          "correct": false,
+          "why": "Art. 2 Abs. 1 GG ist ein Freiheitsrecht."
+        },
+        {
+          "id": "c",
+          "text": "Art. 103 Abs. 1 GG und Art. 3 Abs. 1 GG.",
+          "correct": true,
+          "why": "Art. 103 Abs. 1 GG gewährleistet rechtliches Gehör. Art. 3 Abs. 1 GG ist der allgemeine Gleichheitssatz."
+        },
+        {
+          "id": "d",
+          "text": "Art. 3 Abs. 1 GG und Art. 103 Abs. 1 GG in dieser Reihenfolge.",
+          "correct": false,
+          "why": "Die Reihenfolge der beiden Rechte ist vertauscht."
+        },
+        {
+          "id": "e",
+          "text": "Art. 5 Abs. 1 GG und Art. 8 Abs. 1 GG.",
+          "correct": false,
+          "why": "Beide Vorschriften schützen Freiheiten."
+        }
+      ],
+      "explain": "Art. 103 Abs. 1 GG gewährleistet rechtliches Gehör. Art. 3 Abs. 1 GG ist der allgemeine Gleichheitssatz."
+    },
+    {
+      "id": "exam-q15",
+      "prompt": "Welche Aussage zu einem qualifizierten Gesetzesvorbehalt trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Verfassung nennt besondere Voraussetzungen für die zulässige gesetzliche Beschränkung.",
+          "correct": true,
+          "why": "Ein qualifizierter Vorbehalt stellt besondere Anforderungen an die Beschränkung, etwa bestimmte Zwecke oder Mittel."
+        },
+        {
+          "id": "b",
+          "text": "Die Verfassung lässt jede Beschränkung ohne weitere Voraussetzungen zu.",
+          "correct": false,
+          "why": "Die Verfassung stellt gerade zusätzliche Anforderungen."
+        },
+        {
+          "id": "c",
+          "text": "Jedes Gesetz zur Beschränkung muss mit Zweidrittelmehrheit beschlossen werden.",
+          "correct": false,
+          "why": "Der qualifizierte Vorbehalt verlangt keine allgemeine Zweidrittelmehrheit."
+        },
+        {
+          "id": "d",
+          "text": "Die Verwaltung darf das Grundrecht ohne gesetzliche Grundlage beschränken.",
+          "correct": false,
+          "why": "Eine gesetzliche Grundlage bleibt erforderlich."
+        },
+        {
+          "id": "e",
+          "text": "Ein qualifizierter Vorbehalt enthält keine zusätzlichen Anforderungen gegenüber einem einfachen.",
+          "correct": false,
+          "why": "Ein qualifizierter Vorbehalt enthält zusätzliche Anforderungen."
+        }
+      ],
+      "explain": "Ein qualifizierter Vorbehalt stellt besondere Anforderungen an die Beschränkung, etwa bestimmte Zwecke oder Mittel."
+    },
+    {
+      "id": "exam-q16",
+      "prompt": "Welche Aussage zur Verfassungsbeschwerde und Rechtswegerschöpfung trifft grundsätzlich zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vor einer Verfassungsbeschwerde muss die Bundesregierung dem Rechtsweg zustimmen.",
+          "correct": false,
+          "why": "Die Bundesregierung genehmigt den Rechtsweg nicht."
+        },
+        {
+          "id": "b",
+          "text": "Die Verfassungsbeschwerde setzt grundsätzlich ein Urteil des Bundesgerichtshofs voraus.",
+          "correct": false,
+          "why": "Ein Urteil des Bundesgerichtshofs ist nicht stets erforderlich."
+        },
+        {
+          "id": "c",
+          "text": "Grundsätzlich sind zuvor die fachgerichtlichen Rechtswege auszuschöpfen.",
+          "correct": true,
+          "why": "§ 90 Abs. 2 BVerfGG verlangt grundsätzlich die Rechtswegerschöpfung und sieht Ausnahmen vor."
+        },
+        {
+          "id": "d",
+          "text": "Die Verfassungsbeschwerde ersetzt grundsätzlich das Verfahren vor den Fachgerichten.",
+          "correct": false,
+          "why": "Die Beschwerde ist kein allgemeiner Ersatz fachgerichtlichen Rechtsschutzes."
+        },
+        {
+          "id": "e",
+          "text": "Vor einer Verfassungsbeschwerde muss der Bundestag die Rechtsverletzung feststellen.",
+          "correct": false,
+          "why": "Der Bundestag entscheidet nicht vorab über die Rechtsverletzung."
+        }
+      ],
+      "explain": "§ 90 Abs. 2 BVerfGG verlangt grundsätzlich die Rechtswegerschöpfung und sieht Ausnahmen vor."
+    },
+    {
+      "id": "exam-q17",
+      "prompt": "Welche Aussage zu grundrechtsgleichen Rechten trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grundrechtsgleiche Rechte können ausschließlich im Organstreit geltend gemacht werden.",
+          "correct": false,
+          "why": "Sie können auch mit Verfassungsbeschwerde geltend gemacht werden."
+        },
+        {
+          "id": "b",
+          "text": "Grundrechtsgleiche Rechte stehen im ersten Abschnitt des Grundgesetzes neben den Grundrechten.",
+          "correct": false,
+          "why": "Grundrechtsgleiche Rechte stehen auch außerhalb des ersten Abschnitts."
+        },
+        {
+          "id": "c",
+          "text": "Alle Rechte außerhalb der Art. 1 bis 19 GG sind mit Verfassungsbeschwerde rügbar.",
+          "correct": false,
+          "why": "Nicht jedes Recht außerhalb des Grundrechtsabschnitts ist grundrechtsgleich."
+        },
+        {
+          "id": "d",
+          "text": "Grundrechtsgleiche Rechte setzen stets die Mitgliedschaft in einem Verfassungsorgan voraus.",
+          "correct": false,
+          "why": "Art. 38 GG schützt Rechte von Wahlberechtigten."
+        },
+        {
+          "id": "e",
+          "text": "Bestimmte Rechte außerhalb der Art. 1 bis 19 GG sind mit Verfassungsbeschwerde rügbar.",
+          "correct": true,
+          "why": "Art. 94 Abs. 1 Nr. 4a GG nennt neben Grundrechten weitere Rechte, etwa Art. 38 GG."
+        }
+      ],
+      "explain": "Art. 94 Abs. 1 Nr. 4a GG nennt neben Grundrechten weitere Rechte, etwa Art. 38 GG."
+    }
+  ]
+}

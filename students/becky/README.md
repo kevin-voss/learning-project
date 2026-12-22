@@ -27,4 +27,6 @@ becky/
 - [Verwaltungshandeln](verwaltungshandeln/README.md)
 <!-- index:end -->
 
+Practice exams sit in each subject's `klausuren/` folder. Open [My tasks](tasks.html) and start an Übungsklausur: Klausurmodus with timer and pause, or Übungsmodus one task at a time.
+
 Back to [all students](../README.md).

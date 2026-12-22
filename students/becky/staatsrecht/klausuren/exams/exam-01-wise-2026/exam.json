@@ -1,0 +1,510 @@
+{
+  "id": "staatsrecht-wise-2026",
+  "title": "Übungsklausur Staatsrecht",
+  "subject": "Staatsrecht",
+  "durationMinutes": 90,
+  "maxPoints": 75,
+  "passPoints": 36,
+  "examDate": "21.01.2027, 13:00",
+  "aids": "Gesetzestexte (Basistexte Öffentliches Recht). Unterstreichen und Markieren sind erlaubt. Kleine Klebezettel dürfen nur Gesetzesangaben oder Schlagworte enthalten.",
+  "questions": [
+    {
+      "id": "q1",
+      "number": "1",
+      "points": 3,
+      "topic": "Bundespräsident",
+      "type": "single",
+      "prompt": "Welche der folgenden Aussagen zum Bundespräsidenten ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bundespräsident wird von der Bundesversammlung gewählt.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Art. 54 Abs. 1 Satz 1 GG sieht die Wahl durch die Bundesversammlung vor."
+        },
+        {
+          "id": "b",
+          "text": "Der Bundespräsident darf weder der Regierung noch einer gesetzgebenden Körperschaft des Bundes oder eines Landes angehören.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Art. 55 Abs. 1 GG enthält diese Inkompatibilität."
+        },
+        {
+          "id": "c",
+          "text": "Die Befugnis des Bundespräsidenten in Art. 63 Abs. 4 S. 3 GG gehört zu den Aufgaben, weshalb er als Krisenmanager bezeichnet wird.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Die Vorlesungsantwort nennt Art. 63 Abs. 4 GG als Krisenmanager-Aufgabe: Ernennung einer Minderheitsregierung oder Auflösung des Bundestages."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundespräsident ist für die Ausfertigung und Verkündung von Bundesgesetzen zuständig.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Art. 82 Abs. 1 GG weist Ausfertigung und Verkündung dem Bundespräsidenten zu."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundespräsident wird im Falle seiner Verhinderung durch den Präsidenten des Bundestags vertreten.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher anzukreuzen. Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter, nicht den Präsidenten des Bundestages. Das ist die Vorlesungsantwort."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort ist die Aussage zur Vertretung durch den Bundestagspräsidenten. Art. 57 GG: Bei Verhinderung übt der Präsident des Bundesrates die Befugnisse aus. Wahl, Inkompatibilität, Krisenmanager-Rolle nach Art. 63 Abs. 4 GG und Ausfertigung nach Art. 82 GG sind zutreffend."
+    },
+    {
+      "id": "q2",
+      "number": "2",
+      "points": 3,
+      "topic": "Immunität",
+      "type": "single",
+      "prompt": "Welche der folgenden Aussagen zur Immunität der Mitglieder des Bundestags ist falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Immunität gilt für alle Tatbestände des Straf- und Disziplinarrechts.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Die Vorlesungsantwort in der Tabelle zu Art. 46 Abs. 2 GG nennt alle Tatbestände des Straf- und Disziplinarrechts."
+        },
+        {
+          "id": "b",
+          "text": "Die Immunität verfolgt das Ziel, die Funktionsfähigkeit des Bundestags zu schützen.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Die Vorlesung nennt als Schutzrichtung der Immunität die Funktionsfähigkeit des Parlaments."
+        },
+        {
+          "id": "c",
+          "text": "Die Immunität erfasst nur Verstöße innerhalb parlamentarischer Verhandlungen, insbesondere im Plenum und in den Ausschüssen.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher anzukreuzen. Das beschreibt die Indemnität nach Art. 46 Abs. 1 GG. Die Immunität gilt nach der Vorlesung überall, nicht nur im Parlament."
+        },
+        {
+          "id": "d",
+          "text": "Die Immunität gilt nur für die Dauer des Mandats.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Die Vorlesung begrenzt die Immunität zeitlich auf die Dauer des Mandats. Die Indemnität wirkt dagegen lebenslang."
+        },
+        {
+          "id": "e",
+          "text": "Die Immunität kann durch Beschluss des Bundestags aufgehoben werden.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Art. 46 Abs. 2 GG und die Vorlesung sehen die Aufhebung durch Beschluss des Bundestages vor."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort trennt Indemnität und Immunität. Indemnität schützt Abstimmungen und Äußerungen im Parlament. Immunität nach Art. 46 Abs. 2 GG schützt vor Strafverfolgung überall, gilt nur während des Mandats und kann vom Bundestag aufgehoben werden. Die Aussage, Immunität erfasse nur parlamentarische Verhandlungen, vermischt beide Institute."
+    },
+    {
+      "id": "q3",
+      "number": "3",
+      "points": 3,
+      "topic": "Grundrechtsfunktionen",
+      "type": "single",
+      "prompt": "Keine vom Bundesverfassungsgericht anerkannte Funktion bzw. Wirkungsweise, die einzelne Grundrechte haben können, ist ..",
+      "options": [
+        {
+          "id": "a",
+          "text": ".. die Wirkung als Abwehrrecht",
+          "correct": false,
+          "why": "Das Abwehrrecht ist die klassische Funktion. Die Vorlesung nennt sie ausdrücklich, etwa bei Art. 4 Abs. 1 GG."
+        },
+        {
+          "id": "b",
+          "text": ".. die Wirkung als Schutzpflicht",
+          "correct": false,
+          "why": "Die Schutzpflicht ist eine anerkannte Funktion. Der Staat muss Grundrechte wie Leben und körperliche Unversehrtheit auch aktiv schützen."
+        },
+        {
+          "id": "c",
+          "text": ".. die mittelbare Drittwirkung",
+          "correct": false,
+          "why": "Die mittelbare Drittwirkung ist anerkannt. Grundrechte wirken bei der Auslegung des Zivilrechts zwischen Privaten."
+        },
+        {
+          "id": "d",
+          "text": ".. die Wirkung als Schutzrecht",
+          "correct": true,
+          "why": "Diese Bezeichnung steht nicht in der Vorlesungsliste der Funktionen. Anerkannt sind unter anderem Abwehrrecht, Schutzpflicht, Teilhaberecht, institutionelle Garantie und mittelbare Drittwirkung. Das ist die Vorlesungsantwort."
+        },
+        {
+          "id": "e",
+          "text": ".. die Wirkung als institutionelle Garantie",
+          "correct": false,
+          "why": "Institutionelle Garantien sind anerkannt, etwa die kommunale Selbstverwaltung nach Art. 28 Abs. 2 GG. Die Vorlesung unterscheidet sie von Institutsgarantien."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesung listet Abwehrrecht, Schutzpflicht, Leistungs- oder Teilhaberecht, Institutsgarantien und institutionelle Garantien, Verfahrens- oder Organisationsrecht sowie die mittelbare Drittwirkung. „Schutzrecht“ ist keine dieser anerkannten Bezeichnungen. Die gesuchte Antwort ist deshalb die Wirkung als Schutzrecht."
+    },
+    {
+      "id": "q4",
+      "number": "4",
+      "points": 3,
+      "topic": "Bundesrat",
+      "type": "single",
+      "prompt": "Welche der folgenden Aussagen zum Bundesrat ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Mitglieder des Bundesrats sind bei Abstimmungen nur ihrem Gewissen unterworfen.",
+          "correct": false,
+          "why": "Das freie Mandat gilt für Bundestagsabgeordnete nach Art. 38 Abs. 1 Satz 2 GG. Bundesratsmitglieder haben ein imperatives Mandat."
+        },
+        {
+          "id": "b",
+          "text": "Bei Abstimmungen im Plenum des Bundesrats ist die Öffentlichkeit nicht zugelassen.",
+          "correct": false,
+          "why": "Die Vorlesungsantwort: Das Plenum des Bundesrates verhandelt grundsätzlich öffentlich. Nicht öffentlich sind die Ausschüsse."
+        },
+        {
+          "id": "c",
+          "text": "Die Mitglieder des Bundesrats stimmen im Bundesratsplenum auf der Grundlage von Weisungen ihres Landtags ab.",
+          "correct": false,
+          "why": "Die Weisungen kommen von der Landesregierung, nicht vom Landtag. Art. 51 Abs. 1 GG: Mitglieder der Landesregierungen."
+        },
+        {
+          "id": "d",
+          "text": "Die Stimmen im Bundesrat können nur einheitlich für das jeweilige Land abgegeben werden.",
+          "correct": true,
+          "why": "Art. 51 Abs. 3 Satz 2 GG verlangt einheitliche Stimmabgabe je Land. Das ist die Vorlesungsantwort."
+        },
+        {
+          "id": "e",
+          "text": "Die Anzahl der Stimmen eines Landes entspricht dem Anteil der Bevölkerung des Landes an der Bundesbevölkerung.",
+          "correct": false,
+          "why": "Art. 51 Abs. 2 GG staffelt die Stimmen von drei bis sechs. Die Zahl ist nicht proportional zur Bevölkerung."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort ist die einheitliche Stimmabgabe. Art. 51 Abs. 3 GG: Die Stimmen eines Landes können nur einheitlich abgegeben werden. Mitglieder gehören der Landesregierung an und unterliegen deren Weisungen. Das Plenum tagt grundsätzlich öffentlich."
+    },
+    {
+      "id": "q5",
+      "number": "5",
+      "points": 3,
+      "topic": "Mischverwaltung",
+      "type": "single",
+      "prompt": "Welche der folgenden Aussagen zur Mischverwaltung ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mischverwaltung ist nur im Bereich der Bundesauftragsverwaltung zulässig.",
+          "correct": false,
+          "why": "Auftragsverwaltung nach Art. 85 GG ist Landesvollzug mit Bundesweisung, keine gemeinsame Aufgabenwahrnehmung."
+        },
+        {
+          "id": "b",
+          "text": "Mischverwaltung ist nur zulässig, wenn das Grundgesetz sie ausdrücklich zulässt.",
+          "correct": true,
+          "why": "Die Vorlesungsantwort: Mischverwaltung ist grundsätzlich verboten und nur ausnahmsweise zulässig, wenn das Grundgesetz die Zusammenarbeit erwähnt, etwa Art. 91a, 91b, 91c, 91e oder 108 Abs. 4 GG."
+        },
+        {
+          "id": "c",
+          "text": "Mischverwaltung ist nur zulässig, wenn der Bund die Kosten dafür trägt.",
+          "correct": false,
+          "why": "Die Finanzierung ersetzt keine Grundlage im Grundgesetz."
+        },
+        {
+          "id": "d",
+          "text": "Mischverwaltung ist nur nach vorheriger Zustimmung einer Mehrheit der Bundesländer zulässig.",
+          "correct": false,
+          "why": "Kompetenzverschiebungen sind selbst mit Zustimmung der Beteiligten unzulässig. Nötig ist eine Grundlage im Grundgesetz."
+        },
+        {
+          "id": "e",
+          "text": "Mischverwaltung ist generell unzulässig.",
+          "correct": false,
+          "why": "Das Verbot gilt grundsätzlich, nicht ausnahmslos. Das Grundgesetz lässt einzelne Formen der Zusammenarbeit zu."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Mischverwaltung ist die gemeinsame Wahrnehmung von Verwaltungsaufgaben durch Bund und Länder. Sie ist grundsätzlich verboten. Zulässig ist sie, wenn das Grundgesetz die Zusammenarbeit erwähnt. Koordinierungsgremien wie Fachministerkonferenzen sind keine Mischverwaltung."
+    },
+    {
+      "id": "q6",
+      "number": "6",
+      "points": 3,
+      "topic": "Wahlrechtsgrundsätze",
+      "type": "single",
+      "prompt": "Welchen der Wahlrechtsgrundsätze des Grundgesetzes schränkt § 35 Bundeswahlgesetz ein?",
+      "options": [
+        {
+          "id": "a",
+          "text": "freie Wahl",
+          "correct": false,
+          "why": "Die freie Wahl betrifft die unbeeinflusste Entscheidung. § 35 BWahlG regelt Wahlgeräte, nicht die Freiheit der Wahl."
+        },
+        {
+          "id": "b",
+          "text": "geheime Wahl",
+          "correct": false,
+          "why": "§ 35 Abs. 2 BWahlG verlangt, dass Wahlgeräte die Geheimhaltung gewährleisten. Die Vorlesung ordnet die Briefwahl der geheimen Wahl zu, nicht § 35."
+        },
+        {
+          "id": "c",
+          "text": "schnelle Wahl",
+          "correct": false,
+          "why": "Eine schnelle Wahl ist kein Wahlrechtsgrundsatz des Grundgesetzes. Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim."
+        },
+        {
+          "id": "d",
+          "text": "öffentliche Wahl",
+          "correct": true,
+          "why": "Die Vorlesungsantwort ordnet § 35 BWahlG der öffentlichen Wahl zu. Wahlgeräte erschweren die öffentliche Kontrolle der Auszählung. Die Öffentlichkeit folgt aus Demokratie- und Rechtsstaatsprinzip."
+        },
+        {
+          "id": "e",
+          "text": "allgemeine Wahl",
+          "correct": false,
+          "why": "Die allgemeine Wahl betrifft den Kreis der Wahlberechtigten. Die Vorlesung nennt dazu etwa § 12 BWahlG, nicht § 35."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort ist die öffentliche Wahl. Folie zu den Wahlrechtsgrundsätzen: Einsatz von Wahlgeräten nach § 35 BWahlG beim Grundsatz öffentlich. Art. 38 Abs. 1 Satz 1 GG nennt die öffentliche Wahl nicht ausdrücklich; die Vorlesung leitet sie aus Demokratie und Rechtsstaat ab."
+    },
+    {
+      "id": "q7",
+      "number": "7",
+      "points": 3,
+      "topic": "Bundesverfassungsgericht",
+      "type": "single",
+      "prompt": "Falsch ist die Aussage, dass das Bundesverfassungsgericht nach den einschlägigen rechtlichen Vorgaben ..",
+      "options": [
+        {
+          "id": "a",
+          "text": ".. aus 6 Richtern besteht, die aus der Zahl der Richter an den obersten Gerichtshöfen gewählt wurden.",
+          "correct": true,
+          "why": "Diese Aussage ist falsch und daher anzukreuzen. Das Gericht besteht aus 16 Richtern, Art. 93 Abs. 2 GG. In jedem Senat müssen mindestens drei vormalige Bundesrichter sitzen, zusammen sechs. Die Vorlesungsantwort zur falschen Richterzahl ist diese Aussage."
+        },
+        {
+          "id": "b",
+          "text": ".. u.a. für die konkrete Normenkontrolle gemäß Art. 100 GG zuständig ist.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Die Vorlesung nennt Art. 100 GG als Regelungsort der konkreten Normenkontrolle."
+        },
+        {
+          "id": "c",
+          "text": ".. Bundesrecht für nichtig erklären kann.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Die Vorlesung betont, dass das Gericht Gesetze für nichtig erklären kann, vgl. § 31 BVerfGG."
+        },
+        {
+          "id": "d",
+          "text": ".. aus Richtern besteht, deren Amtszeit längstens bis zur Vollendung des 65. Lebensjahr dauert.",
+          "correct": false,
+          "why": "Art. 93 Abs. 3 GG und die Vorlesung nennen das 68. Lebensjahr, nicht das 65. Die Angabe auf dem Übungsblatt trifft deshalb ebenfalls nicht zu. Die Vorlesungsantwort zur falschen Aussage in der Lernkontrolle bleibt die Aussage zu den 6 Richtern."
+        },
+        {
+          "id": "e",
+          "text": ".. aus 16 Richtern besteht.",
+          "correct": false,
+          "why": "Diese Aussage ist richtig. Art. 93 Abs. 2 GG: zwei Senate mit je acht Richtern."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort zur falschen Aussage ist: Das Gericht besteht nicht aus 6 Richtern. Art. 93 Abs. 2 GG sieht 16 Richter vor. Konkrete Normenkontrolle steht in Art. 100 GG. Das Gericht kann Bundesrecht für nichtig erklären. Hinweis zum Blatt: Art. 93 Abs. 3 GG setzt die Altersgrenze auf das Ende des Monats, in dem das 68. Lebensjahr vollendet wird. Die Angabe 65. Lebensjahr auf der Übungsklausur trifft deshalb ebenfalls nicht zu. In dieser Übungsfassung ist die anzukreuzende Aussage die zu den 6 Richtern, weil die Vorlesung genau diese Verwechslung behandelt."
+    },
+    {
+      "id": "q8",
+      "number": "8",
+      "points": 3,
+      "topic": "Landeseigener Vollzug",
+      "type": "single",
+      "prompt": "Welche der folgenden Aussagen zum Vollzug von Bundesgesetzen durch die Länder als eigene Angelegenheit ist richtig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Bund regelt bei dieser Art des Gesetzesvollzugs stets die Einrichtung der Behörden und das Verwaltungsverfahren.",
+          "correct": false,
+          "why": "Art. 84 Abs. 1 Satz 1 GG: Grundsätzlich regeln die Länder Einrichtung der Behörden und Verwaltungsverfahren. Der Bund darf das nur in Grenzen."
+        },
+        {
+          "id": "b",
+          "text": "Bei dieser Art des Gesetzesvollzugs kann die Bundesregierung allgemeine Verwaltungsvorschriften erlassen, benötigt aber die Zustimmung des Bundesrats.",
+          "correct": true,
+          "why": "Art. 84 Abs. 2 GG. Das ist die Vorlesungsantwort."
+        },
+        {
+          "id": "c",
+          "text": "Die Bundesregierung hat bei dieser Art des Gesetzesvollzugs die Fachaufsicht über die Länder.",
+          "correct": false,
+          "why": "Bei landeseigener Ausführung gilt Rechtsaufsicht nach Art. 84 Abs. 3 GG. Fachaufsicht gehört zur Auftragsverwaltung nach Art. 85 GG."
+        },
+        {
+          "id": "d",
+          "text": "Diese Art des Gesetzesvollzugs gibt es nur bei einer Gesetzgebungsmaterie, für die das Grundgesetz dies ausdrücklich anordnet.",
+          "correct": false,
+          "why": "Art. 83 GG macht die landeseigene Ausführung zur Regel, soweit das Grundgesetz nichts anderes bestimmt."
+        },
+        {
+          "id": "e",
+          "text": "Die Bundesregierung kann für die Ausübung der Aufsicht auch in nachgeordnete Behörden Beauftragte entsenden, benötigt dazu aber die Zustimmung des Bundespräsidenten.",
+          "correct": false,
+          "why": "Art. 84 Abs. 3 Satz 2 GG verlangt die Zustimmung der obersten Landesbehörde und bei deren Weigerung die Zustimmung des Bundesrates, nicht des Bundespräsidenten."
+        }
+      ],
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort ist Art. 84 Abs. 2 GG: Die Bundesregierung kann allgemeine Verwaltungsvorschriften erlassen, braucht aber die Zustimmung des Bundesrates. Behörden und Verfahren regeln grundsätzlich die Länder. Die Aufsicht ist Rechtsaufsicht."
+    },
+    {
+      "id": "q9",
+      "number": "9",
+      "points": 3,
+      "topic": "Staatsrecht",
+      "type": "text",
+      "prompt": "Nennen Sie ein Gesetz, das zwar zum Staatsrecht, aber nicht zum Verfassungsrecht gehört.",
+      "sample": "Bundeswahlgesetz (BWahlG). Es konkretisiert Art. 38 GG durch einfaches Bundesrecht. Weitere Vorlesungsbeispiele: Staatsangehörigkeitsgesetz (StAG), Bundesverfassungsgerichtsgesetz (BVerfGG).",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Staatsrecht umfasst Grundgesetz und weitere Gesetze wie BWahlG, StAG und BVerfGG. Verfassungsrecht sind Grundgesetz und Landesverfassungen. Ein einfaches Gesetz wie das BWahlG gehört zum Staatsrecht, nicht zum Verfassungsrecht."
+    },
+    {
+      "id": "q10",
+      "number": "10",
+      "points": 3,
+      "topic": "Ausschüsse",
+      "type": "text",
+      "prompt": "Welche Mehrheit gilt für die Beschlussfähigkeit eines Ausschusses des Bundestags und aus welcher Vorschrift ergibt sich dies?",
+      "sample": "Der Ausschuss ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend ist. Das ergibt sich aus § 67 Abs. 1 GO-BT.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesung nennt die GO-BT als Rechtsquelle des Bundestages. § 45 GO-BT gilt für das Plenum: mehr als die Hälfte der Mitglieder. Für den Ausschuss gilt § 67 Abs. 1 GO-BT: Mehrheit der Ausschussmitglieder. Der Klausurnavigator weist darauf hin, dass Details der GO-BT klausurrelevant sein können."
+    },
+    {
+      "id": "q11",
+      "number": "11",
+      "points": 3,
+      "topic": "Fachausschüsse",
+      "type": "text",
+      "prompt": "Erklären Sie mit Ihren Worten, was mit der Aussage gemeint ist, dass die Fachausschüsse des Bundestags den Ressortzuschnitt der Bundesregierung spiegeln.",
+      "sample": "Die Fachausschüsse sind oft nach denselben Politikfeldern zugeschnitten wie die Bundesministerien, etwa Innenausschuss und Bundesministerium des Innern. So kann der Bundestag die Regierung fachlich vorbereiten und kontrollieren. Die Ministerien setzen die Ausschüsse nicht ein und leiten sie nicht.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesung zeigt Fachausschüsse neben den Geschäftsbereichen der Ministerien. Spiegeln heißt: Die Zuständigkeit eines Ausschusses folgt häufig dem Geschäftsbereich eines Ministeriums. Die Kontrolle bleibt beim Parlament. Art. 65 Satz 2 GG belässt die Ressortleitung beim Minister."
+    },
+    {
+      "id": "q12",
+      "number": "12",
+      "points": 3,
+      "topic": "Grundrechtskategorien",
+      "type": "text",
+      "prompt": "Nennen Sie jeweils eine Norm des Grundgesetzes, die zu der Kategorie passt:\nFreiheitsrecht:\nGleichheitsrecht:\nJustizrecht:",
+      "sample": "Freiheitsrecht: Art. 5 Abs. 1 GG (Meinungsfreiheit).\nGleichheitsrecht: Art. 3 Abs. 1 GG (allgemeiner Gleichheitssatz).\nJustizrecht: Art. 103 Abs. 1 GG (rechtliches Gehör) oder Art. 101 Abs. 1 GG (gesetzlicher Richter).",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort systematisiert Freiheitsgrundrechte, Gleichheitsgrundrechte und Justizgrundrechte. Justizgrundrechte stehen vor allem in Art. 19 Abs. 4 und Art. 101 bis 104 GG. Andere passende Normen sind zulässig, wenn die Kategorie stimmt."
+    },
+    {
+      "id": "q13",
+      "number": "13",
+      "points": 3,
+      "topic": "Schranken",
+      "type": "text",
+      "prompt": "Was ist mit dem Begriff verfassungsimmanente Schranke gemeint?",
+      "sample": "Eine verfassungsimmanente Schranke begrenzt ein Grundrecht durch kollidierendes Verfassungsrecht, also durch andere Grundrechte oder Verfassungsgüter. Das gilt besonders bei Grundrechten ohne geschriebenen Gesetzesvorbehalt, etwa der Religionsfreiheit. Die Vorlesung nennt auch Staatsziele wie Art. 20a GG als möglichen Abwägungsbelang.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort unterscheidet drei Schranken: verfassungsunmittelbar im Grundrechtstext, durch Gesetz aufgrund eines Vorbehalts, und verfassungsimmanent durch andere Grundrechte oder kollidierendes Verfassungsrecht. Bei Art. 1 GG ist keine verfassungsimmanente Schranke möglich."
+    },
+    {
+      "id": "q14",
+      "number": "14",
+      "points": 3,
+      "topic": "Ressortprinzip",
+      "type": "text",
+      "prompt": "Wie nennt man das Prinzip der Arbeitsweise der Bundesregierung, nach dem die Bundesminister über Angelegenheiten ihres Geschäftsbereichs selbst und eigenverantwortlich, d.h. ohne Beteiligung des Bundeskanzlers und der anderen Bundesminister, entscheiden können und wo im Grundgesetz ist dieses Prinzip rechtlich verankert?",
+      "sample": "Ressortprinzip, Art. 65 Satz 2 GG.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort ist das Ressortprinzip. Art. 65 Satz 2 GG: Innerhalb der Richtlinien leitet jeder Bundesminister seinen Geschäftsbereich selbständig und unter eigener Verantwortung. Satz 1 ist das Kanzlerprinzip, Satz 3 das Kollegial- oder Kabinettsprinzip. Der Klausurnavigator verlangt Name und Norm, wenn beides gefragt ist."
+    },
+    {
+      "id": "q15",
+      "number": "15",
+      "points": 3,
+      "topic": "Gemeinsamer Ausschuss",
+      "type": "text",
+      "prompt": "Welche Mehrheit gilt für die Feststellung des Verteidigungsfalls durch den Gemeinsamen Ausschuss und aus welcher Regelung des Grundgesetzes ergibt sich dies?",
+      "sample": "Zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses. Grundlage: Art. 115a Abs. 2 GG.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Beim Notbeschluss des Gemeinsamen Ausschusses gilt die Mehrheit von zwei Dritteln der abgegebenen Stimmen und mindestens der Mehrheit seiner Mitglieder. Regelungsort ist Art. 115a Abs. 2 GG."
+    },
+    {
+      "id": "q16",
+      "number": "16",
+      "points": 3,
+      "topic": "Spannungsfall",
+      "type": "text",
+      "prompt": "Welche Rechtsfolgen hat die Feststellung des Eintritts des Spannungsfalls?",
+      "sample": "Der Spannungsfall ist die Vorstufe zum Verteidigungsfall, Art. 80a GG. Nach der Feststellung dürfen bestimmte auf Vorrat getroffene Rechtsvorschriften angewandt werden, die nur nach Maßgabe des Art. 80a GG gelten. Die Feststellung braucht zwei Drittel der abgegebenen Stimmen des Bundestages. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen, Art. 80a Abs. 2 GG. Der Gemeinsame Ausschuss ersetzt Bundestag und Bundesrat dadurch noch nicht.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Spannungsfall nach Art. 80a GG, Vorstufe zum Verteidigungsfall, auf Vorrat getroffene Regelungen treten in Kraft. Art. 80a Abs. 1 GG erlaubt die Anwendung bestimmter Vorschriften erst nach Feststellung oder besonderer Zustimmung. Art. 115e GG greift erst im Verteidigungsfall."
+    },
+    {
+      "id": "q17",
+      "number": "17",
+      "points": 3,
+      "topic": "Abstimmungen im Bundestag",
+      "type": "text",
+      "prompt": "Welche Bezugsgröße gilt grundsätzlich für Abstimmungen im Plenum des Bundestages und aus welcher Regelung ergibt sich dies?",
+      "sample": "Grundsätzlich die Mehrheit der abgegebenen Stimmen, Art. 42 Abs. 2 Satz 1 GG. Enthaltungen zählen bei dieser Bezugsgröße nicht als Nein-Stimmen.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Regelfall bei Abstimmungen ist die Mehrheit der abgegebenen Stimmen nach Art. 42 Abs. 2 GG. Die Mitgliederzahl gilt nur, wenn das Grundgesetz sie verlangt, etwa bei der Kanzlerwahl oder beim Misstrauensvotum."
+    },
+    {
+      "id": "q18",
+      "number": "18",
+      "points": 3,
+      "topic": "Kanzlerwahl",
+      "type": "text",
+      "prompt": "Welche Mehrheit gilt für die Wahl des Bundeskanzlers, wenn im ersten Wahldurchgang die Kanzlermehrheit nicht erreicht wird und innerhalb von 14 Tagen eine erneute Wahl versucht wird?",
+      "sample": "Weiterhin die Mehrheit der Mitglieder des Bundestages, Art. 63 Abs. 3 GG. Mehr als die Hälfte der gesetzlichen Mitglieder.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Im ersten Wahlgang gilt die Kanzlermehrheit, Art. 63 Abs. 2 Satz 1 GG. In den ersten 14 Tagen weiterer Wahlgänge bleibt die Mehrheit der Mitglieder, Art. 63 Abs. 3 GG. Erst danach genügt die Mehrheit der abgegebenen Stimmen, Art. 63 Abs. 4 GG."
+    },
+    {
+      "id": "q19",
+      "number": "19",
+      "points": 3,
+      "topic": "Bundeskanzler",
+      "type": "text",
+      "prompt": "Welche Vorschrift verpflichtet den Bundeskanzler, den Bundespräsidenten über seine Politik und die Geschäftsführung der einzelnen Bundesminister zu unterrichten?",
+      "sample": "§ 5 GO BReg.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesung nennt Art. 62 bis 69 GG und die GO BReg als Rechtsquellen der Bundesregierung. § 5 GO BReg wiederholt den Wortlaut der Frage: Der Bundeskanzler unterrichtet den Bundespräsidenten laufend über seine Politik und die Geschäftsführung der einzelnen Bundesminister. Art. 65 GG regelt Richtlinien, Ressort, Kollegium und Geschäftsordnung, nicht diese Unterrichtung. Der Klausurnavigator kündigt Details der GO BReg an."
+    },
+    {
+      "id": "q20",
+      "number": "20",
+      "points": 3,
+      "topic": "Misstrauensvotum",
+      "type": "text",
+      "prompt": "Welche Mehrheit ist für eine faktische Abwahl des Bundeskanzlers erforderlich und aus welcher Regelung ergibt sich dies?",
+      "sample": "Die Mehrheit der Mitglieder des Bundestages. Der Bundestag muss zugleich einen Nachfolger wählen und den Bundespräsidenten ersuchen, den Kanzler zu entlassen. Grundlage: Art. 67 Abs. 1 GG (konstruktives Misstrauensvotum).",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort ist das konstruktive Misstrauensvotum nach Art. 67 GG. Nötig ist die Mehrheit der Mitglieder, nicht nur die Mehrheit der abgegebenen Stimmen. Ein bloßes Misstrauensvotum ohne Nachfolger genügt nicht."
+    },
+    {
+      "id": "q21",
+      "number": "21",
+      "points": 3,
+      "topic": "Ausschließliche Gesetzgebung",
+      "type": "text",
+      "prompt": "Nennen Sie zwei Regelungen, die außerhalb des Art. 73 GG ausschließliche Gesetzgebungskompetenzen des Bundes enthalten.",
+      "sample": "Art. 21 Abs. 5 GG (Parteienrecht) und Art. 105 Abs. 1 GG (Zölle und Finanzmonopole). Weitere mögliche Normen: Art. 38 Abs. 3 GG.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Neben dem Katalog in Art. 73 GG gibt es weitere ausschließliche Zuweisungen, ausdrücklich genannt Art. 21 Abs. 5 GG für das Parteienrecht und Art. 105 GG für Finanzmonopole, Zölle und Steuern. Art. 105 Abs. 1 GG ist die ausschließliche Zuweisung für Zölle und Finanzmonopole. Zwei passende Normen außerhalb von Art. 73 GG genügen."
+    },
+    {
+      "id": "q22",
+      "number": "22",
+      "points": 3,
+      "topic": "Initiativphase",
+      "type": "text",
+      "prompt": "Die Bundesregierung nimmt einen dramatischen Rückgang bezahlbarer Wohnungen wahr und möchte so schnell wie möglich durch ein Gesetz Maßnahmen zur Abmilderung dieses Problems erreichen. Sie hat dazu durch das federführende Ministerium einen Gesetzentwurf erarbeiten lassen. Wie kann die Bundesregierung im Gesetzgebungsverfahren für diesen Entwurf eine verkürzte Initiativphase erreichen?",
+      "sample": "Die Bundesregierung kann die Vorlage bei der Zuleitung an den Bundesrat als besonders eilbedürftig bezeichnen. Dann darf sie den Entwurf nach drei Wochen dem Bundestag zuleiten, auch wenn die Stellungnahme des Bundesrates noch fehlt, Art. 76 Abs. 2 Satz 4 GG. Die Vorlesung nennt außerdem den schnelleren Weg: Einbringung über die Regierungsfraktionen aus der Mitte des Bundestages, Art. 76 Abs. 1 GG, weil Vorlagen aus der Mitte direkt eingebracht werden.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort zur Beschleunigung: Die Bundesregierung bringt den Entwurf über die Regierungsfraktionen aus der Mitte des Bundestages ein. Dann entfällt die erste Bundesratsrunde. Bleibt es eine Regierungsvorlage, verkürzt Art. 76 Abs. 2 Satz 4 GG die Frist von sechs auf drei Wochen, wenn die Vorlage als besonders eilbedürftig bezeichnet ist. Bei Grundgesetzänderungen gilt Satz 4 nicht."
+    },
+    {
+      "id": "q23",
+      "number": "23",
+      "points": 3,
+      "topic": "Vermittlungsausschuss",
+      "type": "text",
+      "prompt": "Wer darf bei einem Zustimmungsgesetz den Vermittlungsausschuss anrufen?",
+      "sample": "Der Bundesrat, Art. 77 Abs. 2 Satz 1 GG. Ist die Zustimmung des Bundesrates erforderlich, können auch der Bundestag und die Bundesregierung die Einberufung verlangen, Art. 77 Abs. 2 Satz 4 GG.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Beim Zustimmungsgesetz kann der Bundesrat den Vermittlungsausschuss anrufen. Tut er das nicht und stimmt er auch nicht zu, können Bundesregierung oder Bundestag den Ausschuss anrufen, Art. 77 Abs. 2 Satz 4 GG."
+    },
+    {
+      "id": "q24",
+      "number": "24",
+      "points": 3,
+      "topic": "Inkongruenz",
+      "type": "text",
+      "prompt": "Was ist damit gemeint, dass nach dem System des Grundgesetzes zwischen der Gesetzgebungs- und der Verwaltungskompetenz eine Inkongruenz besteht?",
+      "sample": "Wer ein Gesetz erlassen darf, muss es nicht selbst ausführen. Der Bund darf viele Gesetze erlassen, Art. 70 ff. GG. Die Länder führen Bundesgesetze in der Regel aus, Art. 83 GG. Gesetzgebungs- und Verwaltungskompetenz fallen deshalb oft auseinander.",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Anders als eine naheliegende Kongruenzregel führt der Bund seine Gesetze nicht selbst aus. Art. 83 GG weist den Vollzug grundsätzlich den Ländern zu. Deshalb besteht bei Bundesgesetzen häufig Inkongruenz zwischen Gesetzgebungs- und Verwaltungskompetenz."
+    },
+    {
+      "id": "q25",
+      "number": "25",
+      "points": 3,
+      "topic": "Bundeseigene Verwaltung",
+      "type": "text",
+      "prompt": "Nennen Sie zwei Bereiche der Exekutive, in denen bundeseigene Verwaltung gilt.",
+      "sample": "Auswärtiger Dienst und Bundesfinanzverwaltung, beide Art. 87 Abs. 1 Satz 1 GG. Weitere Vorlesungsbeispiele: Wehrverwaltung (Art. 87b GG), Eisenbahnverwaltung (Art. 87e GG).",
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort nennt als Beispiele bundeseigener Verwaltung unter anderem Auswärtigen Dienst, Bundesfinanzverwaltung, Wehrverwaltung und Eisenbahnverwaltung. Zwei Bereiche aus Art. 86 ff. GG genügen. Landespolizei und Schulverwaltung gehören nicht dazu."
+    }
+  ]
+}

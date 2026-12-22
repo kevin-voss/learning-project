@@ -8,5 +8,6 @@ Verwaltungshandeln has no coding exercises. The quizzes are in German. Each lect
 | Folder | What is inside |
 |--------|----------------|
 | [`quizzes/`](quizzes/README.md) | One folder per lecture |
+| [`klausuren/`](klausuren/README.md) | Playable Altklausur 2025 from Notion notes (no Moodle PDF) |
 
 Back to [Becky](../README.md).

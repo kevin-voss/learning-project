@@ -5,5 +5,6 @@
 | Folder | What is inside |
 |--------|----------------|
 | [`exercises/`](exercises/README.md) | The weekly exercise sheets. One folder per exercise, one subfolder per task |
+| [`klausuren/`](klausuren/README.md) | Practice exams from Moodle |
 
 Back to [Becky](../README.md).

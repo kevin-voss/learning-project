@@ -1,0 +1,299 @@
+{
+  "id": "vh-altklausur-2025",
+  "title": "Altklausur 2025 Verwaltungshandeln",
+  "subject": "Verwaltungshandeln",
+  "durationMinutes": 90,
+  "maxPoints": 36,
+  "examDate": "",
+  "aids": "Keine Hilfsmittel, Taschenrechner nicht programmierbar",
+  "questions": [
+    {
+      "id": "q1", "number": "1", "points": 1, "topic": "Entflechtungsmodelle", "type": "text",
+      "prompt": "Nennen Sie zwei Vorteile von sog. “Entflechtungsmodellen” in der Verwaltung",
+      "sample": "Zwei Vorteile aus dem Skript: Durch Entflechtungsmodelle können Schnittstellen abgebaut werden. Außerdem können Transaktionskosten gesenkt werden.",
+      "explain": "Das Skript nennt genau diese beiden Vorteile im Beitrag zum Verwaltungshandeln in der Flüchtlingskrise. Entflechtung heißt: Zuständigkeiten klarer trennen, damit weniger Übergaben zwischen Stellen nötig sind."
+    },
+    {
+      "id": "q2", "number": "2", "points": 1, "topic": "Föderalistischer Bundesstaat", "type": "text",
+      "prompt": "Was versteht man unter einem föderalistischen Bundesstaat",
+      "sample": "Ein Bundesstaat besteht aus dem Gesamtstaat (Bund) und den Gliedstaaten (Bundesländern). Der Bund braucht Hoheitsrechte, Machtbefugnisse und Organe, die die Länder an ihn abtreten. Gelingt es den Ländern, so viele Zuständigkeiten wie möglich zu behalten, spricht man von einem föderalistischen Bundesstaat.",
+      "explain": "Art. 20 Abs. 1 GG nennt den Bundesstaat. Föderalistisch heißt: hoher Länderanteil an den Kompetenzen. Die Westmächte forderten einen starken Föderalismus als machtverteilendes Prinzip."
+    },
+    {
+      "id": "q3", "number": "3", "points": 1, "topic": "Gesellschaftliche Akteure", "type": "text",
+      "prompt": "Wie können gesellschaftliche Akteure Einfluss auf Politische Entscheidungen nehmen? Nennen Sie 2 Bsp.",
+      "sample": "Gesellschaftliche Gruppen vertreten Interessen und kommunizieren sie. So versuchen sie, auf das politische System Einfluss zu nehmen. Zwei Beispiele: Wahlen und Parteien; Verbände oder Lobbying. Weitere Wege sind Medien, Demonstrationen und Petitionen.",
+      "explain": "Politik entsteht nicht durch eine zentrale staatliche Autorität, sondern durch korporative Akteure. Das politische System ist ein Subsystem der Gesellschaft. Bürger sind in Rollen wie Wähler oder Vereinsmitglied beteiligt."
+    },
+    {
+      "id": "q4", "number": "4", "points": 1, "topic": "Doppelbindungssituation", "type": "text",
+      "prompt": "Was versteht man darunter, dass der Staat sich in einer Doppelbindungssituation befindet?",
+      "sample": "Der Staat ist Repräsentant der hierarchischen Spitze der Gesellschaft und hat das Monopol auf die legitime Gewalt. Gleichzeitig lässt er eine autoritäre Macht unter seiner Kontrolle zu, um gesellschaftliche Probleme zu lösen. Dafür braucht er ein institutionelles System. Politik benötigt die Verwaltung zur Umsetzung, die Verwaltung benötigt die Politik zur Ressourcenbereitstellung.",
+      "explain": "Die Folie „Beziehungen zwischen Politik und Verwaltung“ markiert genau diese Lage als Doppelbindungssituation des Staates. Der Staat muss Macht halten und zugleich Verwaltungsmacht zulassen und steuern."
+    },
+    {
+      "id": "q5", "number": "5", "points": 1, "topic": "Komplementärverhältnis", "type": "text",
+      "prompt": "Was versteht man darunter, dass Politik und Verwaltung in einem Komplementärverhältnis zueinander stehen? Erläutern Sie hierzu ein BSp.",
+      "sample": "Politik und Verwaltung ergänzen sich. Politik erbringt für die Verwaltung unentbehrliche Leistungen, die notfalls ersatzweise von der Verwaltung kommen. Verwaltung erbringt für die Politik unentbehrliche Leistungen, die notfalls ersatzweise von der Politik kommen. Beispiel: Der Stadtrat beschließt ein öffentliches WC. Die Stadtverwaltung plant, baut und betreibt es. Ohne Beschluss fehlt der Auftrag, ohne Verwaltung bleibt der Beschluss Papier.",
+      "explain": "Die Funktionstrennung kennzeichnet das Verfassungsverständnis, die Funktionsvermittlung die Verfassungswirklichkeit. Deshalb lassen sich Politik und Verwaltung in der Praxis nicht sauber trennen."
+    },
+    {
+      "id": "q6", "number": "6", "points": 1, "topic": "Verwaltung und Unternehmen", "type": "text",
+      "prompt": "Nennen Sie zwei Unterschiede zwischen einer Verwaltung und einem Unternehmen.",
+      "sample": "Zwei Unterschiede aus dem Skript: Ein Unternehmen zielt auf Gewinnstreben und Umsatzmaximierung. Eine Verwaltung zielt auf Bedarfsdeckung und Kostenminimierung. Ein Unternehmen hat Privateigentum und das Autonomieprinzip. Eine Verwaltung ist mehrheitlich oder ganz im öffentlichen Eigentum und öffentlich-rechtlich oder privatrechtlich organisiert.",
+      "explain": "Beide sind Betriebe, also Orte der Kombination von Produktionsfaktoren. Der Unterschied liegt in Ziel, Eigentum und Steuerung, nicht darin, dass nur Unternehmen Produktionsfaktoren nutzen."
+    },
+    {
+      "id": "q7", "number": "7", "points": 1, "topic": "Kontextabhängigkeit", "type": "text",
+      "prompt": "Was versteht man unter der “Kontextabhängigkeit” von Verwaltungsaufgaben?",
+      "sample": "Verwaltungsaufgaben sind kontextabhängig. Es gibt keine klare Aufgabentrennung zwischen Staat und Gesellschaft. Die Aufgaben stehen nicht auf Dauer fest. Weltweit wurde schon fast alles einmal staatlich oder privat angeboten. Heute prägt der Wohlfahrtsstaat den Umfang. Die Frage bleibt: Wie viel Staat will die Gesellschaft?",
+      "explain": "Das Skript stellt die Kontextabhängigkeit direkt unter die Aufgabenspezifikation der Verwaltung. Was Verwaltung tun soll, hängt von Zeit, Gesellschaft und politischer Entscheidung ab."
+    },
+    {
+      "id": "q8", "number": "8", "points": 1, "topic": "Allmendegut", "type": "text",
+      "prompt": "Erläutern Sie den Begriff Allmendegut anhand seiner besonderen Eigenschaften",
+      "sample": "Ein Allmendegut ist ein unreines öffentliches Gut. Das Ausschlussprinzip greift nicht: Man kann Nutzer kaum ausschließen. Gleichzeitig herrscht Rivalität im Konsum. Der Nutzen eines Konsumenten kann den Nutzen eines anderen verringern oder behindern. Beispiele: Stau auf der Autobahn, Fischbestände, saubere Umwelt.",
+      "explain": "Reine öffentliche Güter haben Nicht-Ausschließbarkeit und fehlende Rivalität. Beim Allmendegut bleibt der Ausschluss schwer, aber die Nutzung wird knapp. In der Gütermatrix liegt es bei Exklusion 0 und Rivalität 1."
+    },
+    {
+      "id": "q9", "number": "9", "points": 1, "topic": "Öffentliche Güter", "type": "text",
+      "prompt": "Wodurch kann ein Bürger über den Umfang des Angebots an öffentlichen Gütern mitbestimmen?",
+      "sample": "Mittelbar durch Wahlen. Die Steuerung öffentlicher Haushalte ist eine politische Entscheidung und wird durch Wahlen beeinflusst. Gewählte Gremien legen fest, welche öffentlichen Güter in welchem Umfang angeboten werden.",
+      "explain": "Die Lernkontrolle fragt, ob der Bürger Anzahl und Umfang öffentlicher Güter mitbestimmt. Der Bürger kauft das Gut nicht wie im Laden. Er wirkt über die politische Entscheidung, vor allem über Wahlen."
+    },
+    {
+      "id": "q10", "number": "10", "points": 1, "topic": "Output und Outcome", "type": "text",
+      "prompt": "Wodurch Unterscheiden sich Output und Outcome? Erläutern Sie den Sachverhalt an einem selbstgewählten Beispiel.",
+      "sample": "Output ist das Produkt eines Produktionsprozesses: ein materielles Gut oder eine Dienstleistung, die Ausbringungsmenge. Outcome ist das Resultat, die Wirkung eines Eingriffs. Beispiel Verkehrsberuhigung: Output sind die gebauten Meter. Outcome ist, ob weniger Unfälle passieren und die Unfallfolgekosten sinken. Wohlfahrtssteigerung ist Outcome.",
+      "explain": "Die Anzahl erstellter Bescheide ist Output, nicht Outcome. Ein falscher Bescheid bleibt Output; der Ärger der Bürgerin ist eine Wirkung. Der Kern des Verwaltungshandelns zielt auf Outcome."
+    },
+    {
+      "id": "q11", "number": "11", "points": 1, "topic": "Satzung", "type": "text",
+      "prompt": "Was versteht man unter einer Satzung?",
+      "sample": "Eine Satzung ist eine rechtliche Regelung, die von einer Organisation oder einer öffentlichen Körperschaft erlassen wird, zum Beispiel von einer Gemeinde, einer Universität oder einem Verein. Sie bezieht sich auf Regelungen für die eigene Organisation, etwa Mitgliedschaften sowie Rechte und Pflichten der Mitglieder. Beispiele: Gemeindesatzung, Gebührensatzung.",
+      "explain": "Die Satzung gehört zu den Handlungsformen der Verwaltung, neben Verordnung, Verwaltungsvorschrift, Weisung und Verwaltungsakt. Anders als die Verordnung gilt sie für die eigene Organisation."
+    },
+    {
+      "id": "q12", "number": "12", "points": 1, "topic": "Ermessen und Digitalisierung", "type": "text",
+      "prompt": "Lassen sich Ermessensentscheidungen digitalisieren? Erläutern Sie ihre Antwort an einem selbst gewählten Beispiel.",
+      "sample": "Nur begrenzt. Ermessen ist die Entscheidungsfreiheit der Behörde. Es führt zu Bürokratie und bestenfalls zu aufwändigen technischen Lösungen. Algorithmen können Ermessensentscheidungen nicht ersetzen. Beispiel: Bei einer Verkehrsordnungswidrigkeit wägt die Polizei den Einzelfall ab. Ein starrer Algorithmus kann diese Abwägung nicht vollständig übernehmen.",
+      "explain": "Das Skript stellt Ermessen und eGovernment direkt nebeneinander. Digitalisierung lohnt sich bei Routine. Wo das Gesetz Spielraum lässt, muss die Behörde abwägen. Genau das kann Software nicht allein."
+    },
+    {
+      "id": "q13-1-1", "number": "13.1.1", "points": 1, "topic": "Subsidiarität", "type": "single",
+      "prompt": "Aufgabe 13, Block 1, Aussage 1. Ist die Aussage richtig oder falsch?\n\nEs entspricht nicht der Subsidiarität, wenn der Bund, die Länder und die Kommunen für die Schulbindung verantwortlich sind.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Subsidiarität heißt: die kleinste passende Einheit übernimmt die Aufgabe. Wenn Bund, Länder und Kommunen alle für die Schulbildung zuständig sind, ist das keine klare Zuordnung nach unten." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Aussage trifft zu. Gemeinsame Zuständigkeit aller Ebenen widerspricht dem Subsidiaritätsprinzip." }
+      ],
+      "explain": "Das Skript fragt in der Lernkontrolle, ob es im Einklang mit der Subsidiarität ist, wenn Bund und Länder für die Schulbildung verantwortlich sind. Subsidiarität siedelt Entscheidungen möglichst niedrig an. Das Transkript schreibt „Schulbindung“; gemeint ist die Schulbildung."
+    },
+    {
+      "id": "q13-1-2", "number": "13.1.2", "points": 1, "topic": "Effektivität", "type": "single",
+      "prompt": "Aufgabe 13, Block 1, Aussage 2. Ist die Aussage richtig oder falsch?\n\nDie Effektivität beschreibt den Grad der Zielerreichung.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript sagt: Effektivität beschreibt den Grad der Zielerreichung (Wirksamkeit, Outcome)." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Definition im Skript stimmt mit der Aussage überein." }
+      ],
+      "explain": "Effektiv heißt: die richtigen Dinge tun und das Ziel erreichen. Effizienz ist das andere Maß: Ergebnis im Verhältnis zum Aufwand."
+    },
+    {
+      "id": "q13-1-3", "number": "13.1.3", "points": 1, "topic": "Exogene Ziele", "type": "single",
+      "prompt": "Aufgabe 13, Block 1, Aussage 3. Ist die Aussage richtig oder falsch?\n\nExogene Ziele werden der Verwaltung von außen vorgegeben",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Exogene Ziele und Aufgaben kommen von außen: Gesetze, Verordnungen, Satzungen, Beschlüsse. Die obersten Ziele bestimmen Vertretungskörperschaften." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Verwaltung setzt exogene Ziele nicht selbst. Sie übersetzt sie in endogene Aufgaben." }
+      ],
+      "explain": "Ausgangspunkte sind exogene Ziele. Die Verwaltung macht daraus endogene Aufgaben und produziert Verwaltungsleistungen."
+    },
+    {
+      "id": "q13-2-1", "number": "13.2.1", "points": 1, "topic": "Politik und Verwaltung", "type": "single",
+      "prompt": "Aufgabe 13, Block 2, Aussage 1. Ist die Aussage richtig oder falsch?\n\nPolitik und Verwaltung lassen sich nicht voneinnder trennen",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Verfassungsrechtlich gibt es Funktionstrennung. In der Wirklichkeit vermitteln sich die Funktionen. Politik und Verwaltung stehen im Komplementärverhältnis." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Eine vollständige Trennung gelingt in der Praxis nicht. Verwaltung gestaltet mit, und politische Verwaltung wird Teil der Führung." }
+      ],
+      "explain": "Die Lernkontrolle fragt: Lassen sich Politik und Verwaltung voneinander trennen? Das Skript zeigt Abhängigkeit in beide Richtungen. Das Transkript schreibt „voneinnder“."
+    },
+    {
+      "id": "q13-2-2", "number": "13.2.2", "points": 1, "topic": "Subvention", "type": "single",
+      "prompt": "Aufgabe 13, Block 2, Aussage 2. Ist die Aussage richtig oder falsch?\n\nBei einem Subventionierungsverfahren sind die Mittel nicht Zweckgebunden",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Im Subventionsverfahren sind die Mittel zweckgebunden. Die Aussage behauptet das Gegenteil." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Das Skript sagt klar: Mittel sind zweckgebunden. Dazu kommt hoher Aufwand auf beiden Seiten." }
+      ],
+      "explain": "Subvention heißt Leistung aus öffentlichen Mitteln ohne marktmäßige Gegenleistung, zum Beispiel BAföG. Zweckbindung ist ein Kernmerkmal."
+    },
+    {
+      "id": "q13-2-3", "number": "13.2.3", "points": 1, "topic": "Gemeinwohl", "type": "single",
+      "prompt": "Aufgabe 13, Block 2, Aussage 3. Ist die Aussage richtig oder falsch?\n\nGemeinwohl bedeutet die Bearbeitung Gesellschaftlicher probleme",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript setzt gesellschaftliche Probleme als Gegenstand der Politik und schreibt: Gemeinwohl: Bearbeitung gesellschaftlicher Probleme." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Aussage folgt der Vorlesungsdefinition." }
+      ],
+      "explain": "Gemeinwohl und Macht sind die politischen Gegenstände. Gemeinwohl bleibt umstritten, die Arbeitsdefinition im Skript ist aber die Bearbeitung gesellschaftlicher Probleme."
+    },
+    {
+      "id": "q13-3-1", "number": "13.3.1", "points": 1, "topic": "Vorzugslasten", "type": "single",
+      "prompt": "Aufgabe 13, Block 3, Aussage 1. Ist die Aussage richtig oder falsch?\n\nBeiträge sind Vorzugslasten",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Gebühren und Beiträge stehen im Skript unter Vorzugslasten. Beiträge gelten die mögliche Nutzung öffentlicher Einrichtungen ab." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Beiträge sind keine Gemeinlast wie Steuern. Sie sind Vorzugslasten." }
+      ],
+      "explain": "Gemeinlast trifft alle ohne besondere Gegenleistung. Vorzugslast braucht einen Rechtfertigungszweck, weil jemand einen Vorteil haben kann."
+    },
+    {
+      "id": "q13-3-2", "number": "13.3.2", "points": 1, "topic": "Politisches System", "type": "single",
+      "prompt": "Aufgabe 13, Block 3, Aussage 2. Ist die Aussage richtig oder falsch?\n\nDas Politische System blendet Interaktionen mit der Gesellschaft aus.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Das politische System ist ein Subsystem der Gesellschaft. Gesellschaftliche Gruppen vertreten Interessen und kommunizieren sie." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Interaktion mit der Gesellschaft gehört zum politischen System. Ausblenden wäre das Gegenteil der Vorlesung." }
+      ],
+      "explain": "Alle Bürger sind in unterschiedlichen Rollen Mitglieder. Politik entsteht durch Interaktion kollektiver Akteure, nicht hinter einer geschlossenen Tür."
+    },
+    {
+      "id": "q13-3-3", "number": "13.3.3", "points": 1, "topic": "Verwaltungsverfahren", "type": "single",
+      "prompt": "Aufgabe 13, Block 3, Aussage 3. Ist die Aussage richtig oder falsch?\n\nEin Verwaltungsverfahren endet mit dem Tod des Antragsstellers.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript nennt drei Enden: Erlass des Verwaltungsakts, Schließung eines Vertrages, Tod eines Antragstellers." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Der Tod des Antragstellers ist im Skript ausdrücklich ein Ende des Verfahrens. Es ist nicht das einzige Ende." }
+      ],
+      "explain": "Es gibt keine gesonderte gesetzliche Schlussregel. Das Verfahren kann durch Verwaltungsakt, Vertrag oder Tod des Antragstellers enden. Das Transkript schreibt „Antragsstellers“."
+    },
+    {
+      "id": "q13-4-1", "number": "13.4.1", "points": 1, "topic": "Produktionsfaktoren", "type": "single",
+      "prompt": "Aufgabe 13, Block 4, Aussage 1. Ist die Aussage richtig oder falsch?\n\nIn einer Verwaltung werden Produktionsfaktoren kombiniert",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Betriebe sind Orte der Kombination von Produktionsfaktoren. Verwaltungen und öffentliche Betriebe gehören dazu." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Auch die Verwaltung kombiniert Arbeit, Betriebsmittel, Werkstoffe und Leitung." }
+      ],
+      "explain": "Deshalb heißen Verwaltungen auch Betriebe. Beispiele bei der Polizei: Beamte, Dienststellen, Benzin, Einsatzleitung."
+    },
+    {
+      "id": "q13-4-2", "number": "13.4.2", "points": 1, "topic": "Haushaltsmacht", "type": "single",
+      "prompt": "Aufgabe 13, Block 4, Aussage 2. Ist die Aussage richtig oder falsch?\n\nÜber das Mittel des Geldes wird in erheblichem Maße hoheitliche Macht ausgeübt.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript sagt zur Haushaltsgesetzgebung: Mittel des Geldes: in erheblichem Maße hoheitliche und fiskalische Macht." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Haushalt und Steuerhoheit sind Machtmittel des Staates, nicht nur Buchhaltung." }
+      ],
+      "explain": "Fiskalische Macht ist die finanzielle Autorität des Staates. Demokratisch legitimiert wird sie durch den Vorrang des Haushaltsgesetzgebers und parlamentarische Kontrolle."
+    },
+    {
+      "id": "q13-4-3", "number": "13.4.3", "points": 1, "topic": "Formfehler", "type": "single",
+      "prompt": "Aufgabe 13, Block 4, Aussage 3. Ist die Aussage richtig oder falsch?\n\nEs handelt sich bei einem Verwaltungsakt um einen Formfehler, wenn die zuständige Behörde auf dem Dokument nicht genannt wurde",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript nennt bei Formfehlern ausdrücklich die Angabe der Behörde. Fehlt sie, liegt ein Formfehler vor." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die fehlende Behördenangabe ist im Skript ein Formfehler. Ist die erlassende Behörde gar nicht erkennbar, kann der Akt sogar nichtig sein." }
+      ],
+      "explain": "Grundsätzlich gibt es keine Formvorschriften. Fachgesetze verlangen aber oft Behörde, Aktenzeichen, Datum, Adressierung, Begründung und Rechtsbehelfsbelehrung."
+    },
+    {
+      "id": "q13-5-1", "number": "13.5.1", "points": 1, "topic": "Verordnung", "type": "single",
+      "prompt": "Aufgabe 13, Block 5. Dieser Block ist im Notion-Transkript unvollständig: Es stehen nur zwei Aussagen, eine dritte fehlt.\n\nAussage 1. Ist die Aussage richtig oder falsch?\n\nEine Verordnung gehört zu den Entscheidungsformen der Verwaltung.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Die Verordnung steht bei den Handlungsformen der Verwaltung. Sie ist eine rechtsverbindliche Regelung von Regierung, Behörde oder Institution." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Verwaltung handelt nicht nur durch Verwaltungsakt. Verordnung, Satzung, Verwaltungsvorschrift und Weisung gehören dazu." }
+      ],
+      "explain": "Das Skript spricht von Handlungsformen. Der Verwaltungsakt ist die häufigste Entscheidungsform. Die Verordnung ist trotzdem eine Form, in der Verwaltung verbindlich entscheidet und regelt."
+    },
+    {
+      "id": "q13-5-2", "number": "13.5.2", "points": 1, "topic": "Demokratie", "type": "single",
+      "prompt": "Aufgabe 13, Block 5. Dieser Block ist im Notion-Transkript unvollständig: Es stehen nur zwei Aussagen, eine dritte fehlt.\n\nAussage 2. Ist die Aussage richtig oder falsch?\n\nMit der Demokratie geht die Staatsgewalt vom Volke aus, gleichzeitig bedingt die Demokratie eine Herrschaft auf Zeit",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript zu Art. 20 GG: Demokratie: Staatsgewalt geht vom Volk aus. Demokratie: Herrschaft auf Zeit (Wahlen)." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Beide Teile der Aussage stehen so in der Vorlesung." }
+      ],
+      "explain": "Demokratie begrenzt außerdem die Regierungsmacht durch Rechtsstaatlichkeit. Für die Verwaltung folgt: Bindung an Recht und Gesetz, personenunabhängiges Handeln."
+    },
+    {
+      "id": "q13-7-1", "number": "13.7.1", "points": 1, "topic": "Sonderabgaben", "type": "single",
+      "prompt": "Aufgabe 13, Block 7. Dieser Block ist im Notion-Transkript unvollständig und nur sinngemäß rekonstruiert. Es steht nur eine Aussage.\n\nIst eine Kurtaxe eine Sonderabgabe?",
+      "options": [
+        { "id": "richtig", "text": "Ja, eine Kurtaxe ist eine Sonderabgabe.", "correct": true, "why": "Das Skript listet unter Sonderabgaben: Fremdenverkehrsabgabe, Kurtaxe, Schwerbehindertenausgleich." },
+        { "id": "falsch", "text": "Nein, eine Kurtaxe ist keine Sonderabgabe.", "correct": false, "why": "Kurtaxe steht im Skript ausdrücklich bei den Sonderabgaben, nicht bei Steuern, Gebühren oder Beiträgen." }
+      ],
+      "explain": "Die Abgabentrias sind Steuern/Zölle, Gebühren und Beiträge. Sonderabgaben stehen daneben. Das Transkript kennzeichnet die Formulierung als sinngemäße Ergänzung."
+    },
+    {
+      "id": "q13-8-1", "number": "13.8.1", "points": 1, "topic": "Weisung", "type": "single",
+      "prompt": "Aufgabe 13, Block 8. Die Aussagen sind im Notion-Transkript sinngemäß rekonstruiert.\n\nAussage 1. Ist die Aussage richtig oder falsch?\n\nEine Weisung ist eine verbindliche Anordnung einer übergeordneten Stelle an eine nachgeordnete Behörde.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript: Eine Weisung ist eine verbindliche Anordnung einer übergeordneten Stelle an eine nachgeordnete Behörde oder an Beschäftigte innerhalb der eigenen Organisation." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Aussage trifft den Kern der Vorlesungsdefinition. Die Weisung hat keine Wirkung für die Allgemeinheit." }
+      ],
+      "explain": "Der Empfänger muss sich an die Weisung halten. Beispiel: Ein Vorgesetzter weist einen Beschäftigten an, eine Aufgabe bis zu einem Termin zu erledigen. Das Transkript wertet die Aussage als Ja, innerbetriebliche Weisung."
+    },
+    {
+      "id": "q13-8-2", "number": "13.8.2", "points": 1, "topic": "Vorzugslasten", "type": "single",
+      "prompt": "Aufgabe 13, Block 8. Die Aussagen sind im Notion-Transkript sinngemäß rekonstruiert.\n\nAussage 2. Ist die Aussage richtig oder falsch?\n\nGebühren und Beiträge sind sog. “Altlasten”.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Gebühren und Beiträge sind Vorzugslasten, keine Altlasten." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Das Skript ordnet Gebühren und Beiträge den Vorzugslasten zu. Altlasten kommen in der Abgabentrias nicht vor." }
+      ],
+      "explain": "Vorzugslast heißt: Geldleistungspflicht mit Rechtfertigungszweck, weil eine Leistung oder Nutzungsmöglichkeit gegenübersteht. Das Transkript wertet die Aussage als falsch."
+    },
+    {
+      "id": "q13-8-3", "number": "13.8.3", "points": 1, "topic": "Wirksamkeit", "type": "single",
+      "prompt": "Aufgabe 13, Block 8. Die Aussagen sind im Notion-Transkript sinngemäß rekonstruiert.\n\nAussage 3. Ist die Aussage richtig oder falsch?\n\nWird ein Verwaltungsakt mit dem Zeitpunkt seiner Verkündung unwirksam?",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Mit der Bekanntgabe wird der Verwaltungsakt wirksam, nicht unwirksam." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "§ 43 VwVfG im Skript: wirksam mit Bekanntmachung. Unwirksam wird er erst durch Rücknahme, Widerruf, Aufhebung oder Nichtigkeit." }
+      ],
+      "explain": "Ein rechtswidriger Verwaltungsakt bleibt in der Regel wirksam, bis er beseitigt wird. Das Transkript antwortet auf die Frage mit Nein."
+    },
+    {
+      "id": "q13-9-1", "number": "13.9.1", "points": 1, "topic": "Effektivität und Effizienz", "type": "single",
+      "prompt": "Aufgabe 13, Block 9, Aussage 1. Ist die Aussage richtig oder falsch?\n\nEffektivität ist ein Maß für die Wirtschaftlichkeit.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Wirtschaftlichkeit und Kosten-Nutzen-Relation gehören zur Effizienz. Effektivität misst die Zielerreichung." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Das Skript: Effizienz ist ein Maß für die Wirtschaftlichkeit. Effektivität beschreibt den Grad der Zielerreichung." }
+      ],
+      "explain": "Merksatz: effektiv = die richtigen Dinge tun. effizient = die Dinge richtig tun, also Ergebnis durch Aufwand."
+    },
+    {
+      "id": "q13-9-2", "number": "13.9.2", "points": 1, "topic": "Planfeststellung", "type": "single",
+      "prompt": "Aufgabe 13, Block 9, Aussage 2. Ist die Aussage richtig oder falsch?\n\nEin Planfeststellungsverfahren befasst sich mit der Planung der Haushaltsmittel",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Planfeststellung ist ein Genehmigungsverfahren für raumbedeutsame Großvorhaben der Infrastruktur, nicht die Haushaltsplanung." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Haushaltsmittel plant der Haushaltsgesetzgeber. Die Planfeststellung prüft Bedarf, Alternativen und wägt ab." }
+      ],
+      "explain": "Im Planfeststellungsverfahren gibt es Planungsermessen. Fehler führen heute meist zur Planergänzung, selten zur Aufhebung."
+    },
+    {
+      "id": "q13-9-3", "number": "13.9.3", "points": 1, "topic": "Nichtigkeit", "type": "single",
+      "prompt": "Aufgabe 13, Block 9, Aussage 3. Ist die Aussage richtig oder falsch?\n\nEin Verwaltungsakt, der gegen die guten Sitten verstößt, ist nichtig.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript listet bei § 44 VwVfG: VA verstößt gegen die guten Sitten. Dann ist er nichtig." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Sittenwidrigkeit ist ein Nichtigkeitsgrund, kein bloßer anfechtbarer Fehler." }
+      ],
+      "explain": "Nichtig sind Verwaltungsakte mit schwerem, offenkundigem Mangel. Gute Sitten meint das Anstandsgefühl aller billig und gerecht Denkenden."
+    },
+    {
+      "id": "q13-10-1", "number": "13.10.1", "points": 1, "topic": "NPO", "type": "single",
+      "prompt": "Aufgabe 13, Block 10. Dieser Block ist im Notion-Transkript unvollständig: Die dritte Aussage bricht nach „Eine änderung der Rechtslage …“ ab und fehlt hier.\n\nAussage 1. Ist die Aussage richtig oder falsch?\n\nNPOs sind Organisationen, die eine Gewinnerzielungsabsicht verfolgen",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "NPOs verfolgen gerade keine Gewinnerzielungsabsicht. Sie haben einen sozialen, kulturellen oder ähnlichen Zweck." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Das Skript: Non-Profit-Organisationen sind Organisationen, die keine Gewinnerzielungsabsicht verfolgen." }
+      ],
+      "explain": "Beispiele sind Rotes Kreuz, Johanniter, Malteser, Caritas, Greenpeace. Der Staat überträgt viele Aufgaben an NPOs."
+    },
+    {
+      "id": "q13-10-2", "number": "13.10.2", "points": 1, "topic": "Klubgut", "type": "single",
+      "prompt": "Aufgabe 13, Block 10. Dieser Block ist im Notion-Transkript unvollständig: Die dritte Aussage bricht nach „Eine änderung der Rechtslage …“ ab und fehlt hier.\n\nAussage 2. Ist die Aussage richtig oder falsch?\n\nPay-TV ist ein sog. “Fungut”",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": false, "why": "Pay-TV steht im Skript bei den Klubgütern: Ausschluss möglich, Rivalität gering. „Fungut“ ist keine Güterart der Vorlesung." },
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "Die Gütermatrix nennt Pay-TV, Golf, Fitnessstudio, Wahlen und Hochschule als Klubgut." }
+      ],
+      "explain": "Klubgut: Exklusion 1, Rivalität 0. Wer nicht zahlt, kann ausgeschlossen werden. Viele können trotzdem gleichzeitig zuschauen."
+    },
+    {
+      "id": "q13-11-1", "number": "13.11.1", "points": 1, "topic": "Daseinsvorsorge", "type": "single",
+      "prompt": "Aufgabe 13, Block 11. Dieser Block ist im Notion-Transkript unvollständig: Es steht nur eine Aussage.\n\nAussage 1. Ist die Aussage richtig oder falsch?\n\n“Daseinsvorsorge” ist die bereitstellung von grundlegenden Dienstleistungen und Infrastrukturen für Bevölkerung.",
+      "options": [
+        { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript definiert Daseinsvorsorge fast wörtlich so: Bereitstellung von grundlegenden Dienstleistungen und Infrastrukturen für die Bevölkerung." },
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die Aussage folgt der Vorlesungsdefinition. Ziel ist die Grundversorgung." }
+      ],
+      "explain": "Daseinsvorsorge gehört zur Leistungsverwaltung. Historisch stand zuerst die Eingriffsverwaltung. Das Transkript schreibt „bereitstellung“ klein."
+    }
+  ]
+}

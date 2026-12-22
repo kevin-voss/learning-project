@@ -7,5 +7,6 @@ Exercises 01–05 are the weekly sheets of the course, and exercise 90 is Becky'
 | Folder | What is inside |
 |--------|----------------|
 | [`exercises/`](exercises/README.md) | The weekly exercise sheets. One folder per exercise, one subfolder per task |
+| [`klausuren/`](klausuren/README.md) | Practice exam and official solutions from Moodle |
 
 Back to [Becky](../README.md).

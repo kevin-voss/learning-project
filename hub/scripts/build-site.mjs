@@ -135,10 +135,37 @@ function sheetPage(markdown, title, file) {
   const player = quiz
     ? `\n    <div id="quiz-player" class="quiz-player" data-src="quiz.json" data-anchor="${quiz.anchor}" data-subject="${quiz.subject}" aria-live="polite">Vorlesung wird geladen…</div>\n  <script type="module" src="/hub/quiz/quiz.js"></script>`
     : ''
-  const extraHead = quiz ? '\n  <link rel="stylesheet" href="/hub/quiz/quiz.css">' : ''
+  const exam = lectureExam(file)
+  const examPlayer = exam
+    ? `\n    <div id="exam-player" class="exam-player" data-src="exam.json" data-anchor="${exam.anchor}" data-subject="${exam.subject}" aria-live="polite">Übungsklausur wird geladen…</div>\n  <script type="module" src="/hub/exam/exam-player.js"></script>`
+    : ''
+  const extraHead = [
+    quiz ? '\n  <link rel="stylesheet" href="/hub/quiz/quiz.css">' : '',
+    exam ? '\n  <link rel="stylesheet" href="/hub/exam/exam.css">' : '',
+  ].join('')
   return shell(title, file, `    <article id="sheet">Loading…</article>
   <script type="application/json" id="sheet-md">${data}</script>
-  <script src="${MARKED}"></script>${player}`, extraHead)
+  <script src="${MARKED}"></script>${player}${examPlayer}`, extraHead)
+}
+
+// students/<student>/<subject>/klausuren/exams/exam-NN-…/ with exam.json
+function lectureExam(file) {
+  if (basename(file) !== 'README.md') return null
+  const dir = dirname(file)
+  if (!existsSync(join(ROOT, dir, 'exam.json'))) return null
+  const parts = dir.split(/[/\\]/)
+  if (parts.length !== 6 || parts[0] !== 'students' || parts[3] !== 'klausuren' || parts[4] !== 'exams' || !parts[5].startsWith('exam-')) return null
+  const [, student, subject, , , folder] = parts
+  const number = folder.split('-')[1]
+  if (!number) return null
+  const subjectFile = join(ROOT, 'students', student, subject, 'README.md')
+  let subjectTitle = subject
+  if (existsSync(subjectFile)) {
+    const heading = readFileSync(subjectFile, 'utf8').match(/^#\s+(.+)$/m)?.[1]
+    if (heading) subjectTitle = heading.split(' · ').pop().trim()
+  }
+  const attr = (text) => escape(text).replace(/"/g, '&quot;')
+  return { anchor: attr(`exam-${student}-${subject}-${folder}`), subject: attr(subjectTitle) }
 }
 
 function codePage(source, file) {

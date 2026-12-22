@@ -8,6 +8,7 @@ Staatsrecht has no coding exercises. The quizzes are in German. Each lecture bec
 | Folder | What is inside |
 |--------|----------------|
 | [`quizzes/`](quizzes/README.md) | One folder per lecture |
+| [`klausuren/`](klausuren/README.md) | Übungsklausur and Klausurnavigator from Moodle |
 
 For exam preparation, see the [Klausur guide and law-book marking list](klausur-guide.md).
 

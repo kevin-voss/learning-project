@@ -108,6 +108,7 @@ lab-recover:
 site:
 	node tracks/certifications/aws-genai-pro/scripts/tests/run.mjs
 	node --test hub/quiz/*.test.mjs
+	node --test hub/exam/*.test.mjs
 	node hub/scripts/check-path.mjs
 	node hub/scripts/build-site.mjs
 	node hub/scripts/check-links.mjs

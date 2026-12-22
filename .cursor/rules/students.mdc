@@ -33,6 +33,7 @@ students/<student>/tasks.html                         generated task browser (su
     quiz.json                    multiple choice only
 ```
 
+  A playable Übungsklausur lives in `<subject>/klausuren/exams/exam-<NN>-<slug>/` with `README.md` and `exam.json`. The player is `hub/exam/`. Several exams per subject are allowed. Modes: Klausur (timer, pause, review) and Übung (one task at a time).
   Create them only with `/new-quiz` or `make new-quiz` (`students/scripts/new-quiz.mjs`). One lecture PDF is read in 4-page chunks by Composer 2.5 sub-agents (the parent does not read the PDF). The quiz is German: questions, options, explanations, and the lecture README. Each question teaches one rule and asks it the way the exam would, so the student can use it in the Klausur. The home page only links to the subject folder. The quiz plays on that lecture's page. After an answer, the page shows which options were right, which were wrong, and a longer explanation. Answers stay in this browser (`localStorage` key `learning-project:quiz`). Full steps: `/new-quiz`.
 - Templates: `students/_template/`. Change the template, not every task, when the format changes.
 - `my-solution/` holds no code at all: the student starts alone, from an empty file. Only its `README.md` (file and class name to create, run commands, a place for written answers). `solution/` is the only place for code.

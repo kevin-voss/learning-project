@@ -1,0 +1,366 @@
+{
+  "id": "pr1-wise-2026",
+  "title": "Übungsklausur Programmieren 1",
+  "subject": "Programmieren 1",
+  "durationMinutes": 90,
+  "maxPoints": 100,
+  "examDate": "",
+  "aids": "Handschriftlicher Spickzettel, max. 3 DIN-A4-Seiten doppelseitig, getackert.",
+  "questions": [
+    {
+      "id": "q1",
+      "number": "1",
+      "points": 4,
+      "topic": "Bezeichner",
+      "type": "multi",
+      "prompt": "Welche der folgenden Möglichkeiten stellen gültige Bezeichner in Java dar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "stop",
+          "correct": true,
+          "why": "stop beginnt mit einem Buchstaben, enthält nur Buchstaben und ist kein Schlüsselwort."
+        },
+        {
+          "id": "b",
+          "text": "break",
+          "correct": false,
+          "why": "break ist ein Schlüsselwort. Schlüsselwörter dürfen nicht als Bezeichner stehen."
+        },
+        {
+          "id": "c",
+          "text": "1st_cancel",
+          "correct": false,
+          "why": "Ein Bezeichner darf nicht mit einer Ziffer beginnen."
+        },
+        {
+          "id": "d",
+          "text": "_CANCEL1",
+          "correct": true,
+          "why": "Unterstrich am Anfang ist erlaubt. Danach folgen Buchstaben und eine Ziffer."
+        }
+      ],
+      "explain": "Ein Bezeichner darf Buchstaben, Ziffern und Unterstrich enthalten. Er darf nicht mit einer Ziffer beginnen und kein Schlüsselwort sein. Groß- und Kleinschreibung ist erlaubt."
+    },
+    {
+      "id": "q2",
+      "number": "2",
+      "points": 4,
+      "topic": "Gleitkomma-Literale",
+      "type": "multi",
+      "prompt": "Welche der folgenden Möglichkeiten stellen gültige Literale für Gleitkommazahlen in Java dar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.13",
+          "correct": true,
+          "why": "Dezimalschreibweise mit Punkt. Der Compiler liest das als double."
+        },
+        {
+          "id": "b",
+          "text": "0.13e",
+          "correct": false,
+          "why": "Nach dem e muss ein Exponent stehen, zum Beispiel 0.13e2."
+        },
+        {
+          "id": "c",
+          "text": "0.13d",
+          "correct": true,
+          "why": "Das Suffix d oder D kennzeichnet ein double-Literal. 0.13d ist gültig."
+        },
+        {
+          "id": "d",
+          "text": "1.3e10",
+          "correct": true,
+          "why": "Exponentialschreibweise: 1.3 mal 10 hoch 10. Das ist ein gültiges double-Literal."
+        }
+      ],
+      "explain": "Gleitkomma-Literale dürfen Dezimalpunkt, Exponentialteil e oder E und optional das Suffix d haben. Nach e muss immer eine ganze Zahl stehen."
+    },
+    {
+      "id": "q3",
+      "number": "3",
+      "points": 4,
+      "topic": "Gleitkomma-Ausgabe",
+      "type": "multi",
+      "prompt": "Welche der folgenden Anweisungen gibt 9.71 auf der Konsole aus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "System.out.println(971e-2);",
+          "correct": true,
+          "why": "971e-2 bedeutet 971 mal 10 hoch -2, also 9.71."
+        },
+        {
+          "id": "b",
+          "text": "System.out.println(971e2);",
+          "correct": false,
+          "why": "971e2 ist 97100.0, nicht 9.71."
+        },
+        {
+          "id": "c",
+          "text": "System.out.println(9.71e0);",
+          "correct": true,
+          "why": "9.71e0 ist 9.71 mal 10 hoch 0, also 9.71."
+        },
+        {
+          "id": "d",
+          "text": "System.out.println(.0971E+2);",
+          "correct": true,
+          "why": ".0971E+2 ist 0.0971 mal 100, also 9.71. Der Vorkommateil darf fehlen."
+        }
+      ],
+      "explain": "e-2 verschiebt das Komma zwei Stellen nach links, E+2 zwei Stellen nach rechts. e0 lässt den Wert unverändert. Rechne den Exponenten immer aus, bevor du die Ausgabe vergleichst."
+    },
+    {
+      "id": "q4",
+      "number": "4",
+      "points": 4,
+      "topic": "Deklaration und Initialisierung",
+      "type": "multi",
+      "prompt": "Welche der folgenden Möglichkeiten sind gültige Anweisungen in Java, um die zwei Variablen x und y zu deklarieren und mit x = 13 und y = 42 zu initialisieren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "int x = 13, int y = 42;",
+          "correct": false,
+          "why": "Nach dem Komma darf der Typ nicht wiederholt werden. Richtig wäre int x = 13, y = 42;"
+        },
+        {
+          "id": "b",
+          "text": "int x = 13, y = 42;",
+          "correct": true,
+          "why": "Eine Deklaration darf mehrere Variablen desselben Typs mit Komma trennen und jede initialisieren."
+        },
+        {
+          "id": "c",
+          "text": "int x, y = 13, 42;",
+          "correct": false,
+          "why": "Nach dem Komma fehlt der Variablenname. 42 steht ohne y = davor."
+        },
+        {
+          "id": "d",
+          "text": "int x, y = 42;",
+          "correct": false,
+          "why": "Die Anweisung ist gültiges Java, aber x bleibt ohne 13. Die Aufgabe verlangt x = 13 und y = 42."
+        }
+      ],
+      "explain": "Mehrere Variablen eines Typs stehen in einer Deklaration, getrennt durch Komma. Jede Variable, die gelesen werden soll, braucht ihren eigenen Anfangswert. int x, y = 42 setzt nur y."
+    },
+    {
+      "id": "q5",
+      "number": "5",
+      "points": 4,
+      "topic": "Ausdrücke und Zuweisung",
+      "type": "multi",
+      "prompt": "Sei x eine Variable vom Typ double. Welche der folgenden Anweisungen weisen der Variablen x den Wert 42.0?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1 + 1 * 40.0;",
+          "correct": false,
+          "why": "Punkt vor Strich: zuerst 1 * 40.0 = 40.0, dann 1 + 40.0 = 41.0."
+        },
+        {
+          "id": "b",
+          "text": "x = 1042 - 10 * 10 * 10 + (1 / 2);",
+          "correct": true,
+          "why": "10 * 10 * 10 ist 1000. 1 / 2 ist Ganzzahldivision und ergibt 0. 1042 - 1000 + 0 ist 42, als double 42.0."
+        },
+        {
+          "id": "c",
+          "text": "x = Math.max(13.0, Math.min(42.0, 13.0));",
+          "correct": false,
+          "why": "Math.min(42.0, 13.0) ist 13.0. Math.max(13.0, 13.0) bleibt 13.0."
+        },
+        {
+          "id": "d",
+          "text": "x = Math.pow(7, 2) – 7;",
+          "correct": true,
+          "why": "Math.pow(7, 2) ist 49.0. 49.0 minus 7 ergibt 42.0."
+        }
+      ],
+      "explain": "Rechne Ausdrücke in der Java-Reihenfolge: Klammern, dann Punktrechnung, dann Strichrechnung. Bei zwei ints ist / eine Ganzzahldivision, 1 / 2 wird 0."
+    },
+    {
+      "id": "q6",
+      "number": "6",
+      "points": 4,
+      "topic": "Boolesche Ausdrücke",
+      "type": "multi",
+      "prompt": "Sei x eine Variable vom Typ int mit dem Wert 13 und y eine Variable vom Typ int mit dem Wert 42. Welche der folgenden Ausdrücke in Java liefern den Wert true?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x >= y) || (x <= y)",
+          "correct": true,
+          "why": "13 >= 42 ist false, 13 <= 42 ist true. false || true ergibt true."
+        },
+        {
+          "id": "b",
+          "text": "(y != x) && (x == y)",
+          "correct": false,
+          "why": "42 != 13 ist true, 13 == 42 ist false. true && false ergibt false."
+        },
+        {
+          "id": "c",
+          "text": "!(x < y) == (x > y)",
+          "correct": true,
+          "why": "x < y ist true, !(true) ist false. x > y ist false. false == false ergibt true."
+        },
+        {
+          "id": "d",
+          "text": "(43 == y + 1)",
+          "correct": true,
+          "why": "y + 1 ist 43. 43 == 43 ist true."
+        }
+      ],
+      "explain": "Setze zuerst die Zahlen ein, dann die Vergleiche, dann !, dann &&, dann ||, zuletzt == zwischen zwei boolean-Werten. Ein || ist schon true, wenn eine Seite true ist."
+    },
+    {
+      "id": "q7",
+      "number": "7",
+      "points": 4,
+      "topic": "for-Schleifen",
+      "type": "multi",
+      "prompt": "Welche der folgenden Schleifen führen ihren Rumpf genau 4-mal aus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "for (int i = 1; i < 4; i++) { System.out.println(i); }",
+          "correct": false,
+          "why": "i läuft 1, 2, 3. Das sind drei Durchläufe, weil i < 4 bei 4 schon falsch ist."
+        },
+        {
+          "id": "b",
+          "text": "for (int i = 0; i <= 4; i++) { System.out.println(i); }",
+          "correct": false,
+          "why": "i läuft 0, 1, 2, 3, 4. Das sind fünf Durchläufe."
+        },
+        {
+          "id": "c",
+          "text": "for (int i = 1; i <= 4; i++) { System.out.println(i); }",
+          "correct": true,
+          "why": "i läuft 1, 2, 3, 4. Genau vier Durchläufe."
+        },
+        {
+          "id": "d",
+          "text": "for (int i = 0; i != 4; i++) { System.out.println(i); }",
+          "correct": true,
+          "why": "i läuft 0, 1, 2, 3. Bei i == 4 stoppt die Schleife. Genau vier Durchläufe."
+        }
+      ],
+      "explain": "Zähle die Werte von i, für die die Bedingung noch wahr ist. < 4 und <= 4 sind verschieden. != 4 läuft, solange i nicht 4 ist."
+    },
+    {
+      "id": "q8",
+      "number": "8",
+      "points": 4,
+      "topic": "Suchverfahren",
+      "type": "multi",
+      "prompt": "Welche der folgenden Suchverfahren besitzen bei einem sortierten Array mit n Elementen im schlechtesten Fall eine Zeitkomplexität von O(n)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lineare Suche",
+          "correct": true,
+          "why": "Im schlechtesten Fall prüft die lineare Suche jedes der n Elemente. Das bleibt O(n), auch wenn das Array sortiert ist."
+        },
+        {
+          "id": "b",
+          "text": "Binäre Suche",
+          "correct": false,
+          "why": "Die binäre Suche halbiert den Bereich. Im schlechtesten Fall braucht sie O(log n)."
+        },
+        {
+          "id": "c",
+          "text": "Interpolationssuche",
+          "correct": true,
+          "why": "Bei sehr ungleichmäßiger Verteilung landet die Schätzung immer am Rand. Dann müssen alle n Elemente besucht werden: Worst-case O(n)."
+        },
+        {
+          "id": "d",
+          "text": "Keine",
+          "correct": false,
+          "why": "Lineare Suche und Interpolationssuche haben im schlechtesten Fall O(n). Deshalb ist „Keine“ falsch."
+        }
+      ],
+      "explain": "Worst-case heißt: der ungünstigste Eingabefall. Linear bleibt O(n). Binär bleibt O(log n). Interpolation ist im Mittel schnell, im schlechtesten Fall aber O(n)."
+    },
+    {
+      "id": "q9",
+      "number": "9",
+      "points": 8,
+      "topic": "Schleife und String",
+      "type": "text",
+      "prompt": "Gegeben sei die folgende main-Methode eines Java-Programms. Welche Konsolenausgabe erzeugt das Programm, wenn es ausgeführt wird?",
+      "code": "public static void main(String... args) {\n  String a = \"Java\";\n  for (int i = 0; i < a.length(); i++) {\n    char c = a.charAt(i);\n    if (i % 2 != 0) {\n      System.out.print(\"#\");\n    } else {\n      System.out.print(c);\n    }\n    System.out.println(\"/\" + i);\n  }\n}",
+      "sample": "J/0\n#/1\nv/2\n#/3",
+      "explain": "Die Schleife läuft über die vier Zeichen von Java. Bei geradem i kommt das Zeichen, bei ungeradem i kommt #. Danach steht immer / und der Index, dann ein Zeilenumbruch durch println."
+    },
+    {
+      "id": "q10",
+      "number": "10",
+      "points": 8,
+      "topic": "Zweidimensionale Arrays",
+      "type": "text",
+      "prompt": "Gegeben sei die folgende main-Methode eines Java-Programms. Welche Konsolenausgabe erzeugt das Programm, wenn es ausgeführt wird?",
+      "code": "public static void main(String... args) {\n  int a[][] = { { 1, 2, 3, 4 }, { 5, 6, 7, 8 },\n    { 9, 10, 11, 12 } };\n  System.out.println(a.length + a[0].length);\n  System.out.println(a[1][2] + 1);\n  System.out.println(a[1 + 1][1 - 1]);\n  System.out.println(a[a[0][0]][2]);\n}",
+      "sample": "7\n8\n9\n7",
+      "explain": "a.length ist 3 Zeilen, a[0].length ist 4 Spalten, Summe 7. a[1][2] ist 7, plus 1 ist 8. a[2][0] ist 9. a[0][0] ist 1, also a[1][2] = 7."
+    },
+    {
+      "id": "q11",
+      "number": "11",
+      "points": 8,
+      "topic": "Überladen von Methoden",
+      "type": "text",
+      "prompt": "Gegeben sei folgendes Java-Programm. Welche Konsolenausgabe erzeugt das Programm, wenn es ausgeführt wird?",
+      "code": "public class Some {\n    public static int comp(int x) {\n      System.out.println(\"a\");\n      return x - 1;\n    }\n    public static double comp(double x) {\n      System.out.println(\"b\");\n      return x++;\n    }\n    public static int comp(int x, int y) {\n      System.out.println(\"c\");\n      return x - y;\n    }\n    public static double comp(double x, double y) {\n      System.out.println(\"d\");\n      return x + y;\n    }\n    public static void main(String... args) {\n      System.out.println(comp(3, comp(0.5)));\n      System.out.println(comp(comp((int) 0.5), -2));\n    }\n}",
+      "sample": "b\nd\n3.5\na\nc\n1",
+      "explain": "Zuerst läuft der innere Aufruf. 0.5 ist double, also comp(double): Ausgabe b, Rückgabe 0.5, weil x++ den alten Wert liefert. Dann comp(3, 0.5): 3 wird zu double, Ausgabe d, Summe 3.5. Danach (int) 0.5 ergibt 0, comp(int) gibt a und -1. Dann comp(-1, -2) gibt c und 1."
+    },
+    {
+      "id": "q12",
+      "number": "12",
+      "points": 8,
+      "topic": "Rekursion",
+      "type": "text",
+      "prompt": "Gegeben sei die folgende rekursive Methode in Java. Welche Konsolenausgabe erzeugt der Aufruf foo(7, 3)?",
+      "code": "public static void foo(int a, int b) {\n  if (a > 0) {\n    System.out.println(b);\n    foo(a - 1, b + 1);\n  } else {\n    System.out.println(\"a\");\n  }\n}",
+      "sample": "3\n4\n5\n6\n7\n8\n9\na",
+      "explain": "Solange a größer als 0 ist, gibt foo den aktuellen Wert von b aus und ruft sich mit a-1 und b+1 auf. a startet bei 7, also sieben Zahlen: 3 bis 9. Wenn a 0 ist, kommt der Buchstabe a."
+    },
+    {
+      "id": "q13",
+      "number": "13",
+      "points": 12,
+      "topic": "Zufall und Schleife",
+      "type": "code",
+      "prompt": "Schreiben Sie eine parameterlose Methode ohne Rückgabewerte, die wiederholt zwei sechsseitige Würfel würfelt, d.h. zwei ganzzahlige Zufallszahlen zwischen 1 (einschließlich) und 6 (einschließlich) erzeugt. Die Ergebnisse der beiden Würfelwürfe sollen durch einen Schrägstrich getrennt auf der Konsole ausgeben werden. Wenn ein Pasch erreicht wurde, soll die Wiederholung beendet werden. Bedienen Sie sich zur Lösung der Aufgabe der Java-Standardmethode Math.random(), welche Zufallszahlen zwischen 0.0 (einschließlich) und 1.0 (ausschließlich) erzeugt. Eine Ausgabe könnte z.B. wie folgt aussehen:\n2/1\n3/6\n5/2\n2/2",
+      "sample": "public static void roll() {\n  boolean same = false;\n  do {\n    int dice1 = (int) (Math.random() * 6) + 1;\n    int dice2 = (int) (Math.random() * 6) + 1;\n    System.out.println(dice1 + \"/\" + dice2);\n    if (dice1 == dice2) {\n       same = true;\n    }\n  } while (!same);\n}",
+      "explain": "Math.random() * 6 liefert 0.0 bis knapp unter 6.0. Der Cast nach int macht 0 bis 5, plus 1 macht 1 bis 6. Eine do-while-Schleife würfelt mindestens einmal und stoppt erst bei zwei gleichen Zahlen."
+    },
+    {
+      "id": "q14",
+      "number": "14",
+      "points": 12,
+      "topic": "Arrays addieren",
+      "type": "code",
+      "prompt": "Schreiben Sie eine Java-Methode, die zwei (eindimensionale) int-Arrays als Parameter akzeptiert. Die Methode soll ein neues int-Array zurückgeben, welches die elementweise Addition beider Arrays darstellt, d.h. jedes Element im neuen Array ist die Summe der beiden Elemente in den gegebenen Arrays an der gleichen Position. Falls eines der beiden Arrays weniger Elemente besitzt als das andere Array, so soll die Methode so tun, als ob die nicht vorhandenen Elemente im kleineren Array 0 wären. Das neue Array hat also immer dieselbe Länge wir das längste der übergebenen Arrays. Beispiel: Ein Aufruf der Methode mit den Arrays [1, 2, 3] und [4, 5, 6, 7] als Parameter soll das Array [5, 7, 9, 7] zurückgeben.",
+      "sample": "public static int[] add(int[] a, int[] b) {\n  int len = Math.max(a.length, b.length);\n  int[] result = new int[len];\n\n    for (int i = 0; i < len; i++) {\n      int val1 = i < a.length ? a[i] : 0;\n      int val2 = i < b.length ? b[i] : 0;\n      result[i] = val1 + val2;\n    }\n\n    return result;\n}",
+      "explain": "Die Länge des Ergebnisses ist das Maximum der beiden Längen. An jeder Position nimmst du den Wert, falls der Index noch im Array liegt, sonst 0. Dann addierst du die beiden Werte."
+    },
+    {
+      "id": "q15",
+      "number": "15",
+      "points": 12,
+      "topic": "InsertionSort anpassen",
+      "type": "code",
+      "prompt": "Gegeben sie die folgende Implementierung eines InsertionSort für int-Arrays. Ändern Sie die Methode wie folgt ab:\n    a) Statt einem int-Arrays, soll ein String-Array sortiert werden.\n    b) Es soll nicht das Original-Array sortiert werden, sondern eine Kopie davon. Die sortierte Kopie soll zurückgeben werden. Das Original soll unverändert bleiben.\n    c) Für die Sortierung soll nur die Länge der Strings berücksichtigt werden: Längere Strings stehen vorne, kürze String stehen hinten.",
+      "code": "public static void sort(int[] a) {\n  for (int i = 1; i < a.length; i++) {\n    int val = a[i];\n    int j = i;\n    while (j > 0 && a[j - 1] > val) {\n      a[j] = a[j - 1];\n      j--;\n    }\n    a[j] = val;\n  }\n}",
+      "sample": "public static String[] sort(String[] a) {\n  String[] copy = new String[a.length];\n  for (int i = 0; i < copy.length; i++) {\n    copy[i] = a[i];\n  }\n  for (int i = 1; i < copy.length; i++) {\n    String val = copy[i];\n    int j = i;\n    while (j > 0 && copy[j - 1].length() < val.length()) {\n      copy[j] = copy[j - 1];\n      j--;\n    }\n    copy[j] = val;\n  }\n  return copy;\n}",
+      "explain": "Zuerst kopierst du jedes Element in ein neues String-Array. InsertionSort läuft dann nur auf der Kopie. Statt Zahlen vergleichst du Längen: der kürzere String rutscht nach rechts, weil längere vorne stehen sollen. Am Ende gibst du die Kopie zurück."
+    }
+  ]
+}

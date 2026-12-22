@@ -6,6 +6,7 @@
 // Also writes students/<name>/tasks.html: subjects → exercises → tasks, each toggleable.
 // A subject with quizzes/ is a lecture quiz. The card links to that folder.
 // The quiz itself plays on the lecture page (built from its README).
+// klausuren/exams/exam-NN-…/exam.json is a playable Übungsklausur.
 // Only the path order is written by hand; new folders show up by themselves.
 //
 // Runs inside build-site.mjs and students/scripts/new-exercise.mjs. By hand, from anywhere:
@@ -205,6 +206,28 @@ function formatCounts(counts) {
 }
 
 // students/<student>/<subject>/quizzes/quiz-NN-…/quiz.json
+function practiceExam(examsDir, folder) {
+  const file = join(examsDir, folder, 'exam.json')
+  if (!existsSync(join(ROOT, file))) return null
+  let data
+  try {
+    data = JSON.parse(read(file))
+  } catch {
+    throw new Error(`${file} is not valid JSON`)
+  }
+  const readme = join(examsDir, folder, 'README.md')
+  const title = typeof data.title === 'string' && data.title.trim()
+    ? data.title.trim()
+    : (existsSync(join(ROOT, readme)) ? pageTitle(readme) : folder)
+  return {
+    title,
+    questions: Array.isArray(data.questions) ? data.questions.length : 0,
+    minutes: Number.isFinite(data.durationMinutes) ? data.durationMinutes : 0,
+    examDate: typeof data.examDate === 'string' ? data.examDate.trim() : '',
+    readme,
+  }
+}
+
 function lectureQuiz(quizzesDir, folder) {
   const file = join(quizzesDir, folder, 'quiz.json')
   if (!existsSync(join(ROOT, file))) return null
@@ -262,11 +285,19 @@ function studentData(studentDir) {
           return quiz ? [quiz] : []
         })
       : null
+    const examsDir = join(subjectDir, 'klausuren', 'exams')
+    const exams = isDir(examsDir)
+      ? subfolders(examsDir, 'exam-').flatMap((folder) => {
+          const exam = practiceExam(examsDir, folder)
+          return exam ? [exam] : []
+        })
+      : []
     return {
       title: pageTitle(join(subjectDir, 'README.md')).split(' · ').pop(),
       path: join(subjectDir, 'README.md'),
       exercises,
       quizzes,
+      exams,
       counts: tally(states),
     }
   })
@@ -292,6 +323,19 @@ function lectureLabel(quizzes) {
   return quizzes.length === 1 ? '1 lecture' : `${quizzes.length} lectures`
 }
 
+function examLabel(exams) {
+  if (!exams.length) return ''
+  return exams.length === 1 ? '1 Übungsklausur' : `${exams.length} Übungsklausuren`
+}
+
+function examMeta(exam) {
+  const bits = []
+  if (exam.examDate) bits.push(exam.examDate)
+  if (exam.minutes) bits.push(`${exam.minutes} min`)
+  bits.push(questionLabel(exam.questions))
+  return bits.join(' · ')
+}
+
 function questionLabel(count) {
   if (count === 1) return '1 question'
   return count ? `${count} questions` : 'No questions yet'
@@ -306,10 +350,12 @@ function studentSummaryCard(student) {
       : ''
   const subjects = student.subjects.flatMap((subject) => {
     if (subject.exercises.length) {
-      return [`<li><a href="${href(subject.path)}">${escape(subject.title)}</a><span class="student-count">${subject.counts.done}/${subject.counts.total}</span></li>`]
+      const extra = subject.exams.length ? ` · ${examLabel(subject.exams)}` : ''
+      return [`<li><a href="${href(subject.path)}">${escape(subject.title)}</a><span class="student-count">${subject.counts.done}/${subject.counts.total}${extra}</span></li>`]
     }
-    if (Array.isArray(subject.quizzes)) {
-      return [`<li><a href="${href(subject.path)}">${escape(subject.title)}</a><span class="student-count">${escape(lectureLabel(subject.quizzes))}</span></li>`]
+    if (Array.isArray(subject.quizzes) || subject.exams.length) {
+      const count = subject.exams.length ? examLabel(subject.exams) : lectureLabel(subject.quizzes || [])
+      return [`<li><a href="${href(subject.path)}">${escape(subject.title)}</a><span class="student-count">${escape(count)}</span></li>`]
     }
     return []
   }).join('')
@@ -359,6 +405,13 @@ function studentTasksPage(student) {
         ${lectures ? `<ul class="task-list">${lectures}</ul>` : '<p>No lectures yet.</p>'}
       </details>`)
     }
+    if (subject.exams.length) {
+      const exams = subject.exams.map((exam) => `<li><a class="task-title" href="${hrefFrom(fromDir, exam.readme)}">${escape(exam.title)}</a><span class="student-count">${escape(examMeta(exam))}</span></li>`).join('')
+      blocks.push(`<details class="tasks-subject" open>
+        <summary><span class="tasks-title"><a href="${hrefFrom(fromDir, subject.path)}">${escape(subject.title)}</a> · Übungsklausur</span><span class="student-count">${escape(examLabel(subject.exams))}</span></summary>
+        <ul class="task-list">${exams}</ul>
+      </details>`)
+    }
     return blocks
   }).join('\n      ')
   return `<!DOCTYPE html>
@@ -377,7 +430,7 @@ function studentTasksPage(student) {
   </div>
   <main class="lp-sheet lp-tasks">
     <h1>${escape(student.title)} · My tasks</h1>
-    <p>${escape(formatCounts(student.counts))}. Open a subject to see its tasks or lectures. A lecture quiz opens on its own page. Status comes from each exercise README.</p>
+    <p>${escape(formatCounts(student.counts))}. Open a subject to see its tasks or lectures. A lecture quiz opens on its own page. An Übungsklausur opens with timer, pause and review. Status comes from each exercise README.</p>
     ${next}
     ${subjects || '<p>No subjects yet.</p>'}
     <p class="student-room"><a href="./">← Back to ${escape(student.title)}'s room</a> · <a href="/hub/#tasks">All students</a></p>

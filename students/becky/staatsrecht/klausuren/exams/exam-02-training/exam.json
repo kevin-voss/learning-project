@@ -1,0 +1,747 @@
+{
+  "id": "staatsrecht-training-02",
+  "title": "Staatsrecht · Eigenes Training 02",
+  "subject": "Staatsrecht",
+  "durationMinutes": 90,
+  "maxPoints": 75,
+  "examDate": "",
+  "aids": "Gesetzestexte gemäß aktuellen Vorgaben prüfen. Nur als Trainingsrahmen sind Markierungen und beschriftete Klebezettel nach Vorlesung vorgesehen.",
+  "questions": [
+    {
+      "id": "q1",
+      "number": "1",
+      "points": 3,
+      "topic": "Vertretung",
+      "type": "single",
+      "prompt": "Wer übt bei Verhinderung des Bundespräsidenten seine Befugnisse aus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Präsident des Bundesverfassungsgerichts.",
+          "correct": false,
+          "why": "Der Bundesrat wählt hier keinen Vertreter. Art. 57 GG bestimmt den Präsidenten des Bundesrates."
+        },
+        {
+          "id": "b",
+          "text": "Der Vizekanzler.",
+          "correct": false,
+          "why": "Der Vizekanzler vertritt den Bundespräsidenten hier nicht."
+        },
+        {
+          "id": "c",
+          "text": "Der Präsident des Bundesrates.",
+          "correct": true,
+          "why": "Art. 57 GG bestimmt den Präsidenten des Bundesrates."
+        },
+        {
+          "id": "d",
+          "text": "Der Präsident des Bundestages.",
+          "correct": false,
+          "why": "Der Bundestagspräsident ist hier nicht zur Vertretung berufen."
+        },
+        {
+          "id": "e",
+          "text": "Der Bundeskanzler.",
+          "correct": false,
+          "why": "Der Bundeskanzler vertritt den Bundespräsidenten hier nicht."
+        }
+      ],
+      "explain": "Art. 57 GG bestimmt den Präsidenten des Bundesrates."
+    },
+    {
+      "id": "q2",
+      "number": "2",
+      "points": 3,
+      "topic": "Freies Mandat",
+      "type": "single",
+      "prompt": "Eine Partei verlangt von einem Abgeordneten eine bestimmte Abstimmung. Welche Aussage gilt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Abgeordnete ist an Weisungen nicht gebunden.",
+          "correct": true,
+          "why": "Art. 38 Abs. 1 Satz 2 GG schützt das freie Mandat."
+        },
+        {
+          "id": "b",
+          "text": "Die Partei kann seine Stimme ersetzen.",
+          "correct": false,
+          "why": "Eine Partei kann die Stimme nicht ersetzen."
+        },
+        {
+          "id": "c",
+          "text": "Er muss jeder Weisung der Fraktion folgen.",
+          "correct": false,
+          "why": "Fraktionsdisziplin begründet keine rechtliche Weisungsbindung."
+        },
+        {
+          "id": "d",
+          "text": "Sein Mandat endet automatisch bei Widerspruch.",
+          "correct": false,
+          "why": "Widerspruch beendet das Mandat nicht automatisch."
+        },
+        {
+          "id": "e",
+          "text": "Er darf nur nach Weisung seines Wahlkreises stimmen.",
+          "correct": false,
+          "why": "Auch Weisungen des Wahlkreises binden nicht."
+        }
+      ],
+      "explain": "Art. 38 Abs. 1 Satz 2 GG bindet Abgeordnete an ihr Gewissen."
+    },
+    {
+      "id": "q3",
+      "number": "3",
+      "points": 3,
+      "topic": "Bundesrat",
+      "type": "single",
+      "prompt": "Ein Land gibt seine Stimmen im Bundesrat uneinheitlich ab. Welche Regel gilt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Mehrheit der Landesmitglieder entscheidet allein.",
+          "correct": false,
+          "why": "Art. 51 Abs. 3 GG erlaubt keine Mehrheitsentscheidung innerhalb der Stimmabgabe."
+        },
+        {
+          "id": "b",
+          "text": "Enthaltungen zählen als Ja-Stimmen.",
+          "correct": false,
+          "why": "Eine Enthaltung ist keine Ja-Stimme."
+        },
+        {
+          "id": "c",
+          "text": "Das Land hat stets genau eine Stimme.",
+          "correct": false,
+          "why": "Art. 51 Abs. 2 GG gibt jedem Land mindestens drei Stimmen."
+        },
+        {
+          "id": "d",
+          "text": "Die Stimmen eines Landes können nur einheitlich abgegeben werden.",
+          "correct": true,
+          "why": "Art. 51 Abs. 3 Satz 2 GG verlangt einheitliche Stimmabgabe."
+        },
+        {
+          "id": "e",
+          "text": "Jedes Mitglied hat eine eigene Stimme.",
+          "correct": false,
+          "why": "Die Stimmen stehen dem Land zu."
+        }
+      ],
+      "explain": "Art. 51 Abs. 3 Satz 2 GG verlangt einheitliche Stimmabgabe."
+    },
+    {
+      "id": "q4",
+      "number": "4",
+      "points": 3,
+      "topic": "Kanzlerwahl",
+      "type": "single",
+      "prompt": "Der vorgeschlagene Kanzler erreicht im ersten Wahlgang nicht die Mehrheit der Mitglieder des Bundestages. Welche Folge sieht das GG vor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Bundesregierung bestimmt den Kanzler.",
+          "correct": false,
+          "why": "Die Bundesregierung wählt den Kanzler nicht."
+        },
+        {
+          "id": "b",
+          "text": "Der Bundestag kann binnen vierzehn Tagen einen Kanzler mit Mitgliedermehrheit wählen.",
+          "correct": true,
+          "why": "Art. 63 Abs. 3 GG eröffnet vierzehn Tage für die Wahl mit Mitgliedermehrheit."
+        },
+        {
+          "id": "c",
+          "text": "Der Bundespräsident muss sofort auflösen.",
+          "correct": false,
+          "why": "Eine sofortige Auflösung ist nicht vorgesehen."
+        },
+        {
+          "id": "d",
+          "text": "Der Bundesrat wählt den Kanzler.",
+          "correct": false,
+          "why": "Der Bundestag wählt den Kanzler."
+        },
+        {
+          "id": "e",
+          "text": "Der Kandidat ist automatisch gewählt.",
+          "correct": false,
+          "why": "Der Vorschlag allein ersetzt die Wahl nicht."
+        }
+      ],
+      "explain": "Art. 63 Abs. 3 GG eröffnet eine Frist von vierzehn Tagen."
+    },
+    {
+      "id": "q5",
+      "number": "5",
+      "points": 3,
+      "topic": "Gesetzesinitiative",
+      "type": "single",
+      "prompt": "Wer kann nach dem GG Gesetzesvorlagen beim Bundestag einbringen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur die Bundesregierung.",
+          "correct": false,
+          "why": "Auch die Mitte des Bundestages und der Bundesrat sind berechtigt."
+        },
+        {
+          "id": "b",
+          "text": "Jedes Land unmittelbar als Land.",
+          "correct": false,
+          "why": "Der Bundesrat bringt Vorlagen ein, nicht jedes Land unmittelbar."
+        },
+        {
+          "id": "c",
+          "text": "Nur der Bundespräsident.",
+          "correct": false,
+          "why": "Der Bundespräsident gehört nicht zu den drei Initiativberechtigten."
+        },
+        {
+          "id": "d",
+          "text": "Jede einzelne Bürgerin unmittelbar.",
+          "correct": false,
+          "why": "Einzelne Bürger haben dieses Initiativrecht nach Art. 76 Abs. 1 GG nicht."
+        },
+        {
+          "id": "e",
+          "text": "Bundesregierung, Mitte des Bundestages oder Bundesrat.",
+          "correct": true,
+          "why": "Art. 76 Abs. 1 GG nennt Bundesregierung, Mitte des Bundestages und Bundesrat."
+        }
+      ],
+      "explain": "Art. 76 Abs. 1 GG nennt diese drei Initiativberechtigten."
+    },
+    {
+      "id": "q6",
+      "number": "6",
+      "points": 3,
+      "topic": "Verwaltung",
+      "type": "single",
+      "prompt": "Ein Land führt ein Bundesgesetz als eigene Angelegenheit aus. Welche Aufsicht sieht das GG grundsätzlich vor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weisungsrecht des Bundespräsidenten.",
+          "correct": false,
+          "why": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht der Bundesregierung vor."
+        },
+        {
+          "id": "b",
+          "text": "Rechtsaufsicht des Bundes.",
+          "correct": true,
+          "why": "Art. 84 Abs. 3 GG knüpft an gesetzmäßige Ausführung an."
+        },
+        {
+          "id": "c",
+          "text": "Allgemeine Fachaufsicht des Bundes.",
+          "correct": false,
+          "why": "Die Aufsicht erstreckt sich hier grundsätzlich auf Rechtmäßigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Keine Aufsicht des Bundes.",
+          "correct": false,
+          "why": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor."
+        },
+        {
+          "id": "e",
+          "text": "Aufsicht des Bundesrates über jede Einzelentscheidung.",
+          "correct": false,
+          "why": "Die Aufsicht liegt nach Art. 84 Abs. 3 GG bei der Bundesregierung."
+        }
+      ],
+      "explain": "Art. 84 Abs. 3 GG betrifft die gesetzmäßige Ausführung."
+    },
+    {
+      "id": "q7",
+      "number": "7",
+      "points": 3,
+      "topic": "Grundrechte",
+      "type": "single",
+      "prompt": "Welche Prüfung gehört zur Verhältnismäßigkeit einer Grundrechtsbeschränkung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur Prüfung der Kosten.",
+          "correct": false,
+          "why": "Kosten allein beantworten die Verhältnismäßigkeit nicht."
+        },
+        {
+          "id": "b",
+          "text": "Automatische Rechtfertigung durch jedes Gesetz.",
+          "correct": false,
+          "why": "Ein Gesetz ersetzt die Verhältnismäßigkeitsprüfung nicht."
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich Prüfung der Zuständigkeit des Bundesrates.",
+          "correct": false,
+          "why": "Zuständigkeit ist ein eigener Prüfungspunkt."
+        },
+        {
+          "id": "d",
+          "text": "Prüfung von Zweck, Geeignetheit, Erforderlichkeit und Angemessenheit.",
+          "correct": true,
+          "why": "Zweck, Geeignetheit, Erforderlichkeit und Angemessenheit sind zu prüfen."
+        },
+        {
+          "id": "e",
+          "text": "Nur Prüfung der politischen Beliebtheit.",
+          "correct": false,
+          "why": "Politische Beliebtheit ist kein Prüfungsmaßstab."
+        }
+      ],
+      "explain": "Die Verhältnismäßigkeit verlangt einen legitimen Zweck und die drei weiteren Prüfungsschritte."
+    },
+    {
+      "id": "q8",
+      "number": "8",
+      "points": 3,
+      "topic": "Ewigkeitsklausel",
+      "type": "single",
+      "prompt": "Welche Aussage zu einer Verfassungsänderung trifft zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 79 Abs. 3 GG schützt unter anderem die Grundsätze des Art. 20 GG.",
+          "correct": true,
+          "why": "Art. 79 Abs. 3 GG schützt unter anderem die Grundsätze der Art. 1 und 20 sowie die föderale Gliederung und Länderbeteiligung."
+        },
+        {
+          "id": "b",
+          "text": "Jeder Wortlaut des GG ist unveränderlich.",
+          "correct": false,
+          "why": "Nicht jeder Wortlaut des GG ist unveränderlich."
+        },
+        {
+          "id": "c",
+          "text": "Einstimmigkeit hebt Art. 79 Abs. 3 GG auf.",
+          "correct": false,
+          "why": "Auch Einstimmigkeit hebt die Schranke nicht auf."
+        },
+        {
+          "id": "d",
+          "text": "Eine einfache Mehrheit genügt zur Änderung des GG.",
+          "correct": false,
+          "why": "Art. 79 Abs. 2 GG verlangt Zweidrittelmehrheiten in Bundestag und Bundesrat."
+        },
+        {
+          "id": "e",
+          "text": "Nur Art. 2 GG ist geschützt.",
+          "correct": false,
+          "why": "Art. 79 Abs. 3 GG schützt mehrere Grundsätze."
+        }
+      ],
+      "explain": "Art. 79 Abs. 3 GG schützt die dort genannten Grundsätze und föderalen Strukturen."
+    },
+    {
+      "id": "q9",
+      "number": "9",
+      "points": 3,
+      "topic": "Immunität",
+      "type": "text",
+      "prompt": "Unterscheiden Sie Immunität und Indemnität bei einer Äußerung im Ausschuss.",
+      "sample": "Indemnität schützt parlamentarische Abstimmungen und Äußerungen nach Art. 46 Abs. 1 GG vor Verfolgung außerhalb des Bundestages. Verleumderische Beleidigungen sind ausgenommen. Immunität nach Abs. 2 betrifft die strafrechtliche Verfolgung und grundsätzlich die Genehmigung des Bundestages. Die dort genannte Festnahme bildet eine Ausnahme.",
+      "explain": "Indemnität schützt parlamentarische Äußerungen nach Art. 46 Abs. 1 GG. Verleumderische Beleidigungen sind ausgenommen. Immunität nach Art. 46 Abs. 2 GG betrifft strafbewehrte Handlungen und grundsätzlich die Genehmigung des Bundestages.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Indemnität schützt parlamentarische Äußerungen nach Art. 46 Abs. 1 GG."
+        },
+        {
+          "points": 1,
+          "text": "Verleumderische Beleidigungen sind ausgenommen."
+        },
+        {
+          "points": 1,
+          "text": "Immunität nach Art. 46 Abs. 2 GG betrifft strafbewehrte Handlungen und grundsätzlich die Genehmigung des Bundestages."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": "10",
+      "points": 3,
+      "topic": "Bundesrat",
+      "type": "text",
+      "prompt": "Ein Land hat genau sieben Millionen Einwohner. Wie viele Stimmen hat es und wie werden sie abgegeben?",
+      "sample": "Art. 51 Abs. 2 GG gibt Ländern mit mehr als sechs Millionen Einwohnern fünf Stimmen. Sieben Millionen sind mehr als sechs, aber nicht mehr als sieben Millionen. Das Land hat fünf Stimmen. Sie können nur einheitlich abgegeben werden, Art. 51 Abs. 3 GG.",
+      "explain": "Art. 51 Abs. 2 GG gibt Ländern mit mehr als sechs Millionen Einwohnern fünf Stimmen. Sieben Millionen sind mehr als sechs, aber nicht mehr als sieben Millionen. Das Land hat fünf Stimmen. Sie können nur einheitlich abgegeben werden, Art. 51 Abs. 3 GG.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Art. 51 Abs. 2 GG nennt fünf Stimmen bei mehr als sechs Millionen Einwohnern."
+        },
+        {
+          "points": 1,
+          "text": "Genau sieben Millionen überschreiten die Sieben-Millionen-Grenze nicht."
+        },
+        {
+          "points": 1,
+          "text": "Die fünf Stimmen müssen nach Art. 51 Abs. 3 GG einheitlich abgegeben werden."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": "11",
+      "points": 3,
+      "topic": "Ausschuss",
+      "type": "text",
+      "prompt": "Ein Bundestagsausschuss hat 30 Mitglieder. Wie viele müssen grundsätzlich anwesend sein, damit er beschlussfähig ist? Nennen Sie die Regel und erläutern Sie die Feststellung.",
+      "sample": "Mindestens 16. § 67 Abs. 1 GO-BT verlangt die Mehrheit der Mitglieder. Nach Abs. 2 gilt der Ausschuss als beschlussfähig, solange nicht vor einer Abstimmung ein Mitglied die Auszählung verlangt.",
+      "explain": "Die Mehrheit bezieht sich auf alle Mitglieder. Die Feststellung folgt der Geschäftsordnung.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Mindestens 16 Mitglieder."
+        },
+        {
+          "points": 1,
+          "text": "§ 67 Abs. 1 GO-BT: Mehrheit der Mitglieder."
+        },
+        {
+          "points": 1,
+          "text": "Feststellung nach § 67 Abs. 2 GO-BT erläutert."
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": "12",
+      "points": 3,
+      "topic": "Kanzlerwahl",
+      "type": "text",
+      "prompt": "Beschreiben Sie die Möglichkeit nach einem erfolglosen ersten Kanzlerwahlgang.",
+      "sample": "Art. 63 Abs. 3 GG erlaubt die Wahl binnen vierzehn Tagen. Erforderlich ist die Mehrheit der Mitglieder des Bundestages. Bei weiterem Misserfolg folgt unverzüglich ein neuer Wahlgang nach Abs. 4.",
+      "explain": "Art. 63 Abs. 3 GG erlaubt die Wahl binnen vierzehn Tagen. Erforderlich ist die Mehrheit der Mitglieder des Bundestages. Bei weiterem Misserfolg folgt unverzüglich ein neuer Wahlgang nach Abs. 4.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Art. 63 Abs. 3 GG erlaubt die Wahl binnen vierzehn Tagen."
+        },
+        {
+          "points": 1,
+          "text": "Erforderlich ist die Mehrheit der Mitglieder des Bundestages."
+        },
+        {
+          "points": 1,
+          "text": "Bei weiterem Misserfolg folgt unverzüglich ein neuer Wahlgang nach Abs. 4."
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": "13",
+      "points": 3,
+      "topic": "Gesetzgebung",
+      "type": "text",
+      "prompt": "Nennen Sie die drei Initiativberechtigten auf Bundesebene.",
+      "sample": "Die Bundesregierung, Art. 76 Abs. 1 GG. Die Mitte des Bundestages, Art. 76 Abs. 1 GG. Der Bundesrat, Art. 76 Abs. 1 GG.",
+      "explain": "Die Bundesregierung, Art. 76 Abs. 1 GG. Die Mitte des Bundestages, Art. 76 Abs. 1 GG. Der Bundesrat, Art. 76 Abs. 1 GG.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Die Bundesregierung, Art. 76 Abs. 1 GG."
+        },
+        {
+          "points": 1,
+          "text": "Die Mitte des Bundestages, Art. 76 Abs. 1 GG."
+        },
+        {
+          "points": 1,
+          "text": "Der Bundesrat, Art. 76 Abs. 1 GG."
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": "14",
+      "points": 3,
+      "topic": "Vermittlung",
+      "type": "text",
+      "prompt": "Welche Bedeutung hat die Zustimmung des Bundesrates bei einem Zustimmungsgesetz?",
+      "sample": "Das Gesetz benötigt die Zustimmung des Bundesrates. Ein Vermittlungsverfahren kann nach Art. 77 Abs. 2 GG stattfinden. Ohne erforderliche Zustimmung kommt das Gesetz nicht nach Art. 78 GG zustande.",
+      "explain": "Das Gesetz benötigt die Zustimmung des Bundesrates. Ein Vermittlungsverfahren kann nach Art. 77 Abs. 2 GG stattfinden. Ohne erforderliche Zustimmung kommt das Gesetz nicht nach Art. 78 GG zustande.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Das Gesetz benötigt die Zustimmung des Bundesrates."
+        },
+        {
+          "points": 1,
+          "text": "Ein Vermittlungsverfahren kann nach Art. 77 Abs. 2 GG stattfinden."
+        },
+        {
+          "points": 1,
+          "text": "Ohne erforderliche Zustimmung kommt das Gesetz nicht nach Art. 78 GG zustande."
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": "15",
+      "points": 3,
+      "topic": "Kompetenzen",
+      "type": "text",
+      "prompt": "Eine Regelung betrifft eine Materie, für die das GG dem Bund keine Gesetzgebungskompetenz zuweist. Welche Ebene ist grundsätzlich zuständig?",
+      "sample": "Grundsätzlich die Länder nach Art. 70 Abs. 1 GG. Eine Bundeskompetenz müsste sich aus dem GG ergeben. Die konkrete Materie ist anhand der Kompetenznormen zuzuordnen.",
+      "explain": "Grundsätzlich die Länder nach Art. 70 Abs. 1 GG. Eine Bundeskompetenz müsste sich aus dem GG ergeben. Die konkrete Materie ist anhand der Kompetenznormen zuzuordnen.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Grundsätzlich die Länder nach Art. 70 Abs. 1 GG."
+        },
+        {
+          "points": 1,
+          "text": "Eine Bundeskompetenz müsste sich aus dem GG ergeben."
+        },
+        {
+          "points": 1,
+          "text": "Die konkrete Materie ist anhand der Kompetenznormen zuzuordnen."
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "number": "16",
+      "points": 3,
+      "topic": "Konkurrierende Gesetzgebung",
+      "type": "text",
+      "prompt": "Erklären Sie die Grundregel des Art. 72 Abs. 1 GG.",
+      "sample": "Die Länder dürfen im Bereich konkurrierender Gesetzgebung gesetzgeben. Das gilt solange und soweit der Bund nicht gesetzgeberisch tätig geworden ist. Sonderregeln, etwa Art. 72 Abs. 3 GG, sind gesondert zu prüfen.",
+      "explain": "Die Länder dürfen im Bereich konkurrierender Gesetzgebung gesetzgeben. Das gilt solange und soweit der Bund nicht gesetzgeberisch tätig geworden ist. Sonderregeln, etwa Art. 72 Abs. 3 GG, sind gesondert zu prüfen.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Die Länder dürfen im Bereich konkurrierender Gesetzgebung gesetzgeben."
+        },
+        {
+          "points": 1,
+          "text": "Das gilt solange und soweit der Bund nicht gesetzgeberisch tätig geworden ist."
+        },
+        {
+          "points": 1,
+          "text": "Sonderregeln, etwa Art. 72 Abs. 3 GG, sind gesondert zu prüfen."
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "number": "17",
+      "points": 3,
+      "topic": "Landeseigener Vollzug",
+      "type": "text",
+      "prompt": "Ein Land vollzieht ein Bundesgesetz als eigene Angelegenheit. Welche Aufsicht gilt?",
+      "sample": "Grundregel des Art. 83 GG ist die Ausführung durch Länder als eigene Angelegenheit. Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Maßstab ist die gesetzmäßige Ausführung.",
+      "explain": "Grundregel des Art. 83 GG ist die Ausführung durch Länder als eigene Angelegenheit. Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Maßstab ist die gesetzmäßige Ausführung.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Grundregel des Art. 83 GG ist die Ausführung durch Länder als eigene Angelegenheit."
+        },
+        {
+          "points": 1,
+          "text": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor."
+        },
+        {
+          "points": 1,
+          "text": "Maßstab ist die gesetzmäßige Ausführung."
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "number": "18",
+      "points": 3,
+      "topic": "Auftragsverwaltung",
+      "type": "text",
+      "prompt": "Vergleichen Sie die Aufsicht nach Art. 85 GG mit der nach Art. 84 GG.",
+      "sample": "Bei der Auftragsverwaltung erfasst die Bundesaufsicht nach Art. 85 Abs. 4 GG Gesetzmäßigkeit und Zweckmäßigkeit. Beim landeseigenen Vollzug sieht Art. 84 Abs. 3 GG grundsätzlich Rechtsaufsicht vor.",
+      "explain": "Bei Auftragsverwaltung gilt Art. 85 GG. Art. 85 Abs. 4 GG erfasst Gesetzmäßigkeit und Zweckmäßigkeit. Art. 84 Abs. 3 GG betrifft bei landeseigenem Vollzug die Gesetzmäßigkeit.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Bei Auftragsverwaltung gilt Art. 85 GG."
+        },
+        {
+          "points": 1,
+          "text": "Art. 85 Abs. 4 GG erfasst Gesetzmäßigkeit und Zweckmäßigkeit."
+        },
+        {
+          "points": 1,
+          "text": "Art. 84 Abs. 3 GG betrifft bei landeseigenem Vollzug die Gesetzmäßigkeit."
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "number": "19",
+      "points": 3,
+      "topic": "Grundrechte",
+      "type": "text",
+      "prompt": "Eine Behörde beschränkt eine geschützte Tätigkeit. Nennen Sie die drei Prüfungsstufen.",
+      "sample": "Schutzbereich der Freiheit bestimmen. Eingriff durch die staatliche Maßnahme prüfen. Rechtfertigung anhand der einschlägigen Schranken prüfen.",
+      "explain": "Schutzbereich der Freiheit bestimmen. Eingriff durch die staatliche Maßnahme prüfen. Rechtfertigung anhand der einschlägigen Schranken prüfen.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Schutzbereich der Freiheit bestimmen."
+        },
+        {
+          "points": 1,
+          "text": "Eingriff durch die staatliche Maßnahme prüfen."
+        },
+        {
+          "points": 1,
+          "text": "Rechtfertigung anhand der einschlägigen Schranken prüfen."
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "number": "20",
+      "points": 3,
+      "topic": "Erforderlichkeit",
+      "type": "text",
+      "prompt": "Zwei gleich wirksame Maßnahmen erreichen denselben legitimen Zweck. Eine belastet weniger. Was folgt?",
+      "sample": "Die mildere Maßnahme ist zu wählen, wenn sie gleich geeignet ist. Die stärkere Maßnahme ist dann nicht erforderlich. Die Angemessenheit ist eine weitere Prüfung.",
+      "explain": "Die mildere Maßnahme ist zu wählen, wenn sie gleich geeignet ist. Die stärkere Maßnahme ist dann nicht erforderlich. Die Angemessenheit ist eine weitere Prüfung.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Die mildere Maßnahme ist zu wählen, wenn sie gleich geeignet ist."
+        },
+        {
+          "points": 1,
+          "text": "Die stärkere Maßnahme ist dann nicht erforderlich."
+        },
+        {
+          "points": 1,
+          "text": "Die Angemessenheit ist eine weitere Prüfung."
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "number": "21",
+      "points": 3,
+      "topic": "Gleichheit",
+      "type": "text",
+      "prompt": "Eine Behörde behandelt vergleichbare Fälle unterschiedlich. Welche Frage stellt Art. 3 Abs. 1 GG?",
+      "sample": "Vergleichsgruppen bestimmen, Ungleichbehandlung feststellen und einen sachlichen Rechtfertigungsgrund prüfen. Die Anforderungen an die Rechtfertigung hängen von der Art der Ungleichbehandlung ab.",
+      "explain": "Die Vergleichsgruppen sind zu bestimmen. Die Ungleichbehandlung ist festzustellen. Es ist ein sachlicher Rechtfertigungsgrund zu prüfen.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Vergleichsgruppen bestimmt."
+        },
+        {
+          "points": 1,
+          "text": "Ungleichbehandlung festgestellt."
+        },
+        {
+          "points": 1,
+          "text": "Sachliche Rechtfertigung unter Berücksichtigung der Eingriffsintensität geprüft."
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "number": "22",
+      "points": 3,
+      "topic": "Staatsziele",
+      "type": "text",
+      "prompt": "Welche Wirkung hat Art. 20a GG?",
+      "sample": "Er verpflichtet den Staat zum Schutz der natürlichen Lebensgrundlagen und Tiere. Er ist eine Staatszielbestimmung. Er begründet für sich allein kein individuelles Grundrecht.",
+      "explain": "Er verpflichtet den Staat zum Schutz der natürlichen Lebensgrundlagen und Tiere. Er ist eine Staatszielbestimmung. Er begründet für sich allein kein individuelles Grundrecht.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Er verpflichtet den Staat zum Schutz der natürlichen Lebensgrundlagen und Tiere."
+        },
+        {
+          "points": 1,
+          "text": "Er ist eine Staatszielbestimmung."
+        },
+        {
+          "points": 1,
+          "text": "Er begründet für sich allein kein individuelles Grundrecht."
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "number": "23",
+      "points": 3,
+      "topic": "Verfassungsgericht",
+      "type": "text",
+      "prompt": "Wann legt ein Gericht ein Gesetz nach Art. 100 Abs. 1 GG vor?",
+      "sample": "Das Gericht muss von der Verfassungswidrigkeit des entscheidungserheblichen Gesetzes überzeugt sein. Es setzt das Verfahren aus und holt die Entscheidung des zuständigen Verfassungsgerichts ein. Bei Verletzung des GG durch Bundes- oder Landesrecht entscheidet das Bundesverfassungsgericht. Bei Verletzung einer Landesverfassung gilt die Zuständigkeit des Landesverfassungsgerichts.",
+      "explain": "Es hält ein entscheidungserhebliches Gesetz für verfassungswidrig. Es setzt das Verfahren aus. Bei Verletzung des GG durch ein Bundes- oder Landesgesetz ist das Bundesverfassungsgericht anzurufen.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Es hält ein entscheidungserhebliches Gesetz für verfassungswidrig."
+        },
+        {
+          "points": 1,
+          "text": "Es setzt das Verfahren aus."
+        },
+        {
+          "points": 1,
+          "text": "Bei Verletzung des GG durch ein Bundes- oder Landesgesetz ist das Bundesverfassungsgericht anzurufen."
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "number": "24",
+      "points": 3,
+      "topic": "Bundespräsident",
+      "type": "text",
+      "prompt": "Welche Aufgabe hat der Bundespräsident beim Gesetz nach Art. 82 Abs. 1 GG?",
+      "sample": "Der Bundespräsident fertigt das nach dem GG zustande gekommene Gesetz nach Gegenzeichnung aus. Es wird im Bundesgesetzblatt verkündet, Art. 82 Abs. 1 GG.",
+      "explain": "Das Gesetz muss nach den Vorschriften des GG zustande gekommen sein. Es wird nach Gegenzeichnung ausgefertigt. Es wird im Bundesgesetzblatt verkündet.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Das Gesetz muss nach den Vorschriften des GG zustande gekommen sein."
+        },
+        {
+          "points": 1,
+          "text": "Es wird nach Gegenzeichnung ausgefertigt."
+        },
+        {
+          "points": 1,
+          "text": "Es wird im Bundesgesetzblatt verkündet."
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "number": "25",
+      "points": 3,
+      "topic": "Mehrheiten",
+      "type": "text",
+      "prompt": "Im Bundestag stimmen 250 Mitglieder mit Ja, 230 mit Nein und 20 enthalten sich. Es geht um einen gewöhnlichen Beschluss. Ist er angenommen? Vergleichen Sie die Regel mit der Kanzlerwahl im ersten Wahlgang.",
+      "sample": "Ja. Art. 42 Abs. 2 GG verlangt grundsätzlich die Mehrheit der abgegebenen Stimmen; Enthaltungen zählen bei der Ja-Nein-Mehrheit nicht mit. Bei der Kanzlerwahl nach Art. 63 Abs. 2 GG ist die Mehrheit der Mitglieder nötig. Die Gesamtmitgliederzahl ist hierfür entscheidend.",
+      "explain": "250 Ja überwiegen 230 Nein. Die Zahlen allein nennen nicht zwingend alle Mitglieder des Bundestages.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Beschluss angenommen, da 250 > 230."
+        },
+        {
+          "points": 1,
+          "text": "Art. 42 Abs. 2 GG und abgegebene Stimmen erläutert."
+        },
+        {
+          "points": 1,
+          "text": "Art. 63 Abs. 2 GG: Mehrheit aller Mitglieder bei Kanzlerwahl."
+        }
+      ]
+    }
+  ]
+}

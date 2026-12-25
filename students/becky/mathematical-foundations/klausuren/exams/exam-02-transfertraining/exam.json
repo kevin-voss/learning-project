@@ -1,0 +1,366 @@
+{
+  "id": "exam-02-transfertraining",
+  "title": "Mathematische Grundlagen · Transfertraining",
+  "subject": "Mathematische Grundlagen",
+  "durationMinutes": 90,
+  "maxPoints": 50,
+  "examDate": "",
+  "aids": "Für dieses Training selbst festlegen. Prüfungsregeln bei der Lehrperson prüfen.",
+  "questions": [
+    {
+      "topic": "Stellenwert",
+      "type": "single",
+      "points": 2,
+      "prompt": "Welche Dezimalzahl ist 101101₂?",
+      "options": [
+        {
+          "id": "a",
+          "text": "43",
+          "correct": false,
+          "why": "43 = 32 + 8 + 2 + 1. In 101101₂ ist 2¹ nicht gesetzt, 2² aber schon."
+        },
+        {
+          "id": "b",
+          "text": "45",
+          "correct": true,
+          "why": "32 + 8 + 4 + 1 = 45."
+        },
+        {
+          "id": "c",
+          "text": "53",
+          "correct": false,
+          "why": "53 = 32 + 16 + 4 + 1. In 101101₂ ist 2³ statt 2⁴ gesetzt."
+        },
+        {
+          "id": "d",
+          "text": "22",
+          "correct": false,
+          "why": "Die Stellenwerte müssen von rechts mit 1 beginnen."
+        }
+      ],
+      "explain": "Addiere die gesetzten Zweierpotenzen.",
+      "id": "q1",
+      "number": 1
+    },
+    {
+      "topic": "Basiswechsel",
+      "type": "single",
+      "points": 2,
+      "prompt": "Welche Darstellung entspricht 23₁₀ in Basis 4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "101₄",
+          "correct": false,
+          "why": "16 + 1 = 17."
+        },
+        {
+          "id": "b",
+          "text": "113₄",
+          "correct": true,
+          "why": "16 + 4 + 3 = 23."
+        },
+        {
+          "id": "c",
+          "text": "133₄",
+          "correct": false,
+          "why": "16 + 12 + 3 = 31."
+        },
+        {
+          "id": "d",
+          "text": "123₄",
+          "correct": false,
+          "why": "16 + 8 + 3 = 27."
+        }
+      ],
+      "explain": "Teile wiederholt durch 4 und lies die Reste rückwärts.",
+      "id": "q2",
+      "number": 2
+    },
+    {
+      "topic": "Implikation",
+      "type": "single",
+      "points": 2,
+      "prompt": "Wann ist A ⇒ B falsch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur bei A=0 und B=1",
+          "correct": false,
+          "why": "Bei falscher Voraussetzung ist die Implikation wahr."
+        },
+        {
+          "id": "b",
+          "text": "Bei A=1 und B=1",
+          "correct": false,
+          "why": "Die Folgerung gilt."
+        },
+        {
+          "id": "c",
+          "text": "Nur bei A=1 und B=0",
+          "correct": true,
+          "why": "Die Voraussetzung gilt, die Folgerung nicht."
+        },
+        {
+          "id": "d",
+          "text": "Bei A=0 und B=0",
+          "correct": false,
+          "why": "Auch dann ist die Implikation wahr."
+        }
+      ],
+      "explain": "Nur eine wahre Voraussetzung mit falscher Folgerung verletzt die Implikation.",
+      "id": "q3",
+      "number": 3
+    },
+    {
+      "topic": "Mengen",
+      "type": "single",
+      "points": 2,
+      "prompt": "A={1,2,4}, B={2,3,4}. Was ist A\\B?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{2,4}",
+          "correct": false,
+          "why": "Das ist der Schnitt."
+        },
+        {
+          "id": "b",
+          "text": "{1,2,3,4}",
+          "correct": false,
+          "why": "Das ist die Vereinigung."
+        },
+        {
+          "id": "c",
+          "text": "{3}",
+          "correct": false,
+          "why": "3 liegt nur in B."
+        },
+        {
+          "id": "d",
+          "text": "{1}",
+          "correct": true,
+          "why": "Nur 1 liegt ausschließlich in A."
+        }
+      ],
+      "explain": "Bei A\\B bleiben Elemente aus A außerhalb von B.",
+      "id": "q4",
+      "number": 4
+    },
+    {
+      "topic": "Modul",
+      "type": "single",
+      "points": 2,
+      "prompt": "Gesucht ist der nichtnegative Rest r mit 0 ≤ r < 7 für −38 = 7q + r. Wie groß ist r?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5",
+          "correct": false,
+          "why": "−38 ist nicht 7·(−6)+5."
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "correct": true,
+          "why": "−38 = 7·(−6)+4."
+        },
+        {
+          "id": "c",
+          "text": "6",
+          "correct": false,
+          "why": "−38 ist nicht 7·(−7)+6."
+        },
+        {
+          "id": "d",
+          "text": "3",
+          "correct": false,
+          "why": "−38 ist nicht 7·(−6)+3."
+        }
+      ],
+      "explain": "Wähle q=−6. Dann ist 7q=−42 und r=4.",
+      "id": "q5",
+      "number": 5
+    },
+    {
+      "topic": "Funktionen",
+      "type": "single",
+      "points": 2,
+      "prompt": "Welche Relation ist auf {1,2} eine Funktion nach {a,b}?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(1,a),(2,a)}",
+          "correct": true,
+          "why": "Jedes Element der Definitionsmenge hat genau ein Bild."
+        },
+        {
+          "id": "b",
+          "text": "{(1,a)}",
+          "correct": false,
+          "why": "Für 2 fehlt das Bild."
+        },
+        {
+          "id": "c",
+          "text": "{(1,a),(1,b),(2,a)}",
+          "correct": false,
+          "why": "1 hat zwei Bilder."
+        },
+        {
+          "id": "d",
+          "text": "{(2,b)}",
+          "correct": false,
+          "why": "Für 1 fehlt das Bild."
+        }
+      ],
+      "explain": "Eine Funktion ordnet jedem Element genau ein Bild zu.",
+      "id": "q6",
+      "number": 6
+    },
+    {
+      "topic": "Wahrheitstafel",
+      "type": "text",
+      "points": 8,
+      "prompt": "Erstelle eine Wahrheitstafel für (A ⇒ B) ∧ A. Zeige alle vier Zeilen und vergleiche mit A ∧ B.",
+      "sample": "A B | A⇒B | (A⇒B)∧A | A∧B\n0 0 | 1 | 0 | 0\n0 1 | 1 | 0 | 0\n1 0 | 0 | 0 | 0\n1 1 | 1 | 1 | 1\nDie letzten Spalten stimmen überein.",
+      "explain": "Die Implikation ist nur bei 1,0 falsch. Beide Ausdrücke sind äquivalent.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "Vier Kombinationen vollständig"
+        },
+        {
+          "points": 2,
+          "text": "Implikationsspalte richtig"
+        },
+        {
+          "points": 2,
+          "text": "Konjunktionsspalten richtig"
+        },
+        {
+          "points": 2,
+          "text": "Äquivalenz begründet"
+        }
+      ],
+      "id": "q7",
+      "number": 7
+    },
+    {
+      "topic": "Mengenbild",
+      "type": "text",
+      "points": 6,
+      "prompt": "A={1,2,3,4}, B={3,4,5}, C={2,4,6}. Zeichne ein Mengendiagramm oder liste die sieben disjunkten Bereiche auf. Bestimme (A∪B)\\C.",
+      "sample": "Nur A: 1; nur B: 5; nur C: 6; A∩B ohne C: 3; A∩C ohne B: 2; B∩C ohne A: leer; alle: 4. (A∪B)\\C={1,3,5}.",
+      "explain": "Jedes Element steht genau in dem Bereich seiner Mitgliedschaften.",
+      "rubric": [
+        {
+          "points": 4,
+          "text": "Bereiche korrekt zugeordnet"
+        },
+        {
+          "points": 2,
+          "text": "Vereinigung ohne C richtig"
+        }
+      ],
+      "id": "q8",
+      "number": 8
+    },
+    {
+      "topic": "Relationen",
+      "type": "text",
+      "points": 6,
+      "prompt": "R={(1,1),(1,2),(2,3),(3,3)} auf {1,2,3}. Gib Matrix und gerichteten Graphen an. Ist R reflexiv, symmetrisch, transitiv? Begründe.",
+      "sample": "Matrix (Zeilen und Spalten 1,2,3): 110 / 001 / 001. Kanten 1→1, 1→2, 2→3, 3→3. Nicht reflexiv (2,2 fehlt), nicht symmetrisch (2,1 fehlt), nicht transitiv (1,3 fehlt).",
+      "explain": "Eine Zwei-Schritt-Kette 1→2→3 braucht auch 1→3.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Matrix richtig"
+        },
+        {
+          "points": 1,
+          "text": "Kanten vollständig angegeben"
+        },
+        {
+          "points": 2,
+          "text": "Reflexivität und Symmetrie mit Gegenbeispielen geprüft"
+        },
+        {
+          "points": 2,
+          "text": "Transitivität mit Kette 1→2→3 geprüft"
+        }
+      ],
+      "id": "q9",
+      "number": 9
+    },
+    {
+      "topic": "Äquivalenz",
+      "type": "text",
+      "points": 6,
+      "prompt": "Auf {1,2,3,4,5,6} gilt x~y genau dann, wenn x und y denselben Rest modulo 3 haben. Begründe die Äquivalenzrelation und gib die Klassen an.",
+      "sample": "Gleiche Reste sind reflexiv, symmetrisch und transitiv, da Gleichheit diese Eigenschaften hat. Klassen: {1,4}, {2,5}, {3,6}.",
+      "explain": "Die Restgleichheit überträgt die drei Eigenschaften der Gleichheit.",
+      "rubric": [
+        {
+          "points": 3,
+          "text": "Drei Eigenschaften begründet"
+        },
+        {
+          "points": 3,
+          "text": "Drei Klassen vollständig"
+        }
+      ],
+      "id": "q10",
+      "number": 10
+    },
+    {
+      "topic": "ggT und kgV",
+      "type": "text",
+      "points": 6,
+      "prompt": "Berechne ggT(84,36) und kgV(84,36). Zeige den Rechenweg mit Primfaktoren oder euklidischem Algorithmus und passender kgV-Regel.",
+      "sample": "84=2²·3·7, 36=2²·3². ggT=2²·3=12. kgV=2²·3²·7=252. Alternativ: 84=2·36+12, 36=3·12; kgV=84·36/12=252.",
+      "explain": "Gemeinsame Faktoren mit kleinsten Exponenten liefern den ggT, größte Exponenten das kgV.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "ggT mit nachvollziehbarem Weg"
+        },
+        {
+          "points": 2,
+          "text": "kgV mit nachvollziehbarem Weg"
+        },
+        {
+          "points": 2,
+          "text": "Faktoren oder Divisionen korrekt"
+        }
+      ],
+      "id": "q11",
+      "number": 11
+    },
+    {
+      "topic": "Hasse-Diagramm",
+      "type": "text",
+      "points": 6,
+      "prompt": "Bestimme die positiven Teiler von 18. Zeichne ihr Hasse-Diagramm bezüglich Teilbarkeit oder liste alle Überdeckungen auf.",
+      "sample": "Teiler: 1,2,3,6,9,18. Überdeckungen: 1–2, 1–3, 2–6, 3–6, 3–9, 6–18, 9–18.",
+      "explain": "Eine Kante verbindet zwei Teiler ohne einen weiteren Teiler dazwischen.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "Alle Teiler"
+        },
+        {
+          "points": 3,
+          "text": "Alle Überdeckungen"
+        },
+        {
+          "points": 1,
+          "text": "Keine transitiven Zusatzkanten"
+        }
+      ],
+      "id": "q12",
+      "number": 12
+    }
+  ],
+  "source": "Selbst erstelltes Transfertraining"
+}

@@ -9,4 +9,6 @@ Practice exam files from *Einführung in die Informatik* (Moodle, WiSe 2026/27).
 | [exam-01 WiSe 2026/27](exams/exam-01-wise-2026-27/README.md) | Playable Übungsklausur WiSe 2026/27 (45 min, 50 points) |
 | [exam-02 SoSe 2026](exams/exam-02-sose-2026/README.md) | Playable Übungsklausur SoSe 2026 (45 min, 50 points) |
 
+[Transfertraining · Informatik · Transfertraining](exams/exam-03-transfertraining/README.md)
+
 Back to [Informatik](../README.md).

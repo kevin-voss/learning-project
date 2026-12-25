@@ -1,5 +1,7 @@
 # Becky
 
+[Lernplan Januar 2027](lernplan/index.html)
+
 Hi Becky! This is your room. Every folder below is one subject.
 
 **[Open all tasks →](tasks.html)** — subjects and exercises fold open and closed, with status and a continue link.

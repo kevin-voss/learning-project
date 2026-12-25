@@ -308,6 +308,7 @@ function studentData(studentDir) {
     title: pageTitle(join(studentDir, 'README.md')),
     dir: studentDir,
     subjects,
+    plan: existsSync(join(ROOT, studentDir, 'lernplan/index.html')) ? join(studentDir, 'lernplan/index.html') : null,
     counts: tally(states),
     next,
   }
@@ -367,7 +368,7 @@ function studentSummaryCard(student) {
             <div class="card-path">${escape(student.dir)}/</div>
             <h3><a href="${href(join(student.dir, 'README.md'))}">${escape(student.title)}</a></h3>
             <p class="student-summary">${escape(formatCounts(student.counts))}</p>
-            ${next}
+            ${student.plan ? `<p class="student-open"><a href="${href(student.plan)}">Lernplan Januar 2027 →</a></p>\n            ` : ''}${next}
             ${body}
           </article>`
 }
@@ -431,7 +432,7 @@ function studentTasksPage(student) {
   <main class="lp-sheet lp-tasks">
     <h1>${escape(student.title)} · My tasks</h1>
     <p>${escape(formatCounts(student.counts))}. Open a subject to see its tasks or lectures. A lecture quiz opens on its own page. An Übungsklausur opens with timer, pause and review. Status comes from each exercise README.</p>
-    ${next}
+    ${student.plan ? `<p class="student-open"><a href="${hrefFrom(fromDir, student.plan)}">Lernplan Januar 2027 →</a></p>\n    ` : ''}${next}
     ${subjects || '<p>No subjects yet.</p>'}
     <p class="student-room"><a href="./">← Back to ${escape(student.title)}'s room</a> · <a href="/hub/#tasks">All students</a></p>
   </main>

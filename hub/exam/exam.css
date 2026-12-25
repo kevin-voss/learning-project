@@ -178,3 +178,21 @@
 .exam-mode p { margin: 0 0 var(--lp-s3); color: var(--lp-text-muted); }
 .exam-resume { display: flex; flex-wrap: wrap; gap: var(--lp-s3); align-items: center; margin: var(--lp-s4) 0 0; }
 .exam-resume p { margin: 0; flex: 1 1 100%; }
+
+.exam-explain > button {
+  min-height: 40px;
+  margin-top: var(--lp-s3);
+  padding: 0 var(--lp-s4);
+  border: 0;
+  border-radius: var(--lp-radius-sm);
+  background: var(--lp-accent);
+  color: var(--lp-on-accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.exam-player :focus-visible {
+  outline: 2px solid var(--lp-accent);
+  outline-offset: 3px;
+}

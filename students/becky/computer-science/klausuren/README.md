@@ -9,5 +9,6 @@ Interactive version: [Übungsklausur Programmieren 1](exams/exam-01-wise-2026/RE
 | [Programmieren1_Übungsklausur.pdf](Programmieren1_Übungsklausur.pdf) | Übungsklausur |
 | [Programmieren1_Übungsklausur_Lösungen.pdf](Programmieren1_Übungsklausur_Lösungen.pdf) | Official solutions published next to the exam |
 
-Back to [Computer Science](../README.md).
+[Transfertraining · Programmieren 1 · Transfertraining](exams/exam-02-transfertraining/README.md)
 
+Back to [Computer Science](../README.md).

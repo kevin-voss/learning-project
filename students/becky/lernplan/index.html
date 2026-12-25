@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernplan Januar 2027</title>
+<link rel="stylesheet" href="/hub/theme/tokens.css">
+<link rel="stylesheet" href="/hub/theme/components.css">
+<style>
+.plan { max-width: 860px; margin: auto; padding: 1rem; color: var(--lp-text); }
+.plan section { margin-block: 2rem; }
+.plan .panel { padding: 1rem; border: 1px solid var(--lp-line); border-radius: var(--lp-radius); background: var(--lp-surface); margin-block: .6rem; }
+.plan .focus { border-left: .3rem solid var(--lp-accent); }
+.plan .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: .6rem; }
+.plan .grid .panel { margin: 0; }
+.plan .row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.plan input, .plan button, .plan select { font: inherit; max-width: 100%; }
+.plan button, .plan summary { cursor: pointer; }
+.plan label { display: block; margin-block: .4rem; }
+.plan a { color: var(--lp-accent); }
+.plan h3 { margin-top: .2rem; }
+.plan .muted { font-size: .9rem; }
+.plan .action { display: inline-block; padding: .5rem .8rem; border: 1px solid var(--lp-accent); border-radius: var(--lp-radius); }
+.plan ul, .plan ol { padding-left: 1.4rem; }
+</style>
+<script type="module" src="./plan.js"></script>
+</head>
+<body class="lp-page">
+<main class="plan">
+<p><a href="../README.html">← Becky</a> · <a href="../tasks.html">Aufgaben</a></p>
+<h1>Lernplan Januar 2027</h1>
+<p>Eine Aufgabe nach der anderen. Ergebnisse, Termine und Wiederholungen bleiben in diesem Browser.</p>
+<section><h2>Heute</h2><div class="panel focus" id="today" aria-live="polite">
+<p>Starte mit der Standortprobe und wähle anschließend ein Fach zum Üben.</p>
+</div><div id="corrections"></div></section>
+<section id="diagnose"><h2>Standortprobe</h2>
+<p>Antworte ohne Hilfe. Prüfe danach und markiere, wie sicher du bist. Eine Frage pro Fach zeigt nur den Startpunkt.</p>
+<ol>
+<li>Java: Was ergibt 7 / 2 bei zwei int-Werten?</li>
+<li>Informatik: Was liefert AND bei 1 und 0?</li>
+<li>Mathe: Wie lautet die Negation von A und B?</li>
+<li>Staatsrecht: Wer vertritt den Bundespräsidenten bei Verhinderung?</li>
+<li>Verwaltung: Was unterscheidet Output von Outcome?</li>
+</ol>
+<div id="ratings"></div>
+<details><summary>Antworten prüfen</summary>
+<ul><li>Java: 7 / 2 ergibt 3 bei zwei int-Werten.</li><li>AND bei 1 und 0 ergibt 0.</li><li>Die Negation von A und B lautet ¬A oder ¬B.</li><li>Der Präsident des Bundesrates vertritt den Bundespräsidenten, Art. 57 GG.</li><li>Output ist die Leistung, Outcome ihre Wirkung.</li></ul>
+</details>
+</section>
+<section><h2>Termine</h2>
+<p>Staatsrecht steht im persönlichen Kalender am 21. Januar um 13 Uhr. Prüfe die Hochschulmitteilung. Für die anderen Fächer liegen hier keine bestätigten Termine vor.</p>
+<div id="dates"></div><div id="schedule"></div>
+</section>
+<section><h2>Fehler wiederholen</h2>
+<p>Schreibe nach der Korrektur ein Thema auf. Beantworte dazu eine neue Frage nach 1, 3 und 7 Tagen und markiere sie erst dann als erledigt.</p>
+<form id="review-form" class="panel">
+<label>Fach <select id="review-subject"></select></label>
+<label>Thema <input id="review-topic" required maxlength="100" placeholder="z. B. Rekursion"></label>
+<button>Wiederholung planen</button>
+</form>
+<div id="reviews"></div>
+</section>
+<section><h2>Übungsbögen und Lernhilfen</h2>
+<p>Für einen Probelauf den Klausurmodus nutzen. Offene Antworten anschließend selbst mit den Kriterien prüfen. Im Übungsmodus kannst du einzelne Aufgaben bearbeiten.</p>
+<div id="papers" class="grid">
+<noscript>
+<p><a href="../computer-science/klausuren/exams/exam-01-wise-2026/README.html">Programmieren</a></p>
+<p><a href="../informatik/klausuren/exams/exam-01-wise-2026-27/README.html">Informatik</a></p>
+<p><a href="../mathematical-foundations/klausuren/exams/exam-01-wise-2026/README.html">Mathe</a></p>
+<p><a href="../staatsrecht/klausuren/exams/exam-01-wise-2026/README.html">Staatsrecht</a></p>
+<p><a href="../verwaltungshandeln/klausuren/exams/exam-01-altklausur-2025/README.html">Verwaltung</a></p>
+</noscript></div>
+<p><a href="../polizeiliche-it-kompetenzen/praesentation-training/README.html">Präsentation proben und Rückfragen üben</a></p>
+</section>
+<section><h2>Worauf es ankommt</h2>
+<ul>
+<li>Programmieren: Methoden, Schleifen und Arrays selbst schreiben. Rekursion und Suche danach üben.</li>
+<li>Informatik: Schaltungen zeichnen, Assembler verfolgen, Suchbäume und Codes erklären.</li>
+<li>Mathe: Wahrheitstabellen, Mengen und Relationen auf Papier lösen. Auch Zahlensysteme und ggT wiederholen.</li>
+<li>Staatsrecht: Normen finden und auf kurze Fälle anwenden. Gesetzgebung und Grundrechte gezielt begründen.</li>
+<li>Verwaltung: Begriffe mit Beispielen erklären. Beim Verwaltungsakt die Voraussetzungen prüfen.</li>
+</ul>
+<p>Zusätzliche Programmierprojekte und das Gestalten von Folien haben bei knapper Zeit geringere Priorität. Übe den Vortrag trotzdem laut.</p>
+</section>
+<section><h2>Wochenplan</h2>
+<ol>
+<li>22.–24.12. Standortprobe, Java-Methoden und Mathe-Wahrheitstabelle. Je 20–30 Minuten.</li>
+<li>25.–26.12. Frei oder zehn Minuten Fehlerfragen.</li>
+<li>27.–30.12. Informatik-Schaltungen und Assembler, danach Staatsorgane und Gesetzgebung. Je 20–30 Minuten.</li>
+<li>31.12.–1.1. Frei oder Fehlerfragen.</li>
+<li>2.–5.1. Java-Arrays und Rekursion, Mathe-Relationen, Verwaltungsbegriffe. Je 20–30 Minuten.</li>
+<li>6.–10.1. Je einen Bogen pro Tag unter Zeit lösen. Für Java, Mathe und Staatsrecht je 90 Minuten, Informatik 45 Minuten. Verwaltung nutzt 90 Minuten als Trainingsrahmen.</li>
+<li>Ab 7.1. Am Folgetag 20–30 Minuten für die Korrektur einplanen. Bei offenen Antworten Kriterien vergleichen und Fehler notieren.</li>
+<li>11.1. Präsentation laut proben. 12.–17.1. Je einen neuen Trainingsbogen oder gezielt schwache Aufgaben bearbeiten. Korrektur am Folgetag.</li>
+<li>18.–20.1. Staatsrecht: Normen suchen, Fälle begründen. Am 20.1. leicht wiederholen und Hilfsmittel prüfen.</li>
+<li>21.1. Staatsrecht laut Kalender. Danach nach bestätigten Terminen weiterlernen.</li>
+</ol>
+<p>Bei wenig Zeit genügt eine Fehlerfrage. Zusätzliche Projekte haben geringere Priorität. Prüfe vor der Prüfung neue Vorlesungsthemen und die aktuellen Hilfsmittelregeln.</p>
+</section>
+</main>
+</body>
+</html>

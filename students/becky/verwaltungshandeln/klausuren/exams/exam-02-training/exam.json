@@ -1,0 +1,803 @@
+{
+  "id": "verwaltung-training-02",
+  "title": "Verwaltungshandeln · Eigenes Training 02",
+  "subject": "Verwaltungshandeln",
+  "durationMinutes": 90,
+  "maxPoints": 48,
+  "examDate": "",
+  "aids": "Trainingsannahme ohne Hilfsmittel. Aktuelle Vorgaben bei der Lehrperson prüfen.",
+  "questions": [
+    {
+      "id": "q1",
+      "number": "1",
+      "points": 2,
+      "topic": "Entflechtung",
+      "type": "text",
+      "prompt": "Welchen Vorteil kann eine klare Aufgabentrennung zwischen Bund und Ländern haben?",
+      "sample": "Verantwortung lässt sich einer Ebene zuordnen. Bürger können dadurch eher erkennen, welche Ebene zuständig ist.",
+      "explain": "Verantwortung lässt sich einer Ebene zuordnen. Bürger können dadurch eher erkennen, welche Ebene zuständig ist.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Verantwortung lässt sich einer Ebene zuordnen."
+        },
+        {
+          "points": 1,
+          "text": "Bürger können dadurch eher erkennen, welche Ebene zuständig ist."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "number": "2",
+      "points": 2,
+      "topic": "Föderalismus",
+      "type": "text",
+      "prompt": "Was kennzeichnet einen föderalen Bundesstaat?",
+      "sample": "Bund und Gliedstaaten haben eigene staatliche Zuständigkeiten. Die Länder wirken nach Maßgabe des GG an der Bundesgesetzgebung mit, Art. 50 GG.",
+      "explain": "Bund und Gliedstaaten haben eigene staatliche Zuständigkeiten. Die Länder wirken nach Maßgabe des GG an der Bundesgesetzgebung mit, Art. 50 GG.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Bund und Gliedstaaten haben eigene staatliche Zuständigkeiten."
+        },
+        {
+          "points": 1,
+          "text": "Die Länder wirken nach Maßgabe des GG an der Bundesgesetzgebung mit, Art. 50 GG."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "number": "3",
+      "points": 2,
+      "topic": "Einfluss",
+      "type": "text",
+      "prompt": "Nennen Sie zwei Wege gesellschaftlicher Einflussnahme auf politische Entscheidungen.",
+      "sample": "Wahlen beeinflussen die Zusammensetzung gewählter Vertretungen. Petitionen ermöglichen Bitten oder Beschwerden nach Art. 17 GG.",
+      "explain": "Wahlen beeinflussen die Zusammensetzung gewählter Vertretungen. Petitionen ermöglichen Bitten oder Beschwerden nach Art. 17 GG.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Wahlen beeinflussen die Zusammensetzung gewählter Vertretungen."
+        },
+        {
+          "points": 1,
+          "text": "Petitionen ermöglichen Bitten oder Beschwerden nach Art. 17 GG."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "number": "4",
+      "points": 2,
+      "topic": "Doppelbindung",
+      "type": "text",
+      "prompt": "Die Verwaltung einer Stadt entscheidet über Anträge. Erklären Sie die Doppelbindung staatlicher Macht an Handlungsmöglichkeit und Kontrolle.",
+      "sample": "Der Staat ermöglicht durch zuständige Behörden verbindliche Entscheidungen zur Lösung öffentlicher Aufgaben. Die Behörden handeln innerhalb rechtlicher Zuständigkeiten und Grenzen. Die vollziehende Gewalt ist nach Art. 20 Abs. 3 GG an Gesetz und Recht gebunden.",
+      "explain": "Die Vorlesungsfrage verbindet staatliche Handlungsfähigkeit mit kontrollierter Machtausübung. Benennen Sie beide Seiten.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Staatliche Handlungsmöglichkeit durch zuständige Verwaltung erläutert."
+        },
+        {
+          "points": 1,
+          "text": "Rechtliche Bindung und Kontrolle erklärt."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "number": "5",
+      "points": 2,
+      "topic": "Politik und Verwaltung",
+      "type": "text",
+      "prompt": "Erklären Sie das Ergänzungsverhältnis von Politik und Verwaltung am Beispiel eines Haushalts.",
+      "sample": "Politische Gremien setzen Ziele und beschließen den Haushalt im Rahmen ihrer Zuständigkeit. Die Verwaltung bereitet Entscheidungen vor und setzt sie um.",
+      "explain": "Politische Gremien setzen Ziele und beschließen den Haushalt im Rahmen ihrer Zuständigkeit. Die Verwaltung bereitet Entscheidungen vor und setzt sie um.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Politische Gremien setzen Ziele und beschließen den Haushalt im Rahmen ihrer Zuständigkeit."
+        },
+        {
+          "points": 1,
+          "text": "Die Verwaltung bereitet Entscheidungen vor und setzt sie um."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "number": "6",
+      "points": 2,
+      "topic": "Verwaltung und Betrieb",
+      "type": "text",
+      "prompt": "Eine Stadt betreibt ein Bürgerbüro. Nennen Sie zwei typische Unterschiede zu einem privaten Unternehmen.",
+      "sample": "Das Bürgerbüro erfüllt öffentliche Aufgaben und ist an die einschlägigen Rechtsvorgaben gebunden. Ein privates Unternehmen kann Gewinn als Ziel verfolgen. Auch Unternehmen sind an Gesetze gebunden.",
+      "explain": "Vergleichen Sie Aufgaben und Ziele. Private Unternehmen sind ebenfalls rechtlich gebunden.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Öffentliche Aufgabe des Bürgerbüros benannt."
+        },
+        {
+          "points": 1,
+          "text": "Mögliche Gewinnorientierung eines Unternehmens erläutert."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "number": "7",
+      "points": 2,
+      "topic": "Kontext",
+      "type": "text",
+      "prompt": "Warum kann dieselbe Verwaltungsaufgabe in zwei Gemeinden unterschiedlich organisiert sein?",
+      "sample": "Örtliche Größe oder Ressourcen können verschieden sein. Die Organisation kann sich im rechtlich zulässigen Rahmen daran anpassen.",
+      "explain": "Örtliche Größe oder Ressourcen können verschieden sein. Die Organisation kann sich im rechtlich zulässigen Rahmen daran anpassen.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Örtliche Größe oder Ressourcen können verschieden sein."
+        },
+        {
+          "points": 1,
+          "text": "Die Organisation kann sich im rechtlich zulässigen Rahmen daran anpassen."
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "number": "8",
+      "points": 2,
+      "topic": "Allmendegut",
+      "type": "text",
+      "prompt": "Erklären Sie ein Allmendegut am Beispiel eines frei zugänglichen Fischbestands.",
+      "sample": "Der Ausschluss anderer von der Nutzung ist schwierig. Ein gefangener Fisch steht anderen nicht mehr zur Verfügung, es besteht Rivalität.",
+      "explain": "Der Ausschluss anderer von der Nutzung ist schwierig. Ein gefangener Fisch steht anderen nicht mehr zur Verfügung, es besteht Rivalität.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Der Ausschluss anderer von der Nutzung ist schwierig."
+        },
+        {
+          "points": 1,
+          "text": "Ein gefangener Fisch steht anderen nicht mehr zur Verfügung, es besteht Rivalität."
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "number": "9",
+      "points": 2,
+      "topic": "Öffentliche Güter",
+      "type": "text",
+      "prompt": "Eine Gemeinde plant eine zusätzliche Straßenbeleuchtung. Wie können Bürger den Umfang dieses Angebots mittelbar beeinflussen?",
+      "sample": "Bei Wahlen bestimmen Bürger die Zusammensetzung der kommunalen Vertretung mit. Diese entscheidet im Rahmen ihrer Zuständigkeit etwa über Haushaltsmittel und Leistungen.",
+      "explain": "Die Beleuchtung ist ein Beispiel für ein öffentliches Angebot. Weitere Beteiligungswege richten sich nach dem Landesrecht.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Wahl der kommunalen Vertretung genannt."
+        },
+        {
+          "points": 1,
+          "text": "Entscheidung über Haushalt oder Leistungen erklärt."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": "10",
+      "points": 2,
+      "topic": "Output und Outcome",
+      "type": "text",
+      "prompt": "Unterscheiden Sie Output und Outcome am Beispiel einer Beratungsstelle.",
+      "sample": "Output ist etwa die Zahl durchgeführter Beratungen. Outcome ist die erreichte Wirkung, etwa bessere Kenntnis der Beratungsangebote.",
+      "explain": "Output ist etwa die Zahl durchgeführter Beratungen. Outcome ist die erreichte Wirkung, etwa bessere Kenntnis der Beratungsangebote.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Output ist etwa die Zahl durchgeführter Beratungen."
+        },
+        {
+          "points": 1,
+          "text": "Outcome ist die erreichte Wirkung, etwa bessere Kenntnis der Beratungsangebote."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": "11",
+      "points": 2,
+      "topic": "Satzung",
+      "type": "text",
+      "prompt": "Was ist eine kommunale Satzung?",
+      "sample": "Sie ist eine Rechtsnorm einer Körperschaft für eigene Angelegenheiten. Sie braucht eine gesetzliche Ermächtigung im Rahmen der Selbstverwaltung.",
+      "explain": "Sie ist eine Rechtsnorm einer Körperschaft für eigene Angelegenheiten. Sie braucht eine gesetzliche Ermächtigung im Rahmen der Selbstverwaltung.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Sie ist eine Rechtsnorm einer Körperschaft für eigene Angelegenheiten."
+        },
+        {
+          "points": 1,
+          "text": "Sie braucht eine gesetzliche Ermächtigung im Rahmen der Selbstverwaltung."
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": "12",
+      "points": 2,
+      "topic": "Ermessen",
+      "type": "text",
+      "prompt": "Ein Amt möchte Anträge mit Ermessensspielraum vollautomatisch entscheiden. Ist das nach dem Modell des VwVfG ohne Weiteres möglich? Erläutern Sie ein Beispiel.",
+      "sample": "Nein. Nach § 35a VwVfG muss eine Rechtsvorschrift den vollautomatischen Erlass zulassen. Zudem dürfen weder Ermessen noch Beurteilungsspielraum bestehen. Bei einer Ermessensentscheidung über eine Ausnahme müsste die Behörde die gesetzlichen Grenzen und den Zweck nach § 40 beachten. Digitale Unterstützung ist von vollautomatischer Entscheidung zu unterscheiden.",
+      "explain": "Prüfen Sie das anwendbare Landesrecht und die spezielle Ermächtigung. § 35a regelt den vollautomatischen Erlass eines Verwaltungsakts.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "Voraussetzungen des § 35a VwVfG genannt."
+        },
+        {
+          "points": 1,
+          "text": "Beispiel mit Ermessensspielraum und rechtlicher Bindung erläutert."
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": "13.1.1",
+      "points": 1,
+      "topic": "Verwaltungsakt",
+      "type": "single",
+      "prompt": "Block 1, Aussage 1. Richtig oder falsch?\n\nEin Verwaltungsakt regelt einen Einzelfall mit Außenwirkung.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "§ 35 VwVfG nennt diese Merkmale."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "§ 35 VwVfG nennt diese Merkmale."
+        }
+      ],
+      "explain": "§ 35 VwVfG nennt diese Merkmale."
+    },
+    {
+      "id": "q14",
+      "number": "13.1.2",
+      "points": 1,
+      "topic": "Verwaltungsakt",
+      "type": "single",
+      "prompt": "Block 1, Aussage 2. Richtig oder falsch?\n\nEine bloße interne Weisung hat stets Außenwirkung.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Eine interne Weisung richtet sich grundsätzlich innerhalb der Verwaltung."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Eine interne Weisung richtet sich grundsätzlich innerhalb der Verwaltung."
+        }
+      ],
+      "explain": "Eine interne Weisung richtet sich grundsätzlich innerhalb der Verwaltung."
+    },
+    {
+      "id": "q15",
+      "number": "13.1.3",
+      "points": 1,
+      "topic": "Verwaltungsakt",
+      "type": "single",
+      "prompt": "Block 1, Aussage 3. Richtig oder falsch?\n\nEin Verwaltungsakt wird grundsätzlich mit Bekanntgabe wirksam.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "§ 43 Abs. 1 VwVfG knüpft die Wirksamkeit an die Bekanntgabe."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "§ 43 Abs. 1 VwVfG knüpft die Wirksamkeit an die Bekanntgabe."
+        }
+      ],
+      "explain": "§ 43 Abs. 1 VwVfG knüpft die Wirksamkeit an die Bekanntgabe."
+    },
+    {
+      "id": "q16",
+      "number": "13.2.1",
+      "points": 1,
+      "topic": "Leistung",
+      "type": "single",
+      "prompt": "Block 2, Aussage 1. Richtig oder falsch?\n\nEffektivität beschreibt den Grad der Zielerreichung.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Sie fragt, ob das Ziel erreicht wird."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Sie fragt, ob das Ziel erreicht wird."
+        }
+      ],
+      "explain": "Sie fragt, ob das Ziel erreicht wird."
+    },
+    {
+      "id": "q17",
+      "number": "13.2.2",
+      "points": 1,
+      "topic": "Leistung",
+      "type": "single",
+      "prompt": "Block 2, Aussage 2. Richtig oder falsch?\n\nEffizienz und Effektivität bedeuten immer dasselbe.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Effizienz betrachtet das Verhältnis von Aufwand und Ergebnis."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Effizienz betrachtet das Verhältnis von Aufwand und Ergebnis."
+        }
+      ],
+      "explain": "Effizienz betrachtet das Verhältnis von Aufwand und Ergebnis."
+    },
+    {
+      "id": "q18",
+      "number": "13.2.3",
+      "points": 1,
+      "topic": "Leistung",
+      "type": "single",
+      "prompt": "Block 2, Aussage 3. Richtig oder falsch?\n\nEin reines öffentliches Gut ist im Konsum nicht rivalisierend.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Die Nutzung durch eine Person vermindert die Nutzung anderer grundsätzlich nicht."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Die Nutzung durch eine Person vermindert die Nutzung anderer grundsätzlich nicht."
+        }
+      ],
+      "explain": "Die Nutzung durch eine Person vermindert die Nutzung anderer grundsätzlich nicht."
+    },
+    {
+      "id": "q19",
+      "number": "13.3.1",
+      "points": 1,
+      "topic": "Organisation",
+      "type": "single",
+      "prompt": "Block 3, Aussage 1. Richtig oder falsch?\n\nArt. 20 Abs. 3 GG bindet die Verwaltung an Gesetz und Recht.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Die vollziehende Gewalt ist an Gesetz und Recht gebunden."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Die vollziehende Gewalt ist an Gesetz und Recht gebunden."
+        }
+      ],
+      "explain": "Die vollziehende Gewalt ist an Gesetz und Recht gebunden."
+    },
+    {
+      "id": "q20",
+      "number": "13.3.2",
+      "points": 1,
+      "topic": "Organisation",
+      "type": "single",
+      "prompt": "Block 3, Aussage 2. Richtig oder falsch?\n\nDie Länder sind grundsätzlich für den Vollzug von Bundesgesetzen zuständig.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Art. 83 GG enthält diese Grundregel."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Art. 83 GG enthält diese Grundregel."
+        }
+      ],
+      "explain": "Art. 83 GG enthält diese Grundregel."
+    },
+    {
+      "id": "q21",
+      "number": "13.3.3",
+      "points": 1,
+      "topic": "Organisation",
+      "type": "single",
+      "prompt": "Block 3, Aussage 3. Richtig oder falsch?\n\nJede kommunale Entscheidung benötigt die Zustimmung des Bundesrates.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Kommunale Entscheidungen folgen den einschlägigen Zuständigkeitsregeln."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Kommunale Entscheidungen folgen den einschlägigen Zuständigkeitsregeln."
+        }
+      ],
+      "explain": "Kommunale Entscheidungen folgen den einschlägigen Zuständigkeitsregeln."
+    },
+    {
+      "id": "q22",
+      "number": "13.4.1",
+      "points": 1,
+      "topic": "Finanzen",
+      "type": "single",
+      "prompt": "Block 4, Aussage 1. Richtig oder falsch?\n\nGebühren können für individuell zurechenbare öffentliche Leistungen erhoben werden.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Gebühren knüpfen an eine zurechenbare Leistung an."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Gebühren knüpfen an eine zurechenbare Leistung an."
+        }
+      ],
+      "explain": "Gebühren knüpfen an eine zurechenbare Leistung an."
+    },
+    {
+      "id": "q23",
+      "number": "13.4.2",
+      "points": 1,
+      "topic": "Finanzen",
+      "type": "single",
+      "prompt": "Block 4, Aussage 2. Richtig oder falsch?\n\nBeiträge und Gebühren sind begrifflich identisch.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Beiträge knüpfen typischerweise an einen besonderen Vorteil an."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Beiträge knüpfen typischerweise an einen besonderen Vorteil an."
+        }
+      ],
+      "explain": "Beiträge knüpfen typischerweise an einen besonderen Vorteil an."
+    },
+    {
+      "id": "q24",
+      "number": "13.4.3",
+      "points": 1,
+      "topic": "Finanzen",
+      "type": "single",
+      "prompt": "Block 4, Aussage 3. Richtig oder falsch?\n\nEine Steuer setzt grundsätzlich keine individuelle Gegenleistung voraus.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Steuern finanzieren öffentliche Aufgaben ohne konkrete Gegenleistung."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Steuern finanzieren öffentliche Aufgaben ohne konkrete Gegenleistung."
+        }
+      ],
+      "explain": "Steuern finanzieren öffentliche Aufgaben ohne konkrete Gegenleistung."
+    },
+    {
+      "id": "q25",
+      "number": "25",
+      "topic": "Subsidiarität",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nSubsidiarität verlangt in jeder Lage, dass stets der Bund alle Aufgaben übernimmt.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Die kleinere geeignete Ebene kann Aufgaben übernehmen. Zuständigkeitsregeln bleiben maßgeblich."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Die kleinere geeignete Ebene kann Aufgaben übernehmen. Zuständigkeitsregeln bleiben maßgeblich."
+        }
+      ],
+      "explain": "Die kleinere geeignete Ebene kann Aufgaben übernehmen. Zuständigkeitsregeln bleiben maßgeblich."
+    },
+    {
+      "id": "q26",
+      "number": "26",
+      "topic": "Exogene Ziele",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nEin gesetzlich vorgegebenes Ziel kann für eine Behörde von außen vorgegeben sein.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Exogen bedeutet hier, dass das Ziel von außerhalb der betrachteten Verwaltung vorgegeben wird."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Exogen bedeutet hier, dass das Ziel von außerhalb der betrachteten Verwaltung vorgegeben wird."
+        }
+      ],
+      "explain": "Exogen bedeutet hier, dass das Ziel von außerhalb der betrachteten Verwaltung vorgegeben wird."
+    },
+    {
+      "id": "q27",
+      "number": "27",
+      "topic": "Subvention",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nEine Zuwendung kann an einen bestimmten Förderzweck gebunden werden.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Die Zweckbindung richtet sich nach den maßgeblichen Förderbedingungen."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Die Zweckbindung richtet sich nach den maßgeblichen Förderbedingungen."
+        }
+      ],
+      "explain": "Die Zweckbindung richtet sich nach den maßgeblichen Förderbedingungen."
+    },
+    {
+      "id": "q28",
+      "number": "28",
+      "topic": "Gemeinwohl",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nGemeinwohl ist stets mit dem privaten Gewinn einer Behörde identisch.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Gemeinwohl bezieht sich auf die Allgemeinheit und bedarf konkreter Bestimmung."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Gemeinwohl bezieht sich auf die Allgemeinheit und bedarf konkreter Bestimmung."
+        }
+      ],
+      "explain": "Gemeinwohl bezieht sich auf die Allgemeinheit und bedarf konkreter Bestimmung."
+    },
+    {
+      "id": "q29",
+      "number": "29",
+      "topic": "Verwaltungsverfahren",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nJedes Verwaltungsverfahren endet automatisch mit dem Tod des Antragstellers.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Das hängt unter anderem von der Art des Anspruchs und der Rechtsnachfolge ab."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Das hängt unter anderem von der Art des Anspruchs und der Rechtsnachfolge ab."
+        }
+      ],
+      "explain": "Das hängt unter anderem von der Art des Anspruchs und der Rechtsnachfolge ab."
+    },
+    {
+      "id": "q30",
+      "number": "30",
+      "topic": "Produktionsfaktoren",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nPersonal und Sachmittel können bei der Erstellung einer Verwaltungsleistung zusammenwirken.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Beide sind Ressourcen für die Leistungserstellung."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Beide sind Ressourcen für die Leistungserstellung."
+        }
+      ],
+      "explain": "Beide sind Ressourcen für die Leistungserstellung."
+    },
+    {
+      "id": "q31",
+      "number": "31",
+      "topic": "Haushalt",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nEin beschlossener Haushalt erlaubt jede Ausgabe ohne weitere rechtliche Prüfung.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Haushaltsrechtliche und weitere gesetzliche Voraussetzungen bleiben maßgeblich."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Haushaltsrechtliche und weitere gesetzliche Voraussetzungen bleiben maßgeblich."
+        }
+      ],
+      "explain": "Haushaltsrechtliche und weitere gesetzliche Voraussetzungen bleiben maßgeblich."
+    },
+    {
+      "id": "q32",
+      "number": "32",
+      "topic": "Formfehler",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nEin Formfehler macht jeden Verwaltungsakt automatisch nichtig.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": false,
+          "why": "Nichtigkeit setzt die Voraussetzungen des § 44 VwVfG oder einer einschlägigen Sonderregel voraus."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": true,
+          "why": "Nichtigkeit setzt die Voraussetzungen des § 44 VwVfG oder einer einschlägigen Sonderregel voraus."
+        }
+      ],
+      "explain": "Nichtigkeit setzt die Voraussetzungen des § 44 VwVfG oder einer einschlägigen Sonderregel voraus."
+    },
+    {
+      "id": "q33",
+      "number": "33",
+      "topic": "Verordnung",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nEine Rechtsverordnung benötigt eine gesetzliche Ermächtigung.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Für Bundesrechtsverordnungen verlangt Art. 80 Abs. 1 GG eine Ermächtigung."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Für Bundesrechtsverordnungen verlangt Art. 80 Abs. 1 GG eine Ermächtigung."
+        }
+      ],
+      "explain": "Für Bundesrechtsverordnungen verlangt Art. 80 Abs. 1 GG eine Ermächtigung."
+    },
+    {
+      "id": "q34",
+      "number": "34",
+      "topic": "Planfeststellung",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nEin Planfeststellungsverfahren kann mehrere öffentlich-rechtliche Belange eines Vorhabens bündeln.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Die Voraussetzungen und Wirkungen ergeben sich aus dem einschlägigen Fachrecht und Verfahrensrecht."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Die Voraussetzungen und Wirkungen ergeben sich aus dem einschlägigen Fachrecht und Verfahrensrecht."
+        }
+      ],
+      "explain": "Die Voraussetzungen und Wirkungen ergeben sich aus dem einschlägigen Fachrecht und Verfahrensrecht."
+    },
+    {
+      "id": "q35",
+      "number": "35",
+      "topic": "Klubgut",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nBei einem Klubgut ist der Ausschluss von Nichtmitgliedern grundsätzlich möglich.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Typisch ist Ausschließbarkeit bei geringer Rivalität bis zur Auslastungsgrenze."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Typisch ist Ausschließbarkeit bei geringer Rivalität bis zur Auslastungsgrenze."
+        }
+      ],
+      "explain": "Typisch ist Ausschließbarkeit bei geringer Rivalität bis zur Auslastungsgrenze."
+    },
+    {
+      "id": "q36",
+      "number": "36",
+      "topic": "Daseinsvorsorge",
+      "type": "single",
+      "points": 1,
+      "prompt": "Richtig oder falsch?\n\nDaseinsvorsorge kann die Versorgung mit Trinkwasser umfassen.",
+      "options": [
+        {
+          "id": "richtig",
+          "text": "Richtig",
+          "correct": true,
+          "why": "Die konkrete Organisation hängt vom einschlägigen Recht und den örtlichen Aufgaben ab."
+        },
+        {
+          "id": "falsch",
+          "text": "Falsch",
+          "correct": false,
+          "why": "Die konkrete Organisation hängt vom einschlägigen Recht und den örtlichen Aufgaben ab."
+        }
+      ],
+      "explain": "Die konkrete Organisation hängt vom einschlägigen Recht und den örtlichen Aufgaben ab."
+    }
+  ]
+}

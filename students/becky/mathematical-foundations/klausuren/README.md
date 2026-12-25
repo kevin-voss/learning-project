@@ -8,4 +8,6 @@ Practice exam files from *Mathematische Grundlagen der Informatik* (Moodle, WiSe
 | [Mathematische_Grundlagen_Übungsklausur.pdf](Mathematische_Grundlagen_Übungsklausur.pdf) | Übungsklausur |
 | [Mathematische_Grundlagen_Übungsklausur_Lösungen.pdf](Mathematische_Grundlagen_Übungsklausur_Lösungen.pdf) | Official solutions published next to the exam |
 
+[Transfertraining · Mathematische Grundlagen · Transfertraining](exams/exam-02-transfertraining/README.md)
+
 Back to [Mathematical Foundations](../README.md).

@@ -8,6 +8,6 @@ Im **Übungsmodus** siehst du eine Aufgabe nach der anderen. Du prüfst sofort u
 
 Die offenen Aufgaben 1–12 bleiben offen. Die Multiple-Choice-Blöcke von Aufgabe 13 sind als Richtig/Falsch spielbar. Unvollständige Blöcke stehen nur mit den Aussagen, die im Transkript wirklich da sind. Block 6 fehlt ganz. In Block 10 fehlt die dritte Aussage.
 
-Die Musterantworten stützen sich auf das Vorlesungsskript. Punkte standen nicht im Transkript; jede Aufgabe zählt hier 1 Punkt.
+Die Musterantworten stützen sich auf das Vorlesungsskript. Sichtbar sind 12 offene Aufgaben und 24 Richtig-falsch-Aussagen. Punkte standen nicht im Transkript. Für den Player zählt jede dieser 36 Aufgaben 1 Trainingspunkt. Die 36 Punkte geben keine bestätigte Bewertung der echten Klausur an.
 
 Zurück zu den [Übungsklausuren](../README.md).

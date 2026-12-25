@@ -1,0 +1,463 @@
+{
+  "id": "exam-03-transfertraining",
+  "title": "Informatik · Transfertraining",
+  "subject": "Einführung in die Informatik",
+  "durationMinutes": 45,
+  "maxPoints": 50,
+  "examDate": "",
+  "aids": "Für dieses Training selbst festlegen. Prüfungsregeln bei der Lehrperson prüfen.",
+  "questions": [
+    {
+      "topic": "Rechnermodell",
+      "type": "single",
+      "points": 2,
+      "prompt": "Wo liegen im klassischen Von-Neumann-Modell Programm und Daten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur im Rechenwerk",
+          "correct": false,
+          "why": "Das Rechenwerk führt Operationen aus."
+        },
+        {
+          "id": "b",
+          "text": "Im gemeinsamen Speicher",
+          "correct": true,
+          "why": "Beide nutzen denselben Speicher."
+        },
+        {
+          "id": "c",
+          "text": "In getrennten Prozessoren",
+          "correct": false,
+          "why": "Das ist keine Voraussetzung des Modells."
+        },
+        {
+          "id": "d",
+          "text": "Nur im Steuerwerk",
+          "correct": false,
+          "why": "Das Steuerwerk koordiniert Befehle."
+        }
+      ],
+      "explain": "Bus und Speicher verbinden die Verarbeitung mit Befehlen und Daten.",
+      "id": "q1",
+      "number": 1
+    },
+    {
+      "topic": "Komplement",
+      "type": "single",
+      "points": 2,
+      "prompt": "Welche 4-Bit-Zweierkomplementdarstellung hat −3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1100",
+          "correct": false,
+          "why": "Das ist −4."
+        },
+        {
+          "id": "b",
+          "text": "1101",
+          "correct": true,
+          "why": "0011 invertieren und 1 addieren ergibt 1101."
+        },
+        {
+          "id": "c",
+          "text": "0011",
+          "correct": false,
+          "why": "Das ist +3."
+        },
+        {
+          "id": "d",
+          "text": "1011",
+          "correct": false,
+          "why": "Das ist −5."
+        }
+      ],
+      "explain": "Bei vier Bits reicht der Wertebereich von −8 bis 7.",
+      "id": "q2",
+      "number": 2
+    },
+    {
+      "topic": "ASCII",
+      "type": "single",
+      "points": 2,
+      "prompt": "Welches Zeichen entspricht ASCII 01000010₂?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A",
+          "correct": false,
+          "why": "A hat den Code 65."
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "correct": false,
+          "why": "Die Ziffer 2 hat den Code 50."
+        },
+        {
+          "id": "c",
+          "text": "B",
+          "correct": true,
+          "why": "64 + 2 = 66, der ASCII-Code für B."
+        },
+        {
+          "id": "d",
+          "text": "C",
+          "correct": false,
+          "why": "C hat den Code 67."
+        }
+      ],
+      "explain": "Wandle zuerst die Binärzahl in eine Dezimalzahl um.",
+      "id": "q3",
+      "number": 3
+    },
+    {
+      "topic": "Sortieren",
+      "type": "single",
+      "points": 2,
+      "prompt": "Ein stabiler BubbleSort vergleicht aufsteigend benachbarte Werte. Was steht nach einem vollständigen Links-nach-rechts-Durchlauf aus [4,1,3,2]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1,2,3,4]",
+          "correct": false,
+          "why": "Ein Durchlauf muss noch nicht alles sortieren."
+        },
+        {
+          "id": "b",
+          "text": "[2,1,3,4]",
+          "correct": false,
+          "why": "Auch 1 und 3 werden verglichen."
+        },
+        {
+          "id": "c",
+          "text": "[4,1,2,3]",
+          "correct": false,
+          "why": "4 wird mit 1 getauscht."
+        },
+        {
+          "id": "d",
+          "text": "[1,3,2,4]",
+          "correct": true,
+          "why": "4 wandert bei jedem nötigen Tausch nach rechts."
+        }
+      ],
+      "explain": "Das Maximum erreicht bei diesem Durchlauf das Ende.",
+      "id": "q4",
+      "number": 4
+    },
+    {
+      "topic": "Schaltnetz",
+      "type": "single",
+      "points": 2,
+      "prompt": "Für x = a ∧ ¬b und a=1, b=1: Was ist x?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unbestimmt",
+          "correct": false,
+          "why": "Alle Eingaben sind festgelegt."
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "correct": false,
+          "why": "Beide Operanden der Konjunktion müssten 1 sein."
+        },
+        {
+          "id": "c",
+          "text": "Vorheriges x",
+          "correct": false,
+          "why": "Das Schaltnetz hat hier keinen Speicher."
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "correct": true,
+          "why": "¬b ist 0, daher 1 ∧ 0 = 0."
+        }
+      ],
+      "explain": "Negiere b zuerst.",
+      "id": "q5",
+      "number": 5
+    },
+    {
+      "topic": "Stapel",
+      "type": "single",
+      "points": 2,
+      "prompt": "Ein leerer Stapel erhält push(3), push(7), pop(). Was liefert pop?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7",
+          "correct": true,
+          "why": "Zuletzt hinein, zuerst heraus."
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "correct": false,
+          "why": "Das wäre die Reihenfolge einer Warteschlange."
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "correct": false,
+          "why": "pop addiert keine Werte."
+        },
+        {
+          "id": "d",
+          "text": "Keinen Wert",
+          "correct": false,
+          "why": "Der Stapel enthält zwei Werte."
+        }
+      ],
+      "explain": "Ein Stapel arbeitet nach LIFO.",
+      "id": "q6",
+      "number": 6
+    },
+    {
+      "topic": "Rekursion",
+      "type": "single",
+      "points": 2,
+      "prompt": "Was liefert f(3) mit f(n)=0 für n=0, sonst 2+f(n−1)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "correct": false,
+          "why": "Die Rückgaben addieren jeweils 2."
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "correct": true,
+          "why": "Drei Additionen von 2 ergeben 6."
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "correct": false,
+          "why": "Jeder Schritt addiert 2."
+        },
+        {
+          "id": "d",
+          "text": "8",
+          "correct": false,
+          "why": "Der Basisfall addiert nichts."
+        }
+      ],
+      "explain": "Die Argumente sinken bis 0.",
+      "id": "q7",
+      "number": 7
+    },
+    {
+      "topic": "Kompression",
+      "type": "single",
+      "points": 2,
+      "prompt": "Welche Aussage gilt für Lauflängencodierung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ist immer verlustbehaftet",
+          "correct": false,
+          "why": "Mit eindeutiger Codierung ist sie verlustfrei."
+        },
+        {
+          "id": "b",
+          "text": "Lange Wiederholungen können kürzer werden",
+          "correct": true,
+          "why": "Eine Folge gleicher Zeichen lässt sich als Zeichen und Anzahl speichern."
+        },
+        {
+          "id": "c",
+          "text": "Sie verkürzt jede Zeichenfolge",
+          "correct": false,
+          "why": "Die Codierung kann auch länger werden."
+        },
+        {
+          "id": "d",
+          "text": "Sie löscht alle Wiederholungen ohne Anzahl",
+          "correct": false,
+          "why": "Dann wäre die Rekonstruktion nicht eindeutig."
+        }
+      ],
+      "explain": "Der Nutzen hängt von den Wiederholungen ab.",
+      "id": "q8",
+      "number": 8
+    },
+    {
+      "topic": "Schaltwerk",
+      "type": "single",
+      "points": 2,
+      "prompt": "Ein NOR-RS-Speicher hat S=0 und R=0. Was geschieht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q wird immer 1",
+          "correct": false,
+          "why": "Dafür muss S aktiv sein."
+        },
+        {
+          "id": "b",
+          "text": "Verbotener Zustand",
+          "correct": false,
+          "why": "Verboten ist S=R=1."
+        },
+        {
+          "id": "c",
+          "text": "Q wird immer 0",
+          "correct": false,
+          "why": "Dafür muss R aktiv sein."
+        },
+        {
+          "id": "d",
+          "text": "Der vorige Zustand bleibt",
+          "correct": true,
+          "why": "Beide Eingänge inaktiv bedeutet Halten."
+        }
+      ],
+      "explain": "Der Speicher behält seinen bisherigen Zustand.",
+      "id": "q9",
+      "number": 9
+    },
+    {
+      "topic": "Schaltnetz",
+      "type": "text",
+      "points": 6,
+      "prompt": "Erstelle für x=(a ∨ b) ∧ ¬c die Wahrheitstafel. Du darfst Zeilen als Bitfolgen abc→x angeben.",
+      "sample": "000→0, 001→0, 010→1, 011→0, 100→1, 101→0, 110→1, 111→0.",
+      "explain": "x ist genau dann 1, wenn mindestens a oder b 1 ist und c 0 ist.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "Alle acht Eingabekombinationen"
+        },
+        {
+          "points": 4,
+          "text": "Ausgabewerte korrekt"
+        }
+      ],
+      "id": "q10",
+      "number": 10
+    },
+    {
+      "topic": "Assembler",
+      "type": "text",
+      "points": 5,
+      "prompt": "Ein vereinfachter Akkumulator hat anfangs 0. LOAD n setzt ihn auf n, ADD n addiert n, SUB n subtrahiert n. Verfolge LOAD 8; SUB 3; ADD 4; SUB 2.",
+      "sample": "Nach den Befehlen: 8, 5, 9, 7. Endwert 7.",
+      "explain": "Jeder Befehl nutzt den aktuellen Akkumulator.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "LOAD und SUB ergeben 8 und 5"
+        },
+        {
+          "points": 2,
+          "text": "ADD und SUB ergeben 9 und 7"
+        },
+        {
+          "points": 1,
+          "text": "Endwert 7"
+        }
+      ],
+      "id": "q11",
+      "number": 11
+    },
+    {
+      "topic": "Suchbaum",
+      "type": "text",
+      "points": 8,
+      "prompt": "Füge 6, 3, 9, 2, 5, 8 in einen leeren binären Suchbaum ein. Zeichne ihn oder gib linke und rechte Kinder an. Gib Preorder und erkläre die Suchentscheidung für 5.",
+      "sample": "Wurzel 6; links 3 mit Kindern 2 und 5; rechts 9 mit linkem Kind 8. Preorder: 6,3,2,5,9,8. Suche 5: 6→3→5.",
+      "explain": "Links stehen kleinere, rechts größere Werte. Preorder besucht zuerst die Wurzel.",
+      "rubric": [
+        {
+          "points": 3,
+          "text": "Baumstruktur richtig"
+        },
+        {
+          "points": 3,
+          "text": "Preorder richtig"
+        },
+        {
+          "points": 2,
+          "text": "Suchpfad und Vergleich richtig"
+        }
+      ],
+      "id": "q12",
+      "number": 12
+    },
+    {
+      "topic": "Binärzahlen",
+      "type": "text",
+      "points": 4,
+      "prompt": "Stelle −6 im 4-Bit-Zweierkomplement dar. Dekodiere 1010 als vorzeichenbehaftete Zahl und begründe.",
+      "sample": "+6=0110, invertiert 1001, plus 1 ergibt 1010. 1010 bedeutet −8+2=−6.",
+      "explain": "Das höchste Bit hat bei vier Bits den Stellenwert −8.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "Umkehr und Addition richtig"
+        },
+        {
+          "points": 2,
+          "text": "Dekodierung −6 begründet"
+        }
+      ],
+      "id": "q13",
+      "number": 13
+    },
+    {
+      "topic": "Liste",
+      "type": "text",
+      "points": 3,
+      "prompt": "Ein leerer FIFO mit Kapazität 4 erhält enqueue(A), enqueue(B), dequeue(), enqueue(C). Welcher Wert wird entfernt und welche logische Reihenfolge bleibt vorne nach hinten?",
+      "sample": "Entfernt wird A. Verbleibend: B, C.",
+      "explain": "FIFO entfernt den ältesten Eintrag zuerst.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "A entfernt"
+        },
+        {
+          "points": 2,
+          "text": "B,C in Reihenfolge"
+        }
+      ],
+      "id": "q14",
+      "number": 14
+    },
+    {
+      "topic": "Kompression",
+      "type": "text",
+      "points": 6,
+      "prompt": "Lauflängencodierung speichert (Zeichen, Anzahl) für zusammenhängende Gruppen. Kodiere AAABBCCCCA. Dekodiere [(X,2),(Y,3),(X,1)]. Erkläre, weshalb die letzte A-Gruppe getrennt bleibt.\n\nBaue außerdem einen Huffman-Baum für A=45, B=27, C=17, D=11. Fasse jeweils die zwei kleinsten Gewichte zusammen. Der kleinere Teilbaum liegt links, links ist 0 und rechts ist 1. Gib die Codes an und dekodiere 010110.",
+      "sample": "[(A,3),(B,2),(C,4),(A,1)]. Die zweite Folge ergibt XXYYYX. Nur benachbarte gleiche Zeichen bilden eine Gruppe.\nHuffman: 11+17=28 (D,C), 27+28=55 (B,DC), 45+55=100 (A,BDC). Codes A=0, B=10, D=110, C=111. 010110 = 0|10|110 = ABD.",
+      "explain": "Beim Wechsel des Zeichens endet die Gruppe. Das letzte A steht hinter den C und bildet deshalb eine neue Gruppe. Bei Huffman werden die kleinsten Gewichte wiederholt verbunden. Lies die Bits von der Wurzel bis zum Blatt. Nach jedem Blatt beginnt das Lesen wieder an der Wurzel.",
+      "rubric": [
+        {
+          "points": 1,
+          "text": "RLE vollständig kodiert und Gruppentrennung begründet"
+        },
+        {
+          "points": 2,
+          "text": "RLE korrekt dekodiert"
+        },
+        {
+          "points": 2,
+          "text": "Huffman-Zusammenfassungen und Codes korrekt"
+        },
+        {
+          "points": 1,
+          "text": "Huffman-Bitfolge korrekt dekodiert"
+        }
+      ],
+      "id": "q15",
+      "number": 15
+    }
+  ],
+  "source": "Selbst erstelltes Transfertraining"
+}

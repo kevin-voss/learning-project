@@ -9,6 +9,7 @@
   "questions": [
     {
       "id": "q1",
+      "topic": "Stellenwert",
       "number": "1",
       "type": "single",
       "points": 2,
@@ -43,6 +44,7 @@
     },
     {
       "id": "q2",
+      "topic": "Basiswechsel",
       "number": "2",
       "type": "single",
       "points": 2,
@@ -77,6 +79,7 @@
     },
     {
       "id": "q3",
+      "topic": "Prädikatenlogik",
       "number": "3",
       "type": "single",
       "points": 2,
@@ -111,6 +114,7 @@
     },
     {
       "id": "q4",
+      "topic": "Mengen",
       "number": "4",
       "type": "single",
       "points": 2,
@@ -145,6 +149,7 @@
     },
     {
       "id": "q5",
+      "topic": "Teilermengen",
       "number": "5",
       "type": "single",
       "points": 2,
@@ -179,6 +184,7 @@
     },
     {
       "id": "q6",
+      "topic": "Modul",
       "number": "6",
       "type": "single",
       "points": 2,
@@ -213,6 +219,7 @@
     },
     {
       "id": "q7",
+      "topic": "Wahrheitstafel",
       "number": "7",
       "type": "text",
       "points": 8,
@@ -222,6 +229,7 @@
     },
     {
       "id": "q8",
+      "topic": "Wahrheitstafel",
       "number": "8",
       "type": "text",
       "points": 6,
@@ -231,6 +239,7 @@
     },
     {
       "id": "q9",
+      "topic": "Mengenbild",
       "number": "9",
       "type": "text",
       "points": 6,
@@ -240,6 +249,7 @@
     },
     {
       "id": "q10",
+      "topic": "Relationen",
       "number": "10",
       "type": "text",
       "points": 6,
@@ -249,6 +259,7 @@
     },
     {
       "id": "q11",
+      "topic": "Relationen",
       "number": "11",
       "type": "text",
       "points": 6,
@@ -259,6 +270,7 @@
     },
     {
       "id": "q12",
+      "topic": "Hasse-Diagramm",
       "number": "12",
       "type": "text",
       "points": 6,

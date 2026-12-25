@@ -7,3 +7,5 @@ University materials for the subject **Polizeiliche IT-Kompetenzen**.
 | [`hausarbeit-ueber-die-ot/`](hausarbeit-ueber-die-ot/README.md) | Hausarbeit about police operational technology, including its offline presentation |
 
 Back to [Becky](../README.md).
+
+[Präsentation üben](praesentation-training/README.md) enthält einen Probelauf und Fragen für die Rückrunde.

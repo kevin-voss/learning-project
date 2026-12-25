@@ -14,7 +14,7 @@
       "explain": "Das Skript nennt genau diese beiden Vorteile im Beitrag zum Verwaltungshandeln in der Flüchtlingskrise. Entflechtung heißt: Zuständigkeiten klarer trennen, damit weniger Übergaben zwischen Stellen nötig sind."
     },
     {
-      "id": "q2", "number": "2", "points": 1, "topic": "Föderalistischer Bundesstaat", "type": "text",
+      "id": "q2", "number": "2", "points": 1, "topic": "Föderaler Bundesstaat", "type": "text",
       "prompt": "Was versteht man unter einem föderalistischen Bundesstaat",
       "sample": "Ein Bundesstaat besteht aus dem Gesamtstaat (Bund) und den Gliedstaaten (Bundesländern). Der Bund braucht Hoheitsrechte, Machtbefugnisse und Organe, die die Länder an ihn abtreten. Gelingt es den Ländern, so viele Zuständigkeiten wie möglich zu behalten, spricht man von einem föderalistischen Bundesstaat.",
       "explain": "Art. 20 Abs. 1 GG nennt den Bundesstaat. Föderalistisch heißt: hoher Länderanteil an den Kompetenzen. Die Westmächte forderten einen starken Föderalismus als machtverteilendes Prinzip."
@@ -32,7 +32,7 @@
       "explain": "Die Folie „Beziehungen zwischen Politik und Verwaltung“ markiert genau diese Lage als Doppelbindungssituation des Staates. Der Staat muss Macht halten und zugleich Verwaltungsmacht zulassen und steuern."
     },
     {
-      "id": "q5", "number": "5", "points": 1, "topic": "Komplementärverhältnis", "type": "text",
+      "id": "q5", "number": "5", "points": 1, "topic": "Politik und Verwaltung", "type": "text",
       "prompt": "Was versteht man darunter, dass Politik und Verwaltung in einem Komplementärverhältnis zueinander stehen? Erläutern Sie hierzu ein BSp.",
       "sample": "Politik und Verwaltung ergänzen sich. Politik erbringt für die Verwaltung unentbehrliche Leistungen, die notfalls ersatzweise von der Verwaltung kommen. Verwaltung erbringt für die Politik unentbehrliche Leistungen, die notfalls ersatzweise von der Politik kommen. Beispiel: Der Stadtrat beschließt ein öffentliches WC. Die Stadtverwaltung plant, baut und betreibt es. Ohne Beschluss fehlt der Auftrag, ohne Verwaltung bleibt der Beschluss Papier.",
       "explain": "Die Funktionstrennung kennzeichnet das Verfassungsverständnis, die Funktionsvermittlung die Verfassungswirklichkeit. Deshalb lassen sich Politik und Verwaltung in der Praxis nicht sauber trennen."
@@ -233,7 +233,7 @@
       "explain": "Vorzugslast heißt: Geldleistungspflicht mit Rechtfertigungszweck, weil eine Leistung oder Nutzungsmöglichkeit gegenübersteht. Das Transkript wertet die Aussage als falsch."
     },
     {
-      "id": "q13-8-3", "number": "13.8.3", "points": 1, "topic": "Wirksamkeit", "type": "single",
+      "id": "q13-8-3", "number": "13.8.3", "points": 1, "topic": "Wirksamkeit des Verwaltungsakts", "type": "single",
       "prompt": "Aufgabe 13, Block 8. Die Aussagen sind im Notion-Transkript sinngemäß rekonstruiert.\n\nAussage 3. Ist die Aussage richtig oder falsch?\n\nWird ein Verwaltungsakt mit dem Zeitpunkt seiner Verkündung unwirksam?",
       "options": [
         { "id": "richtig", "text": "Richtig", "correct": false, "why": "Mit der Bekanntgabe wird der Verwaltungsakt wirksam, nicht unwirksam." },
@@ -269,7 +269,7 @@
       "explain": "Nichtig sind Verwaltungsakte mit schwerem, offenkundigem Mangel. Gute Sitten meint das Anstandsgefühl aller billig und gerecht Denkenden."
     },
     {
-      "id": "q13-10-1", "number": "13.10.1", "points": 1, "topic": "NPO", "type": "single",
+      "id": "q13-10-1", "number": "13.10.1", "points": 1, "topic": "Nonprofit-Organisationen", "type": "single",
       "prompt": "Aufgabe 13, Block 10. Dieser Block ist im Notion-Transkript unvollständig: Die dritte Aussage bricht nach „Eine änderung der Rechtslage …“ ab und fehlt hier.\n\nAussage 1. Ist die Aussage richtig oder falsch?\n\nNPOs sind Organisationen, die eine Gewinnerzielungsabsicht verfolgen",
       "options": [
         { "id": "richtig", "text": "Richtig", "correct": false, "why": "NPOs verfolgen gerade keine Gewinnerzielungsabsicht. Sie haben einen sozialen, kulturellen oder ähnlichen Zweck." },
@@ -278,7 +278,7 @@
       "explain": "Beispiele sind Rotes Kreuz, Johanniter, Malteser, Caritas, Greenpeace. Der Staat überträgt viele Aufgaben an NPOs."
     },
     {
-      "id": "q13-10-2", "number": "13.10.2", "points": 1, "topic": "Klubgut", "type": "single",
+      "id": "q13-10-2", "number": "13.10.2", "points": 1, "topic": "Klubgüter", "type": "single",
       "prompt": "Aufgabe 13, Block 10. Dieser Block ist im Notion-Transkript unvollständig: Die dritte Aussage bricht nach „Eine änderung der Rechtslage …“ ab und fehlt hier.\n\nAussage 2. Ist die Aussage richtig oder falsch?\n\nPay-TV ist ein sog. “Fungut”",
       "options": [
         { "id": "richtig", "text": "Richtig", "correct": false, "why": "Pay-TV steht im Skript bei den Klubgütern: Ausschluss möglich, Rivalität gering. „Fungut“ ist keine Güterart der Vorlesung." },

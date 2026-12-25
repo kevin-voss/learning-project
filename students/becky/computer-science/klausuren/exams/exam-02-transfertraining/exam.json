@@ -1,0 +1,470 @@
+{
+  "id": "exam-02-transfertraining",
+  "title": "Programmieren 1 · Transfertraining",
+  "subject": "Programmieren 1",
+  "durationMinutes": 90,
+  "maxPoints": 100,
+  "examDate": "",
+  "aids": "Für dieses Training selbst festlegen. Prüfungsregeln bei der Lehrperson prüfen.",
+  "questions": [
+    {
+      "topic": "Bezeichner",
+      "type": "multi",
+      "points": 4,
+      "prompt": "Welche Namen sind gültige Java-Bezeichner?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2summe",
+          "correct": false,
+          "why": "Eine Ziffer darf nicht am Anfang stehen."
+        },
+        {
+          "id": "b",
+          "text": "summe_2",
+          "correct": true,
+          "why": "Buchstabe am Anfang, danach erlaubte Zeichen."
+        },
+        {
+          "id": "c",
+          "text": "while",
+          "correct": false,
+          "why": "while ist ein Schlüsselwort."
+        },
+        {
+          "id": "d",
+          "text": "_count",
+          "correct": true,
+          "why": "Unterstrich darf am Anfang stehen."
+        },
+        {
+          "id": "e",
+          "text": "$sum",
+          "correct": true,
+          "why": "Auch $ ist in Java-Bezeichnern erlaubt."
+        }
+      ],
+      "explain": "Bezeichner folgen den Java-Namensregeln.",
+      "id": "q1",
+      "number": 1
+    },
+    {
+      "topic": "Literale",
+      "type": "multi",
+      "points": 4,
+      "prompt": "Welche Deklarationen sind ohne Typfehler möglich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "double d = 2.5;",
+          "correct": true,
+          "why": "Das Literal ist double."
+        },
+        {
+          "id": "b",
+          "text": "float f = 2.5f;",
+          "correct": true,
+          "why": "Das f kennzeichnet float."
+        },
+        {
+          "id": "c",
+          "text": "int n = 2.5;",
+          "correct": false,
+          "why": "double wird nicht implizit zu int."
+        },
+        {
+          "id": "d",
+          "text": "float f = 2.5;",
+          "correct": false,
+          "why": "2.5 ist double."
+        }
+      ],
+      "explain": "Dezimalliterale sind ohne Suffix double.",
+      "id": "q2",
+      "number": 2
+    },
+    {
+      "topic": "Ausdrücke",
+      "type": "single",
+      "points": 4,
+      "prompt": "Gegeben int x = 7; Welcher Ausdruck ergibt den int-Wert 3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x % 3",
+          "correct": false,
+          "why": "7 % 3 ist 1."
+        },
+        {
+          "id": "b",
+          "text": "x - 3",
+          "correct": false,
+          "why": "7 - 3 ist 4."
+        },
+        {
+          "id": "c",
+          "text": "x / 2",
+          "correct": true,
+          "why": "Ganzzahldivision schneidet ab."
+        },
+        {
+          "id": "d",
+          "text": "x / 3",
+          "correct": false,
+          "why": "7 / 3 ist 2."
+        }
+      ],
+      "explain": "Bei int-Operanden bleibt die Division ganzzahlig.",
+      "id": "q3",
+      "number": 3
+    },
+    {
+      "topic": "Boolesche Ausdrücke",
+      "type": "single",
+      "points": 4,
+      "prompt": "Für int n = 4 und boolean offen = false: Welcher Ausdruck ergibt true?",
+      "options": [
+        {
+          "id": "a",
+          "text": "offen || n > 4",
+          "correct": false,
+          "why": "Beide Operanden sind falsch."
+        },
+        {
+          "id": "b",
+          "text": "n < 4",
+          "correct": false,
+          "why": "n ist genau 4."
+        },
+        {
+          "id": "c",
+          "text": "offen && n > 0",
+          "correct": false,
+          "why": "offen ist falsch."
+        },
+        {
+          "id": "d",
+          "text": "n >= 4",
+          "correct": true,
+          "why": "Die Grenze ist eingeschlossen."
+        }
+      ],
+      "explain": "Vergleiche zuerst die Grenzen und verknüpfe danach.",
+      "id": "q4",
+      "number": 4
+    },
+    {
+      "topic": "Schleifen",
+      "type": "multi",
+      "points": 4,
+      "prompt": "Welche Schleifen geben genau 2, 4, 6 aus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "for(int i=1;i<=3;i++) System.out.println(2*i);",
+          "correct": true,
+          "why": "Verdoppelt 1, 2, 3."
+        },
+        {
+          "id": "b",
+          "text": "for(int i=1;i<=6;i+=2) System.out.println(i);",
+          "correct": false,
+          "why": "Ergibt 1, 3, 5."
+        },
+        {
+          "id": "c",
+          "text": "for(int i=2;i<6;i+=2) System.out.println(i);",
+          "correct": false,
+          "why": "6 fehlt."
+        },
+        {
+          "id": "d",
+          "text": "for(int i=2;i<=6;i+=2) System.out.println(i);",
+          "correct": true,
+          "why": "Start 2, Schritt 2, Ende 6."
+        }
+      ],
+      "explain": "Prüfe Start, Bedingung und Schritt.",
+      "id": "q5",
+      "number": 5
+    },
+    {
+      "topic": "Arrays",
+      "type": "single",
+      "points": 4,
+      "prompt": "int[][] a = {{3, 1}, {4, 2, 5}}; Welche Aussage stimmt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a[1][2] == 4",
+          "correct": false,
+          "why": "Zweite Zeile, drittes Element ist 5."
+        },
+        {
+          "id": "b",
+          "text": "a.length == 2",
+          "correct": true,
+          "why": "Das äußere Array hat zwei Zeilen."
+        },
+        {
+          "id": "c",
+          "text": "a[0].length == 3",
+          "correct": false,
+          "why": "Die erste Zeile hat zwei Elemente."
+        },
+        {
+          "id": "d",
+          "text": "a[2][0] == 3",
+          "correct": false,
+          "why": "Index 2 liegt außerhalb des äußeren Arrays."
+        }
+      ],
+      "explain": "Zeilen können verschieden lang sein.",
+      "id": "q6",
+      "number": 6
+    },
+    {
+      "topic": "Methoden",
+      "type": "multi",
+      "points": 4,
+      "prompt": "Welche Signaturen können neben int score(int x) in derselben Klasse stehen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "int score(int y)",
+          "correct": false,
+          "why": "Parameternamen ändern die Signatur nicht."
+        },
+        {
+          "id": "b",
+          "text": "int score(int x, int y)",
+          "correct": true,
+          "why": "Andere Parameterzahl."
+        },
+        {
+          "id": "c",
+          "text": "double score(int x)",
+          "correct": false,
+          "why": "Nur der Rückgabetyp unterscheidet sich."
+        },
+        {
+          "id": "d",
+          "text": "int score(double x)",
+          "correct": true,
+          "why": "Anderer Parametertyp."
+        }
+      ],
+      "explain": "Überladung benötigt unterschiedliche Parameterlisten.",
+      "id": "q7",
+      "number": 7
+    },
+    {
+      "topic": "Rekursion",
+      "type": "single",
+      "points": 4,
+      "prompt": "int f(int n) { if(n<=0) return 0; return n+f(n-1); } Welche Aussage stimmt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bei f(3) wird der Basisfall nie erreicht",
+          "correct": false,
+          "why": "n sinkt bis 0."
+        },
+        {
+          "id": "b",
+          "text": "f(3) ist 6",
+          "correct": true,
+          "why": "3 + 2 + 1 + 0 = 6."
+        },
+        {
+          "id": "c",
+          "text": "f(0) ist 1",
+          "correct": false,
+          "why": "Der Basisfall liefert 0."
+        },
+        {
+          "id": "d",
+          "text": "f(2) ist 2",
+          "correct": false,
+          "why": "2 + 1 + 0 = 3."
+        }
+      ],
+      "explain": "Verfolge Aufrufe bis zum Basisfall und addiere beim Zurückkehren.",
+      "id": "q8",
+      "number": 8
+    },
+    {
+      "topic": "Ausdrücke",
+      "type": "text",
+      "points": 8,
+      "prompt": "Berechne für int a=11, b=4: a/b, a%b und (double)a/b. Erkläre den Unterschied.",
+      "sample": "2; 3; 2.75. Die ersten beiden Operationen nutzen int. Der Cast macht die letzte Division zu double.",
+      "explain": "11 = 2·4 + 3. Der Cast steht vor der Division.",
+      "rubric": [
+        {
+          "points": 2,
+          "text": "Ganzzahlquotient 2"
+        },
+        {
+          "points": 2,
+          "text": "Rest 3"
+        },
+        {
+          "points": 2,
+          "text": "Gleitkommawert 2.75"
+        },
+        {
+          "points": 2,
+          "text": "Typunterschied erklärt"
+        }
+      ],
+      "id": "q9",
+      "number": 9
+    },
+    {
+      "topic": "Schleifen und Strings",
+      "type": "text",
+      "points": 8,
+      "prompt": "Verfolge: String s=\"Kiste\"; for(int i=s.length();i>0;i--) System.out.println(s.substring(0,i)); Gib die Zeilen an. Erkläre die Grenze von substring.",
+      "sample": "Kiste\nKist\nKis\nKi\nK\nDer zweite Index ist exklusiv.",
+      "explain": "substring(0,i) enthält die Zeichen vor i. i sinkt von 5 bis 1.",
+      "rubric": [
+        {
+          "points": 4,
+          "text": "Zeilen in richtiger Reihenfolge"
+        },
+        {
+          "points": 2,
+          "text": "Letzte Zeile K"
+        },
+        {
+          "points": 2,
+          "text": "Endindex exklusiv erklärt"
+        }
+      ],
+      "id": "q10",
+      "number": 10
+    },
+    {
+      "topic": "Suche",
+      "type": "text",
+      "points": 8,
+      "prompt": "Lineare Suche nach 9 in [2, 5, 9, 9, 12]. Welche Indizes werden bis zum ersten Treffer geprüft? Nutze für die binäre Suche den abgerundeten mittleren Index des Bereichs. Wo trifft sie zuerst und welche Voraussetzung gilt?",
+      "sample": "Linear: 0,1,2; erster Treffer 2. Binär: Mitte (0+4)/2 = 2, dort liegt 9. Voraussetzung ist ein sortiertes Array. Andere Varianten können bei gleichen Werten einen anderen Treffer liefern.",
+      "explain": "Lineare Suche läuft von links. Die angegebene binäre Suche startet in der Mitte des sortierten Arrays.",
+      "rubric": [
+        {
+          "points": 3,
+          "text": "Prüfindizes und erster Treffer"
+        },
+        {
+          "points": 3,
+          "text": "Mittleren Index 2 als ersten Treffer bestimmt"
+        },
+        {
+          "points": 2,
+          "text": "Sortierung als Voraussetzung"
+        }
+      ],
+      "id": "q11",
+      "number": 11
+    },
+    {
+      "topic": "Rekursion",
+      "type": "text",
+      "points": 8,
+      "prompt": "Verfolge f(4) für int f(int n) { if(n<=1) return 1; return n*f(n-1); }. Zeige Aufrufe und Rückgaben.",
+      "sample": "f(4) → f(3) → f(2) → f(1). Der Basisfall gibt 1 zurück. Rückgaben 1, 2, 6, 24.",
+      "explain": "Der Basisfall beendet die Aufrufe. Die Multiplikationen erfolgen beim Rückweg.",
+      "rubric": [
+        {
+          "points": 3,
+          "text": "Aufrufkette"
+        },
+        {
+          "points": 3,
+          "text": "Rückgaben bis 24"
+        },
+        {
+          "points": 2,
+          "text": "Basisfall erläutert"
+        }
+      ],
+      "id": "q12",
+      "number": 12
+    },
+    {
+      "topic": "Zweidimensionale Arrays",
+      "type": "code",
+      "points": 12,
+      "prompt": "Schreibe static int sum(int[][] a), die alle Werte einer nicht-null Matrix mit nicht-null Zeilen summiert. Leere und unterschiedlich lange Zeilen sind möglich. Die Summe passt in einen int.",
+      "sample": "static int sum(int[][] a) {\n  int s=0;\n  for(int[] row : a)\n    for(int v : row) s+=v;\n  return s;\n}",
+      "explain": "Jede Zeile wird einzeln durchlaufen. Eine leere Matrix ergibt 0.",
+      "rubric": [
+        {
+          "points": 3,
+          "text": "Akkumulator initialisiert und zurückgegeben"
+        },
+        {
+          "points": 5,
+          "text": "Alle Zeilen und ihre Werte durchlaufen"
+        },
+        {
+          "points": 4,
+          "text": "Unterschiedliche Zeilenlängen und leere Eingabe korrekt"
+        }
+      ],
+      "id": "q13",
+      "number": 13
+    },
+    {
+      "topic": "Überladung",
+      "type": "code",
+      "points": 12,
+      "prompt": "Schreibe zwei überladene statische Methoden double price(int count) und double price(int count, double discount). Ein Stück kostet 5. discount ist ein Anteil von 0 bis 1. Die zweite Methode zieht ihn vom Gesamtpreis ab. count ist nicht negativ.",
+      "sample": "static double price(int count) { return count*5.0; }\nstatic double price(int count, double discount) { return price(count)*(1-discount); }",
+      "explain": "Die Parameterlisten unterscheiden sich. Die zweite Methode kann die erste aufrufen.",
+      "rubric": [
+        {
+          "points": 4,
+          "text": "Beide korrekten Signaturen"
+        },
+        {
+          "points": 4,
+          "text": "Grundpreis berechnet"
+        },
+        {
+          "points": 4,
+          "text": "Rabatt als Anteil richtig abgezogen"
+        }
+      ],
+      "id": "q14",
+      "number": 14
+    },
+    {
+      "topic": "InsertionSort",
+      "type": "code",
+      "points": 12,
+      "prompt": "Schreibe static void sort(int[] a), die das Array aufsteigend mit InsertionSort sortiert. Beispiel [4, 2, 3] wird [2, 3, 4].",
+      "sample": "static void sort(int[] a) {\n  for(int i=1;i<a.length;i++) {\n    int v=a[i], j=i-1;\n    while(j>=0 && a[j]>v) { a[j+1]=a[j]; j--; }\n    a[j+1]=v;\n  }\n}",
+      "explain": "Der linke Teil ist vor jedem Schritt sortiert. Größere Werte rücken nach rechts.",
+      "rubric": [
+        {
+          "points": 3,
+          "text": "Äußere Schleife ab zweitem Element"
+        },
+        {
+          "points": 5,
+          "text": "Wert sichern und größere Werte verschieben"
+        },
+        {
+          "points": 4,
+          "text": "Grenzen prüfen und Wert einsetzen"
+        }
+      ],
+      "id": "q15",
+      "number": 15
+    }
+  ],
+  "source": "Selbst erstelltes Transfertraining"
+}

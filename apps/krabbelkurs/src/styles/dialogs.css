@@ -19,9 +19,12 @@ dialog::backdrop { background: rgba(4, 33, 39, .66); }
 dialog :focus-visible, .card :focus-visible { outline-color: var(--semi); }
 
 /* Small screens for everything except the tasks, loaded last */
+@media (max-width: 1240px) {
+  .top { grid-template-columns: minmax(270px, 1.2fr) repeat(3, 1fr); grid-template-rows: auto; gap: 22px 18px; grid-template-areas: 'note staat informatik mathe' 'note java verwaltung polizei' 'stempel jar album phone' 'drawer drawer drawer drawer'; }
+}
 @media (max-width: 960px) {
   .top { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 26px 16px; padding: 70px 18px 0;
-    grid-template-areas: 'note note' 'staat informatik' 'mathe java' 'verwaltung polizei' 'jar phone' 'drawer drawer'; }
+    grid-template-areas: 'note note' 'stempel jar' 'staat informatik' 'mathe java' 'verwaltung polizei' 'album phone' 'drawer drawer'; }
   .thing > svg { flex: none; height: 128px; width: auto; }
   .drawer { margin: 0 -18px; }
   .worldgrid { grid-template-columns: minmax(0, 1fr); --pad: 16px; gap: 26px; padding-top: 74px; }

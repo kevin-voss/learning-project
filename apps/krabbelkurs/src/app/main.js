@@ -1,18 +1,20 @@
-// Starts the app and switches between the four screens.
+// Starts the app and switches between the screens.
 import { app, loadCourse, store } from './app.js'
-import { semiTop } from './art.js'
 import { installWay, onInstallChange, register } from './device/offline.js'
 import { afterOpening } from './device/push.js'
+import { semiTop } from './draw/semi.js'
 import { $, calm, closeDialog, move, play, setSound, toast } from './ui.js'
-import { drawDesk, initDesk } from '../views/desk.js'
+import { drawDesk, greet, initDesk } from '../views/desk.js'
 import { openReminders } from '../views/dialogs/reminders.js'
+import { inBlitz, leaveBlitz, startBlitz } from '../views/game/blitz.js'
 import { initPath, openPath } from '../views/path.js'
 import { inRound, initRound, leaveRound, startRound } from '../views/round.js'
 
-const SCREENS = ['desk', 'world', 'lesson', 'finish']
+const SCREENS = ['desk', 'world', 'lesson', 'blitz', 'finish']
 function show(id) {
   for (const screen of SCREENS) $(`#${screen}`).hidden = screen !== id
-  const quiet = id === 'lesson' || id === 'finish'
+  const quiet = ['lesson', 'blitz', 'finish'].includes(id)
+  if (id === 'lesson') $('#mini').innerHTML = semiTop(app.look())
   $('#hud').hidden = quiet
   $('#back').hidden = id !== 'world'
   $('#brand').hidden = id === 'world'
@@ -45,13 +47,17 @@ app.start = (round) => {
     warned = true
     return openReminders()
   }
-  const back = current
+  startRound({ ...round, back: enter() }, show)
+}
+function enter() {
   if (location.hash !== '#/runde') history.pushState({ from: location.hash }, '', '#/runde')
   closeDialog()
-  startRound({ ...round, back }, show)
+  return current
 }
+app.blitz = () => startBlitz({ back: enter() }, show)
 addEventListener('popstate', () => {
   if (inRound()) leaveRound()
+  if (inBlitz()) leaveBlitz()
   const options = returning
   returning = undefined
   open(location.hash === '#/runde' ? '#/' : location.hash, options)
@@ -63,11 +69,12 @@ function drawSound() {
   $('#sound').setAttribute('aria-pressed', sound)
   $('#soundtext').textContent = sound ? 'Ton an' : 'Ton aus'
 }
-$('#sound').onclick = () => {
-  store.update((state) => { state.settings.sound = !state.settings.sound })
+app.sound = (on) => {
+  store.update((state) => { state.settings.sound = on })
   drawSound()
   play('right')
 }
+$('#sound').onclick = () => app.sound(!store.read().settings.sound)
 $('#back').onclick = () => app.go('#/')
 
 function opened() {
@@ -80,7 +87,6 @@ function opened() {
 try {
   await loadCourse()
   drawSound()
-  $('#mini').innerHTML = semiTop
   initDesk()
   initPath()
   initRound()
@@ -88,7 +94,8 @@ try {
   const first = location.hash.startsWith('#/fach/') ? location.hash : '#/'
   history.replaceState(null, '', location.pathname + first)
   await open(first, { animate: false })
-  register(() => !inRound() && $('#finish').hidden && !$('#dialog').open).then(opened)
+  if (first === '#/') greet()
+  register(() => !inRound() && !inBlitz() && $('#finish').hidden && !$('#dialog').open).then(opened)
   navigator.storage?.persist?.().catch(() => {})
   // Back after a while: a new day may have started.
   document.addEventListener('visibilitychange', () => {

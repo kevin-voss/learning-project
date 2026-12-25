@@ -1,13 +1,16 @@
 // A subject's path: one stop per topic, an exam at the end, Semi walking along it.
 import { app, store, today } from '../app/app.js'
-import { semiTop } from '../app/art.js'
+import { creature } from '../app/draw/creature.js'
+import { foe } from '../app/draw/foe.js'
+import { semiTop } from '../app/draw/semi.js'
 import { $, calm, move, play, wait } from '../app/ui.js'
 import { longDate, between } from '../core/dates.js'
-import { levelOf, LEVELS, nextTopic, readiness } from '../core/progress.js'
+import { levelOf, LEVELS, missingFor, nextTopic, readiness } from '../core/progress.js'
 import { BOSS, bossRound, SIZE, skipRound, topicRound } from '../core/round.js'
 import { esc } from '../tasks/shared.js'
 import { drawHud } from './desk.js'
 import { openExam } from './dialogs/exam.js'
+import { stageOf } from './game/album.js'
 
 const STEP = 138
 let subject = null
@@ -61,14 +64,15 @@ function drawRoad() {
     const side = x > center ? 'left' : 'right'
     const level = levelOf(state, topic)
     const kind = i === now ? 'now' : level > 0 || i < now ? 'past' : 'todo'
-    return `<div class="stop ${kind}" style="left:${x}px;top:${y}px"><button class="node" data-stop="${i}" aria-label="${esc(topic.title)}, Stufe ${level} von 3">${i + 1}</button><div class="label ${side}" style="--lw:${Math.min(200, (side === 'left' ? x : width - x) - 60)}px"><span>${esc(topic.title)}</span><div class="pips" aria-hidden="true">${[1, 2, 3].map((n) => `<i class="${level >= n ? 'on' : ''}"></i>`).join('')}</div></div></div>`
+    return `<div class="stop ${kind} ${level === 3 ? 'gold' : ''}" style="left:${x}px;top:${y}px"><button class="node" data-stop="${i}" aria-label="${esc(topic.title)}, Stufe ${level} von 3">${i + 1}</button><div class="label ${side}" style="--lw:${Math.min(200, (side === 'left' ? x : width - x) - 60)}px"><span>${esc(topic.title)}</span><div class="pips" aria-hidden="true">${[1, 2, 3].map((n) => `<i class="${level >= n ? 'on' : ''}"></i>`).join('')}</div></div></div>`
   })
   const [bossX, bossY] = points.at(-1)
   box.style.height = `${height}px`
-  box.innerHTML = `<svg width="${width}" height="${height}" aria-hidden="true"><path class="way dim" d="${line}"/><path class="way full" d="${line}"/></svg>${stops.join('')}<div class="stop boss" style="left:${bossX}px;top:${bossY}px"><button class="node" data-stop="boss">${subject.kind === 'talk' ? 'General&shy;probe' : `Probe&shy;klausur ${BOSS.minutes} Min`}</button></div><div id="crawler">${semiTop}</div>`
+  box.innerHTML = `<svg width="${width}" height="${height}" aria-hidden="true"><path class="way dim" d="${line}"/><path class="way full" d="${line}"/></svg>${stops.join('')}<div class="stop boss" style="left:${bossX}px;top:${bossY}px"><button class="node" data-stop="boss">${subject.kind === 'talk' ? 'General&shy;probe' : `Probe&shy;klausur ${BOSS.minutes} Min`}</button>${beaten(state) ? '<span class="trophy" title="Bestanden">★</span>' : ''}</div><div id="crawler">${semiTop(app.look())}</div>`
   road = { path: $('.full', box), lengths, total: lengths.at(-1), points, width, now }
   crawlTo(stopAt(now))
 }
+const beaten = (state) => state.bosses[subject.id]?.score >= BOSS.pass * 100
 const stopAt = (i) => Math.max(0, road.lengths[Math.min(i, road.lengths.length - 1)] - 66)
 function crawlTo(length) {
   const from = road.path.getPointAtLength(length)
@@ -132,14 +136,17 @@ function openStop(button) {
   if (button.dataset.stop === 'boss') {
     const talk = subject.kind === 'talk'
     const papers = subject.papers.map((url) => `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">Große Übungsklausur öffnen</a>`).join('')
-    box.innerHTML = `<h2>${talk ? 'Generalprobe' : 'Endgegner'}</h2><p>${SIZE.boss} Aufgaben auf Klausurniveau, ${BOSS.minutes} Minuten, Auflösung erst am Schluss. Gut machbar ab 70 % Reife, du bist bei ${ready} %.</p><button class="btn ${ready < 70 ? 'quiet' : ''}">${ready < 70 ? 'Trotzdem antreten' : 'Antreten'}</button>${papers}`
+    const best = state.bosses[subject.id]
+    box.innerHTML = `<div class="who">${foe(subject.theme, beaten(state) ? 'down' : 'idle')}<h2>${talk ? 'Generalprobe' : 'Endgegner'}</h2></div>${best ? `<p><b>Dein bester Versuch: ${best.score} %</b></p>` : ''}<p>${SIZE.boss} Aufgaben auf Klausurniveau, ${BOSS.minutes} Minuten, Auflösung erst am Schluss. Gut machbar ab 70 % Reife, du bist bei ${ready} %.</p><button class="btn ${ready < 70 ? 'quiet' : ''}">${ready < 70 ? 'Trotzdem antreten' : 'Antreten'}</button>${papers}`
     run = () => app.start({ kind: 'boss', ids: bossRound(state, subject), subject: subject.id })
   } else {
     const i = Number(button.dataset.stop)
     const topic = subject.topics[i]
     const level = levelOf(state, topic)
     const canSkip = level < 2
-    box.innerHTML = `<h2>${esc(topic.title)}</h2><p>${level < 3 ? `Nächste Stufe: ${LEVELS[level]}. Etwa 5 Minuten.` : 'Alle drei Stufen geschafft. Auffrischen schadet nie.'}</p><button class="btn" data-run="topic">Los geht’s</button>${canSkip ? `<button class="btn quiet" data-run="skip">Kann ich schon</button><p class="tiny">${SIZE.skip} Fragen ohne zweiten Versuch. Mit 4 richtigen sind Stufe 1 und 2 erledigt.</p>` : ''}`
+    const stage = stageOf(state, topic)
+    const missing = missingFor(state, topic)
+    box.innerHTML = `<div class="who">${creature(topic.id, stage)}<div><h2>${esc(topic.title)}</h2><small>${stage ? `Hier wohnt ${esc(topic.bug)}` : 'Hier wohnt jemand. Klopf an.'}</small></div></div><p>${level < 3 ? `Noch ${missing} ${missing === 1 ? 'richtige Antwort' : 'richtige Antworten'} bis „${LEVELS[level]}“ geschafft ist.` : 'Alle drei Stufen geschafft. Auffrischen schadet nie.'}</p><button class="btn" data-run="topic">Los geht’s</button>${canSkip ? `<button class="btn quiet" data-run="skip">Kann ich schon</button><p class="tiny">${SIZE.skip} Fragen ohne zweiten Versuch. Mit 4 richtigen sind Stufe 1 und 2 erledigt.</p>` : ''}`
     run = (kind) => app.start({ kind, ids: kind === 'skip' ? skipRound(state, topic) : topicRound(state, topic), subject: subject.id, topic: topic.id, was: nextTopic(state, subject) })
   }
   box.addEventListener('click', (event) => { const go = event.target.closest('.btn'); if (go) run(go.dataset.run) })

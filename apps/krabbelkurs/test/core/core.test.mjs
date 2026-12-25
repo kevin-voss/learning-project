@@ -52,10 +52,11 @@ test('levels need 80 percent, in order, and the shortcut covers two', () => {
 test('two bulbs save two missed days, a third ends the streak', () => {
   const state = empty()
   for (const key of ['2026-12-01', '2026-12-02', '2026-12-05']) recordRound(state, 'topic', noon(key))
-  assert.deepEqual(streak(state, '2026-12-05'), { count: 3, lit: true, bulbs: 0 })
+  assert.deepEqual(streak(state, '2026-12-05'), { count: 3, lit: true, bulbs: 0, best: 3, total: 3, spared: ['2026-12-03', '2026-12-04'] })
   assert.equal(streak(state, '2026-12-06').count, 3, 'today is not missed yet')
   assert.equal(streak(state, '2026-12-07').count, 0)
-  assert.deepEqual(streak(empty(), '2026-12-05'), { count: 0, lit: false, bulbs: 2 })
+  assert.equal(streak(state, '2026-12-30').best, 3, 'the longest streak stays')
+  assert.deepEqual(streak(empty(), '2026-12-05'), { count: 0, lit: false, bulbs: 2, best: 0, total: 0, spared: [] })
 })
 
 test('rounds have no doubles, start with new tasks and mix types', () => {

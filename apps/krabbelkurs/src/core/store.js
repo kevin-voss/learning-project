@@ -1,4 +1,6 @@
 // Progress on this device. Only facts are stored; streak, levels and due bugs are calculated.
+import { COUNTS } from './progress.js'
+
 export const KEY = 'krabbelkurs:becky:v1'
 const COPY = `${KEY}:copy`
 const HEAD = 'KRABBELKURS 1'
@@ -8,11 +10,12 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/
 export const DEFAULTS = {
   tone: 'frech',
   sound: false,
+  look: { hat: '', shell: 'rot' }, // what Semi wears
   exams: {}, // subject id → { date, time }, when she changed a date
   reminders: { on: false, every: 4, goal: 5, away: 8, evening: '18:30', quietFrom: 21, quietTo: 9 },
 }
 
-export const empty = () => ({ version: 1, answers: {}, days: {}, skips: {}, bosses: {}, activity: {}, settings: structuredClone(DEFAULTS) })
+export const empty = () => ({ version: 1, answers: {}, days: {}, skips: {}, bosses: {}, fights: {}, badges: {}, bought: {}, activity: {}, settings: structuredClone(DEFAULTS) })
 
 const isObject = (value) => Boolean(value) && typeof value === 'object' && !Array.isArray(value)
 const isTime = (value) => typeof value === 'string' && !Number.isNaN(Date.parse(value))
@@ -29,18 +32,20 @@ export function clean(raw) {
   }
   for (const [key, d] of Object.entries(entries(raw.days, (name) => DATE.test(name)))) {
     const kinds = Object.fromEntries(Object.entries(isObject(d.kinds) ? d.kinds : {}).map(([kind, n]) => [kind, count(n)]))
-    state.days[key] = { rounds: count(d.rounds), crumbs: count(d.crumbs), answered: count(d.answered), kinds }
+    state.days[key] = { ...Object.fromEntries(COUNTS.map((name) => [name, count(d[name])])), kinds }
   }
-  state.skips = Object.fromEntries(Object.entries(isObject(raw.skips) ? raw.skips : {}).filter(([, date]) => DATE.test(date)))
+  for (const part of ['skips', 'badges', 'bought']) state[part] = Object.fromEntries(Object.entries(isObject(raw[part]) ? raw[part] : {}).filter(([key, date]) => key !== '__proto__' && DATE.test(date)))
+  for (const [key, fight] of Object.entries(entries(raw.fights, (name) => DATE.test(name)))) state.fights[key] = { score: count(fight.score), won: fight.won === true }
   state.bosses = entries(raw.bosses, (_, item) => isTime(item.at) && Number.isFinite(item.score))
   if (isObject(raw.activity)) {
     for (const key of ['openedAt', 'goalAt']) if (isTime(raw.activity[key])) state.activity[key] = raw.activity[key]
     state.activity.since = count(raw.activity.since)
   }
   if (isObject(raw.settings)) {
-    const { tone, sound, reminders } = raw.settings
+    const { tone, sound, look, reminders } = raw.settings
     if (['nett', 'frech', 'amt'].includes(tone)) state.settings.tone = tone
     state.settings.sound = sound === true
+    if (isObject(look)) for (const slot of ['hat', 'shell']) if (/^[a-z]{0,20}$/.test(look[slot])) state.settings.look[slot] = look[slot]
     for (const [id, exam] of Object.entries(entries(raw.settings.exams, (_, item) => DATE.test(item.date)))) {
       state.settings.exams[id] = { date: exam.date, time: TIME.test(exam.time) ? exam.time : '' }
     }
@@ -106,10 +111,11 @@ export function merge(mine, theirs) {
   for (const [key, other] of Object.entries(theirs.days)) {
     const own = result.days[key]
     if (!own) { result.days[key] = other; continue }
-    for (const field of ['rounds', 'crumbs', 'answered']) own[field] = Math.max(own[field], other[field])
+    for (const field of COUNTS) own[field] = Math.max(own[field], other[field])
     for (const [kind, n] of Object.entries(other.kinds)) own.kinds[kind] = Math.max(own.kinds[kind] ?? 0, n)
   }
-  for (const [id, date] of Object.entries(theirs.skips)) if (!result.skips[id] || date < result.skips[id]) result.skips[id] = date
+  for (const part of ['skips', 'badges', 'bought']) for (const [id, date] of Object.entries(theirs[part])) if (!result[part][id] || date < result[part][id]) result[part][id] = date
+  for (const [key, fight] of Object.entries(theirs.fights)) if (!result.fights[key] || fight.score > result.fights[key].score) result.fights[key] = fight
   for (const [id, boss] of Object.entries(theirs.bosses)) if (!result.bosses[id] || boss.score > result.bosses[id].score) result.bosses[id] = boss
   result.settings.exams = { ...theirs.settings.exams, ...mine.settings.exams }
   return result

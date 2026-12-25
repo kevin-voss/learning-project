@@ -28,10 +28,10 @@ Open http://localhost:4173. The test bench for single tasks is at `/lab`.
 | Folder | Content |
 |--------|---------|
 | `content/` | All tasks as JSON, one folder per semester and subject |
-| `src/core/` | Rules without screen: progress, streak, rounds, reminder plan |
+| `src/core/` | Rules without screen: progress, streak, rounds, reminder plan. `game/`: rewards, badges, weekly opponent, stamp minute |
 | `src/tasks/` | One file per task type |
-| `src/views/` | Desk, path, round, finish, dialogs |
-| `src/app/` | Start, saving, installing, reminders on the device |
+| `src/views/` | Desk, path, round, finish, dialogs. `game/`: album, lamp, staff card, stamp minute, what Semi says |
+| `src/app/` | Start, saving, installing, reminders on the device. `draw/`: Semi, the bugs, the opponents |
 | `api/`, `server/` | The three reminder functions |
 | `docs/` | [Task format](docs/TASKS.md), [reminders](docs/REMINDERS.md), [plan](docs/PLAN.md), the first mock |
 

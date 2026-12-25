@@ -1,5 +1,6 @@
 // What every view shares: the course, the saved progress, and the way from screen to screen.
 import { day } from '../core/dates.js'
+import { lookOf } from '../core/game/status.js'
 import { indexOf } from '../core/round.js'
 import { createStore } from '../core/store.js'
 
@@ -13,6 +14,9 @@ export const app = {
   index: null,
   go: () => {}, // set in main.js
   start: () => {}, // set in main.js
+  blitz: () => {}, // set in main.js
+  sound: () => {}, // set in main.js
+  look: () => lookOf(store.read()), // what Semi wears
   subject: (id) => app.course.subjects.find((subject) => subject.id === id),
 }
 

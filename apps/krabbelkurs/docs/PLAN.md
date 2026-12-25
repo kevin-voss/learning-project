@@ -17,7 +17,37 @@ Her desk, seen from above. Every subject is an object on it, and opening one zoo
 | Mixed round | One round across all subjects | Exams do not announce the topic |
 | Boss | 15 exam-level tasks in 20 minutes, answers only at the end. Links to the big practice exam | Time pressure without help |
 | Exam readiness | Counts levels reached, never crumbs (points) | Points must not look like knowledge |
-| Left out | Hearts, leagues, purchases | They block or distract before an exam |
+| Left out | Hearts, leagues, real money, points for sheer volume | They block or distract before an exam |
+
+## The fun part
+
+Researched in December 2026 (sources below). The rule behind all of it: **reward recall, not volume.** The complaint that comes up most about learning apps is chasing points with easy lessons.
+
+| Part | Rule | Where |
+|------|------|-------|
+| Crumbs | Fixing an old mistake pays 20, a new right answer 10, a second try 5, something she already knows 3 | `core/progress.js` |
+| Run of right answers | Climbing sound, Semi gets faster and starts to glow. A mistake puts the run aside, fixing it brings the run back | `views/round.js` |
+| Weekly opponent | One of six, changes on Monday. 10 questions from old mistakes and older topics. An old mistake put right hits double. Losing costs nothing | `core/game/fight.js` |
+| Stempelstunde | 60 seconds of true or nonsense. Pays little and changes no level, bug or lamp, because fast guessing proves nothing | `core/game/blitz.js` |
+| Semi's errand | One small daily goal, the same all day. Never "earn X crumbs" | `core/game/day.js` |
+| Cookie tin | Opens once a day when the note is ticked off. The amount is a surprise, it is never empty | `core/game/day.js` |
+| Rank and wardrobe | Semi climbs a silly civil service career. Crumbs buy hats and shells; four of them only come with a badge | `core/game/status.js` |
+| Bug album | One creature per topic. It gets an accessory on level 2 and gold on level 3, so the collection is her real progress | `views/game/album.js` |
+| Badges | 17, worked out from the saved facts. Only the date is stored | `core/game/badges.js` |
+| Lamp page | Five weeks of lights, spare bulbs, longest streak and total days (these never go down), and this week against her own past weeks | `views/game/lamp.js` |
+| After a round | One list with everything she won, no boxes to click away. "Fertig" is always there; from the third round on Semi suggests a break | `views/finish.js` |
+
+Jokes appear between questions, never beside one she is still working on: decoration next to the material lowers learning. Sound is off until she turns it on, and everything also works without movement.
+
+| Finding | Source |
+|---------|--------|
+| Two spare days raise the number of daily learners (company figures) | [Duolingo](https://blog.duolingo.com/duolingo-streak-research/) |
+| Effects tied to success raise the feeling of competence; more effects alone lower it | [Study, 1,699 players](https://sciety.org/articles/activity/10.31234/osf.io/f83dp) |
+| Gamification helps a little on average (g = 0.49 for learning, 0.36 for motivation) | [Meta-analysis](https://link.springer.com/article/10.1007/s10648-019-09498-w), summary read only |
+| The effect dips after about four weeks, so something new should come later | [14-week study](https://link.springer.com/article/10.1186/s41239-021-00314-6), summary read only |
+| Interesting but irrelevant details lower learning | [58 studies](https://news.wsu.edu/2020/03/19/seductive-details-inhibit-learning/), summary read only |
+
+Reddit blocked the research tools, so player opinions come from Hacker News, app reviews and press articles. All amounts and thresholds are guesses until she has played for a while.
 
 ## Task types
 
@@ -62,7 +92,8 @@ Rules for all of them: a wrong answer shows the right solution in the same pictu
 
 1. Test on her real phone: installing, dragging with a finger, reminders, backup file.
 2. Let her report wrong or unclear tasks, and correct them.
-3. Semester 2: a second content folder and one drawing per new subject.
+3. After about four weeks: something new for the desk (opponents, hats), and look at whether prices and thresholds fit how much she plays.
+4. Semester 2: a second content folder and one drawing per new subject.
 
 ## Open questions
 

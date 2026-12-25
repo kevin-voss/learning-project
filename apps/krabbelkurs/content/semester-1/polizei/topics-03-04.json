@@ -1,0 +1,572 @@
+{
+  "topics": {
+    "polizei-03": [
+      {
+        "id": "polizei-03/massnahme-und-norm",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welche Norm gehört zu welcher Maßnahme? Verbinde.",
+        "pairs": [
+          [
+            "§ 99 StPO",
+            "Postbeschlagnahme"
+          ],
+          [
+            "§ 100a StPO",
+            "TKÜ"
+          ],
+          [
+            "§ 100c StPO",
+            "Wohnraumüberwachung"
+          ],
+          [
+            "§ 100i StPO",
+            "IMSI-Catcher"
+          ]
+        ],
+        "why": "Das ist das Gerüst deines Hauptteils. Eselsbrücke: a wie Anruf, c wie Couch, i wie IMSI.",
+        "source": "§§ 99, 100a, 100c, 100i StPO; Präsentation, Folie 11"
+      },
+      {
+        "id": "polizei-03/eine-norm-fuer-alles",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Für alle vier Maßnahmen auf Folie 11 gibt es eine gemeinsame Ermächtigungsgrundlage.",
+        "truth": false,
+        "why": "Vier Maßnahmen, vier eigene Ermächtigungsgrundlagen. Jede hat ihre eigenen Voraussetzungen.",
+        "source": "Präsentation, Folie 11; §§ 99, 100a, 100c, 100i StPO"
+      },
+      {
+        "id": "polizei-03/kernbereich-unverwertbar",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Erkenntnisse aus dem Kernbereich privater Lebensgestaltung dürfen bei der Wohnraumüberwachung nicht verwertet werden.",
+        "truth": true,
+        "why": "§ 100d Abs. 2 StPO verbietet die Verwertung. Aufzeichnungen darüber sind unverzüglich zu löschen.",
+        "source": "§ 100d Abs. 2 StPO; Präsentation, Folie 12"
+      },
+      {
+        "id": "polizei-03/ablauf-tkue",
+        "type": "order",
+        "level": 1,
+        "prompt": "Wie läuft eine TKÜ laut deiner Grafik ab? Bring die Stationen in Reihenfolge.",
+        "items": [
+          "Gericht",
+          "Beschluss",
+          "Provider",
+          "Schnittstelle der Operativtechnik",
+          "Ermittler"
+        ],
+        "why": "Ohne Beschluss kein Provider, ohne Provider keine Daten. Die Operativtechnik sitzt an der Schnittstelle, nicht am Anfang.",
+        "source": "Präsentation und Sprechernotizen, Folie 11"
+      },
+      {
+        "id": "polizei-03/was-erfasst-100c",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Was darf bei der Wohnraumüberwachung nach § 100c StPO erfasst werden?",
+        "options": [
+          "Videobilder aus der Wohnung",
+          "Das nichtöffentlich gesprochene Wort",
+          "Der Inhalt von Briefen und Paketen",
+          "Der Standort des Handys"
+        ],
+        "correct": 1,
+        "notes": [
+          "§ 100c erlaubt nur das Abhören, keine Videobilder.",
+          "Genau, darum heißt sie akustische Wohnraumüberwachung.",
+          "Das wäre die Postbeschlagnahme nach § 99.",
+          "Das wäre § 100i."
+        ],
+        "why": "Die Maßnahme ist rein akustisch. Merkwort: Mikrofon ja, Kamera nein.",
+        "source": "§ 100c Abs. 1 StPO; Präsentation, Folie 12"
+      },
+      {
+        "id": "polizei-03/erste-frist",
+        "type": "match",
+        "level": 2,
+        "prompt": "Auf wie lange darf eine Anordnung zunächst höchstens befristet werden?",
+        "pairs": [
+          [
+            "Wohnraumüberwachung",
+            "Ein Monat"
+          ],
+          [
+            "TKÜ",
+            "Drei Monate"
+          ],
+          [
+            "IMSI-Catcher",
+            "Sechs Monate"
+          ]
+        ],
+        "why": "Je tiefer der Eingriff, desto kürzer die Frist. Alle drei Anordnungen lassen sich unter Voraussetzungen verlängern.",
+        "source": "§ 100e Abs. 1 und 2, § 100i Abs. 3 StPO; Präsentation, Folien 12, 13 und 15"
+      },
+      {
+        "id": "polizei-03/norm-fuer-den-fall",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Welche Norm passt zu dieser Maßnahme?",
+        "bins": [
+          "§ 100a StPO",
+          "§ 100c StPO",
+          "§ 100i StPO"
+        ],
+        "items": [
+          [
+            "Ein laufendes Telefonat überwachen",
+            0
+          ],
+          [
+            "Ein Gespräch am Küchentisch abhören",
+            1
+          ],
+          [
+            "Die Kartennummer eines unbekannten Handys ermitteln",
+            2
+          ],
+          [
+            "Eine E-Mail während der Übertragung überwachen",
+            0
+          ],
+          [
+            "Ein Gespräch im Wohnzimmer aufzeichnen",
+            1
+          ],
+          [
+            "Den Standort eines Handys technisch bestimmen",
+            2
+          ]
+        ],
+        "why": "Frag dich, woran die Technik ansetzt: an der Leitung (§ 100a), in der Wohnung (§ 100c) oder am Mobilfunkgerät (§ 100i).",
+        "source": "§§ 100a, 100c, 100i StPO; Präsentation, Folien 11 bis 15"
+      },
+      {
+        "id": "polizei-03/bestaetigung-im-eilfall",
+        "type": "input",
+        "level": 2,
+        "prompt": "Bei Gefahr im Verzug ordnet die Staatsanwaltschaft eine TKÜ an. Binnen wie vieler Werktage muss das Gericht sie bestätigen?",
+        "answer": "3",
+        "accept": [
+          "drei",
+          "3 Werktage",
+          "drei Werktage",
+          "3 Werktagen",
+          "drei Werktagen"
+        ],
+        "why": "§ 100e Abs. 1 StPO: Ohne gerichtliche Bestätigung binnen drei Werktagen tritt die Anordnung außer Kraft.",
+        "source": "§ 100e Abs. 1 Satz 3 StPO; Präsentation, Folie 13"
+      },
+      {
+        "id": "polizei-03/paragraf-100c-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere vier Wörter: den Ort, das, was erfasst wird, und die beiden erlaubten Handlungen.",
+        "law": "§ 100c Abs. 1 StPO (Auszug)",
+        "text": "Auch ohne Wissen der Betroffenen darf das in einer {Wohnung|Ort} nichtöffentlich gesprochene {Wort|Was} mit technischen Mitteln {abgehört|1. Handlung} und {aufgezeichnet|2. Handlung} werden, wenn …",
+        "why": "Wohnung, Wort, abhören, aufzeichnen. Nach dem „wenn“ folgen die strengen Voraussetzungen, die du auf Folie 12 zusammenfasst.",
+        "source": "§ 100c Abs. 1 StPO; Präsentation, Folie 12"
+      },
+      {
+        "id": "polizei-03/verlaengerung-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Dein Satz zur Wohnraumüberwachung hat einen Fehler. Finde und ersetze ihn.",
+        "parts": [
+          "Die Anordnung gilt höchstens einen ",
+          [
+            "Monat",
+            "Werktag",
+            "Sommer"
+          ],
+          ". Nach insgesamt ",
+          [
+            "sechs",
+            "sechzig",
+            "sechzehn"
+          ],
+          " Monaten entscheidet über weitere Verlängerungen das ",
+          [
+            "Innenministerium",
+            "Oberlandesgericht",
+            "Einwohnermeldeamt"
+          ],
+          ". Der ",
+          [
+            "Kernbereich",
+            "Eingangsbereich",
+            "Außenbereich"
+          ],
+          " privater Lebensgestaltung bleibt geschützt."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "§ 100e Abs. 2 StPO: Ab insgesamt sechs Monaten entscheidet das Oberlandesgericht. Ein Ministerium ordnet hier nichts an.",
+        "source": "§ 100e Abs. 2, § 100d StPO; Präsentation, Folie 12"
+      },
+      {
+        "id": "polizei-03/fall-wohnraumueberwachung",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Sind diese Voraussetzungen des § 100c Abs. 1 StPO erfüllt? Prüfe Punkt für Punkt.",
+        "case": "Bestimmte Tatsachen begründen den Verdacht eines Mordes aus Habgier. Der Beschuldigte bespricht die Tat vermutlich in seiner Wohnung. Eine Zeugin hat alles gesehen und will aussagen. Ihre Aussage würde den Sachverhalt voraussichtlich klären, sie wurde aber noch nicht befragt.",
+        "criteria": [
+          "Verdacht einer besonders schweren Straftat",
+          "Die Tat wiegt auch im Einzelfall besonders schwer",
+          "Wichtige Äußerungen des Beschuldigten sind zu erwarten",
+          "Auf andere Weise aussichtslos oder unverhältnismäßig erschwert"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "stamps": [
+          "ZULÄSSIG",
+          "UNZULÄSSIG"
+        ],
+        "why": "Die Zeugin zu befragen ist der einfachere Weg. Solange er offensteht, scheitert die Maßnahme an § 100c Abs. 1 Nr. 4 StPO.",
+        "source": "§ 100c Abs. 1 Nr. 1 bis 4, § 100b Abs. 2 Nr. 1 StPO; Präsentation, Folie 12"
+      },
+      {
+        "id": "polizei-03/wohnung-eines-dritten",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Rückfrage: „Darf auch die Wohnung einer anderen Person abgehört werden?“ Welche Antwort stimmt?",
+        "options": [
+          "Nur, wenn sich der Beschuldigte dort vermutlich aufhält und seine eigene Wohnung allein nicht genügt",
+          "Ja, jede Wohnung im selben Haus",
+          "Ja, sobald die andere Person den Beschuldigten kennt",
+          "Nein, das ist ausnahmslos verboten"
+        ],
+        "correct": 0,
+        "notes": [
+          "Genau, beides muss auf bestimmten Tatsachen beruhen.",
+          "Nachbarschaft genügt nicht.",
+          "Bekanntschaft genügt nicht.",
+          "§ 100c Abs. 2 Satz 2 lässt es unter engen Voraussetzungen zu."
+        ],
+        "why": "Die Maßnahme richtet sich immer gegen den Beschuldigten. Für Wohnungen anderer stellt § 100c Abs. 2 StPO zusätzliche Bedingungen auf.",
+        "source": "§ 100c Abs. 2 StPO; Präsentation, Folie 12"
+      },
+      {
+        "id": "polizei-03/tkue-vortragen",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Trag Folie 13 frei vor: die Telekommunikationsüberwachung.",
+        "seconds": 70,
+        "points": [
+          "§ 100a: Inhalte überwachen, nur bei Katalogtaten",
+          "§ 100d: Schutz des Kernbereichs privater Lebensgestaltung",
+          "§ 100e: grundsätzlich das Gericht, höchstens drei Monate, verlängerbar",
+          "Grenze: Ende-zu-Ende-verschlüsselte Messenger sind kaum zugänglich"
+        ],
+        "why": "Was, Schutz, Verfahren, Grenze: So passt die Folie in deine geplanten 70 Sekunden. Der Eilfall ist das Extra, wenn Zeit bleibt.",
+        "source": "Präsentation und Sprechernotizen, Folie 13; §§ 100a, 100d, 100e StPO"
+      },
+      {
+        "id": "polizei-03/rueckfrage-messenger",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Warum kommt die Polizei an verschlüsselte Messenger so schwer heran?“ Antworte frei.",
+        "seconds": 75,
+        "points": [
+          "Die klassische TKÜ setzt beim Anbieter an, dort liegen die Inhalte nur verschlüsselt vor",
+          "Lesbar sind sie erst auf den Endgeräten",
+          "Dafür gibt es die Quellen-TKÜ, die am Gerät ansetzt (§ 100a Abs. 1 Satz 2 und 3 StPO)",
+          "Das Bundesverfassungsgericht hat sie 2025 für leichtere Taten eingeschränkt"
+        ],
+        "why": "Beschluss vom 24. Juni 2025 (1 BvR 180/23): Die Quellen-TKÜ ist nichtig, soweit sie Taten mit einer Höchststrafe von drei Jahren oder weniger erfasst. Das ist Zusatzwissen, das nicht auf deiner Folie steht.",
+        "source": "§ 100a Abs. 1 StPO mit Fußnote; BVerfG, 24.06.2025, 1 BvR 180/23; Präsentation, Folie 13"
+      }
+    ],
+    "polizei-04": [
+      {
+        "id": "polizei-04/auskunft-nach-zustellung",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Der Postdienst muss auf ein zulässiges Verlangen auch über schon zugestellte Sendungen Auskunft geben.",
+        "truth": true,
+        "why": "§ 99 Abs. 2 StPO erfasst auch Sendungen, die nicht mehr oder noch nicht im Gewahrsam des Postdienstes sind.",
+        "source": "§ 99 Abs. 2 Satz 4 StPO; Präsentation, Folie 14"
+      },
+      {
+        "id": "polizei-04/nur-das-zielgeraet",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Ein IMSI-Catcher erfasst immer nur das Gerät der Zielperson.",
+        "truth": false,
+        "why": "Jedes Gerät in Reichweite kann erfasst werden. Genau das ist das Problem mit den Daten Dritter.",
+        "source": "Präsentation, Folie 15"
+      },
+      {
+        "id": "polizei-04/kuerzel-und-normen",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Was gehört zusammen? Verbinde.",
+        "pairs": [
+          [
+            "IMSI",
+            "Nummer der Karte"
+          ],
+          [
+            "IMEI",
+            "Nummer des Geräts"
+          ],
+          [
+            "Art. 10 GG",
+            "Postgeheimnis"
+          ],
+          [
+            "§ 99 StPO",
+            "Postbeschlagnahme"
+          ]
+        ],
+        "why": "IMSI gehört zur SIM-Karte, IMEI zum Gerät. Wer die Karte wechselt, behält also die IMEI.",
+        "source": "Präsentation, Folien 14 und 15; Art. 10 Abs. 1 GG; §§ 99, 100i Abs. 1 StPO"
+      },
+      {
+        "id": "polizei-04/ablauf-imsi-catcher",
+        "type": "order",
+        "level": 1,
+        "prompt": "Erkläre deine Grafik: Wie läuft der Einsatz ab?",
+        "items": [
+          "Der Catcher sendet stärker als die echte Funkzelle",
+          "Das Handy bucht sich beim Catcher ein",
+          "IMSI und IMEI werden erfasst",
+          "Der Peiler bestimmt den Standort",
+          "Daten Dritter werden nach dem Ende gelöscht"
+        ],
+        "why": "Das Handy nimmt das stärkste Signal, und das kommt gerade nicht vom Netzbetreiber. Zum Schluss gehört die Löschung immer dazu.",
+        "source": "Präsentation, Folie 15; § 100i Abs. 2 StPO"
+      },
+      {
+        "id": "polizei-04/postgeheimnis-finden",
+        "type": "book",
+        "level": 1,
+        "prompt": "In welches Grundrecht greift die Postbeschlagnahme ein? Schlag den Artikel auf.",
+        "book": "gg",
+        "answer": 10,
+        "why": "Art. 10 GG schützt Brief-, Post- und Fernmeldegeheimnis. Eingriffe brauchen nach Absatz 2 ein Gesetz, hier §§ 99 und 100 StPO.",
+        "source": "Art. 10 GG; Präsentation, Folie 14"
+      },
+      {
+        "id": "polizei-04/reichweite-peiler",
+        "type": "input",
+        "level": 1,
+        "prompt": "Welche Reichweite in Metern nennt deine Folie beim Peilen etwa?",
+        "answer": "50",
+        "accept": [
+          "50 m",
+          "50m",
+          "50 Meter",
+          "ca. 50",
+          "ca. 50 m",
+          "ca. 50 Meter",
+          "etwa 50 Meter",
+          "etwa 50",
+          "fünfzig"
+        ],
+        "why": "Deine Folie nennt etwa 50 Meter und stützt sich dabei auf deine Notizen aus dem Vorpraktikum. Sag „etwa“, denn es ist ein Richtwert.",
+        "source": "Präsentation, Folie 15"
+      },
+      {
+        "id": "polizei-04/umfang-der-postauskunft",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Was gehört zur Auskunft nach § 99 Abs. 2 StPO, und was gibt es nur bei rechtmäßiger Kenntnis des Postdienstes?",
+        "bins": [
+          "Gehört zur Auskunft",
+          "Nur bei rechtmäßiger Kenntnis"
+        ],
+        "items": [
+          [
+            "Name und Anschrift des Absenders",
+            0
+          ],
+          [
+            "Was im Paket liegt",
+            1
+          ],
+          [
+            "Maße und Gewicht",
+            0
+          ],
+          [
+            "Sendungsnummer",
+            0
+          ],
+          [
+            "Text des Briefs im Umschlag",
+            1
+          ],
+          [
+            "Foto der Sendung aus dem Postbetrieb",
+            0
+          ],
+          [
+            "Zeit und Ort im Sendungsverlauf",
+            0
+          ]
+        ],
+        "why": "Außen ja, innen nur ausnahmsweise. Über den Inhalt darf der Postdienst nur Auskunft geben, wenn er ihn rechtmäßig kennt.",
+        "source": "§ 99 Abs. 2 StPO; Präsentation, Folie 14"
+      },
+      {
+        "id": "polizei-04/regeln-fuer-dritte",
+        "type": "match",
+        "level": 2,
+        "prompt": "Daten Dritter beim IMSI-Catcher: Welche Regel gilt wofür?",
+        "pairs": [
+          [
+            "Erheben",
+            "Nur wenn es technisch unvermeidbar ist"
+          ],
+          [
+            "Verwenden",
+            "Nur für den Abgleich der gesuchten Nummern"
+          ],
+          [
+            "Nach dem Ende der Maßnahme",
+            "Unverzüglich löschen"
+          ]
+        ],
+        "why": "§ 100i Abs. 2 StPO begrenzt alle drei Schritte. „Aufheben, falls man es mal braucht“ kommt darin nicht vor.",
+        "source": "§ 100i Abs. 2 StPO; Präsentation, Folie 15"
+      },
+      {
+        "id": "polizei-04/paragraf-100i-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere drei Wörter: um wessen Daten es geht, welche Art von Gründen zählt und wie streng der Maßstab ist.",
+        "law": "§ 100i Abs. 2 Satz 1 StPO",
+        "text": "Personenbezogene Daten {Dritter|Wessen Daten} dürfen anlässlich solcher Maßnahmen nur erhoben werden, wenn dies aus {technischen|Art der Gründe} Gründen zur Erreichung des Zwecks nach Absatz 1 {unvermeidbar|Maßstab} ist.",
+        "why": "Unvermeidbar ist strenger als praktisch oder nützlich. Mit diesem einen Wort beantwortest du viele Rückfragen.",
+        "source": "§ 100i Abs. 2 Satz 1 StPO"
+      },
+      {
+        "id": "polizei-04/anordnung-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Der Satz erklärt, wer eine Postbeschlagnahme anordnet. Ein Wort ist falsch. Finde und ersetze es.",
+        "parts": [
+          "Anordnen darf das ",
+          [
+            "Gericht",
+            "Rathaus",
+            "Postamt"
+          ],
+          ", bei Gefahr im Verzug auch die ",
+          [
+            "Staatsanwaltschaft",
+            "Hausverwaltung",
+            "Versicherung"
+          ],
+          ". Deren Anordnung tritt außer Kraft, wenn sie nicht binnen drei ",
+          [
+            "Jahren",
+            "Werktagen",
+            "Quartalen"
+          ],
+          " gerichtlich ",
+          [
+            "bestätigt",
+            "übersetzt",
+            "verlesen"
+          ],
+          " wird."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "§ 100 Abs. 1 und 2 StPO: drei Werktage. Die Folie nennt nur den Normalfall mit dem Gericht, der Eilfall ist gutes Zusatzwissen.",
+        "source": "§ 100 Abs. 1 und 2 StPO; Präsentation, Folie 14"
+      },
+      {
+        "id": "polizei-04/fall-daten-aufgehoben",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Lief der Einsatz des IMSI-Catchers korrekt ab? Prüfe Punkt für Punkt.",
+        "case": "Es besteht der Verdacht eines schweren Bandendiebstahls. Das Gericht ordnet den IMSI-Catcher für vier Monate an. Danach ist das gesuchte Gerät gefunden. Die Kennungen von 300 unbeteiligten Personen bleiben gespeichert, „falls man sie noch mal braucht“.",
+        "criteria": [
+          "Verdacht einer Straftat von erheblicher Bedeutung",
+          "Gerichtliche Anordnung liegt vor",
+          "Befristung auf höchstens sechs Monate",
+          "Daten Dritter unverzüglich gelöscht"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "stamps": [
+          "KORREKT",
+          "FEHLERHAFT"
+        ],
+        "why": "Alles in Ordnung, bis zur Löschung. Daten Dritter sind nach dem Ende der Maßnahme unverzüglich zu löschen.",
+        "source": "§ 100i Abs. 1 bis 3, § 100a Abs. 2 Nr. 1 lit. j StPO; Präsentation, Folie 15"
+      },
+      {
+        "id": "polizei-04/aufgeplatztes-paket",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Ein Paket an den Beschuldigten platzt beim Transport auf. Der Postdienst packt es erlaubterweise neu ein und sieht dabei den Inhalt. Darf auf ein zulässiges Verlangen hin darüber Auskunft verlangt werden?",
+        "options": [
+          "Nein, über den Inhalt gibt es niemals Auskunft",
+          "Nein, denn das Paket ist nicht mehr original verpackt",
+          "Ja, weil der Postdienst den Inhalt rechtmäßig kennt",
+          "Ja, denn der Postdienst darf jedes Paket öffnen und nachsehen"
+        ],
+        "correct": 2,
+        "notes": [
+          "Es gibt eine Ausnahme bei rechtmäßiger Kenntnis.",
+          "Auf die Verpackung kommt es nicht an.",
+          "Genau, das ist der Fall des § 99 Abs. 2 Satz 3 StPO.",
+          "Einfach nachsehen darf er gerade nicht."
+        ],
+        "why": "Auskunft über den Inhalt setzt rechtmäßige Kenntnis voraus. Extra für die Ermittler hineinschauen zählt nicht dazu.",
+        "source": "§ 99 Abs. 2 Satz 3 StPO; Präsentation, Folie 14"
+      },
+      {
+        "id": "polizei-04/rueckfrage-unbeteiligte",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Was passiert mit meinen Daten, wenn ich zufällig neben einem IMSI-Catcher stehe?“ Antworte frei.",
+        "seconds": 60,
+        "points": [
+          "Auch Geräte Unbeteiligter in Reichweite können erfasst werden",
+          "Das ist nur erlaubt, wenn es technisch unvermeidbar ist",
+          "Verwendet werden dürfen die Daten nur für den Abgleich der gesuchten Nummern",
+          "Nach dem Ende der Maßnahme sind sie unverzüglich zu löschen"
+        ],
+        "why": "Gib das Problem offen zu und nenne dann die drei Grenzen aus § 100i Abs. 2 StPO. Das wirkt ehrlicher als „keine Sorge“.",
+        "source": "§ 100i Abs. 2 StPO; Präsentation, Folie 15; Präsentation üben, Frage zu Folie 15"
+      },
+      {
+        "id": "polizei-04/folie-14-vortragen",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Trag Folie 14 frei vor: Postbeschlagnahme und Auskunft.",
+        "seconds": 50,
+        "points": [
+          "Beschlagnahme: Sendungen an den Beschuldigten, gerichtlich angeordnet",
+          "Auskunft: Daten zur Sendung, zum Beispiel Absender, Gewicht oder Fotos",
+          "Inhalt nur bei rechtmäßiger Kenntnis des Postdienstes",
+          "Eingriff in das Postgeheimnis aus Art. 10 GG"
+        ],
+        "why": "Trenne sauber zwischen Beschlagnahme und Auskunft. Deine Pointe: Auch nach der Zustellung bleiben digitale Spuren.",
+        "source": "Präsentation und Sprechernotizen, Folie 14; §§ 99, 100 StPO"
+      }
+    ]
+  }
+}

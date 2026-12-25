@@ -1,0 +1,384 @@
+{
+  "id": "semester-1",
+  "title": "1. Semester",
+  "term": "Winter 2026/27",
+  "subjects": [
+    {
+      "id": "staatsrecht",
+      "name": "Staatsrecht",
+      "theme": "staat",
+      "way": "curve",
+      "tagline": "Hier riecht es nach Paragrafen.",
+      "kind": "exam",
+      "exam": {
+        "date": "2027-01-21",
+        "time": "13:00",
+        "confirmed": false
+      },
+      "papers": [
+        "https://learning-project-one.vercel.app/students/becky/staatsrecht/klausuren/exams/exam-01-wise-2026/"
+      ],
+      "topics": [
+        {
+          "id": "staatsrecht-01",
+          "title": "Begriff des Staates",
+          "bug": "Staatsgewalt-Steffi"
+        },
+        {
+          "id": "staatsrecht-02",
+          "title": "Gesetzgebungskompetenzen",
+          "bug": "Kompetenz-Kalle"
+        },
+        {
+          "id": "staatsrecht-03",
+          "title": "Grundgesetz und Geschichte",
+          "bug": "Verfassungs-Vera"
+        },
+        {
+          "id": "staatsrecht-04",
+          "title": "Bundestag und Abgeordnete",
+          "bug": "Mandats-Manni"
+        },
+        {
+          "id": "staatsrecht-05",
+          "title": "Bundesrat",
+          "bug": "Bundesrats-Bernd"
+        },
+        {
+          "id": "staatsrecht-06",
+          "title": "Bundesregierung",
+          "bug": "Ressort-Renate"
+        },
+        {
+          "id": "staatsrecht-07",
+          "title": "Bundespräsident",
+          "bug": "Bellevue-Benno"
+        },
+        {
+          "id": "staatsrecht-08",
+          "title": "Bundesverfassungsgericht",
+          "bug": "Karlsruhe-Karla"
+        },
+        {
+          "id": "staatsrecht-09",
+          "title": "Weitere Organe",
+          "bug": "Organ-Olaf"
+        },
+        {
+          "id": "staatsrecht-10",
+          "title": "Gesetzgebungsverfahren",
+          "bug": "Vermittlungs-Vroni"
+        },
+        {
+          "id": "staatsrecht-11",
+          "title": "Verwaltung und Finanzen",
+          "bug": "Finanz-Frieda"
+        },
+        {
+          "id": "staatsrecht-12",
+          "title": "Grundrechte anwenden",
+          "bug": "Schutzbereichs-Schorsch"
+        },
+        {
+          "id": "staatsrecht-13",
+          "title": "Ausgewählte Grundrechte",
+          "bug": "Grundrechte-Greta"
+        },
+        {
+          "id": "staatsrecht-14",
+          "title": "Staatsziele",
+          "bug": "Staatsziel-Stefan"
+        },
+        {
+          "id": "staatsrecht-15",
+          "title": "Staatsprinzipien",
+          "bug": "Prinzipien-Paul"
+        }
+      ],
+      "tilt": -3
+    },
+    {
+      "id": "informatik",
+      "name": "Informatik",
+      "theme": "informatik",
+      "way": "pcb",
+      "tagline": "Vorsicht, hier fließt Strom.",
+      "kind": "exam",
+      "exam": null,
+      "papers": [
+        "https://learning-project-one.vercel.app/students/becky/informatik/klausuren/exams/exam-01-wise-2026-27/"
+      ],
+      "topics": [
+        {
+          "id": "informatik-01",
+          "title": "Information speichern",
+          "bug": "Bit-Bettina"
+        },
+        {
+          "id": "informatik-02",
+          "title": "Schaltnetze",
+          "bug": "NAND-Nadine"
+        },
+        {
+          "id": "informatik-03",
+          "title": "CMOS und Halbaddierer",
+          "bug": "Übertrags-Uwe"
+        },
+        {
+          "id": "informatik-04",
+          "title": "Schaltwerke und Flipflops",
+          "bug": "Flipflop-Fiete"
+        },
+        {
+          "id": "informatik-05",
+          "title": "Assembler",
+          "bug": "Register-Regina"
+        },
+        {
+          "id": "informatik-06",
+          "title": "Programmier-Grundlagen",
+          "bug": "Anweisungs-Anke"
+        },
+        {
+          "id": "informatik-07",
+          "title": "Listen",
+          "bug": "Listen-Lisbeth"
+        },
+        {
+          "id": "informatik-08",
+          "title": "Suchen und Bäume",
+          "bug": "Baum-Birgit"
+        },
+        {
+          "id": "informatik-09",
+          "title": "Sortieren",
+          "bug": "Sortier-Sören"
+        },
+        {
+          "id": "informatik-10",
+          "title": "Codes und Kompression",
+          "bug": "Huffman-Hugo"
+        }
+      ],
+      "tilt": 2
+    },
+    {
+      "id": "mathe",
+      "name": "Mathe",
+      "theme": "mathe",
+      "way": "curve",
+      "tagline": "Kariert. Wie mein Kopf.",
+      "kind": "exam",
+      "exam": null,
+      "papers": [
+        "https://learning-project-one.vercel.app/students/becky/mathematical-foundations/klausuren/exams/exam-01-wise-2026/"
+      ],
+      "topics": [
+        {
+          "id": "mathe-01",
+          "title": "Aussagenlogik",
+          "bug": "De-Morgan-Moritz"
+        },
+        {
+          "id": "mathe-02",
+          "title": "Prädikate verneinen",
+          "bug": "Quantoren-Quentin"
+        },
+        {
+          "id": "mathe-03",
+          "title": "Beweise",
+          "bug": "Beweis-Beate"
+        },
+        {
+          "id": "mathe-04",
+          "title": "Mengen I",
+          "bug": "Mengen-Mia"
+        },
+        {
+          "id": "mathe-05",
+          "title": "Mengen II",
+          "bug": "Schnittmengen-Silke"
+        },
+        {
+          "id": "mathe-06",
+          "title": "Relationen",
+          "bug": "Relations-Rolf"
+        },
+        {
+          "id": "mathe-07",
+          "title": "Hasse-Diagramme",
+          "bug": "Hasse-Harald"
+        },
+        {
+          "id": "mathe-08",
+          "title": "Teiler und ggT",
+          "bug": "Teiler-Tina"
+        },
+        {
+          "id": "mathe-09",
+          "title": "Zahlentheorie II",
+          "bug": "Primzahl-Priska"
+        }
+      ],
+      "tilt": -2
+    },
+    {
+      "id": "java",
+      "name": "Programmieren",
+      "theme": "java",
+      "way": "curve",
+      "tagline": "Kaffee! Also, Java.",
+      "kind": "exam",
+      "exam": null,
+      "papers": [
+        "https://learning-project-one.vercel.app/students/becky/computer-science/klausuren/exams/exam-01-wise-2026/"
+      ],
+      "topics": [
+        {
+          "id": "java-01",
+          "title": "Erste Programme",
+          "bug": "Semikolon-Susi"
+        },
+        {
+          "id": "java-02",
+          "title": "Datentypen",
+          "bug": "Datentyp-Dieter"
+        },
+        {
+          "id": "java-03",
+          "title": "Ausdrücke",
+          "bug": "Ganzzahl-Günther"
+        },
+        {
+          "id": "java-04",
+          "title": "Verzweigungen",
+          "bug": "Wenn-dann-Wanda"
+        },
+        {
+          "id": "java-05",
+          "title": "Schleifen",
+          "bug": "Schleifen-Stefan"
+        },
+        {
+          "id": "java-06",
+          "title": "Arrays",
+          "bug": "Array-Arndt"
+        },
+        {
+          "id": "java-07",
+          "title": "Methoden I",
+          "bug": "Methoden-Meike"
+        },
+        {
+          "id": "java-08",
+          "title": "Methoden II",
+          "bug": "Parameter-Pia"
+        },
+        {
+          "id": "java-09",
+          "title": "Rekursion",
+          "bug": "Rekursions-Rekursions-Rita"
+        },
+        {
+          "id": "java-10",
+          "title": "Suchen und Sortieren I",
+          "bug": "Such-Sina"
+        },
+        {
+          "id": "java-11",
+          "title": "Suchen und Sortieren II",
+          "bug": "Blubber-Bernd"
+        }
+      ],
+      "tilt": 3
+    },
+    {
+      "id": "verwaltung",
+      "name": "Verwaltung",
+      "theme": "verwaltung",
+      "way": "curve",
+      "tagline": "Haben Sie einen Termin?",
+      "kind": "exam",
+      "exam": null,
+      "papers": [
+        "https://learning-project-one.vercel.app/students/becky/verwaltungshandeln/klausuren/exams/exam-01-altklausur-2025/"
+      ],
+      "topics": [
+        {
+          "id": "verwaltung-01",
+          "title": "Staat und Verwaltung",
+          "bug": "Behörden-Bärbel"
+        },
+        {
+          "id": "verwaltung-02",
+          "title": "Output und Outcome",
+          "bug": "Outcome-Otto"
+        },
+        {
+          "id": "verwaltung-03",
+          "title": "Güterarten",
+          "bug": "Allmende-Almut"
+        },
+        {
+          "id": "verwaltung-04",
+          "title": "Verwaltungsakt",
+          "bug": "Bescheid-Beate"
+        },
+        {
+          "id": "verwaltung-05",
+          "title": "Ermessen",
+          "bug": "Ermessens-Emil"
+        },
+        {
+          "id": "verwaltung-06",
+          "title": "Steuer, Gebühr, Beitrag",
+          "bug": "Gebühren-Gerda"
+        }
+      ],
+      "tilt": -2
+    },
+    {
+      "id": "polizei",
+      "name": "Polizei-IT",
+      "theme": "polizei",
+      "way": "straight",
+      "tagline": "Der Fall ist heiß.",
+      "kind": "talk",
+      "exam": null,
+      "papers": [],
+      "topics": [
+        {
+          "id": "polizei-01",
+          "title": "Einstieg und Zahlen",
+          "bug": "Einstiegs-Erik"
+        },
+        {
+          "id": "polizei-02",
+          "title": "Grundrechte und Bilder",
+          "bug": "Bildnis-Bilal"
+        },
+        {
+          "id": "polizei-03",
+          "title": "Rechtsgrundlagen",
+          "bug": "Paragrafen-Paula"
+        },
+        {
+          "id": "polizei-04",
+          "title": "Auskunft und Daten Dritter",
+          "bug": "Auskunfts-Aylin"
+        },
+        {
+          "id": "polizei-05",
+          "title": "Aus dem Vorpraktikum",
+          "bug": "Praktikums-Pit"
+        },
+        {
+          "id": "polizei-06",
+          "title": "Fazit und Rückfragen",
+          "bug": "Rückfragen-Ruth"
+        }
+      ],
+      "tilt": 2
+    }
+  ]
+}

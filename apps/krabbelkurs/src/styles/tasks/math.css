@@ -1,0 +1,45 @@
+/* Task types in src/tasks/math/ */
+
+/* truth */
+.truth { border-collapse: collapse; margin: 0 auto; max-width: 100%; font: 700 21px var(--mono); font-variant-ligatures: none; background: #fff; }
+.truth th, .truth td { border: 2px solid #9db4cf; min-width: 74px; height: 56px; text-align: center; padding: 0 14px; }
+.truth th { background: #dce9f7; } .truth td:last-child { padding: 0; } .truth .formula { min-width: 130px; padding: 8px 14px; }
+.truth.long td { height: 46px; } .truth.long th:not(.formula), .truth.long td:not(:last-child) { min-width: 56px; padding: 0 8px; }
+.truth td button { width: 100%; height: 100%; min-height: 46px; min-width: 60px; background: #fff3c9; font-weight: 700; } .truth td button:active { transform: scale(.85); } .truth .open { background: #fff; color: #5d7175; box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px #e3c46b; }
+.truth .right { background: var(--good-bg); color: var(--good); } .truth .wrong { background: var(--bad-bg); color: var(--bad); } .truth i { font: 700 18px var(--body); } .truth s { opacity: .75; margin-right: 6px; }
+
+/* venn */
+.venn { touch-action: manipulation; cursor: pointer; } .venn .name { font-size: 25px; }
+.reg { fill: transparent; transition: fill .15s; } .reg:hover { fill: rgba(255, 210, 90, .28); } .reg.right { fill: #7fd9a8; } .reg.wrong { fill: #f29bbd; }
+.rim { fill: none; stroke: var(--ink); stroke-width: 3.5; pointer-events: none; }
+.spot { pointer-events: none; } .spot circle { fill: none; } .spot:focus-visible circle { stroke: var(--semi); stroke-width: 4; } svg .spot:focus-visible { outline: none; }
+.spot.right text, .spot.wrong text { font-size: 24px; } .spot.miss text { font-size: 16px; stroke: #fff; stroke-width: 5; paint-order: stroke; }
+
+/* hasse */
+.knot { cursor: grab; } .knot .face0 { fill: #fff; stroke: #2459c4; stroke-width: 3.5; transition: fill .15s; } .knot.sel .face0 { fill: var(--lamp); } .knot:hover .face0 { fill: #fff3c9; } .knot.sel:hover .face0 { fill: var(--lamp); }
+.edge { fill: none; stroke: #3a4657; stroke-width: 5; stroke-linecap: round; cursor: pointer; } .edge.temp { stroke-dasharray: 4 10; pointer-events: none; }
+.edge.right { stroke: var(--good); } .edge.wrong { stroke: var(--bad); stroke-dasharray: 3 11; } .edge.miss { stroke: var(--good); stroke-dasharray: 12 9; }
+.hasse .grip { fill: none; stroke: transparent; stroke-width: 26; pointer-events: stroke; cursor: pointer; } .hasse [data-e]:hover .edge:not(.right, .wrong, .miss) { stroke: var(--semi); }
+.hasse .signs circle { fill: #fff; stroke-width: 3; } .hasse .signs .wrong circle { stroke: var(--bad); } .hasse .signs .wrong text { fill: var(--bad); } .hasse .signs .miss circle { stroke: var(--good); } .hasse .signs .miss text { fill: var(--good); }
+.legend { min-height: 26px; margin-top: 10px; text-align: center; font-weight: 700; }
+
+/* tokens */
+.line { min-height: 76px; padding: 10px; margin-bottom: 16px; background: #dfe8f3; border-bottom: 8px solid #b87333; border-radius: 6px; align-items: end; }
+.tile { max-width: 100%; font-variant-ligatures: none; overflow-wrap: break-word; } .pool0 { align-items: center; min-height: 54px; } .pool0 p { font-weight: 700; }
+.line .right::after { content: ' ✓'; } .line .wrong::after { content: ' ✗'; } .line .right::after, .line .wrong::after { font: 700 17px var(--body); }
+
+/* hunt */
+.field0 { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 12px 6px; background: #dfeafa; border-radius: 14px; }
+.cookie0 { position: relative; justify-self: center; width: 78px; height: 78px; border-radius: 50%; background: radial-gradient(circle at 24% 26%, #5a2f14 5px, transparent 6px), radial-gradient(circle at 76% 24%, #5a2f14 4px, transparent 5px), radial-gradient(circle at 78% 76%, #5a2f14 5px, transparent 6px), radial-gradient(circle at 22% 78%, #5a2f14 4px, transparent 5px), #dda45f; font: 400 27px/1 var(--display); animation: drift 3.4s infinite ease-in-out; animation-delay: var(--d); transition: scale .25s var(--spring), opacity .2s; }
+@keyframes drift { 0%, 100% { transform: translate(0, -5px) rotate(-5deg); } 50% { transform: translate(5px, 7px) rotate(6deg); } }
+.still .cookie0 { animation: none; } .cookie0.mid { font-size: 22px; } .cookie0.long { font-size: 18px; }
+.field0.wide { grid-template-columns: repeat(3, 1fr); gap: 10px; } .wide .cookie0 { width: 100%; max-width: 190px; height: 72px; padding: 0 16px; background: radial-gradient(circle at 12% 30%, #5a2f14 4px, transparent 5px), radial-gradient(circle at 80% 14%, #5a2f14 4px, transparent 5px), radial-gradient(circle at 88% 70%, #5a2f14 4px, transparent 5px), radial-gradient(circle at 24% 84%, #5a2f14 4px, transparent 5px), #dda45f; hyphens: auto; overflow-wrap: break-word; }
+.cookie0.got { scale: .84; box-shadow: 0 0 0 7px var(--ink); } .cookie0.right { box-shadow: 0 0 0 7px var(--good); } .cookie0.wrong { box-shadow: 0 0 0 7px var(--bad); } .cookie0.miss { outline: 4px dashed var(--good); outline-offset: 2px; border-radius: 50%; }
+.cookie0 small { position: absolute; top: -8px; right: -6px; min-width: 28px; padding: 5px 7px; border-radius: 14px; background: var(--good); color: #fff; font: 700 15px/1.2 var(--body); } .cookie0.wrong small { background: var(--bad); }
+.fuse { height: 10px; margin-top: 14px; background: #d5deda; border-radius: 6px; overflow: hidden; } .fuse i { display: block; height: 100%; background: var(--semi); transform-origin: 0 50%; } .fuse.run i { animation: burn var(--burn, 25s) linear forwards; } .fuse.out i { animation-play-state: paused; } @keyframes burn { to { transform: scaleX(0); } }
+
+@media (max-width: 560px) {
+  .truth { font-size: 19px; } .truth th, .truth td { min-width: 52px; padding: 0 8px; } .truth.long th:not(.formula), .truth.long td:not(:last-child) { min-width: 44px; padding: 0 4px; } .truth .formula { font-size: 17px; }
+  .tile.long { padding: 6px 8px; font-size: 15px; }
+  .cookie0 { width: 64px; height: 64px; font-size: 23px; } .cookie0.mid { font-size: 18px; } .field0.wide { grid-template-columns: repeat(2, 1fr); } .wide .cookie0 { height: 60px; } .cookie0.long { font-size: 16px; }
+}

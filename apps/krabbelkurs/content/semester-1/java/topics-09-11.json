@@ -1,0 +1,641 @@
+{
+  "topics": {
+    "java-09": [
+      {
+        "id": "java-09/words",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde die Bausteine der Rekursion.",
+        "pairs": [
+          ["Basisfall","antwortet ohne neuen Aufruf"],
+          ["Rekursionsfall","ruft sich selbst wieder auf"],
+          ["n % 10","letzte Ziffer von n"],
+          ["n / 10","n ohne letzte Ziffer"]
+        ],
+        "why": "Der Rekursionsfall macht das Problem kleiner, der Basisfall beendet es. Mit % 10 und / 10 zerlegst du eine Zahl Ziffer für Ziffer.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/no-way-out",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt die Aussage zu dieser Methode?",
+        "code": "static int f(int n) {\n  return n + f(n - 1);\n}",
+        "statement": "Der Aufruf f(3) endet mit einem StackOverflowError.",
+        "truth": true,
+        "why": "Es fehlt der Basisfall. f ruft sich immer weiter auf, bis der Speicher für Aufrufe voll ist. Bei 0 oder bei negativen Zahlen hält hier nichts an.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/count-down",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Was gibt der Aufruf zaehle(3) aus?",
+        "code": "static void zaehle(int n) {\n  if (n > 0) {\n    System.out.println(n);\n    zaehle(n - 1);\n  }\n}",
+        "answer": "3\n2\n1",
+        "why": "Jeder Aufruf druckt zuerst seine Zahl und gibt dann n - 1 weiter. Bei 0 ist die Bedingung false und nichts passiert mehr.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/find-base-case",
+        "type": "choice",
+        "level": 1,
+        "mono": true,
+        "prompt": "Welche Zeile sorgt dafür, dass die Rekursion aufhört?",
+        "code": "static int quer(int n) {\n  if (n == 0) { return 0; }\n  return (n % 10) + quer(n / 10);\n}",
+        "options": [
+          "static int quer(int n) {",
+          "return (n % 10) + quer(n / 10);",
+          "if (n == 0) { return 0; }",
+          "Keine, die Methode läuft ewig"
+        ],
+        "correct": 2,
+        "notes": [
+          "Das ist nur der Kopf.",
+          "Hier geht es gerade weiter.",
+          "Antwort ohne neuen Aufruf: der Basisfall.",
+          "n / 10 landet irgendwann bei 0."
+        ],
+        "why": "Im Basisfall gibt es eine Antwort ohne neuen Aufruf. n / 10 verliert jedes Mal eine Ziffer, deshalb wird n == 0 sicher erreicht.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/call-chain",
+        "type": "order",
+        "level": 1,
+        "mono": true,
+        "prompt": "main ruft summe(3) auf. In welcher Reihenfolge starten die Aufrufe?",
+        "code": "static int summe(int n) {\n  if (n == 0) { return 0; }\n  return n + summe(n - 1);\n}",
+        "items": ["summe(3)","summe(2)","summe(1)","summe(0)"],
+        "extra": ["summe(-1)"],
+        "why": "Jeder Aufruf startet den nächstkleineren und wartet auf dessen Antwort. Bei summe(0) greift der Basisfall, tiefer geht es nicht.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/fibonacci-values",
+        "type": "match",
+        "level": 2,
+        "prompt": "fib(0) ist 0, fib(1) ist 1. Welcher Wert gehört wozu?",
+        "code": "static long fib(int n) {\n  if (n <= 0) { return 0; }\n  if (n == 1) { return 1; }\n  return fib(n - 1) + fib(n - 2);\n}",
+        "pairs": [["fib(2)","1"],["fib(4)","3"],["fib(5)","5"],["fib(6)","8"],["fib(8)","21"]],
+        "why": "Jeder Wert ist die Summe der beiden davor: 0, 1, 1, 2, 3, 5, 8, 13, 21. Schreib die Folge einfach von vorn auf, statt alle Aufrufe zu malen.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/trace-cross-sum",
+        "type": "trace",
+        "level": 2,
+        "prompt": "quer(4213) läuft los. Welchen Wert hat n in jedem weiteren Aufruf?",
+        "listing": ["static int quer(int n) {","  if (n == 0) { return 0; }","  return (n % 10) + quer(n / 10);","}"],
+        "line": 2,
+        "variable": "n",
+        "first": "4213",
+        "steps": ["2. Aufruf","3. Aufruf","4. Aufruf","5. Aufruf"],
+        "answer": ["421","42","4","0"],
+        "hint": "Ein Durchlauf ist hier ein Aufruf.",
+        "why": "n / 10 streicht jedes Mal die letzte Ziffer. Auch die 4 wird noch einmal geteilt: 4 / 10 ist 0, erst dort greift der Basisfall.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/print-after-call",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Hier steht der Aufruf vor dem Drucken. Was gibt zaehle(3) aus?",
+        "code": "static void zaehle(int n) {\n  if (n > 0) {\n    zaehle(n - 1);\n    System.out.println(n);\n  }\n}",
+        "answer": "1\n2\n3",
+        "why": "Vor dem Drucken steht der Aufruf, also muss erst alles Kleinere fertig sein. Gedruckt wird auf dem Rückweg: 1, dann 2, dann 3.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/fix-factorial",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "fak(4) soll 4 * 3 * 2 * 1 = 24 liefern, es kommt aber immer 0 heraus. Welche Zeile ist falsch?",
+        "parts": [
+          ["static int fak(int n) {","static void fak(int n) {","static int fak() {"],
+          ["  if (n <= 1) { return 0; }","  if (n <= 1) { return 1; }","  if (n <= 1) { return n - 1; }"],
+          ["  return n * fak(n - 1);","  return n * fak(n);","  return n + fak(n - 1);"],
+          "}"
+        ],
+        "answer": [1,1],
+        "why": "Der Basisfall liefert die 0, und mit 0 malgenommen bleibt alles 0. Beim Malnehmen ist die 1 der neutrale Startwert.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/sum-step",
+        "type": "tokens",
+        "level": 2,
+        "mono": true,
+        "prompt": "summe(n) soll 1 + 2 + … + n liefern, summe(0) ist schon mit 0 erledigt. Bau den Rekursionsschritt.",
+        "tiles": ["return","n","+","summe(n - 1)",";","summe(n)","*","n - 1"],
+        "answers": [["return","n","+","summe(n - 1)",";"],["return","summe(n - 1)","+","n",";"]],
+        "why": "Die Summe bis n ist n plus die Summe bis n - 1. Mit summe(n) würde das Problem nicht kleiner und die Methode nie fertig.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/reverse-text",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Bau die Methode, die einen Text rekursiv umdreht. Aus Tee wird eeT. Die letzte Klammer steht schon da.",
+        "hint": "substring(1) ist der Text ohne das erste Zeichen, charAt(0) ist das erste Zeichen.",
+        "items": [
+          "static String um(String s) {",
+          "if (s.length() == 0) { return \"\"; }",
+          "String rest = s.substring(1);",
+          "return um(rest) + s.charAt(0);"
+        ],
+        "extra": ["return s.charAt(0) + um(rest);"],
+        "indent": [0,1,1,1],
+        "why": "Zuerst der Basisfall, sonst scheitert substring am leeren Text. Dann den Rest umdrehen und das erste Zeichen hinten anhängen. Hängt man es vorn an, bleibt alles, wie es war.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/there-and-back",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "prompt": "Was liefert z(\"abc\")?",
+        "code": "static String z(String s) {\n  if (s.length() == 0) { return \"-\"; }\n  char c = s.charAt(0);\n  return c + z(s.substring(1)) + c;\n}",
+        "answer": "abc-cba",
+        "why": "Jeder Aufruf legt sein erstes Zeichen vorn und hinten um die Antwort des Restes. Ganz innen steht \"-\", dann c-c, bc-cb und abc-cba.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/foo-two-ways",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 8,
+        "prompt": "Welche Ausgabe erzeugt foo(1, 8)? Denk an den Rückweg.",
+        "code": "static void foo(int a, int b) {\n  if (a < b) {\n    System.out.println(a);\n    foo(a + 2, b - 1);\n    System.out.println(b);\n  } else {\n    System.out.println(\"ende\");\n  }\n}",
+        "answer": "1\n3\n5\nende\n6\n7\n8",
+        "why": "Hinwärts laufen foo(1, 8), foo(3, 7), foo(5, 6) und foo(7, 5), das gibt 1, 3, 5, ende. Auf dem Rückweg druckt jeder Aufruf noch sein eigenes b: 6, 7, 8.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 12"
+      },
+      {
+        "id": "java-09/fibonacci-calls",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Wie oft wird fib insgesamt aufgerufen, wenn main einmal fib(4) startet? Der erste Aufruf zählt mit.",
+        "code": "static long fib(int n) {\n  if (n <= 0) { return 0; }\n  if (n == 1) { return 1; }\n  return fib(n - 1) + fib(n - 2);\n}",
+        "options": ["3","4","5","9"],
+        "correct": 3,
+        "notes": [
+          "3 ist der Wert von fib(4), nicht die Zahl der Aufrufe.",
+          "Jeder Aufruf startet zwei neue, nicht einen.",
+          "So viele braucht schon fib(3) allein.",
+          "1 + 5 + 3 Aufrufe."
+        ],
+        "why": "fib(2) braucht 3 Aufrufe, fib(3) dann 1 + 3 + 1 = 5 und fib(4) schließlich 1 + 5 + 3 = 9. Dieselben Werte werden mehrfach berechnet, darum ist die Schleife schneller.",
+        "source": "Übung 10: Rekursion"
+      },
+      {
+        "id": "java-09/will-it-stop",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Hält dieser Aufruf an? Prüf ihn Punkt für Punkt.",
+        "case": "main ruft f(5) auf.",
+        "code": "static int f(int n) {\n  if (n == 0) { return 0; }\n  return n + f(n - 2);\n}",
+        "criteria": ["Es gibt einen Basisfall","Jeder Aufruf macht n kleiner","Der Basisfall wird erreicht"],
+        "answer": [true,true,false],
+        "stamps": ["hält an","StackOverflowError"],
+        "why": "n läuft 5, 3, 1, -1 und springt an der 0 vorbei. Mit n <= 0 im Basisfall wäre alles gut, und f(4) klappt schon jetzt.",
+        "source": "Übung 10: Rekursion"
+      }
+    ],
+    "java-10": [
+      {
+        "id": "java-10/linear-needs-order",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Die lineare Suche funktioniert nur in einem sortierten Array.",
+        "truth": false,
+        "why": "Sie schaut stur in jedes Fach, da ist die Reihenfolge egal. Sortiert sein muss das Array bei der binären Suche und bei der Interpolationssuche.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/contains-check",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Steckt der Teil im Wort? Groß und klein zählen.",
+        "bins": ["true","false"],
+        "items": [
+          ["\"Katalog\".contains(\"log\")",0],
+          ["\"Katalog\".contains(\"kat\")",1],
+          ["\"Hund\".contains(\"und\")",0],
+          ["\"KATER\".toLowerCase().contains(\"kat\")",0],
+          ["\"Tee\".contains(\"eT\")",1],
+          ["\"Tee\".contains(\"Teekanne\")",1]
+        ],
+        "why": "contains sucht das Stück genau so, wie es dasteht. K und k sind verschieden, erst toLowerCase macht alles klein. Und das Stück muss in das Wort passen, nicht umgekehrt.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/three-searches",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Wer sucht wie?",
+        "pairs": [
+          ["lineare Suche","schaut Fach für Fach"],
+          ["binäre Suche","halbiert den Bereich"],
+          ["Interpolationssuche","schätzt die Stelle"],
+          ["Rückgabe -1","nichts gefunden"]
+        ],
+        "why": "Lineare Suche ist die Socken-Methode: eine nach der anderen. Die binäre springt in die Mitte, die Interpolationssuche rät anhand der Größe des Wertes. -1 kann nie ein echter Index sein.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/count-visits",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "prompt": "Die lineare Suche sucht die 7 und beginnt links. In wie viele Fächer schaut sie?",
+        "code": "int[] a = {4, 9, 2, 7, 5, 7};",
+        "answer": "4",
+        "accept": ["vier","4 Fächer","vier Fächer"],
+        "why": "Sie schaut in die Fächer mit 4, 9, 2 und 7. Beim ersten Treffer hört sie auf, die zweite 7 sieht sie nie.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/middle-index",
+        "type": "choice",
+        "level": 1,
+        "mono": true,
+        "prompt": "Welchen Wert bekommt mid?",
+        "code": "int low = 3;\nint high = 10;\nint mid = low + (high - low) / 2;",
+        "options": ["3","6","6.5","7"],
+        "correct": 1,
+        "notes": ["Das ist nur die Hälfte des Abstands.","3 + 3 ist 6.","mid ist ein int.","int-Division rundet nicht auf."],
+        "why": "Der Abstand ist 7, die Hälfte davon als int 3. Von low = 3 aus landet man bei 6.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/trace-binary",
+        "type": "trace",
+        "level": 2,
+        "prompt": "Die binäre Suche sucht die 38. Welchen Wert bekommt mid in jeder Runde?",
+        "code": "int[] a = {2, 5, 8, 12, 16,\n           23, 38, 56, 72, 91};\nint key = 38;\nint low = 0;\nint high = 9;",
+        "listing": [
+          "while (low <= high) {",
+          "  int mid = low + (high - low) / 2;",
+          "  if (a[mid] == key) { return mid; }",
+          "  if (a[mid] < key) { low = mid + 1; }",
+          "  else { high = mid - 1; }",
+          "}"
+        ],
+        "line": 1,
+        "variable": "mid",
+        "first": "–",
+        "steps": ["Runde 1","Runde 2","Runde 3","Runde 4"],
+        "answer": ["4","7","5","6"],
+        "why": "Fach 4 hat 16, zu klein, also low = 5. Fach 7 hat 56, zu groß, also high = 6. Fach 5 hat 23, zu klein, und in Fach 6 wartet die 38.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/fix-binary",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Diese binäre Suche rennt in die falsche Hälfte. Welche Zeile ist schuld?",
+        "parts": [
+          "int low = 0;",
+          ["int high = a.length - 1;","int high = a.length;","int high = 0;"],
+          ["while (low <= high) {","while (low >= high) {","while (low == high) {"],
+          ["  int mid = low + (high - low) / 2;","  int mid = (high - low) / 2;","  int mid = high;"],
+          "  if (a[mid] == key) { return mid; }",
+          ["  if (a[mid] > key) { low = mid + 1; }","  if (a[mid] < key) { low = mid + 1; }","  if (a[mid] < key) { low = mid; }"],
+          "  else { high = mid - 1; }",
+          "}",
+          "return -1;"
+        ],
+        "answer": [5,1],
+        "why": "Rechts weitersuchen, also low = mid + 1, darf man nur, wenn der Wert in der Mitte zu klein ist. Bei low = mid wird der Bereich manchmal nicht kleiner, dann endet die Suche nie.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/linear-search",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Bau die lineare Suche. Sie liefert den Index des ersten Treffers oder -1. Die letzte Klammer steht schon da.",
+        "items": [
+          "static int suche(int[] a, int ziel) {",
+          "for (int i = 0; i < a.length; i++) {",
+          "if (a[i] == ziel) { return i; }",
+          "}",
+          "return -1;"
+        ],
+        "extra": ["if (i == ziel) { return i; }","return i;"],
+        "indent": [0,1,2,1,1],
+        "why": "return -1 darf erst nach der Schleife kommen, sonst gibst du nach dem ersten Fach auf. Verglichen wird der Inhalt a[i], nicht die Nummer i.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/ignore-case",
+        "type": "tokens",
+        "level": 2,
+        "mono": true,
+        "prompt": "Prüf, ob teil in wort steckt, egal ob groß oder klein geschrieben.",
+        "tiles": ["wort.toLowerCase()",".contains(","teil.toLowerCase()",")","wort","teil"],
+        "answers": [["wort.toLowerCase()",".contains(","teil.toLowerCase()",")"]],
+        "why": "Beide Seiten müssen klein geschrieben werden, eine reicht nicht. Links steht das lange Wort, in der Klammer das gesuchte Stück.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/worst-case",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Array mit n Elementen, schlechtester Fall: Wie viel Arbeit macht die Suche?",
+        "bins": ["O(n)","O(log n)"],
+        "items": [
+          ["lineare Suche, sortiertes Array",0],
+          ["lineare Suche, Wert fehlt",0],
+          ["binäre Suche, sortiertes Array",1],
+          ["binäre Suche, Wert fehlt",1],
+          ["Interpolationssuche, sehr ungleiche Abstände",0]
+        ],
+        "why": "Die lineare Suche sieht im schlechtesten Fall jedes Fach. Die binäre halbiert immer, auch wenn nichts da ist. Die Interpolationssuche schätzt bei sehr ungleichen Abständen ständig daneben.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 8"
+      },
+      {
+        "id": "java-10/thousand-boxes",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Ein sortiertes Array hat 1000 Elemente. In wie viele Fächer schaut die binäre Suche höchstens?",
+        "options": ["500","1000","100","10"],
+        "correct": 3,
+        "notes": [
+          "Nach einem Blick sind es nur noch 500 Kandidaten.",
+          "Das wäre die lineare Suche.",
+          "Halbieren geht viel schneller.",
+          "2 hoch 10 ist 1024."
+        ],
+        "why": "Jeder Blick halbiert den Rest: 1000, 500, 250 und so weiter. Nach 10 Blicken ist Schluss, denn 2 hoch 10 ist 1024 und damit größer als 1000.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/interpolation-guess",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "prompt": "In welches Fach schaut die Interpolationssuche zuerst? Gib pos an.",
+        "code": "int[] a = {2, 4, 8, 16, 32};\nint key = 16;\nint low = 0;\nint high = 4;\nint pos = low + (key - a[low])\n  * (high - low) / (a[high] - a[low]);",
+        "answer": "1",
+        "why": "Einsetzen: (16 - 2) * 4 / (32 - 2) = 56 / 30, als int also 1. Geschätzt wird Fach 1, die 16 liegt aber in Fach 3. Bei ungleichen Abständen rät sie eben daneben.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/first-hit",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Dreimal gesucht. Was gibt main aus?",
+        "code": "static int finde(String[] w, String teil) {\n  for (int i = 0; i < w.length; i++) {\n    if (w[i].contains(teil)) {\n      return i;\n    }\n  }\n  return -1;\n}\npublic static void main(String[] args) {\n  String[] w = {\"Keks\", \"Kekse\", \"Eis\"};\n  System.out.println(finde(w, \"kse\"));\n  System.out.println(finde(w, \"eis\"));\n  System.out.println(finde(w, \"K\"));\n}",
+        "answer": "1\n-1\n0",
+        "why": "kse steckt erst in Kekse, also Index 1. Eis steht nur mit großem E im Array, deshalb liefert eis -1. K steht schon im ersten Wort, und der erste Treffer gewinnt.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      },
+      {
+        "id": "java-10/binary-unsorted",
+        "type": "choice",
+        "level": 3,
+        "mono": true,
+        "prompt": "Das Array ist nicht sortiert. Was liefert suche(new int[] {5, 1, 9, 3, 7}, 1)?",
+        "code": "static int suche(int[] a, int key) {\n  int low = 0;\n  int high = a.length - 1;\n  while (low <= high) {\n    int mid = low + (high - low) / 2;\n    if (a[mid] == key) { return mid; }\n    if (a[mid] < key) { low = mid + 1; }\n    else { high = mid - 1; }\n  }\n  return -1;\n}",
+        "options": ["-1","1","0","eine Exception"],
+        "correct": 0,
+        "notes": [
+          "Die 1 wird übersehen.",
+          "Dort liegt die 1, aber da schaut niemand nach.",
+          "In Fach 0 liegt die 5.",
+          "Alle Indizes bleiben gültig."
+        ],
+        "why": "Mitte ist Fach 2 mit der 9, also geht es links weiter. Dort ist Fach 0 mit der 5 dran, wieder zu groß, und high wird -1. Fach 1 kam nie an die Reihe.",
+        "source": "Übung 11: Suchen und Sortieren I"
+      }
+    ],
+    "java-11": [
+      {
+        "id": "java-11/who-sorts-how",
+        "type": "match",
+        "level": 1,
+        "prompt": "Aufsteigend sortieren: Welches Verfahren arbeitet wie?",
+        "pairs": [
+          ["SelectionSort","holt das kleinste Element des Rests nach vorn"],
+          ["InsertionSort","schiebt das nächste Element an seinen Platz"],
+          ["BubbleSort","tauscht falsch stehende Nachbarn"],
+          ["QuickSort","teilt mit einem Pivot in zwei Seiten"],
+          ["MergeSort","halbiert und mischt sortierte Hälften"]
+        ],
+        "why": "Die Namen verraten es: select heißt auswählen, insert einfügen, merge mischen. Bei BubbleSort steigen die Werte wie Blasen auf.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/copy-or-alias",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt die Aussage zu diesem Code?",
+        "code": "double[] b = a;\nselectionSort(b);",
+        "statement": "Danach ist a noch unsortiert, weil b eine Kopie ist.",
+        "truth": false,
+        "why": "b = a gibt demselben Array nur einen zweiten Namen, also ist a mitsortiert. Eine echte Kopie macht Arrays.copyOf(a, a.length).",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/which-order",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Wie ist das Array sortiert?",
+        "bins": ["aufsteigend","absteigend","gar nicht"],
+        "items": [
+          ["{1, 2, 5, 8}",0],
+          ["{9, 6, 4, 1}",1],
+          ["{3, 1, 2, 4}",2],
+          ["{4.0, 3.5, 1.5}",1],
+          ["{2, 7, 8, 9}",0],
+          ["{8, 6, 7, 5}",2]
+        ],
+        "why": "Aufsteigend heißt: Jeder Wert ist mindestens so groß wie sein linker Nachbar. Absteigend ist umgekehrt, und ein einziges falsches Paar macht alles kaputt.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/words",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde Begriff und Bedeutung.",
+        "pairs": [
+          ["Pivot","Trennwert bei QuickSort"],
+          ["in place","sortiert im selben Array"],
+          ["out of place","braucht ein Hilfsarray"],
+          ["merge","mischt zwei Hälften"]
+        ],
+        "why": "MergeSort mischt in ein Hilfsarray und braucht dafür extra Platz. Die anderen vier Verfahren vom Übungsblatt tauschen oder schieben im selben Array.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/selection-first-pass",
+        "type": "bars",
+        "level": 1,
+        "prompt": "SelectionSort, aufsteigend: Stell die Balken so hin, wie sie nach dem ersten Durchgang stehen.",
+        "numbers": [4,7,2,5],
+        "sort": "selection",
+        "pass": 1,
+        "why": "Der erste Durchgang sucht das kleinste Element, die 2, und tauscht es mit dem ersten Platz. Alle anderen bleiben stehen.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/insertion-second-pass",
+        "type": "bars",
+        "level": 2,
+        "prompt": "InsertionSort, aufsteigend: Wie stehen die Balken nach dem zweiten Durchgang?",
+        "numbers": [6,8,3,1,5],
+        "sort": "insertion",
+        "pass": 2,
+        "why": "Durchgang 1 prüft die 8, sie steht schon richtig. Durchgang 2 nimmt die 3 und schiebt sie vor 6 und 8. Die 1 und die 5 sind noch nicht dran.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/bubble-one-pass",
+        "type": "bars",
+        "level": 2,
+        "prompt": "BubbleSort, aufsteigend: Wie stehen die Balken nach einem Durchgang?",
+        "hint": "Tippe zwei Nachbarn an, dann tauschen sie. Bei diesen Zahlen ist egal, von welcher Seite du anfängst.",
+        "numbers": [5,1,6,2,8,3],
+        "sort": "bubble",
+        "pass": 1,
+        "why": "Getauscht werden nur Nachbarn, die falsch herum stehen: 5 mit 1, 6 mit 2, 8 mit 3. Fertig sortiert ist es danach noch nicht.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/fix-descending",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Dieser InsertionSort soll absteigend sortieren, macht es aber aufsteigend. Welche Zeile musst du ändern?",
+        "parts": [
+          ["for (int i = 1; i < a.length; i++) {","for (int i = a.length; i > 1; i--) {","for (int i = 1; i <= a.length; i++) {"],
+          "  int val = a[i];",
+          "  int j = i;",
+          ["  while (j > 0 && a[j - 1] > val) {","  while (j > 0 && a[j - 1] < val) {","  while (j > 0 || a[j - 1] < val) {"],
+          ["    a[j] = a[j - 1];","    a[j - 1] = a[j];","    a[j] = val;"],
+          "    j--;",
+          "  }",
+          ["  a[j] = val;","  a[i] = val;","  a[j - 1] = val;"],
+          "}"
+        ],
+        "answer": [3,1],
+        "why": "Der Vergleich entscheidet, wer Platz macht. Absteigend rücken die kleineren Werte nach rechts, also a[j - 1] < val. Der Rest bleibt gleich.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/trace-minimum",
+        "type": "trace",
+        "level": 2,
+        "prompt": "SelectionSort sucht das Minimum. Welchen Wert hat min nach jedem Durchlauf?",
+        "listing": [
+          "int[] a = {6, 3, 8, 2};",
+          "int min = 0;",
+          "for (int j = 1; j < a.length; j++) {",
+          "  if (a[j] < a[min]) { min = j; }",
+          "}"
+        ],
+        "line": 3,
+        "variable": "min",
+        "first": "0",
+        "steps": ["j = 1","j = 2","j = 3"],
+        "answer": ["1","1","3"],
+        "why": "min merkt sich die Stelle, nicht den Wert. Fach 1 hat 3, das ist kleiner als 6. Die 8 ändert nichts, dann gewinnt Fach 3 mit der 2.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/stopwatch",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Miss, wie viele Millisekunden selectionSort braucht, und gib nur diese Zahl aus.",
+        "items": [
+          "long start = System.currentTimeMillis();",
+          "selectionSort(kopie);",
+          "long ende = System.currentTimeMillis();",
+          "System.out.println(ende - start);"
+        ],
+        "extra": ["System.out.println(ende + start);"],
+        "why": "Zwischen den beiden Uhrzeiten steht nur das Sortieren, sonst misst du etwas anderes mit. Die Dauer ist der Unterschied der beiden Uhrzeiten, also ende - start.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/merge-fourth",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "prompt": "MergeSort mischt diese zwei Hälften aufsteigend zusammen. Welche Zahl wird als vierte übernommen?",
+        "code": "links:  2  5  9\nrechts: 3  4  8",
+        "answer": "5",
+        "accept": ["fünf"],
+        "why": "Verglichen werden immer nur die vordersten Zahlen, die kleinere kommt dran: 2, 3, 4, dann 5 gegen 8. Die 5 gewinnt.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/bubble-from-right",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "prompt": "Ein Durchgang BubbleSort, von rechts nach links. Welche vier Ziffern werden gedruckt?",
+        "code": "int[] a = {3, 1, 4, 2};\nfor (int j = a.length - 1; j > 0; j--) {\n  if (a[j - 1] > a[j]) {\n    int tmp = a[j - 1];\n    a[j - 1] = a[j];\n    a[j] = tmp;\n  }\n}\nfor (int i = 0; i < a.length; i++) {\n  System.out.print(a[i]);\n}",
+        "answer": "1324",
+        "accept": ["1 3 2 4"],
+        "why": "j = 3: 4 und 2 tauschen, das gibt 3, 1, 2, 4. j = 2: 1 und 2 bleiben. j = 1: 3 und 1 tauschen. Die kleinste Zahl ist ganz nach links gewandert.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/longest-first",
+        "type": "tokens",
+        "level": 3,
+        "mono": true,
+        "prompt": "InsertionSort für String[] a: Längere Texte sollen vorn stehen. Bau den Vergleich, bei dem a[j - 1] nach rechts rückt.",
+        "code": "String val = a[i];\nint j = i;\nwhile (j > 0 && /* hier */) {\n  a[j] = a[j - 1];\n  j--;\n}\na[j] = val;",
+        "tiles": ["a[j - 1].length()","<","val.length()",">","a[j - 1]","val"],
+        "answers": [["a[j - 1].length()","<","val.length()"],["val.length()",">","a[j - 1].length()"]],
+        "why": "Platz machen muss der Kürzere, also wenn a[j - 1] weniger Zeichen hat als val. Die Texte selbst kann man mit < gar nicht vergleichen, ihre Längen schon.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 15"
+      },
+      {
+        "id": "java-11/pivot-place",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "prompt": "QuickSort, aufsteigend, Pivot ist das linke Element. An welchem Index steht das Pivot nach dem Aufteilen?",
+        "code": "int[] a = {5, 8, 2, 9, 1, 7};",
+        "answer": "2",
+        "accept": ["a[2]","Index 2","zwei"],
+        "why": "Links vom Pivot 5 landen alle kleineren Werte, das sind 2 und 1. Zwei Fächer davor sind belegt, also steht die 5 in Fach 2 und bleibt dort.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      },
+      {
+        "id": "java-11/early-finish",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Wie oft läuft die äußere Schleife bei a = {2, 1, 3, 4, 5}?",
+        "code": "for (int i = 0; i < a.length - 1; i++) {\n  boolean fertig = true;\n  for (int j = a.length - 1; j > i; j--) {\n    if (a[j - 1] > a[j]) {\n      swap(a, j - 1, j);\n      fertig = false;\n    }\n  }\n  if (fertig) { break; }\n}",
+        "options": ["1-mal","2-mal","4-mal","5-mal"],
+        "correct": 1,
+        "notes": [
+          "Nach dem Tausch weiß das Programm noch nicht, dass alles stimmt.",
+          "Einmal tauschen, einmal kontrollieren.",
+          "So oft läuft sie ohne break.",
+          "Mehr als length - 1 gibt es nie."
+        ],
+        "why": "Im ersten Durchgang tauschen 2 und 1, also bleibt fertig false. Erst der zweite Durchgang findet nichts mehr und bricht ab.",
+        "source": "Übung 12: Suchen und Sortieren II"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+/* ---------- Schreibtisch ---------- */
+#desk { overflow: auto; background: var(--desk); }
+#desk::before { content: ''; position: fixed; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at 12% 22%, rgba(120, 226, 214, .5), rgba(80, 200, 196, .2) 26%, transparent 48%), radial-gradient(circle at 34% 40%, transparent 30%, rgba(4, 40, 48, .55));
+  transition: opacity .8s; }
+#desk::after { content: ''; position: fixed; inset: 0; pointer-events: none; opacity: 0; transition: opacity 1s;
+  background: radial-gradient(circle at 12% 20%, #ffeeb0, rgba(150, 236, 214, .62) 26%, rgba(40, 150, 150, .4) 58%, rgba(20, 120, 124, .3)); }
+.lit #desk::after { opacity: 1; }
+.top { position: relative; z-index: 1; min-height: 100%; display: grid; gap: 12px 22px; padding: 74px 32px 0;
+  grid-template-columns: minmax(280px, 1.2fr) repeat(3, 1fr) minmax(150px, .72fr);
+  grid-template-rows: minmax(210px, 1fr) minmax(210px, 1fr) auto;
+  grid-template-areas: 'note staat informatik mathe jar' 'note java verwaltung polizei phone' 'drawer drawer drawer drawer drawer'; }
+.thing { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 0; min-height: 0; transform: rotate(var(--r, 0deg)); transition: transform .45s var(--spring); }
+.thing > svg { flex: 0 1 auto; width: min(100%, 290px); aspect-ratio: 200 / 160; min-height: 0; filter: drop-shadow(0 10px 7px rgba(3, 35, 42, .42)); overflow: visible; }
+.thing:hover, .thing:focus-visible { transform: rotate(calc(var(--r, 0deg) * -.6)) translateY(-8px) scale(1.04); }
+.thing .meta { color: #fff; font-size: 15px; font-weight: 700; text-align: center; }
+.thing .flag { white-space: nowrap; position: absolute; top: 2px; right: 2%; padding: 5px 11px; background: var(--lamp); color: var(--ink); font-weight: 700; font-size: 14px; border-radius: 4px 14px 14px 4px; transform: rotate(5deg); z-index: 1; }
+
+.notecol { grid-area: note; display: flex; flex-direction: column; min-width: 0; justify-content: center; padding-bottom: 12px; }
+.lamp { position: relative; display: flex; align-items: center; gap: 12px; margin-bottom: -10px; z-index: 0; color: #fff; text-align: left; align-self: flex-start; }
+.lamp svg { width: 124px; flex: none; }
+.lamp > span { padding-bottom: 14px; line-height: 1.25; }
+.lamp b { display: block; font: 400 30px/1 var(--display); }
+.lamp .glow { opacity: .2; transition: opacity .6s; }
+.lit .lamp .glow { opacity: 1; }
+.lit .lamp, .lit .brand { color: var(--ink); }
+.note { position: relative; background: var(--pink); padding: 34px 24px 24px; transform: rotate(-1.6deg); box-shadow: 0 16px 18px -8px rgba(3, 35, 42, .5); border-bottom-right-radius: 44px 14px; }
+.note h1 { font-size: clamp(28px, 2.6vw, 38px); margin: 2px 0 12px; }
+.note li button { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 10px; width: 100%; padding: 10px 0; text-align: left; border-bottom: 2px dotted rgba(20, 39, 44, .35); line-height: 1.25; }
+.note li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.note li small { display: block; font-size: 15px; }
+.tick { width: 28px; height: 28px; border: 2.5px solid var(--ink); border-radius: 46% 54% 50% 50%; display: grid; place-items: center; }
+.tick path { stroke-dasharray: 30; stroke-dashoffset: 30; transition: stroke-dashoffset .5s .2s; }
+.done > button .tick path { stroke-dashoffset: 0; }
+.done > button b { text-decoration: line-through; }
+.note .btn { width: 100%; margin-top: 18px; }
+
+.drawer { grid-area: drawer; position: relative; display: flex; align-items: center; justify-content: center; gap: 18px; height: 70px; margin: 0 -32px; background: #0a565d; border-top: 5px solid #07424a; color: #fff; font-weight: 700; transition: height .35s var(--spring); }
+.drawer:hover { height: 78px; }
+.drawer i { width: 96px; height: 15px; border-radius: 0 0 12px 12px; background: var(--lamp); box-shadow: 0 5px 0 rgba(3, 35, 42, .45); }
+
+#walker, #crawler { position: absolute; left: 0; top: 0; width: 46px; height: 56px; margin: -28px 0 0 -23px; z-index: 6; pointer-events: none; filter: drop-shadow(0 5px 3px rgba(3, 30, 36, .4)); }
+#walker { pointer-events: auto; cursor: pointer; }
+.legs line { transform-box: fill-box; transform-origin: center; }
+.walking .legs line { animation: leg .16s infinite alternate linear; }
+.walking .legs line:nth-child(even) { animation-direction: alternate-reverse; }
+@keyframes leg { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+.speech { position: absolute; z-index: 7; max-width: 220px; padding: 8px 13px; border-radius: 16px 16px 16px 3px; background: #fff; font-weight: 700; font-size: 15px; line-height: 1.25; box-shadow: 0 6px 14px rgba(3, 35, 42, .3); animation: pop .35s var(--spring); pointer-events: none; }
+@keyframes pop { from { transform: scale(.4); } }
+
+.steam path { animation: steam 3.4s infinite ease-in-out; }
+.steam path:nth-child(2) { animation-delay: -1.4s; }
+@keyframes steam { 0%, 100% { transform: translateY(3px); opacity: .25; } 50% { transform: translateY(-5px) skewX(6deg); opacity: .85; } }
+.led { animation: led 1.6s infinite steps(2, jump-none); }
+.led:nth-of-type(even) { animation-delay: -.8s; }
+@keyframes led { from { opacity: .25; } to { opacity: 1; } }
+.jarbug { animation: jarbug 5s infinite ease-in-out; transform-box: fill-box; transform-origin: center; }
+.jarbug:nth-of-type(2) { animation-duration: 6.4s; animation-delay: -3s; }
+.jarbug:nth-of-type(3) { animation-duration: 7.5s; animation-delay: -1s; }
+@keyframes jarbug { 0%, 100% { translate: 0 0; rotate: 0deg; } 25% { translate: 13px -9px; rotate: 50deg; } 50% { translate: -4px -16px; rotate: -30deg; } 75% { translate: -13px -4px; rotate: -100deg; } }
+
+.install { display: block; width: 100%; min-height: 44px; margin-top: 6px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }

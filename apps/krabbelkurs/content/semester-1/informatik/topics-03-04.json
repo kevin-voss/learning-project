@@ -1,0 +1,845 @@
+{
+  "topics": {
+    "informatik-03": [
+      {
+        "id": "informatik-03/leitet-oder-nicht",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Leitet dieser Transistor?",
+        "bins": [
+          "L (leitet)",
+          "NL (leitet nicht)"
+        ],
+        "items": [
+          [
+            "PMOS, am Gate liegt 0",
+            0
+          ],
+          [
+            "PMOS, am Gate liegt 1",
+            1
+          ],
+          [
+            "NMOS, am Gate liegt 1",
+            0
+          ],
+          [
+            "NMOS, am Gate liegt 0",
+            1
+          ]
+        ],
+        "why": "NMOS leitet bei 1, PMOS genau andersherum bei 0. Der kleine Kreis am Gate des PMOS erinnert dich an das Umdrehen.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/bausteine",
+        "type": "match",
+        "level": 1,
+        "prompt": "Was macht welcher Baustein?",
+        "pairs": [
+          [
+            "Encoder",
+            "macht aus der aktiven Leitung eine kurze Nummer"
+          ],
+          [
+            "Multiplexer",
+            "wählt einen von mehreren Eingängen aus"
+          ],
+          [
+            "Halbaddierer",
+            "addiert zwei Bits"
+          ],
+          [
+            "Pull-up-Netz",
+            "verbindet den Ausgang mit +5 V"
+          ]
+        ],
+        "why": "Encoder: viele Leitungen rein, kurzer Code raus. Multiplexer: eine Weiche. Halbaddierer: Summe und Übertrag. Pull-up: zieht den Ausgang auf 1.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/halbaddierer-uebertrag",
+        "type": "circuit",
+        "level": 1,
+        "prompt": "Bring den Halbaddierer dazu, einen Übertrag zu melden: s = 0 und ü = 1.",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "gates": [
+          {
+            "id": "g1",
+            "op": "xor",
+            "in": [
+              "a",
+              "b"
+            ]
+          },
+          {
+            "id": "g2",
+            "op": "and",
+            "in": [
+              "a",
+              "b"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "s",
+            "from": "g1"
+          },
+          {
+            "label": "ü",
+            "from": "g2"
+          }
+        ],
+        "goal": {
+          "s": 0,
+          "ü": 1
+        },
+        "why": "1 + 1 = 2, und 2 ist binär 10. Die 0 ist die Summe s, die 1 wandert als Übertrag ü in die nächste Stelle.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/summenbit-tabelle",
+        "type": "truth",
+        "level": 1,
+        "prompt": "Fülle die Tabelle für das Summenbit des Halbaddierers aus: s = A ⊕ B.",
+        "vars": [
+          "A",
+          "B"
+        ],
+        "formula": "A ⊕ B",
+        "why": "XOR ist 1, wenn die Eingänge verschieden sind. 1 + 1 ergibt an der Einerstelle 0, deshalb steht in der letzten Zeile eine 0.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/uebertrag-ist-xor",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "Beim Halbaddierer liefert das XOR-Gatter den Übertrag ü und das UND-Gatter die Summe s.",
+        "why": "Es ist genau andersherum: s = a ⊕ b und ü = a ∧ b. Einen Übertrag gibt es nur, wenn beide Bits 1 sind.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/encoder-zuordnung",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Ein 4-zu-2-Encoder: Welcher Code kommt heraus, wenn nur diese Leitung 1 ist?",
+        "pairs": [
+          [
+            "I0",
+            "A1 A0 = 0 0"
+          ],
+          [
+            "I1",
+            "A1 A0 = 0 1"
+          ],
+          [
+            "I2",
+            "A1 A0 = 1 0"
+          ],
+          [
+            "I3",
+            "A1 A0 = 1 1"
+          ]
+        ],
+        "why": "Der Encoder schreibt die Nummer der aktiven Leitung binär auf. A1 zählt 2, A0 zählt 1, also wird I2 zu 1 0.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/cmos-nand-pruefen",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Prüfe Punkt für Punkt und entscheide dann über den Ausgang z.",
+        "case": "CMOS-NAND mit x = 1 und y = 0. Oben liegen zwei PMOS parallel an +5 V, unten zwei NMOS in Reihe an Masse. z ist nur dann 0, wenn alle drei Punkte stimmen.",
+        "criteria": [
+          "Der NMOS an x leitet",
+          "Der NMOS an y leitet",
+          "Beide PMOS sperren"
+        ],
+        "answer": [
+          true,
+          false,
+          false
+        ],
+        "stamps": [
+          "z = 0",
+          "z = 1"
+        ],
+        "why": "Der NMOS an y sperrt, weil sein Gate 0 ist. Damit ist die Reihe zur Masse unterbrochen. Der PMOS an y leitet und zieht z auf 1.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/multiplexer-schalten",
+        "type": "circuit",
+        "level": 2,
+        "prompt": "Das ist ein 2-zu-1-Multiplexer. Stelle ihn so ein, dass am Ausgang z eine 1 ankommt.",
+        "inputs": [
+          "x",
+          "y",
+          "s"
+        ],
+        "gates": [
+          {
+            "id": "ns",
+            "op": "not",
+            "in": [
+              "s"
+            ]
+          },
+          {
+            "id": "g1",
+            "op": "and",
+            "in": [
+              "x",
+              "ns"
+            ]
+          },
+          {
+            "id": "g2",
+            "op": "and",
+            "in": [
+              "y",
+              "s"
+            ]
+          },
+          {
+            "id": "g3",
+            "op": "or",
+            "in": [
+              "g1",
+              "g2"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "z",
+            "from": "g3"
+          }
+        ],
+        "goal": {
+          "z": 1
+        },
+        "why": "Bei s = 0 kommt x durch, bei s = 1 kommt y durch. Es reicht also eine 1 an dem Eingang, den s gerade auswählt.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/multiplexer-formel",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Baue die Formel des Multiplexers: s = 0 lässt x durch, s = 1 lässt y durch.",
+        "tiles": [
+          "(x ∧ ¬s)",
+          "(x ∧ s)",
+          "(y ∧ s)",
+          "(y ∧ ¬s)",
+          "∨",
+          "∧"
+        ],
+        "answers": [
+          [
+            "(x ∧ ¬s)",
+            "∨",
+            "(y ∧ s)"
+          ],
+          [
+            "(y ∧ s)",
+            "∨",
+            "(x ∧ ¬s)"
+          ]
+        ],
+        "why": "x darf nur bei s = 0 durch, also steht ¬s dabei. y darf nur bei s = 1 durch. Das ODER führt beide Wege am Ausgang zusammen.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/encoder-zeile-falsch",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Tabelle eines 4-zu-2-Encoders: links die aktive Leitung, rechts A1 A0. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          [
+            "I0 → 0 0",
+            "I0 → 0 1",
+            "I0 → 1 1"
+          ],
+          [
+            "I1 → 1 0",
+            "I1 → 0 0",
+            "I1 → 0 1"
+          ],
+          [
+            "I2 → 1 0",
+            "I2 → 0 1",
+            "I2 → 1 1"
+          ],
+          [
+            "I3 → 1 1",
+            "I3 → 1 0",
+            "I3 → 0 0"
+          ]
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "I1 hat die Nummer 1, binär 0 1. A1 ist die Zweierstelle und steht links. Wer A1 und A0 vertauscht, landet bei der falschen Türklingel.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/multiplexer-folge",
+        "type": "input",
+        "level": 2,
+        "prompt": "Ein Multiplexer lässt bei s = 0 den Eingang x durch, bei s = 1 den Eingang y. Welche fünf Bits kommen an z heraus?",
+        "mono": true,
+        "answer": "1 0 1 0 0",
+        "accept": [
+          "1, 0, 1, 0, 0",
+          "1,0,1,0,0",
+          "1 → 0 → 1 → 0 → 0",
+          "1→0→1→0→0",
+          "1 -> 0 -> 1 -> 0 -> 0",
+          "1->0->1->0->0",
+          "1 - 0 - 1 - 0 - 0",
+          "1; 0; 1; 0; 0",
+          "1 und 0 und 1 und 0 und 0",
+          "[1, 0, 1, 0, 0]",
+          "[1,0,1,0,0]",
+          "[1 0 1 0 0]",
+          "10100"
+        ],
+        "code": "x: 1 1 0 0 1\ny: 0 0 1 1 0\ns: 0 1 1 0 1",
+        "why": "Geh Spalte für Spalte vor: s sagt dir, in welche Zeile du schauen musst. s = 0: Bit aus x, s = 1: Bit aus y. Das gibt 1 0 1 0 0.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/welches-cmos-gatter",
+        "type": "choice",
+        "level": 3,
+        "prompt": "In einer CMOS-Schaltung liegen oben zwei PMOS in Reihe und unten zwei NMOS parallel. Welches Gatter ist das?",
+        "correct": 3,
+        "options": [
+          "NAND",
+          "UND",
+          "ODER",
+          "NOR"
+        ],
+        "notes": [
+          "Beim NAND ist es umgekehrt: PMOS parallel, NMOS in Reihe.",
+          "Ein UND braucht in CMOS ein NAND mit einem Inverter dahinter.",
+          "Bei 0 und 0 leiten beide PMOS, z wäre 1. ODER müsste hier 0 liefern.",
+          "Richtig: z ist nur bei 0 und 0 gleich 1."
+        ],
+        "why": "Unten reicht ein leitender NMOS, um z auf 0 zu ziehen, also schon eine einzige 1 am Eingang. Nur bei 0 und 0 leiten beide PMOS und z wird 1. Das ist NOR.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/multiplexer-tabelle",
+        "type": "truth",
+        "level": 3,
+        "prompt": "Fülle die Tabelle dieses Multiplexers aus. C ist die Auswahlleitung.",
+        "vars": [
+          "A",
+          "B",
+          "C"
+        ],
+        "formula": "(A ∧ ¬C) ∨ (B ∧ C)",
+        "why": "Bei C = 0 schreibst du A ab, bei C = 1 schreibst du B ab. Mehr macht ein Multiplexer nicht.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      },
+      {
+        "id": "informatik-03/halbaddierer-aus-nand",
+        "type": "circuit",
+        "level": 3,
+        "prompt": "Ein Halbaddierer nur aus NAND-Gattern. Bring ihn auf s = 1 und ü = 0.",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "gates": [
+          {
+            "id": "g1",
+            "op": "nand",
+            "in": [
+              "a",
+              "b"
+            ]
+          },
+          {
+            "id": "g2",
+            "op": "nand",
+            "in": [
+              "a",
+              "g1"
+            ]
+          },
+          {
+            "id": "g3",
+            "op": "nand",
+            "in": [
+              "b",
+              "g1"
+            ]
+          },
+          {
+            "id": "g4",
+            "op": "nand",
+            "in": [
+              "g2",
+              "g3"
+            ]
+          },
+          {
+            "id": "g5",
+            "op": "nand",
+            "in": [
+              "g1",
+              "g1"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "s",
+            "from": "g4"
+          },
+          {
+            "label": "ü",
+            "from": "g5"
+          }
+        ],
+        "goal": {
+          "s": 1,
+          "ü": 0
+        },
+        "why": "Auch aus NAND gebaut gilt: s = a ⊕ b und ü = a ∧ b. Summe 1 ohne Übertrag gibt es, wenn genau ein Eingang 1 ist.",
+        "source": "Übung 03: Schaltnetze (CMOS, Encoder, Multiplexer, Halbaddierer)"
+      }
+    ],
+    "informatik-04": [
+      {
+        "id": "informatik-04/netz-oder-werk",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Hat der Baustein ein Gedächtnis? Dann ist er ein Schaltwerk.",
+        "bins": [
+          "Schaltnetz",
+          "Schaltwerk"
+        ],
+        "items": [
+          [
+            "Decoder",
+            0
+          ],
+          [
+            "RS-Flipflop",
+            1
+          ],
+          [
+            "Multiplexer",
+            0
+          ],
+          [
+            "D-Flipflop",
+            1
+          ],
+          [
+            "Halbaddierer",
+            0
+          ],
+          [
+            "Demultiplexer",
+            0
+          ]
+        ],
+        "why": "Flipflops merken sich ein Bit, also sind sie Schaltwerke. Alle anderen hier kennen nur die Eingänge von jetzt.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/rs-vier-faelle",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "RS-Flipflop aus NOR-Gattern: Was passiert bei welcher Eingabe?",
+        "pairs": [
+          [
+            "S = 1, R = 0",
+            "setzen: Q wird 1"
+          ],
+          [
+            "S = 0, R = 1",
+            "zurücksetzen: Q wird 0"
+          ],
+          [
+            "S = 0, R = 0",
+            "speichern: Q bleibt"
+          ],
+          [
+            "S = 1, R = 1",
+            "verboten"
+          ]
+        ],
+        "why": "S steht für Set, R für Reset. Drückst du nichts, bleibt der alte Wert. Beides gleichzeitig ist verboten.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/pegel-kurz",
+        "type": "wave",
+        "level": 1,
+        "prompt": "Taktpegelgesteuertes D-Flipflop, Q startet bei 0. Zeichne den Verlauf von Q.",
+        "clock": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "data": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "kind": "level",
+        "start": 0,
+        "why": "Solange der Takt 1 ist, folgt Q dem Eingang D. Ist der Takt 0, behält Q seinen Wert, egal was D treibt.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/decoder-110",
+        "type": "input",
+        "level": 1,
+        "prompt": "Ein 3-zu-8-Decoder bekommt A2 A1 A0 = 1 1 0. Welcher Ausgang ist 1?",
+        "answer": "Y6",
+        "accept": [
+          "6",
+          "Y 6",
+          "Y6 = 1",
+          "Ausgang 6",
+          "Ausgang Y6"
+        ],
+        "why": "Lies 110 als Binärzahl: 4 + 2 + 0 = 6. Also ist genau Y6 gleich 1, die anderen sieben Ausgänge sind 0.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/demux-beide-ausgaenge",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "Ein 1-zu-2-Demultiplexer mit D = 1 und S = 1 gibt an Y0 und Y1 eine 1 aus.",
+        "why": "S = 1 schickt D nur an Y1, Y0 bleibt 0. Ein Demultiplexer wirft den Brief in genau einen Briefkasten.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/takt-null",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Ein taktpegelgesteuertes D-Flipflop übernimmt bei CLK = 1. Was macht es, wenn CLK = 0 ist und D sich ändert?",
+        "correct": 0,
+        "options": [
+          "Q behält seinen alten Wert.",
+          "Q folgt sofort D.",
+          "Q wird immer 0.",
+          "Q wird zum Gegenteil von D."
+        ],
+        "notes": [
+          "Richtig: Bei CLK = 0 wird gespeichert.",
+          "Das passiert nur bei CLK = 1.",
+          "CLK = 0 löscht nichts. Es wird nur nichts Neues übernommen.",
+          "Das Gegenteil von Q steht an Q̄, mit D hat das nichts zu tun."
+        ],
+        "why": "Der Takt ist die Türklinke: Bei CLK = 0 ist zu, und Änderungen an D kommen nicht durch.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/pegel-lang",
+        "type": "wave",
+        "level": 2,
+        "prompt": "Taktpegelgesteuertes D-Flipflop, diesmal startet Q bei 1. Zeichne den Verlauf von Q.",
+        "clock": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "data": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "kind": "level",
+        "start": 1,
+        "why": "Geh von links nach rechts: Takt 1 heißt D abschreiben, Takt 0 heißt den vorigen Wert von Q abschreiben.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/flanke-einfach",
+        "type": "wave",
+        "level": 2,
+        "prompt": "Jetzt mit steigender Taktflanke: Q übernimmt D nur, wenn der Takt von 0 auf 1 springt. Q startet bei 0.",
+        "clock": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "data": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "kind": "edge",
+        "start": 0,
+        "why": "Such zuerst die Sprünge von 0 auf 1. Nur dort schaust du auf D, überall sonst bleibt Q gleich. Dass der Takt danach 1 bleibt, zählt nicht.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/rs-verlauf",
+        "type": "trace",
+        "level": 2,
+        "prompt": "Verfolge das RS-Flipflop Schritt für Schritt. Welchen Wert hat Q danach?",
+        "listing": [
+          "Start: Q = 0",
+          "für jeden Schritt t:",
+          "    wenn S = 1 und R = 0: Q = 1",
+          "    wenn S = 0 und R = 1: Q = 0",
+          "    wenn S = 0 und R = 0: Q bleibt"
+        ],
+        "line": 1,
+        "variable": "Q",
+        "first": "0",
+        "steps": [
+          "t = 1: S = 1, R = 0",
+          "t = 2: S = 0, R = 0",
+          "t = 3: S = 0, R = 1",
+          "t = 4: S = 0, R = 0",
+          "t = 5: S = 1, R = 0"
+        ],
+        "answer": [
+          "1",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        "why": "Setzen macht 1, Zurücksetzen macht 0. Bei S = R = 0 schreibst du einfach den Wert vom Schritt davor ab.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/demux-schalten",
+        "type": "circuit",
+        "level": 2,
+        "prompt": "Schick das Signal D durch diesen Demultiplexer zum Ausgang Y1.",
+        "inputs": [
+          "D",
+          "S"
+        ],
+        "gates": [
+          {
+            "id": "ns",
+            "op": "not",
+            "in": [
+              "S"
+            ]
+          },
+          {
+            "id": "g0",
+            "op": "and",
+            "in": [
+              "D",
+              "ns"
+            ]
+          },
+          {
+            "id": "g1",
+            "op": "and",
+            "in": [
+              "D",
+              "S"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Y0",
+            "from": "g0"
+          },
+          {
+            "label": "Y1",
+            "from": "g1"
+          }
+        ],
+        "goal": {
+          "Y0": 0,
+          "Y1": 1
+        },
+        "why": "Y1 = D ∧ S. Du brauchst also ein Signal (D = 1) und die richtige Richtung (S = 1).",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/rs-tabelle-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Tabelle eines RS-Flipflops aus NOR-Gattern. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          [
+            "S = 0, R = 0: Q bleibt gleich",
+            "S = 0, R = 0: Q wird 0",
+            "S = 0, R = 0: verboten"
+          ],
+          [
+            "S = 0, R = 1: Q wird 1",
+            "S = 0, R = 1: Q bleibt gleich",
+            "S = 0, R = 1: Q wird 0"
+          ],
+          [
+            "S = 1, R = 0: Q wird 1",
+            "S = 1, R = 0: Q wird 0",
+            "S = 1, R = 0: Q bleibt gleich"
+          ],
+          [
+            "S = 1, R = 1: verboten",
+            "S = 1, R = 1: Q wird 1",
+            "S = 1, R = 1: Q bleibt gleich"
+          ]
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "R steht für Reset. R = 1 setzt Q auf 0 zurück, nicht auf 1.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/rs-tabelle-klausur",
+        "type": "input",
+        "level": 3,
+        "prompt": "Welche Werte stehen in der letzten Spalte dieses RS-Flipflops? Schreib die sechs Bits von oben nach unten auf.",
+        "mono": true,
+        "answer": "1 1 0 0 1 0",
+        "accept": [
+          "1, 1, 0, 0, 1, 0",
+          "1,1,0,0,1,0",
+          "1 → 1 → 0 → 0 → 1 → 0",
+          "1→1→0→0→1→0",
+          "1 -> 1 -> 0 -> 0 -> 1 -> 0",
+          "1->1->0->0->1->0",
+          "1 - 1 - 0 - 0 - 1 - 0",
+          "1; 1; 0; 0; 1; 0",
+          "1 und 1 und 0 und 0 und 1 und 0",
+          "[1, 1, 0, 0, 1, 0]",
+          "[1,1,0,0,1,0]",
+          "[1 1 0 0 1 0]",
+          "110010"
+        ],
+        "code": "S R Q(alt) | Q(neu)\n1 0 0      | ?\n0 0 1      | ?\n0 1 1      | ?\n0 0 0      | ?\n1 0 1      | ?\n0 1 0      | ?",
+        "why": "S = 1 gibt immer 1, R = 1 gibt immer 0. Nur bei S = R = 0 musst du auf Q(alt) schauen und es übernehmen. Das gibt 1 1 0 0 1 0.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/decoder-y5",
+        "type": "circuit",
+        "level": 3,
+        "prompt": "Das ist ein Ausschnitt aus einem 3-zu-8-Decoder. Schalte Y5 ein.",
+        "inputs": [
+          "A2",
+          "A1",
+          "A0"
+        ],
+        "gates": [
+          {
+            "id": "n1",
+            "op": "not",
+            "in": [
+              "A1"
+            ]
+          },
+          {
+            "id": "g1",
+            "op": "and",
+            "in": [
+              "A2",
+              "n1"
+            ]
+          },
+          {
+            "id": "g2",
+            "op": "and",
+            "in": [
+              "g1",
+              "A0"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Y5",
+            "from": "g2"
+          }
+        ],
+        "goal": {
+          "Y5": 1
+        },
+        "why": "Der Decoder liest A2 A1 A0 als Binärzahl. 5 = 4 + 0 + 1, also 1 0 1. Das NICHT-Gatter sitzt genau an der Stelle mit der 0.",
+        "source": "Übung 04: Schaltwerke"
+      },
+      {
+        "id": "informatik-04/flanke-falle",
+        "type": "wave",
+        "level": 3,
+        "prompt": "D-Flipflop mit steigender Taktflanke, Q startet bei 1. Lass dich vom Zappeln an D nicht ablenken.",
+        "clock": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "data": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "kind": "edge",
+        "start": 1,
+        "why": "Es gibt nur zwei steigende Flanken, bei t = 1 und bei t = 5. Nur dort zählt D: erst 0, dann 1. Alles andere ist Theaterdonner.",
+        "source": "Übung 04: Schaltwerke"
+      }
+    ]
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "topics": {
+    "verwaltung-01": [
+      {
+        "id": "verwaltung-01/bindung-an-recht",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Die Verwaltung ist an Gesetz und Recht gebunden.",
+        "truth": true,
+        "why": "Art. 20 Abs. 3 GG bindet die vollziehende Gewalt an Gesetz und Recht. Das gilt auch am Freitag um 14:59 Uhr.",
+        "source": "Art. 20 Abs. 3 GG; Training Verwaltungshandeln, Block 3"
+      },
+      {
+        "id": "verwaltung-01/foederalistischer-bundesstaat",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Wann nennt man einen Bundesstaat föderalistisch?",
+        "options": [
+          "Wenn der Bund möglichst alle Aufgaben selbst übernimmt",
+          "Wenn die Länder möglichst viele Zuständigkeiten behalten",
+          "Wenn die Gemeinden eigene Staaten im Staat bilden",
+          "Wenn es nur ein Parlament für das ganze Land gibt"
+        ],
+        "correct": 1,
+        "notes": [
+          "Das wäre das Gegenteil: ein starker Zentralstaat.",
+          "Genau. Der Anteil der Länder an den Zuständigkeiten ist hoch.",
+          "Gemeinden haben Selbstverwaltung, sind aber keine Staaten.",
+          "Im Bundesstaat haben auch die Länder eigene Parlamente."
+        ],
+        "why": "Bund und Länder haben eigene staatliche Zuständigkeiten. Behalten die Länder möglichst viele davon, spricht die Vorlesung von einem föderalistischen Bundesstaat.",
+        "source": "Altklausur 2025, Aufgabe 2; Art. 20 Abs. 1, Art. 30 GG"
+      },
+      {
+        "id": "verwaltung-01/handlungsformen",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welche Handlungsform macht was? Verbinde.",
+        "pairs": [
+          [
+            "Satzung",
+            "regelt eigene Belange"
+          ],
+          [
+            "Rechtsverordnung",
+            "Exekutive regelt allgemein"
+          ],
+          [
+            "Weisung",
+            "Anordnung nach innen"
+          ],
+          [
+            "Verwaltungsakt",
+            "Einzelfall nach außen"
+          ]
+        ],
+        "why": "Satzung und Verordnung gelten allgemein, der Verwaltungsakt regelt einen Einzelfall. Die Weisung bleibt im Haus.",
+        "source": "Altklausur 2025, Aufgaben 11 und 13; § 35 Satz 1 VwVfG"
+      },
+      {
+        "id": "verwaltung-01/exogen-oder-endogen",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Kommt das Ziel von außen oder aus der Verwaltung selbst?",
+        "bins": [
+          "Exogen (von außen)",
+          "Endogen (von innen)"
+        ],
+        "items": [
+          [
+            "Ein Bundesgesetz verlangt digitale Anträge",
+            0
+          ],
+          [
+            "Das Amt setzt sich selbst fünf Tage als Bearbeitungszeit",
+            1
+          ],
+          [
+            "Die Gemeindevertretung beschließt ein neues Freibad",
+            0
+          ],
+          [
+            "Die Abteilung will von sich aus weniger Papier verbrauchen",
+            1
+          ],
+          [
+            "Eine Verordnung des Landes schreibt Kontrollen vor",
+            0
+          ],
+          [
+            "Die Amtsleitung plant eine eigene Schulung",
+            1
+          ]
+        ],
+        "why": "Exogene Ziele geben Gesetze, Verordnungen, Satzungen und Beschlüsse vor. Die Verwaltung übersetzt sie in eigene, endogene Aufgaben.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 1"
+      },
+      {
+        "id": "verwaltung-01/grundbegriffe",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welche Erklärung gehört zu welchem Begriff?",
+        "pairs": [
+          [
+            "Subsidiarität",
+            "Die kleinste passende Ebene übernimmt die Aufgabe"
+          ],
+          [
+            "Daseinsvorsorge",
+            "Grundlegende Leistungen und Infrastruktur für die Bevölkerung"
+          ],
+          [
+            "Gemeinwohl",
+            "Bearbeitung gesellschaftlicher Probleme"
+          ],
+          [
+            "Nonprofit-Organisation",
+            "Arbeitet ohne Absicht, Gewinn zu erzielen"
+          ]
+        ],
+        "why": "Alle vier Definitionen folgen der Vorlesung. Subsidiarität ordnet Aufgaben möglichst weit unten ein, nicht automatisch beim Bund.",
+        "source": "Altklausur 2025, Aufgabe 13, Blöcke 1, 2, 10 und 11"
+      },
+      {
+        "id": "verwaltung-01/weisung-ohne-aussenwirkung",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Eine Weisung an die nachgeordnete Behörde verpflichtet unmittelbar auch alle Bürger.",
+        "truth": false,
+        "why": "Eine Weisung bindet nur innerhalb der Verwaltung. Wirkung für die Allgemeinheit hat sie nicht.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 8; Training Verwaltungshandeln, Block 1"
+      },
+      {
+        "id": "verwaltung-01/vollzug-der-bundesgesetze",
+        "type": "book",
+        "level": 2,
+        "prompt": "Wer führt die Bundesgesetze aus? Schlag den Artikel mit der Grundregel auf.",
+        "book": "gg",
+        "answer": 83,
+        "why": "Nach Art. 83 GG führen die Länder die Bundesgesetze als eigene Angelegenheit aus, soweit das Grundgesetz nichts anderes sagt.",
+        "source": "Art. 83 GG; Training Verwaltungshandeln, Block 3"
+      },
+      {
+        "id": "verwaltung-01/art-83-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere drei Wörter: wer handelt, was ausgeführt wird und wessen Angelegenheit das ist.",
+        "law": "Art. 83 GG",
+        "text": "Die {Länder|Wer} führen die {Bundesgesetze|Was} als {eigene|Wessen} Angelegenheit aus, soweit dieses Grundgesetz nichts anderes bestimmt oder zuläßt.",
+        "why": "Der Bund macht das Gesetz, die Länder führen es in der Regel als eigene Angelegenheit aus. Typischer Fehler: Bundesgesetz gleich Bundesbehörde.",
+        "source": "Art. 83 GG"
+      },
+      {
+        "id": "verwaltung-01/selbstverwaltung-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Im Satz zur kommunalen Selbstverwaltung ist ein Wort falsch. Finde und ersetze es.",
+        "parts": [
+          "Den ",
+          [
+            "Gemeinden",
+            "Gerichten",
+            "Ministerien"
+          ],
+          " muß das Recht gewährleistet sein, alle Angelegenheiten der ",
+          [
+            "örtlichen",
+            "globalen",
+            "privaten"
+          ],
+          " Gemeinschaft im Rahmen der ",
+          [
+            "Wünsche",
+            "Gesetze",
+            "Protokolle"
+          ],
+          " in eigener ",
+          [
+            "Verantwortung",
+            "Währung",
+            "Sprache"
+          ],
+          " zu regeln."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "Art. 28 Abs. 2 Satz 1 GG: im Rahmen der Gesetze. Selbstverwaltung heißt eigene Verantwortung, nicht rechtsfreier Raum.",
+        "source": "Art. 28 Abs. 2 Satz 1 GG"
+      },
+      {
+        "id": "verwaltung-01/politik-und-verwaltung",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Die Gemeindevertretung beschließt ein öffentliches WC, die Verwaltung plant, baut und betreibt es. Was zeigt das Beispiel?",
+        "options": [
+          "Die strikte Trennung von Politik und Verwaltung",
+          "Das Monopol auf legitime Gewalt",
+          "Das Komplementärverhältnis von Politik und Verwaltung",
+          "Die Gewinnorientierung der Verwaltung"
+        ],
+        "correct": 2,
+        "notes": [
+          "Im Beispiel greifen beide gerade ineinander.",
+          "Um Gewalt geht es hier nicht, höchstens um Klopapier.",
+          "Genau. Beide ergänzen sich und brauchen einander.",
+          "Ziel ist Bedarfsdeckung, nicht Gewinn."
+        ],
+        "why": "Politik und Verwaltung ergänzen sich. Ohne Beschluss fehlt der Auftrag, ohne Verwaltung bleibt der Beschluss Papier.",
+        "source": "Altklausur 2025, Aufgabe 5"
+      },
+      {
+        "id": "verwaltung-01/doppelbindung-erklaeren",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Erkläre laut: Was bedeutet es, dass sich der Staat in einer Doppelbindungssituation befindet?",
+        "seconds": 60,
+        "points": [
+          "Der Staat steht an der Spitze und hat das Monopol auf legitime Gewalt",
+          "Zugleich lässt er Verwaltungsmacht unter seiner Kontrolle zu, um Probleme zu lösen",
+          "Die Politik braucht die Verwaltung zur Umsetzung",
+          "Die Verwaltung braucht die Politik, die ihr Ressourcen bereitstellt"
+        ],
+        "why": "Beide Seiten gehören in die Antwort: Macht halten und zugleich Macht zulassen und kontrollieren. Wer nur das Gewaltmonopol nennt, verschenkt die Hälfte.",
+        "source": "Altklausur 2025, Aufgabe 4; Training Verwaltungshandeln, Aufgabe 4"
+      },
+      {
+        "id": "verwaltung-01/satzung-rasenmaehen",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Prüfe Punkt für Punkt: Kann die Gemeinde das so durch Satzung regeln?",
+        "case": "Die hessische Gemeinde Kleinbach beschließt eine Satzung: Ab sofort ist Rasenmähen am Samstag in ganz Hessen verboten. Die Satzung wird ordentlich ausgefertigt und öffentlich bekannt gemacht.",
+        "criteria": [
+          "Eine Gemeinde hat die Satzung beschlossen",
+          "Es geht nur um Angelegenheiten der örtlichen Gemeinschaft",
+          "Die Satzung wurde ausgefertigt und öffentlich bekannt gemacht"
+        ],
+        "answer": [
+          true,
+          false,
+          true
+        ],
+        "stamps": [
+          "GEHT",
+          "GEHT NICHT"
+        ],
+        "why": "Gemeinden regeln durch Satzung nur Angelegenheiten der örtlichen Gemeinschaft. Ganz Hessen ist für Kleinbach ein bisschen viel Ort.",
+        "source": "Art. 28 Abs. 2 Satz 1 GG; § 5 Abs. 1 und 3 HGO; Training Verwaltungshandeln, Aufgabe 11"
+      },
+      {
+        "id": "verwaltung-01/vom-gesetz-zur-leistung",
+        "type": "order",
+        "level": 3,
+        "prompt": "Wie wird aus einem Gesetz eine Verwaltungsleistung mit Wirkung? Bring die Schritte in Reihenfolge.",
+        "items": [
+          "Das Parlament beschließt ein Ziel im Gesetz",
+          "Die Behörde leitet daraus eigene Aufgaben ab",
+          "Beschäftigte erstellen die Leistung",
+          "Die Leistung wirkt in der Gesellschaft",
+          "Die Behörde prüft, ob das Ziel erreicht ist"
+        ],
+        "why": "Am Anfang steht das exogene Ziel, daraus werden endogene Aufgaben. Dann folgen Output, Outcome und die Frage nach der Zielerreichung.",
+        "source": "Altklausur 2025, Aufgaben 10 und 13, Block 1"
+      }
+    ],
+    "verwaltung-02": [
+      {
+        "id": "verwaltung-02/output-oder-outcome",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Ist das Output oder Outcome?",
+        "bins": [
+          "Output",
+          "Outcome"
+        ],
+        "items": [
+          [
+            "120 erstellte Bescheide",
+            0
+          ],
+          [
+            "Weniger Unfälle nach dem Umbau der Straße",
+            1
+          ],
+          [
+            "500 Meter gebauter Radweg",
+            0
+          ],
+          [
+            "Ratsuchende kennen die Hilfsangebote besser",
+            1
+          ],
+          [
+            "30 durchgeführte Beratungen",
+            0
+          ],
+          [
+            "Sinkende Unfallfolgekosten",
+            1
+          ],
+          [
+            "Ein Bescheid mit Rechenfehler",
+            0
+          ]
+        ],
+        "why": "Output ist die erstellte Leistung, Outcome ihre Wirkung. Auch ein falscher Bescheid ist Output. Der Ärger darüber wäre die Wirkung.",
+        "source": "Altklausur 2025, Aufgabe 10; Training Verwaltungshandeln, Aufgabe 10"
+      },
+      {
+        "id": "verwaltung-02/effektivitaet-falsch-erklaert",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Effektivität ist ein Maß für die Wirtschaftlichkeit.",
+        "truth": false,
+        "why": "Wirtschaftlichkeit gehört zur Effizienz. Effektivität beschreibt den Grad der Zielerreichung.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 9"
+      },
+      {
+        "id": "verwaltung-02/outcome-begriff",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Was ist mit Outcome gemeint?",
+        "options": [
+          "Die Menge der erstellten Leistungen",
+          "Das eingesetzte Personal und Geld",
+          "Die Reihenfolge der Bearbeitung",
+          "Die Wirkung einer Leistung"
+        ],
+        "correct": 3,
+        "notes": [
+          "Das ist der Output.",
+          "Das ist der Input.",
+          "Das ist Organisation, keine Wirkung.",
+          "Genau. Es zählt, was sich dadurch verändert."
+        ],
+        "why": "Outcome ist das Resultat, also die Wirkung. Merkhilfe: Output zählt man, Outcome merkt man.",
+        "source": "Altklausur 2025, Aufgabe 10"
+      },
+      {
+        "id": "verwaltung-02/kette-der-begriffe",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde jeden Begriff mit seiner Bedeutung.",
+        "pairs": [
+          [
+            "Input",
+            "eingesetzte Mittel"
+          ],
+          [
+            "Output",
+            "erstellte Leistung"
+          ],
+          [
+            "Outcome",
+            "erzielte Wirkung"
+          ],
+          [
+            "Effizienz",
+            "Ergebnis je Aufwand"
+          ]
+        ],
+        "why": "Mittel hinein, Leistung heraus, Wirkung draußen in der Welt. Effizienz setzt das Ergebnis ins Verhältnis zum Aufwand.",
+        "source": "Altklausur 2025, Aufgaben 10 und 13, Block 9"
+      },
+      {
+        "id": "verwaltung-02/verwaltung-oder-unternehmen",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Was ist typisch für eine Verwaltung, was für ein privates Unternehmen?",
+        "bins": [
+          "Verwaltung",
+          "Unternehmen"
+        ],
+        "items": [
+          [
+            "Ziel ist die Bedarfsdeckung",
+            0
+          ],
+          [
+            "Ziel ist der Gewinn",
+            1
+          ],
+          [
+            "Erfüllt öffentliche Aufgaben",
+            0
+          ],
+          [
+            "Will den Umsatz maximieren",
+            1
+          ],
+          [
+            "Steht ganz oder mehrheitlich in öffentlichem Eigentum",
+            0
+          ],
+          [
+            "Gehört privaten Eigentümern",
+            1
+          ]
+        ],
+        "why": "Der Unterschied liegt in Ziel und Eigentum. Beide kombinieren Produktionsfaktoren, und an Gesetze sind auch Unternehmen gebunden.",
+        "source": "Altklausur 2025, Aufgabe 6; Training Verwaltungshandeln, Aufgabe 6"
+      },
+      {
+        "id": "verwaltung-02/antraege-je-stunde",
+        "type": "input",
+        "level": 2,
+        "prompt": "Ein Bürgerbüro bearbeitet mit 8 Arbeitsstunden 40 Anträge. Wie viele Anträge schafft es je Arbeitsstunde?",
+        "answer": "5",
+        "accept": [
+          "fünf",
+          "5 Anträge",
+          "5 Anträge je Stunde",
+          "5 Anträge pro Stunde"
+        ],
+        "why": "40 geteilt durch 8 ergibt 5 Anträge je Stunde. Ergebnis durch Aufwand ist eine Kennzahl für Effizienz. Ob das Ziel erreicht wurde, sagt sie nicht.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 9"
+      },
+      {
+        "id": "verwaltung-02/effizientestes-team",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Vier Teams bearbeiten gleichartige Anträge in gleicher Qualität. Welches Team arbeitet am effizientesten?",
+        "options": [
+          "Team Nord: 60 Anträge in 10 Stunden",
+          "Team Süd: 45 Anträge in 5 Stunden",
+          "Team West: 80 Anträge in 20 Stunden",
+          "Team Ost: 50 Anträge in 10 Stunden"
+        ],
+        "correct": 1,
+        "notes": [
+          "6 Anträge je Stunde.",
+          "9 Anträge je Stunde, das ist der beste Wert.",
+          "4 Anträge je Stunde. Viel Output, aber auch viel Aufwand.",
+          "5 Anträge je Stunde."
+        ],
+        "why": "Effizienz ist das Ergebnis im Verhältnis zum Aufwand. Typischer Fehler: einfach die größte Menge nehmen.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 9; Training Verwaltungshandeln, Block 2"
+      },
+      {
+        "id": "verwaltung-02/produktionsfaktoren-polizei",
+        "type": "match",
+        "level": 2,
+        "prompt": "Auch die Polizei kombiniert Produktionsfaktoren. Ordne die Beispiele zu.",
+        "pairs": [
+          [
+            "Arbeit",
+            "Beamtinnen und Beamte im Streifendienst"
+          ],
+          [
+            "Betriebsmittel",
+            "Dienststelle"
+          ],
+          [
+            "Werkstoffe",
+            "Benzin"
+          ],
+          [
+            "Leitung",
+            "Einsatzleitung"
+          ]
+        ],
+        "why": "Betriebsmittel werden gebraucht, Werkstoffe werden verbraucht. Die Dienststelle steht morgen noch da, das Benzin nicht.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 4"
+      },
+      {
+        "id": "verwaltung-02/effektiv-effizient-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Ein Wort in dieser Erklärung ist falsch. Finde und ersetze es.",
+        "parts": [
+          [
+            "Effektivität",
+            "Effizienz",
+            "Rentabilität"
+          ],
+          " beschreibt den Grad der ",
+          [
+            "Zielerreichung",
+            "Verspätung",
+            "Besteuerung"
+          ],
+          ". ",
+          [
+            "Effizienz",
+            "Transparenz",
+            "Loyalität"
+          ],
+          " setzt das Ergebnis ins Verhältnis zum ",
+          [
+            "Dienstgrad",
+            "Aufwand",
+            "Gemeinwohl"
+          ],
+          "."
+        ],
+        "answer": [
+          6,
+          1
+        ],
+        "why": "Effizienz ist Ergebnis durch Aufwand. Merksatz: effektiv heißt die richtigen Dinge tun, effizient heißt die Dinge richtig tun.",
+        "source": "Altklausur 2025, Aufgabe 13, Blöcke 1 und 9"
+      },
+      {
+        "id": "verwaltung-02/schulstrasse-pruefen",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Prüfe die Maßnahme Punkt für Punkt. Ist sie rundum gelungen?",
+        "case": "Ziel der Stadt: deutlich weniger Unfälle in der Schulstraße. Bestellt sind 300 Meter Umbau für höchstens 200.000 Euro. Gebaut werden 300 Meter für 190.000 Euro. Ein Jahr später passieren dort genauso viele Unfälle wie vorher.",
+        "criteria": [
+          "Der bestellte Output ist erbracht",
+          "Der Kostenrahmen ist eingehalten",
+          "Das gewünschte Outcome ist eingetreten"
+        ],
+        "answer": [
+          true,
+          true,
+          false
+        ],
+        "stamps": [
+          "GELUNGEN",
+          "ZIEL VERFEHLT"
+        ],
+        "why": "Gebaut wurde wie bestellt, aber die Wirkung fehlt. Der Output stimmt, das Outcome nicht. Die Maßnahme war also nicht effektiv.",
+        "source": "Altklausur 2025, Aufgabe 10"
+      },
+      {
+        "id": "verwaltung-02/kennzahl-fuer-outcome",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Eine Schuldnerberatung will ihr Outcome messen. Welche Kennzahl passt?",
+        "options": [
+          "Anteil der Ratsuchenden, die nach einem Jahr weniger Schulden haben",
+          "Zahl der Beratungsgespräche im Jahr",
+          "Kosten je Beratungsgespräch",
+          "Zahl der Planstellen in der Beratung"
+        ],
+        "correct": 0,
+        "notes": [
+          "Genau. Das misst eine Wirkung bei den Menschen.",
+          "Das ist Output.",
+          "Das ist eine Kennzahl für Effizienz.",
+          "Das ist Input."
+        ],
+        "why": "Outcome fragt nach der Wirkung. Gespräche zählen ist einfacher, misst aber nur den Output.",
+        "source": "Training Verwaltungshandeln, Aufgabe 10; Lernübersicht, Leistungen"
+      },
+      {
+        "id": "verwaltung-02/effektiv-mal-effizient",
+        "type": "matrix",
+        "level": 3,
+        "prompt": "Effektiv, effizient, beides oder nichts davon? Sortiere die vier Projekte ein.",
+        "columns": [
+          "Effizient",
+          "Nicht effizient"
+        ],
+        "rows": [
+          "Effektiv",
+          "Nicht effektiv"
+        ],
+        "names": [
+          "Vorbildlich",
+          "Teuer erkauft",
+          "Sparsam daneben",
+          "Zurück auf Anfang"
+        ],
+        "items": [
+          [
+            "Ziel erreicht, mit wenig Aufwand viel geschafft",
+            0
+          ],
+          [
+            "Ziel erreicht, aber dreimal so teuer wie nötig",
+            1
+          ],
+          [
+            "Viele Leistungen für wenig Geld, Ziel trotzdem verfehlt",
+            2
+          ],
+          [
+            "Viel Aufwand, kaum Ergebnis, Ziel verfehlt",
+            3
+          ]
+        ],
+        "why": "Effektiv fragt nur nach dem Ziel, effizient nur nach dem Verhältnis von Ergebnis und Aufwand. Deshalb gibt es alle vier Kombinationen.",
+        "source": "Altklausur 2025, Aufgabe 13, Blöcke 1 und 9"
+      },
+      {
+        "id": "verwaltung-02/eigenes-beispiel",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Klausurfrage zum Vorsprechen: Wodurch unterscheiden sich Output und Outcome? Nimm ein eigenes Beispiel.",
+        "seconds": 60,
+        "points": [
+          "Output ist die erstellte Leistung, also Gut oder Dienstleistung",
+          "Outcome ist die Wirkung der Leistung",
+          "Eigenes Beispiel mit zählbarem Output",
+          "Zum selben Beispiel das passende Outcome"
+        ],
+        "why": "Punkte gibt es für beide Definitionen und ein Beispiel, das beide Seiten zeigt. Ein Beispiel nur mit Output ist ein halbes Beispiel.",
+        "source": "Altklausur 2025, Aufgabe 10; Training Verwaltungshandeln, Aufgabe 10"
+      }
+    ]
+  }
+}

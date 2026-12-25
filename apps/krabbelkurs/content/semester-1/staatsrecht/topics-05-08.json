@@ -1,0 +1,636 @@
+{
+ "topics": {
+  "staatsrecht-05": [
+   {
+    "id": "staatsrecht-05/einwohner-und-stimmen",
+    "type": "match",
+    "level": 1,
+    "prompt": "Wie viele Stimmen hat ein Land im Bundesrat?",
+    "pairs": [
+     [
+      "1 Million Einwohner",
+      "drei Stimmen"
+     ],
+     [
+      "4 Millionen Einwohner",
+      "vier Stimmen"
+     ],
+     [
+      "6,3 Millionen Einwohner",
+      "fünf Stimmen"
+     ],
+     [
+      "13 Millionen Einwohner",
+      "sechs Stimmen"
+     ]
+    ],
+    "why": "Die Grenzen liegen bei mehr als zwei, sechs und sieben Millionen Einwohnern. Mindestens drei, höchstens sechs Stimmen, streng proportional ist das nicht.",
+    "source": "Art. 51 Abs. 2 GG; Vorlesungsquiz 5, Folie 84"
+   },
+   {
+    "id": "staatsrecht-05/wer-macht-was-im-bund",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Bundestag, Bundesrat oder Bundesregierung? Sortiere.",
+    "bins": [
+     "Bundestag",
+     "Bundesrat",
+     "Regierung"
+    ],
+    "items": [
+     [
+      "Beschließt die Bundesgesetze",
+      0
+     ],
+     [
+      "Hat Mitglieder aus den Landesregierungen",
+      1
+     ],
+     [
+      "Besteht aus Kanzler und Ministern",
+      2
+     ],
+     [
+      "Wählt den Bundeskanzler",
+      0
+     ],
+     [
+      "Durch ihn wirken die Länder bei der Gesetzgebung mit",
+      1
+     ]
+    ],
+    "why": "Der Bundestag beschließt die Gesetze und wählt den Kanzler. Der Bundesrat bringt die Länder ins Spiel, die Bundesregierung besteht aus Kanzler und Ministern.",
+    "source": "Art. 50, Art. 51 Abs. 1, Art. 62, Art. 63 Abs. 1, Art. 77 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-05/kein-freies-mandat",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Im Bundesrat stimmt jedes Mitglied frei nach seinem Gewissen ab.",
+    "truth": false,
+    "why": "Falsch. Das freie Mandat haben nur die Abgeordneten des Bundestages. Mitglieder des Bundesrates sind an Weisungen ihrer Landesregierung gebunden.",
+    "source": "Art. 51 Abs. 1 und 3 GG, Gegenstück Art. 38 Abs. 1 Satz 2 GG; Vorlesungsquiz 5, Folie 87"
+   },
+   {
+    "id": "staatsrecht-05/bundesrat-tagt-oeffentlich",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Das Plenum des Bundesrates verhandelt grundsätzlich öffentlich.",
+    "truth": true,
+    "why": "Richtig. Der Bundesrat verhandelt öffentlich, die Öffentlichkeit kann aber ausgeschlossen werden. In der Übungsklausur steht das Gegenteil als Falle.",
+    "source": "Art. 52 Abs. 3 Satz 3 und 4 GG; Übungsklausur WiSe 2026, Frage 4"
+   },
+   {
+    "id": "staatsrecht-05/stimmabgabe-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Markiere die zwei Wörter, die sagen, wie die Stimmen abgegeben werden und durch welche Mitglieder.",
+    "law": "Art. 51 Abs. 3 Satz 2 GG",
+    "text": "Die Stimmen eines Landes können nur {einheitlich|alle gleich} und nur durch {anwesende|vor Ort} Mitglieder oder deren Vertreter abgegeben werden.",
+    "why": "Einheitlich heißt: alle Stimmen eines Landes gleich. Anwesend heißt: keine Stimmabgabe per Postkarte.",
+    "source": "Art. 51 Abs. 3 Satz 2 GG"
+   },
+   {
+    "id": "staatsrecht-05/genau-sieben-millionen",
+    "type": "input",
+    "level": 2,
+    "prompt": "Ein Land hat genau sieben Millionen Einwohner. Wie viele Stimmen hat es im Bundesrat?",
+    "answer": "5",
+    "accept": [
+     "fünf",
+     "5 Stimmen",
+     "fünf Stimmen"
+    ],
+    "why": "Sechs Stimmen gibt es erst bei mehr als sieben Millionen. Genau sieben Millionen sind mehr als sechs Millionen, also fünf Stimmen. Es fehlt genau eine Person.",
+    "source": "Art. 51 Abs. 2 GG; Übungsklausur Training, Frage 10"
+   },
+   {
+    "id": "staatsrecht-05/mehrheit-im-bundesrat",
+    "type": "seats",
+    "level": 2,
+    "prompt": "Der Bundesrat hat 69 Stimmen. Wie viele Ja-Stimmen braucht ein gewöhnlicher Beschluss mindestens?",
+    "total": 69,
+    "rule": "members-majority",
+    "label": "Bundesrat",
+    "why": "Nötig ist die Mehrheit aller Stimmen, nicht nur der abgegebenen. Die Hälfte von 69 ist 34,5, also 35.",
+    "source": "Art. 52 Abs. 3 Satz 1 GG; Vorlesungsquiz 5, Folie 88"
+   },
+   {
+    "id": "staatsrecht-05/enthaltung-wirkt-wie-nein",
+    "type": "stamp",
+    "level": 2,
+    "prompt": "Stimmt das?",
+    "statement": "Enthält sich ein Land im Bundesrat, wirkt das im Ergebnis wie ein Nein.",
+    "truth": true,
+    "why": "Richtig. Gebraucht wird die Mehrheit aller 69 Stimmen. Eine Enthaltung fehlt auf der Ja-Seite und hilft dem Beschluss nicht. Im Bundestag ist das bei gewöhnlichen Beschlüssen anders.",
+    "source": "Art. 52 Abs. 3 Satz 1 GG; Vorlesungsquiz 5, Folie 88 und 89"
+   },
+   {
+    "id": "staatsrecht-05/mandate-vergleichen",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Vergleiche die Stellung eines Bundestagsabgeordneten mit der eines Bundesratsmitglieds.",
+    "points": [
+     "Abgeordnete werden vom Volk gewählt, Bundesratsmitglieder von ihrer Landesregierung bestellt und abberufen",
+     "Abgeordnete haben ein freies Mandat und sind nur ihrem Gewissen unterworfen, Art. 38 Abs. 1 Satz 2 GG",
+     "Bundesratsmitglieder sind an Weisungen ihrer Landesregierung gebunden",
+     "Abgeordnete stimmen einzeln ab, die Stimmen eines Landes nur einheitlich, Art. 51 Abs. 3 Satz 2 GG"
+    ],
+    "why": "Der Kern ist freies gegen gebundenes Mandat. Mit der passenden Norm auf beiden Seiten wird daraus eine vollständige Klausurantwort.",
+    "source": "Art. 38 Abs. 1, Art. 51 Abs. 1 und 3 GG; Vorlesungsquiz 4 und 5"
+   }
+  ],
+  "staatsrecht-06": [
+   {
+    "id": "staatsrecht-06/drei-prinzipien-pinnwand",
+    "type": "yarn",
+    "level": 1,
+    "prompt": "Drei Prinzipien in einem Artikel. Verbinde sie mit ihrem Inhalt.",
+    "pairs": [
+     [
+      "Kanzlerprinzip",
+      "Richtlinien der Politik"
+     ],
+     [
+      "Ressortprinzip",
+      "eigener Geschäftsbereich"
+     ],
+     [
+      "Kollegialprinzip",
+      "Streit zwischen Ministern"
+     ]
+    ],
+    "why": "Art. 65 GG liest sich in dieser Reihenfolge: Satz 1 Kanzlerprinzip, Satz 2 Ressortprinzip, Satz 3 Kollegialprinzip.",
+    "source": "Art. 65 Satz 1 bis 3 GG; Vorlesungsquiz 6, Folie 98"
+   },
+   {
+    "id": "staatsrecht-06/kanzlermehrheit",
+    "type": "seats",
+    "level": 1,
+    "prompt": "Kanzlerwahl, erster Wahlgang, 630 Mitglieder im Bundestag. Wie viele Stimmen sind mindestens nötig?",
+    "total": 630,
+    "rule": "members-majority",
+    "label": "Bundestag",
+    "why": "Nötig ist die Mehrheit der Mitglieder, also mehr als die Hälfte von 630. Das sind 316, egal wie viele gerade in der Kantine sitzen.",
+    "source": "Art. 63 Abs. 2 Satz 1 GG; § 1 Abs. 1 BWahlG"
+   },
+   {
+    "id": "staatsrecht-06/misstrauensvotum-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "In diesem Satz zum Misstrauensvotum steckt genau ein falsches Wort.",
+    "parts": [
+     "Der",
+     [
+      "Bundestag",
+      "Bundesrat",
+      "Bundespräsident"
+     ],
+     "kann den Kanzler nur ablösen, indem er mit der Mehrheit seiner",
+     [
+      "Mitglieder",
+      "Ausschüsse",
+      "Fraktionen"
+     ],
+     "einen",
+     [
+      "Stellvertreter",
+      "Nachfolger",
+      "Minister"
+     ],
+     "wählt und den",
+     [
+      "Bundespräsidenten",
+      "Bundesratspräsidenten",
+      "Bundestagspräsidenten"
+     ],
+     "um die Entlassung ersucht."
+    ],
+    "answer": [
+     5,
+     1
+    ],
+    "why": "Ohne Nachfolger geht es nicht, deshalb heißt das Misstrauensvotum konstruktiv. Einen Stellvertreter ernennt der Kanzler selbst.",
+    "source": "Art. 67 Abs. 1 Satz 1, Art. 69 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-06/minister-ernennung",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Der Bundestag wählt die Bundesminister einzeln mit der Mehrheit seiner Mitglieder.",
+    "truth": false,
+    "why": "Falsch. Der Kanzler schlägt vor, der Bundespräsident ernennt. Der Bundestag wählt nur den Kanzler.",
+    "source": "Art. 64 Abs. 1 GG; Vorlesungsquiz 6, Folie 93"
+   },
+   {
+    "id": "staatsrecht-06/minister-enden-mit-kanzler",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Endet das Amt des Bundeskanzlers, endet auch das Amt der Bundesminister.",
+    "truth": true,
+    "why": "Richtig. Das Ministeramt hängt am Kanzleramt. Endet das Amt des Kanzlers, endet auch das der Minister. Geschäftsführend können sie noch weitermachen.",
+    "source": "Art. 69 Abs. 2 und 3 GG"
+   },
+   {
+    "id": "staatsrecht-06/ablauf-kanzlerwahl",
+    "type": "order",
+    "level": 2,
+    "prompt": "Die Kanzlerwahl klappt einfach nicht. Bring die Schritte bis zum bitteren Ende in die richtige Reihenfolge.",
+    "items": [
+     "Der Bundespräsident schlägt jemanden vor",
+     "Der Vorgeschlagene verfehlt die Mehrheit der Mitglieder",
+     "14 Tage lang kann der Bundestag selbst jemanden mit Mitgliedermehrheit wählen",
+     "Neuer Wahlgang: Es genügen die meisten Stimmen",
+     "Bei bloß relativer Mehrheit: Der Bundespräsident ernennt oder löst den Bundestag auf"
+    ],
+    "why": "In den ersten beiden Phasen braucht man die Mehrheit der Mitglieder. Erst im letzten Wahlgang ist gewählt, wer die meisten Stimmen erhält.",
+    "source": "Art. 63 Abs. 1 bis 4 GG; Vorlesungsquiz 6, Folie 93"
+   },
+   {
+    "id": "staatsrecht-06/vertrauensfrage-kein-automatischer-verlust",
+    "type": "stamp",
+    "level": 2,
+    "prompt": "Stimmt das?",
+    "statement": "Verliert der Bundeskanzler die Vertrauensfrage, ist er damit automatisch aus dem Amt.",
+    "truth": false,
+    "why": "Falsch. Der Kanzler bleibt zunächst im Amt. Er kann dem Bundespräsidenten vorschlagen, den Bundestag aufzulösen, und dieser hat dafür 21 Tage Zeit.",
+    "source": "Art. 68 Abs. 1 GG; Vorlesungsquiz 6, Folie 96"
+   },
+   {
+    "id": "staatsrecht-06/misstrauen-oder-vertrauen",
+    "type": "matrix",
+    "level": 2,
+    "prompt": "Misstrauensvotum oder Vertrauensfrage? Lege jede Karte in das richtige Feld.",
+    "columns": [
+     "Misstrauensvotum",
+     "Vertrauensfrage"
+    ],
+    "rows": [
+     "Wer handelt zuerst?",
+     "Mögliche Folge"
+    ],
+    "names": [
+     "Start nach Art. 67 GG",
+     "Start nach Art. 68 GG",
+     "Folge nach Art. 67 GG",
+     "Folge nach Art. 68 GG"
+    ],
+    "items": [
+     [
+      "Der Bundestag wird von sich aus aktiv",
+      0
+     ],
+     [
+      "Der Kanzler stellt einen Antrag",
+      1
+     ],
+     [
+      "Der gewählte Nachfolger wird ernannt",
+      2
+     ],
+     [
+      "Der Bundespräsident löst den Bundestag auf",
+      3
+     ]
+    ],
+    "why": "Beim Misstrauensvotum handelt der Bundestag und wechselt den Kanzler aus. Bei der Vertrauensfrage fragt der Kanzler selbst, und am Ende kann der Bundestag aufgelöst werden.",
+    "source": "Art. 67 Abs. 1, Art. 68 Abs. 1 GG; Vorlesungsquiz 6, Folie 96"
+   },
+   {
+    "id": "staatsrecht-06/unterrichtung-des-praesidenten",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Vorschrift verpflichtet den Bundeskanzler, den Bundespräsidenten laufend über seine Politik und die Geschäftsführung der einzelnen Bundesminister zu unterrichten?",
+    "options": [
+     "Art. 65 Satz 4 GG",
+     "Art. 64 Abs. 1 GG",
+     "Art. 58 Satz 1 GG",
+     "§ 5 GO BReg",
+     "§ 67 GO-BT"
+    ],
+    "correct": 3,
+    "notes": [
+     "Satz 4 regelt, dass der Kanzler die Geschäfte nach einer vom Präsidenten genehmigten Geschäftsordnung leitet. Eine Unterrichtung kommt darin nicht vor.",
+     "Hier geht es um Ernennung und Entlassung der Bundesminister.",
+     "Hier geht es um die Gegenzeichnung.",
+     "Die Geschäftsordnung der Bundesregierung enthält diese Pflicht.",
+     "Hier geht es um die Beschlussfähigkeit der Bundestagsausschüsse."
+    ],
+    "why": "Die Pflicht steht nicht im Grundgesetz, sondern in § 5 der Geschäftsordnung der Bundesregierung. Art. 65 Satz 4 GG klingt verlockend, sagt aber nur, dass der Kanzler die Geschäfte nach dieser Geschäftsordnung leitet.",
+    "source": "§ 5 GO BReg; Art. 65 Satz 4 GG; Übungsklausur WiSe 2026, Frage 19"
+   }
+  ],
+  "staatsrecht-07": [
+   {
+    "id": "staatsrecht-07/mindestalter",
+    "type": "input",
+    "level": 1,
+    "prompt": "Wie alt muss man mindestens sein, um zum Bundespräsidenten gewählt zu werden?",
+    "answer": "40",
+    "accept": [
+     "vierzig",
+     "40 Jahre"
+    ],
+    "why": "Man muss das vierzigste Lebensjahr vollendet haben, also 40 Jahre alt sein. Dazu kommen die deutsche Staatsangehörigkeit und das Wahlrecht zum Bundestag.",
+    "source": "Art. 54 Abs. 1 Satz 2 GG"
+   },
+   {
+    "id": "staatsrecht-07/keine-direktwahl",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Der Bundespräsident wird unmittelbar vom Volk gewählt.",
+    "truth": false,
+    "why": "Falsch. Ihn wählt die Bundesversammlung, also die Mitglieder des Bundestages und ebenso viele von den Landesparlamenten Gewählte.",
+    "source": "Art. 54 Abs. 1 Satz 1 und Abs. 3 GG"
+   },
+   {
+    "id": "staatsrecht-07/nur-eine-anschliessende-wiederwahl",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Nach zwei Amtszeiten hintereinander kann der Bundespräsident nicht direkt für eine dritte gewählt werden.",
+    "truth": true,
+    "why": "Richtig. Eine Amtszeit dauert fünf Jahre, und die anschließende Wiederwahl ist nur einmal zulässig. Mehr als zehn Jahre am Stück sind also nicht drin.",
+    "source": "Art. 54 Abs. 2 GG; Vorlesungsquiz 7, Folie 109"
+   },
+   {
+    "id": "staatsrecht-07/vertretung-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Markiere die beiden Vertretungsfälle und das Organ, dessen Präsident einspringt.",
+    "law": "Art. 57 GG",
+    "text": "Die Befugnisse des Bundespräsidenten werden im Falle seiner {Verhinderung|Fall 1} oder bei vorzeitiger {Erledigung|Fall 2} des Amtes durch den Präsidenten des {Bundesrates|Vertreter} wahrgenommen.",
+    "why": "Vertreter ist der Präsident des Bundesrates. In der Übungsklausur steht als Falle der Präsident des Bundestages, das ist nur ein paar Buchstaben entfernt und kostet drei Punkte.",
+    "source": "Art. 57 GG; Übungsklausur WiSe 2026, Frage 1"
+   },
+   {
+    "id": "staatsrecht-07/aufgaben-sortieren",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Gehört das zu den Aufgaben des Bundespräsidenten?",
+    "bins": [
+     "Seine Aufgabe",
+     "Nicht seine Aufgabe"
+    ],
+    "items": [
+     [
+      "Gesetze ausfertigen",
+      0
+     ],
+     [
+      "Richtlinien der Politik bestimmen",
+      1
+     ],
+     [
+      "Den Bund völkerrechtlich vertreten",
+      0
+     ],
+     [
+      "Gesetze beschließen",
+      1
+     ],
+     [
+      "Für den Bund im Einzelfall begnadigen",
+      0
+     ],
+     [
+      "Seinen eigenen Vertreter aussuchen",
+      1
+     ]
+    ],
+    "why": "Er vertritt den Bund nach außen, fertigt Gesetze aus und kann im Einzelfall begnadigen. Politik und Gesetze machen andere: der Kanzler die Richtlinien, der Bundestag die Gesetze. Seinen Vertreter legt Art. 57 GG fest.",
+    "source": "Art. 57, Art. 59 Abs. 1, Art. 60 Abs. 2, Art. 65 Satz 1, Art. 77 Abs. 1, Art. 82 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-07/gegenzeichnung-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Der Bundespräsident unterschreibt selten allein. Welcher Artikel verlangt die Gegenzeichnung?",
+    "book": "gg",
+    "answer": 58,
+    "why": "Art. 58 GG verlangt die Gegenzeichnung durch den Kanzler oder den zuständigen Minister. Satz 2 nennt die Ausnahmen, zum Beispiel die Ernennung des Kanzlers.",
+    "source": "Art. 58 GG; Vorlesungsquiz 7, Folie 111"
+   },
+   {
+    "id": "staatsrecht-07/groesse-der-bundesversammlung",
+    "type": "input",
+    "level": 2,
+    "prompt": "Der Bundestag hat 630 Mitglieder. Wie viele Mitglieder hat dann die Bundesversammlung?",
+    "answer": "1260",
+    "accept": [
+     "1.260",
+     "1 260",
+     "1260 Mitglieder"
+    ],
+    "why": "Zu den 630 Mitgliedern des Bundestages kommt die gleiche Anzahl von Mitgliedern, die die Landesparlamente wählen. 630 mal zwei ist 1260.",
+    "source": "Art. 54 Abs. 3 GG; Vorlesungsquiz 7, Folie 109"
+   },
+   {
+    "id": "staatsrecht-07/kandidatin-pruefen",
+    "type": "criteria",
+    "level": 3,
+    "prompt": "Kann Frau Sommer zur Bundespräsidentin gewählt werden? Prüfe die Wählbarkeit.",
+    "case": "Frau Sommer ist 41 Jahre alt, Deutsche und bei Bundestagswahlen wahlberechtigt. Sie sitzt noch im Hessischen Landtag und gehört keiner Partei an.",
+    "criteria": [
+     "Sie ist Deutsche",
+     "Sie hat das Wahlrecht zum Bundestag",
+     "Sie hat das vierzigste Lebensjahr vollendet"
+    ],
+    "answer": [
+     true,
+     true,
+     true
+    ],
+    "stamps": [
+     "WÄHLBAR",
+     "NICHT WÄHLBAR"
+    ],
+    "why": "Alle Voraussetzungen des Art. 54 Abs. 1 Satz 2 GG liegen vor. Das Landtagsmandat macht sie nicht unwählbar. Erst als Bundespräsidentin darf sie nach Art. 55 Abs. 1 GG keinem Landtag mehr angehören.",
+    "source": "Art. 54 Abs. 1 Satz 2, Art. 55 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-07/aufloesung-des-bundestages-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "In welchen zwei Fällen kann der Bundespräsident den Bundestag auflösen? Nenne Voraussetzungen und Fristen.",
+    "points": [
+     "Fall 1: Kanzlerwahl, im letzten Wahlgang erhält der Gewählte nicht die Mehrheit der Mitglieder, Art. 63 Abs. 4 GG",
+     "Dann muss er binnen sieben Tagen entweder ernennen oder auflösen",
+     "Fall 2: Die Vertrauensfrage findet nicht die Mehrheit der Mitglieder, Art. 68 Abs. 1 GG",
+     "Dann kann er auf Vorschlag des Kanzlers binnen 21 Tagen auflösen"
+    ],
+    "why": "In beiden Fällen fehlt dem Kanzler oder Kandidaten die Mehrheit der Mitglieder. Aus eigener Lust und Laune darf der Bundespräsident nie auflösen.",
+    "source": "Art. 63 Abs. 4, Art. 68 Abs. 1 GG; Vorlesungsquiz 7, Folie 116"
+   }
+  ],
+  "staatsrecht-08": [
+   {
+    "id": "staatsrecht-08/zahl-der-richter",
+    "type": "input",
+    "level": 1,
+    "prompt": "Wie viele Richterinnen und Richter hat das Bundesverfassungsgericht insgesamt?",
+    "answer": "16",
+    "accept": [
+     "sechzehn"
+    ],
+    "why": "Zwei Senate mit je acht Mitgliedern ergeben 16. Die Zahl sechs aus der Übungsklausur meint nur die Mitglieder, die von den obersten Bundesgerichten kommen müssen.",
+    "source": "Art. 93 Abs. 2 GG; § 2 BVerfGG; Übungsklausur WiSe 2026, Frage 7"
+   },
+   {
+    "id": "staatsrecht-08/verfahren-erkennen",
+    "type": "match",
+    "level": 1,
+    "prompt": "Welches Verfahren passt zu welchem Fall?",
+    "pairs": [
+     [
+      "Verfassungsbeschwerde",
+      "Eine Bürgerin sieht sich in Grundrechten verletzt"
+     ],
+     [
+      "Organstreit",
+      "Bundestag und Bundesregierung streiten über ihre Rechte"
+     ],
+     [
+      "Abstrakte Normenkontrolle",
+      "Eine Landesregierung lässt ein Gesetz ohne Prozess prüfen"
+     ],
+     [
+      "Konkrete Normenkontrolle",
+      "Ein Gericht legt mitten im Prozess ein Gesetz vor"
+     ],
+     [
+      "Bund-Länder-Streit",
+      "Bund und Land streiten über die Bundesaufsicht"
+     ]
+    ],
+    "why": "Frag immer: Wer kommt mit welchem Problem? Die Zuständigkeiten stehen heute in Art. 94 GG, die konkrete Normenkontrolle in Art. 100 GG. Ältere Unterlagen nennen noch Art. 93 GG.",
+    "source": "Art. 94 Abs. 1 Nr. 1 bis 4a, Art. 100 Abs. 1 GG; Vorlesungsquiz 8"
+   },
+   {
+    "id": "staatsrecht-08/keine-wiederwahl",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Mitglieder des Bundesverfassungsgerichts können nicht wiedergewählt werden.",
+    "truth": true,
+    "why": "Richtig. Eine anschließende oder spätere Wiederwahl ist ausgeschlossen. So muss niemand nett urteilen, um wiedergewählt zu werden.",
+    "source": "Art. 93 Abs. 3 Satz 3 GG; Vorlesungsquiz 8, Folie 124"
+   },
+   {
+    "id": "staatsrecht-08/abstrakte-normenkontrolle-nicht-fuer-jeden",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Jede Bürgerin kann mit der abstrakten Normenkontrolle ein Gesetz prüfen lassen.",
+    "truth": false,
+    "why": "Falsch. Den Antrag können nur die Bundesregierung, eine Landesregierung oder ein Viertel der Mitglieder des Bundestages stellen. Einzelnen bleibt die Verfassungsbeschwerde.",
+    "source": "Art. 94 Abs. 1 Nr. 2 GG; Vorlesungsquiz 8, Folie 127"
+   },
+   {
+    "id": "staatsrecht-08/amtszeit-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "Genau eine Angabe zur Amtszeit am Bundesverfassungsgericht ist falsch. Korrigiere sie.",
+    "parts": [
+     "Die Amtszeit dauert",
+     [
+      "zwölf",
+      "acht",
+      "fünf"
+     ],
+     "Jahre, längstens bis zum Ende des Monats, in dem das Mitglied das",
+     [
+      "65.",
+      "68.",
+      "72."
+     ],
+     "Lebensjahr vollendet. Eine Wiederwahl ist",
+     [
+      "ausgeschlossen",
+      "einmal zulässig",
+      "unbegrenzt zulässig"
+     ],
+     "nach dem Grundgesetz."
+    ],
+    "answer": [
+     3,
+     1
+    ],
+    "why": "Die Grenze ist das 68. Lebensjahr. Auf dem Übungsblatt steht 65, also lass dich davon nicht anstecken.",
+    "source": "Art. 93 Abs. 3 GG; Übungsklausur WiSe 2026, Frage 7"
+   },
+   {
+    "id": "staatsrecht-08/richtervorlage-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Ein Gericht hält ein Gesetz für verfassungswidrig und muss es deshalb vorlegen. Welcher Artikel regelt das?",
+    "book": "gg",
+    "answer": 100,
+    "why": "Art. 100 GG regelt die konkrete Normenkontrolle. Das Fachgericht setzt sein Verfahren aus und holt die Entscheidung des Verfassungsgerichts ein.",
+    "source": "Art. 100 Abs. 1 GG; Vorlesungsquiz 8, Folie 128"
+   },
+   {
+    "id": "staatsrecht-08/darf-das-amtsgericht-vorlegen",
+    "type": "criteria",
+    "level": 2,
+    "prompt": "Darf das Amtsgericht das Gesetz dem Bundesverfassungsgericht vorlegen? Prüfe die Voraussetzungen.",
+    "case": "In einem Prozess kommt es auf ein förmliches Bundesgesetz von 2019 an. Ist es ungültig, geht der Prozess anders aus. Der Amtsrichter hat gewisse Zweifel, ob es mit dem Grundgesetz vereinbar ist, sicher ist er sich nicht.",
+    "criteria": [
+     "Ein Gericht will vorlegen",
+     "Es geht um ein förmliches nachkonstitutionelles Gesetz",
+     "Die Gültigkeit ist für die Entscheidung erheblich",
+     "Das Gericht ist von der Verfassungswidrigkeit überzeugt"
+    ],
+    "answer": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "stamps": [
+     "VORLAGE",
+     "KEINE VORLAGE"
+    ],
+    "why": "Das Gericht muss von der Verfassungswidrigkeit überzeugt sein, bloße Zweifel genügen nicht. Die übrigen Voraussetzungen liegen vor.",
+    "source": "Art. 100 Abs. 1 GG; Vorlesungsquiz 8, Folie 128"
+   },
+   {
+    "id": "staatsrecht-08/zulaessigkeit-verfassungsbeschwerde",
+    "type": "order",
+    "level": 3,
+    "prompt": "Prüfe die Zulässigkeit einer Verfassungsbeschwerde gegen ein Gerichtsurteil. Bring die Punkte in die übliche Reihenfolge. Einer bleibt übrig.",
+    "items": [
+     "Beschwerdefähigkeit: Kann die Person Trägerin von Grundrechten sein?",
+     "Beschwerdegegenstand: Ist es ein Akt der öffentlichen Gewalt?",
+     "Beschwerdebefugnis: Ist eine eigene Grundrechtsverletzung möglich?",
+     "Rechtsweg: Ist er grundsätzlich ausgeschöpft?",
+     "Form und Frist: Ist sie rechtzeitig erhoben und begründet?"
+    ],
+    "extra": [
+     "Zustimmung: Hat der Bundesrat zugestimmt?"
+    ],
+    "why": "Erst wer, dann wogegen, dann warum. Danach folgen Rechtswegerschöpfung und Frist. Gegen Gerichtsentscheidungen hat man einen Monat Zeit.",
+    "source": "Art. 94 Abs. 1 Nr. 4a GG; §§ 90, 93 BVerfGG"
+   },
+   {
+    "id": "staatsrecht-08/normenkontrollen-vergleichen",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Vergleiche die abstrakte und die konkrete Normenkontrolle.",
+    "points": [
+     "Gemeinsam: Eine Norm wird auf ihre Vereinbarkeit mit dem Grundgesetz geprüft",
+     "Abstrakt: Antrag von Bundesregierung, einer Landesregierung oder einem Viertel der Mitglieder des Bundestages, Art. 94 Abs. 1 Nr. 2 GG",
+     "Abstrakt: kein laufender Rechtsstreit nötig",
+     "Konkret: Ein Gericht legt vor, wenn es das entscheidungserhebliche Gesetz für verfassungswidrig hält, Art. 100 Abs. 1 GG"
+    ],
+    "why": "Der Unterschied steckt im Namen: Bei der konkreten gibt es einen laufenden Prozess, bei der abstrakten nicht.",
+    "source": "Art. 94 Abs. 1 Nr. 2, Art. 100 Abs. 1 GG; Vorlesungsquiz 8, Folie 127 und 128"
+   }
+  ]
+ }
+}

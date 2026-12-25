@@ -1,0 +1,2791 @@
+{
+ "topics": {
+  "staatsrecht-01": [
+   {
+    "id": "staatsrecht-01/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welches Regelwerk konkretisiert die Wahl zum Bundestag auf der Ebene des einfachen Gesetzes?",
+    "options": [
+     "Geschäftsordnung des Bundestages",
+     "Bundeswahlgesetz",
+     "Bundesverfassungsgerichtsgesetz",
+     "Parteiengesetz",
+     "Art. 38 GG"
+    ],
+    "correct": 1,
+    "notes": [
+     "Die Geschäftsordnung ist parlamentarisches Innenrecht.",
+     "Das Bundeswahlgesetz konkretisiert Art. 38 GG durch einfaches Bundesrecht.",
+     "Das BVerfGG regelt Organisation und Verfahren des Gerichts.",
+     "Das Parteiengesetz regelt insbesondere Stellung und Finanzierung der Parteien.",
+     "Art. 38 GG enthält selbst Verfassungsrecht."
+    ],
+    "why": "Das Bundeswahlgesetz konkretisiert Art. 38 GG durch einfaches Bundesrecht.",
+    "source": "Vorlesungsquiz 1, Folie 29 und 60"
+   },
+   {
+    "id": "staatsrecht-01/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine Vorschrift der Landesverfassung regelt die Wahl des Ministerpräsidenten. Welche Einordnung trifft zu?",
+    "options": [
+     "Formelles Bundesverfassungsrecht",
+     "Bundesrecht zur Organisation der Länder",
+     "Formelles Landesverfassungsrecht",
+     "Parlamentsinternes Geschäftsordnungsrecht",
+     "Einfaches Landesgesetzesrecht"
+    ],
+    "correct": 2,
+    "notes": [
+     "Das Grundgesetz ist die Bundesverfassung.",
+     "Die Vorschrift stammt vom Landesverfassungsgeber.",
+     "Die Vorschrift steht in der Landesverfassung.",
+     "Eine Geschäftsordnung ist parlamentarisches Innenrecht.",
+     "Die Norm hat Verfassungsrang im Land."
+    ],
+    "why": "Die Vorschrift steht in der Landesverfassung.",
+    "source": "Vorlesungsquiz 1, Folie 29 und 47"
+   },
+   {
+    "id": "staatsrecht-01/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Bundesministerium erlässt auf gesetzlicher Ermächtigung abstrakt-generelle Regeln. Welche Rechtsform liegt vor?",
+    "options": [
+     "Rechtsverordnung",
+     "Formelles Bundesgesetz",
+     "Verwaltungsakt",
+     "Parlamentarische Geschäftsordnung",
+     "Satzung eines Selbstverwaltungsträgers"
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 80 GG ermöglicht Rechtsverordnungen aufgrund gesetzlicher Ermächtigung.",
+     "Ein formelles Bundesgesetz wird im Gesetzgebungsverfahren beschlossen.",
+     "Ein Verwaltungsakt regelt einen Einzelfall.",
+     "Die Geschäftsordnung regelt die inneren Angelegenheiten des Bundestages.",
+     "Eine Satzung beruht auf autonomer Selbstverwaltung."
+    ],
+    "why": "Art. 80 GG ermöglicht Rechtsverordnungen aufgrund gesetzlicher Ermächtigung.",
+    "source": "Vorlesungsquiz 1, Folie 103 und 189"
+   },
+   {
+    "id": "staatsrecht-01/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche drei Elemente nennt die Drei-Elemente-Lehre nach Jellinek?",
+    "options": [
+     "Staatsgewalt, Regierung und Staatsvertrag.",
+     "Staatsgebiet, Regierung und Verfassung.",
+     "Staatsgebiet, Staatsvolk und Staatsgewalt.",
+     "Staatsvolk, Anerkennung und Staatsgebiet.",
+     "Staatsvolk, Parlament und Staatsgrenze."
+    ],
+    "correct": 2,
+    "notes": [
+     "Ein Staatsvertrag gehört nicht zu den drei Elementen.",
+     "Eine Regierung ist nicht mit der Staatsgewalt gleichzusetzen.",
+     "Jellinek bestimmt den Staat durch Gebiet, Volk und eine darauf bezogene Staatsgewalt.",
+     "Anerkennung ist kein eigenständiges Staatselement.",
+     "Parlament und Grenze ersetzen die Staatsgewalt nicht."
+    ],
+    "why": "Jellinek bestimmt den Staat durch Gebiet, Volk und eine darauf bezogene Staatsgewalt.",
+    "source": "Vorlesungsquiz 1, Folie 34 und 35"
+   },
+   {
+    "id": "staatsrecht-01/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Gebilde auf einer künstlichen Plattform 15 Seemeilen vor der Küste hat dauerhafte Bewohner und eine tatsächlich durchsetzungsfähige Regierung. Welches Staatselement bleibt besonders zweifelhaft?",
+    "options": [
+     "Anerkennung",
+     "Originarität der Staatsgewalt",
+     "Staatsgebiet",
+     "Effektivität der Staatsgewalt",
+     "Staatsvolk"
+    ],
+    "correct": 2,
+    "notes": [
+     "Anerkennung ist kein Element der Drei-Elemente-Lehre.",
+     "Die Ableitung der Gewalt wird im Fall nicht als Mangel benannt.",
+     "Eine künstliche Plattform begründet kein eigenes Staatsgebiet.",
+     "Die Durchsetzungsfähigkeit wird im Fall vorausgesetzt.",
+     "Dauerhafte Bewohner sprechen hier für ein Staatsvolk."
+    ],
+    "why": "Eine künstliche Plattform begründet kein eigenes Staatsgebiet.",
+    "source": "Vorlesungsquiz 1, Folie 35 und 36"
+   },
+   {
+    "id": "staatsrecht-01/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine Gebietskörperschaft übt nur die vom Staat abgeleiteten Befugnisse aus. Welches Merkmal eigener Staatsgewalt fehlt ihr?",
+    "options": [
+     "Die Fähigkeit zum Erlass von Satzungen.",
+     "Jede Möglichkeit verbindlicher Entscheidungen.",
+     "Jede Form öffentlicher Organisation.",
+     "Jede territorial begrenzte Zuständigkeit.",
+     "Die originäre Herrschaftsgewalt."
+    ],
+    "correct": 4,
+    "notes": [
+     "Sie kann im Rahmen ihrer Befugnisse Satzungen erlassen.",
+     "Die Körperschaft kann verbindliche Entscheidungen treffen.",
+     "Sie ist Teil der öffentlichen Organisation.",
+     "Ihr Zuständigkeitsgebiet ist begrenzt.",
+     "Originäre Staatsgewalt ist eigenständig und nicht von einer übergeordneten innerstaatlichen Gewalt abgeleitet."
+    ],
+    "why": "Originäre Staatsgewalt ist eigenständig und nicht von einer übergeordneten innerstaatlichen Gewalt abgeleitet.",
+    "source": "Vorlesungsquiz 1, Folie 35"
+   },
+   {
+    "id": "staatsrecht-01/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Gebilde erfüllt die drei staatlichen Merkmale, wird aber von einzelnen Staaten nicht anerkannt. Welche Aussage trifft zu?",
+    "options": [
+     "Anerkennung ersetzt ein fehlendes Staatsgebiet.",
+     "Anerkennung ist grundsätzlich keine Voraussetzung der Staatlichkeit.",
+     "Die Anerkennung verleiht erst die Staatsgewalt.",
+     "Jeder Staat muss alle anderen Staaten anerkennen.",
+     "Ohne Anerkennung fehlt stets das Staatsvolk."
+    ],
+    "correct": 1,
+    "notes": [
+     "Anerkennung ersetzt kein Gebiet.",
+     "Die Anerkennung wirkt grundsätzlich deklaratorisch. Staatlichkeit und Anerkennung sind getrennt zu beurteilen.",
+     "Staatsgewalt kann vor Anerkennung bestehen.",
+     "Eine allgemeine Anerkennungspflicht besteht nicht.",
+     "Das Staatsvolk entfällt durch fehlende Anerkennung nicht."
+    ],
+    "why": "Die Anerkennung wirkt grundsätzlich deklaratorisch. Staatlichkeit und Anerkennung sind getrennt zu beurteilen.",
+    "source": "Vorlesungsquiz 1, Folie 38"
+   }
+  ],
+  "staatsrecht-02": [
+   {
+    "id": "staatsrecht-02/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Land will ein Gesetz zur Staatsangehörigkeit erlassen. Eine bundesgesetzliche Ermächtigung liegt nicht vor. Welche Aussage trifft zu?",
+    "options": [
+     "Der Bundesrat kann dem Land die Befugnis durch Beschluss übertragen.",
+     "Das Land darf regeln, wenn sein Gesetz dem Bundesrecht nicht widerspricht.",
+     "Das Land besitzt hierfür keine Gesetzgebungsbefugnis.",
+     "Das Land darf regeln, solange der Bund noch nicht gehandelt hat.",
+     "Das Land darf bei regionalem Bedarf selbst regeln."
+    ],
+    "correct": 2,
+    "notes": [
+     "Ein Bundesratsbeschluss ersetzt kein Bundesgesetz.",
+     "Widerspruchsfreiheit ersetzt keine Ermächtigung.",
+     "Art. 73 Abs. 1 Nr. 2 GG weist die Kompetenz ausschließlich dem Bund zu. Nach Art. 71 GG dürfen Länder nur bei ausdrücklicher Ermächtigung durch Bundesgesetz regeln.",
+     "Bei ausschließlicher Kompetenz gilt Art. 71 GG.",
+     "Regionaler Bedarf schafft keine Kompetenz."
+    ],
+    "why": "Art. 73 Abs. 1 Nr. 2 GG weist die Kompetenz ausschließlich dem Bund zu. Nach Art. 71 GG dürfen Länder nur bei ausdrücklicher Ermächtigung durch Bundesgesetz regeln.",
+    "source": "Vorlesungsquiz 2, Folie 156 und 160"
+   },
+   {
+    "id": "staatsrecht-02/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Der Bund will das Recht der Wirtschaft nach Art. 74 Abs. 1 Nr. 11 GG regeln. Welche zusätzliche Voraussetzung ist für seine Kompetenz zu prüfen?",
+    "options": [
+     "Der Bund muss die Ausführung des Gesetzes selbst übernehmen.",
+     "Die Mehrheit aller Landtage muss zuvor zustimmen.",
+     "Die Länder müssen auf ihre Gesetzgebung verzichten.",
+     "Ein vorausgegangenes Landesgesetz muss ausdrücklich aufgehoben sein.",
+     "Eine bundesgesetzliche Regelung muss nach Art. 72 Abs. 2 GG erforderlich sein."
+    ],
+    "correct": 4,
+    "notes": [
+     "Gesetzgebung und Verwaltung sind getrennt zu prüfen.",
+     "Eine Zustimmung aller Landtage verlangt Art. 72 Abs. 2 GG nicht.",
+     "Ein Verzicht der Länder ist keine Voraussetzung.",
+     "Ein früheres Landesgesetz muss nicht bestehen.",
+     "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse."
+    ],
+    "why": "Für das Recht der Wirtschaft gilt die Erforderlichkeitsklausel des Art. 72 Abs. 2 GG. Sie nennt gleichwertige Lebensverhältnisse oder die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse.",
+    "source": "Vorlesungsquiz 2, Folie 161"
+   },
+   {
+    "id": "staatsrecht-02/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Land erlässt ein Gesetz zu einer Materie der konkurrierenden Gesetzgebung. Der Bund hat noch keine Regelung getroffen. Was gilt grundsätzlich?",
+    "options": [
+     "Das Land darf erst nach Ablauf einer Bundesratsfrist handeln.",
+     "Der Bundesrat muss die Zuständigkeit auf das Land übertragen.",
+     "Das Land darf nach Art. 72 Abs. 1 GG gesetzgeberisch tätig werden.",
+     "Die Kompetenz liegt von Beginn an ausschließlich beim Bund.",
+     "Das Land braucht eine ausdrückliche Ermächtigung des Bundes."
+    ],
+    "correct": 2,
+    "notes": [
+     "Art. 72 Abs. 1 GG nennt keine Wartefrist.",
+     "Der Bundesrat überträgt diese Kompetenz nicht.",
+     "Art. 72 Abs. 1 GG lässt die Länder tätig werden, solange und soweit der Bund seine Zuständigkeit nicht durch Gesetz ausgeübt hat.",
+     "Art. 72 Abs. 1 GG regelt konkurrierende Kompetenz.",
+     "Art. 71 GG betrifft die ausschließliche Gesetzgebung."
+    ],
+    "why": "Art. 72 Abs. 1 GG lässt die Länder tätig werden, solange und soweit der Bund seine Zuständigkeit nicht durch Gesetz ausgeübt hat.",
+    "source": "Vorlesungsquiz 2, Folie 158 und 159"
+   },
+   {
+    "id": "staatsrecht-02/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Der Bund regelt das Jagdwesen. Ein Land will später von einer Regelung abweichen. Welche Aussage trifft grundsätzlich zu?",
+    "options": [
+     "Das Land kann auch die Regelung der Jagdscheine frei abändern.",
+     "Eine abschließende Bundesregelung schließt jede Abweichung aus.",
+     "Abweichungen sind außer beim Recht der Jagdscheine möglich.",
+     "Die Abweichung ist nur mit Zustimmung aller Länder zulässig.",
+     "Jede Abweichung bedarf einer Ermächtigung nach Art. 71 GG."
+    ],
+    "correct": 2,
+    "notes": [
+     "Das Recht der Jagdscheine ist ausgenommen.",
+     "Art. 72 Abs. 3 GG erlaubt gerade bestimmte Abweichungen.",
+     "Art. 72 Abs. 3 Satz 1 Nr. 1 GG erlaubt Abweichungen beim Jagdwesen ohne das Recht der Jagdscheine. Für das Verhältnis der Gesetze gilt Satz 3.",
+     "Eine Zustimmung aller Länder ist nicht vorgesehen.",
+     "Art. 72 Abs. 3 GG ist eine eigene Abweichungsregel."
+    ],
+    "why": "Art. 72 Abs. 3 Satz 1 Nr. 1 GG erlaubt Abweichungen beim Jagdwesen ohne das Recht der Jagdscheine. Für das Verhältnis der Gesetze gilt Satz 3.",
+    "source": "Vorlesungsquiz 2, Folie 162"
+   },
+   {
+    "id": "staatsrecht-02/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Materie ist im Grundgesetz keinem Bundeskompetenztitel zugeordnet. Wer darf grundsätzlich Gesetze erlassen?",
+    "options": [
+     "Bund und Länder jeweils nach Art. 73 GG.",
+     "Der Bund nach Art. 31 GG.",
+     "Der Bund nach Art. 72 Abs. 1 GG.",
+     "Die Länder nach Art. 70 Abs. 1 GG.",
+     "Der Bundesrat nach Art. 50 GG."
+    ],
+    "correct": 3,
+    "notes": [
+     "Art. 73 GG zählt Bundeskompetenzen auf.",
+     "Art. 31 GG regelt Normvorrang.",
+     "Art. 72 Abs. 1 GG setzt einen Bundeskompetenztitel voraus.",
+     "Art. 70 Abs. 1 GG enthält die Grundregel zugunsten der Länder. Bundeskompetenzen müssen sich aus dem Grundgesetz ergeben.",
+     "Art. 50 GG regelt die Mitwirkung der Länder."
+    ],
+    "why": "Art. 70 Abs. 1 GG enthält die Grundregel zugunsten der Länder. Bundeskompetenzen müssen sich aus dem Grundgesetz ergeben.",
+    "source": "Vorlesungsquiz 2, Folie 156"
+   },
+   {
+    "id": "staatsrecht-02/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Land erlässt ohne Gesetzgebungskompetenz ein Gesetz. Sein Inhalt ist grundrechtskonform. Welche Bewertung trifft zu?",
+    "options": [
+     "Formell verfassungsgemäß wegen grundrechtskonformen Inhalts",
+     "Bis zur Beanstandung durch den Bund formell verfassungsgemäß",
+     "Formell verfassungswidrig wegen fehlender Kompetenz",
+     "Materiell verfassungswidrig wegen fehlender Kompetenz",
+     "Materiell verfassungsgemäß und deshalb insgesamt wirksam"
+    ],
+    "correct": 2,
+    "notes": [
+     "Der Inhalt heilt den Kompetenzmangel nicht.",
+     "Der Mangel hängt nicht von einer Beanstandung ab.",
+     "Die Kompetenz gehört zur formellen Prüfung.",
+     "Die Zuständigkeit ist eine formelle Voraussetzung.",
+     "Materielle Konformität heilt formelle Mängel nicht."
+    ],
+    "why": "Die Kompetenz gehört zur formellen Prüfung.",
+    "source": "Vorlesungsquiz 2, Folie 155"
+   },
+   {
+    "id": "staatsrecht-02/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welches Normenpaar enthält außerhalb des Art. 73 GG ausschließliche Gesetzgebungszuweisungen an den Bund?",
+    "options": [
+     "Art. 28 Abs. 2 und Art. 42 Abs. 2 GG.",
+     "Art. 70 Abs. 1 und Art. 83 GG.",
+     "Art. 72 Abs. 1 und Art. 105 Abs. 2 GG.",
+     "Art. 105 Abs. 1 und Art. 38 Abs. 3 GG.",
+     "Art. 50 und Art. 51 Abs. 2 GG."
+    ],
+    "correct": 3,
+    "notes": [
+     "Art. 28 Abs. 2 GG schützt Selbstverwaltung, Art. 42 Abs. 2 GG regelt Abstimmungen.",
+     "Art. 70 Abs. 1 GG enthält die Ländergrundregel, Art. 83 GG den Vollzug.",
+     "Art. 72 Abs. 1 und Art. 105 Abs. 2 GG regeln konkurrierende Kompetenzen.",
+     "Art. 105 Abs. 1 GG weist Zölle und Finanzmonopole ausschließlich dem Bund zu. Art. 38 Abs. 3 GG weist die nähere Regelung der Bundestagswahl einem Bundesgesetz zu.",
+     "Art. 50 und 51 GG betreffen die Ländervertretung im Bundesrat."
+    ],
+    "why": "Art. 105 Abs. 1 GG weist Zölle und Finanzmonopole ausschließlich dem Bund zu. Art. 38 Abs. 3 GG weist die nähere Regelung der Bundestagswahl einem Bundesgesetz zu.",
+    "source": "Vorlesungsquiz 2, Folie 157 und 160"
+   },
+   {
+    "id": "staatsrecht-02/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Wann kommt eine Bundeskompetenz kraft Natur der Sache in Betracht?",
+    "options": [
+     "Wenn der Bund die Durchführung finanziert.",
+     "Wenn mehrere Länder dieselbe Regelung bevorzugen.",
+     "Wenn die Materie begriffsnotwendig eine einheitliche Bundesregelung verlangt.",
+     "Wenn der Bundesrat eine Landesregelung ablehnt.",
+     "Wenn eine Bundesregelung die Verwaltungskosten senkt."
+    ],
+    "correct": 2,
+    "notes": [
+     "Die Finanzierung begründet keine Gesetzgebungskompetenz.",
+     "Der Wunsch der Länder überträgt keine Kompetenz.",
+     "Bloße Zweckmäßigkeit genügt nicht.",
+     "Eine Ablehnung schafft keinen Kompetenztitel.",
+     "Kostenersparnis begründet keine Kompetenz."
+    ],
+    "why": "Bloße Zweckmäßigkeit genügt nicht.",
+    "source": "Vorlesungsquiz 2, Folie 163"
+   },
+   {
+    "id": "staatsrecht-02/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Der Bund hat eine Materie der konkurrierenden Gesetzgebung teilweise geregelt. Welche Aussage gilt grundsätzlich für die Länder?",
+    "options": [
+     "Die Länder benötigen eine Ermächtigung nach Art. 71 GG.",
+     "Die Länder dürfen Bundesrecht stets widersprechen.",
+     "Die Länder verlieren ihre Kompetenz erst nach Zustimmung des Bundesrates.",
+     "Jede Teilregelung sperrt stets die gesamte Materie.",
+     "Sie dürfen regeln, soweit der Bund seine Kompetenz nicht ausgeübt hat."
+    ],
+    "correct": 4,
+    "notes": [
+     "Art. 71 GG ist hier nicht einschlägig.",
+     "Abweichungen sind nur unter besonderen Voraussetzungen möglich.",
+     "Die Kompetenz hängt nicht von einem Bundesratsbeschluss ab.",
+     "Eine Teilregelung sperrt nur im Umfang der Ausübung.",
+     "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung."
+    ],
+    "why": "Art. 72 Abs. 1 GG verwendet die Formel solange und soweit. Maßgeblich ist die Reichweite der bundesgesetzlichen Regelung.",
+    "source": "Vorlesungsquiz 2, Folie 159 und 161"
+   },
+   {
+    "id": "staatsrecht-02/exam-q10",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Bundes- und Landesgesetz weichen im Bereich des Art. 72 Abs. 3 GG voneinander ab. Welche Regel gilt im Verhältnis beider Gesetze?",
+    "options": [
+     "Das jeweils spätere Gesetz geht vor.",
+     "Landesrecht geht stets vor.",
+     "Die ältere Regelung bleibt maßgeblich.",
+     "Der Bundesrat entscheidet über den Vorrang.",
+     "Bundesrecht geht ausnahmslos vor."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 72 Abs. 3 Satz 3 GG ordnet in diesen Bereichen den Vorrang des jeweils späteren Gesetzes an.",
+     "Auch das Landesgesetz kann später sein.",
+     "Maßgeblich ist die zeitliche Reihenfolge zugunsten des späteren Gesetzes.",
+     "Der Vorrang folgt aus dem Grundgesetz.",
+     "Art. 72 Abs. 3 Satz 3 GG enthält eine Sonderregel."
+    ],
+    "why": "Art. 72 Abs. 3 Satz 3 GG ordnet in diesen Bereichen den Vorrang des jeweils späteren Gesetzes an.",
+    "source": "Vorlesungsquiz 2, Folie 162"
+   }
+  ],
+  "staatsrecht-03": [
+   {
+    "id": "staatsrecht-03/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Verfassungsänderung trifft zu?",
+    "options": [
+     "Art. 79 Abs. 2 GG verlangt eine Mehrheit der Mitglieder beider Organe.",
+     "Art. 79 Abs. 2 GG verlangt drei Viertel der Bundesratsstimmen.",
+     "Art. 79 Abs. 2 GG verlangt zwei Drittel der abgegebenen Bundestagsstimmen allein.",
+     "Art. 79 Abs. 2 GG verlangt zwei Drittel der Länderparlamente.",
+     "Erforderlich sind je zwei Drittel der Bundestagsmitglieder und Bundesratsstimmen."
+    ],
+    "correct": 4,
+    "why": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat.",
+    "source": "Vorlesungsquiz 3, Folie 69"
+   },
+   {
+    "id": "staatsrecht-03/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Änderung wäre selbst bei den erforderlichen Mehrheiten nach Art. 79 GG unzulässig?",
+    "options": [
+     "Eine Änderung der Zahl der Bundestagsmitglieder durch Gesetz im Verfassungsrahmen.",
+     "Eine Änderung, welche die Mitwirkung der Länder bei der Gesetzgebung grundsätzlich beseitigt.",
+     "Eine Änderung der Frist für die Vorlage des Bundeshaushalts.",
+     "Eine Änderung der Amtszeit des Bundespräsidenten unter Wahrung geschützter Grundsätze.",
+     "Eine Änderung der Zahl der Mitglieder eines Verfassungsorgans ohne Eingriff in Art. 79 Abs. 3 GG."
+    ],
+    "correct": 1,
+    "notes": [
+     "Die Mitgliederzahl des Bundestages ist nicht als solche nach Art. 79 Abs. 3 GG geschützt.",
+     "Art. 79 Abs. 3 GG schützt unter anderem die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung.",
+     "Die Haushaltsfrist fällt nicht als solche unter Art. 79 Abs. 3 GG.",
+     "Die Amtszeit ist nicht unveränderlich geschützt.",
+     "Organisationsdetails sind nicht generell unabänderlich."
+    ],
+    "why": "Art. 79 Abs. 3 GG schützt unter anderem die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung.",
+    "source": "Vorlesungsquiz 3, Folie 277 und 321 und 322"
+   },
+   {
+    "id": "staatsrecht-03/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Veränderung bewirkte das Ermächtigungsgesetz von 1933 für die Gesetzgebung?",
+    "options": [
+     "Der Reichstag erhielt das alleinige Gesetzgebungsrecht.",
+     "Die Reichsregierung erhielt nur Verordnungsbefugnisse im bisherigen Rahmen.",
+     "Die Reichsregierung konnte auch ohne Reichstag Gesetze beschließen.",
+     "Der Reichsrat übernahm die Gesetzgebung der Reichsregierung.",
+     "Verfassungsänderungen blieben dem regulären Verfahren vorbehalten."
+    ],
+    "correct": 2,
+    "notes": [
+     "Der Reichstag verlor tatsächlich an Einfluss.",
+     "Die Befugnis ging über gewöhnliche Verordnungsermächtigungen hinaus.",
+     "Das Gesetz eröffnete der Reichsregierung eigene Gesetzgebung.",
+     "Die Befugnis wurde der Reichsregierung eingeräumt.",
+     "Das Gesetz erlaubte auch Abweichungen von der Verfassung."
+    ],
+    "why": "Das Gesetz eröffnete der Reichsregierung eigene Gesetzgebung.",
+    "source": "Vorlesungsquiz 3, Folie 41"
+   },
+   {
+    "id": "staatsrecht-03/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zum Inkrafttreten des Grundgesetzes 1949 trifft zu?",
+    "options": [
+     "Der erste Bundestag beschloss es mit einfacher Mehrheit.",
+     "Eine bundesweite Volksabstimmung war zwingend erforderlich.",
+     "Die Volksvertretungen der Länder nahmen es nach Art. 144 GG an.",
+     "Alle Landtage mussten es einstimmig annehmen.",
+     "Die Bundesregierung setzte es ohne Beteiligung der Länder in Kraft."
+    ],
+    "correct": 2,
+    "notes": [
+     "Der erste Bundestag bestand bei der Annahme noch nicht.",
+     "Eine bundesweite Volksabstimmung war nicht vorgeschrieben.",
+     "Art. 144 Abs. 1 GG verlangte die Annahme durch die Volksvertretungen in zwei Dritteln der beteiligten Länder.",
+     "Zwei Drittel der beteiligten Länder genügten.",
+     "Art. 144 GG sah die Annahme durch Ländervertretungen vor."
+    ],
+    "why": "Art. 144 Abs. 1 GG verlangte die Annahme durch die Volksvertretungen in zwei Dritteln der beteiligten Länder.",
+    "source": "Vorlesungsquiz 3, Folie 42 und 43"
+   },
+   {
+    "id": "staatsrecht-03/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Vorschrift enthält die Wahlgrundsätze für den Bundestag?",
+    "options": [
+     "Art. 54 Abs. 1 GG.",
+     "Art. 50 GG.",
+     "Art. 38 Abs. 1 Satz 1 GG.",
+     "Art. 21 Abs. 1 Satz 1 GG.",
+     "Art. 20 Abs. 2 Satz 2 GG."
+    ],
+    "correct": 2,
+    "notes": [
+     "Art. 54 GG regelt die Bundesversammlung.",
+     "Art. 50 GG regelt den Bundesrat.",
+     "Art. 38 Abs. 1 Satz 1 GG nennt die allgemeine, unmittelbare, freie, gleiche und geheime Wahl.",
+     "Art. 21 GG regelt Parteien.",
+     "Art. 20 Abs. 2 GG regelt die Ausübung der Staatsgewalt."
+    ],
+    "why": "Art. 38 Abs. 1 Satz 1 GG nennt die allgemeine, unmittelbare, freie, gleiche und geheime Wahl.",
+    "source": "Vorlesungsquiz 3, Folie 60"
+   }
+  ],
+  "staatsrecht-04": [
+   {
+    "id": "staatsrecht-04/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Immunität eines Bundestagsabgeordneten trifft zu?",
+    "options": [
+     "Über ihre Aufhebung entscheidet allein das zuständige Gericht.",
+     "Sie schützt nur Äußerungen in Ausschüssen und im Plenum.",
+     "Sie schließt jede Strafverfolgung ohne Ausnahme aus.",
+     "Der Bundestag kann die Strafverfolgung genehmigen.",
+     "Sie bleibt nach dem Ende des Mandats für frühere Taten bestehen."
+    ],
+    "correct": 3,
+    "why": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Die Genehmigung kann durch den Bundestag erteilt werden. Bei Ergreifung bei der Tat oder im Laufe des folgenden Tages gilt die Ausnahme des Abs. 2.",
+    "source": "Vorlesungsquiz 4, Folie 72 und 73"
+   },
+   {
+    "id": "staatsrecht-04/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Indemnität ist falsch?",
+    "options": [
+     "Sie erfasst Äußerungen im Bundestag grundsätzlich.",
+     "Sie schützt auch verleumderische Beleidigungen im Bundestag.",
+     "Über geschützte Äußerungen darf ein Abgeordneter nicht gerichtlich verfolgt werden.",
+     "Der Schutz wirkt auch nach Ende des Mandats fort.",
+     "Sie erfasst Abstimmungen im Bundestag."
+    ],
+    "correct": 1,
+    "notes": [
+     "Parlamentarische Äußerungen sind grundsätzlich geschützt.",
+     "Art. 46 Abs. 1 GG nimmt verleumderische Beleidigungen ausdrücklich vom Schutz aus. Indemnität wirkt grundsätzlich dauerhaft.",
+     "Geschützte Äußerungen dürfen nicht gerichtlich verfolgt werden.",
+     "Indemnität bleibt nach Mandatsende bestehen.",
+     "Art. 46 Abs. 1 GG schützt Abstimmungen."
+    ],
+    "why": "Art. 46 Abs. 1 GG nimmt verleumderische Beleidigungen ausdrücklich vom Schutz aus. Indemnität wirkt grundsätzlich dauerhaft.",
+    "source": "Vorlesungsquiz 4, Folie 72"
+   },
+   {
+    "id": "staatsrecht-04/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Ausschuss hat 21 Mitglieder. Welche Angabe nennt die Mindestzahl der Anwesenden für seine Beschlussfähigkeit samt Rechtsgrundlage?",
+    "options": [
+     "Bei 11 anwesenden Mitgliedern ist er beschlussfähig, § 67 Abs. 1 GO-BT.",
+     "Bei 21 anwesenden Mitgliedern ist er beschlussfähig, § 45 Abs. 1 GO-BT.",
+     "Bei 7 anwesenden Mitgliedern ist er beschlussfähig, Art. 38 Abs. 1 GG.",
+     "Bei 14 anwesenden Mitgliedern ist er beschlussfähig, Art. 42 Abs. 2 GG.",
+     "Bei 10 anwesenden Mitgliedern ist er beschlussfähig, § 67 Abs. 1 GO-BT."
+    ],
+    "correct": 0,
+    "notes": [
+     "Nach § 67 Abs. 1 GO-BT muss die Mehrheit der Ausschussmitglieder anwesend sein. Bei 21 sind das mindestens 11.",
+     "21 sind nicht die Mindestzahl, § 45 GO-BT betrifft das Plenum.",
+     "Sieben von 21 sind keine Mehrheit.",
+     "Vierzehn sind nicht die Mindestzahl, Art. 42 GG regelt Plenarbeschlüsse.",
+     "Zehn von 21 sind keine Mehrheit."
+    ],
+    "why": "Nach § 67 Abs. 1 GO-BT muss die Mehrheit der Ausschussmitglieder anwesend sein. Bei 21 sind das mindestens 11.",
+    "source": "Vorlesungsquiz 4, Folie 68"
+   },
+   {
+    "id": "staatsrecht-04/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Was bedeutet die Orientierung der Fachausschüsse am Ressortzuschnitt der Bundesregierung?",
+    "options": [
+     "Die Ministerien setzen die Ausschussmitglieder ein.",
+     "Ihre Zuständigkeiten folgen häufig den Politikfeldern der Ministerien.",
+     "Die Ausschüsse übernehmen die Ressortverantwortung der Minister.",
+     "Die Geschäftsbereiche werden von den Ausschüssen festgelegt.",
+     "Die Ausschüsse führen die Ministerien in ihrem Bereich."
+    ],
+    "correct": 1,
+    "notes": [
+     "Die Ausschussbesetzung erfolgt im Bundestag.",
+     "Ausschüsse bereiten parlamentarische Arbeit fachlich vor.",
+     "Die Ressortverantwortung liegt beim Minister.",
+     "Die Organisation der Ressorts folgt anderen Regeln.",
+     "Die Minister leiten ihre Ressorts nach Art. 65 GG."
+    ],
+    "why": "Ausschüsse bereiten parlamentarische Arbeit fachlich vor.",
+    "source": "Vorlesungsquiz 4, Folie 67 und 100"
+   },
+   {
+    "id": "staatsrecht-04/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Mehrheit entscheidet grundsätzlich über einen Sachantrag im Bundestag?",
+    "options": [
+     "Die Mehrheit der anwesenden Mitglieder einschließlich aller Enthaltungen.",
+     "Die Mehrheit der gesetzlichen Mitgliederzahl der Landesparlamente.",
+     "Zwei Drittel der abgegebenen Stimmen in jeder Abstimmung.",
+     "Die Mehrheit aller Mitglieder, unabhängig von den abgegebenen Stimmen.",
+     "Die Mehrheit der abgegebenen Stimmen."
+    ],
+    "correct": 4,
+    "notes": [
+     "Enthaltungen zählen bei der Stimmenmehrheit nicht als Nein.",
+     "Landtage entscheiden nicht über Bundestagsanträge.",
+     "Zwei Drittel sind nur in besonderen Fällen nötig.",
+     "Art. 42 Abs. 2 GG verlangt grundsätzlich keine Mitgliedermehrheit.",
+     "Art. 42 Abs. 2 Satz 1 GG bestimmt grundsätzlich die Mehrheit der abgegebenen Stimmen. Enthaltungen zählen bei der Ermittlung von Ja- und Nein-Mehrheit nicht mit."
+    ],
+    "why": "Art. 42 Abs. 2 Satz 1 GG bestimmt grundsätzlich die Mehrheit der abgegebenen Stimmen. Enthaltungen zählen bei der Ermittlung von Ja- und Nein-Mehrheit nicht mit.",
+    "source": "Vorlesungsquiz 4, Folie 69"
+   },
+   {
+    "id": "staatsrecht-04/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zum freien Mandat trifft zu?",
+    "options": [
+     "Abgeordnete vertreten ausschließlich die Wähler ihres Wahlkreises.",
+     "Abgeordnete können durch ihre Wähler jederzeit abberufen werden.",
+     "Abgeordnete müssen bei Abstimmungen den Weisungen ihrer Partei folgen.",
+     "Abgeordnete sind an die Beschlüsse ihrer Fraktion rechtlich gebunden.",
+     "Sie sind nur ihrem Gewissen unterworfen."
+    ],
+    "correct": 4,
+    "notes": [
+     "Abgeordnete vertreten das ganze Volk.",
+     "Ein freies Mandat ist nicht jederzeit abberufbar.",
+     "Parteien können keine rechtlich bindenden Weisungen erteilen.",
+     "Fraktionsbeschlüsse binden rechtlich nicht.",
+     "Art. 38 Abs. 1 Satz 2 GG schützt das freie Mandat. Fraktionsdisziplin kann politisch wirken, begründet aber keine rechtliche Weisungsbindung."
+    ],
+    "why": "Art. 38 Abs. 1 Satz 2 GG schützt das freie Mandat. Fraktionsdisziplin kann politisch wirken, begründet aber keine rechtliche Weisungsbindung.",
+    "source": "Vorlesungsquiz 4, Folie 71"
+   },
+   {
+    "id": "staatsrecht-04/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Minderheit kann nach dem Grundgesetz die Einsetzung eines Untersuchungsausschusses verlangen?",
+    "options": [
+     "Ein Viertel der Bundesratsstimmen",
+     "Ein Fünftel der Bundestagsmitglieder",
+     "Ein Drittel der Bundestagsmitglieder",
+     "Die Mehrheit der Bundestagsmitglieder",
+     "Ein Viertel der Bundestagsmitglieder"
+    ],
+    "correct": 4,
+    "notes": [
+     "Das Antragsrecht steht Bundestagsmitgliedern zu.",
+     "Art. 44 Abs. 1 GG nennt ein Viertel.",
+     "Ein Drittel ist nicht die Mindestschwelle.",
+     "Eine Mehrheit ist für das Minderheitenrecht nicht nötig.",
+     "Art. 44 Abs. 1 GG schützt die Viertelminderheit."
+    ],
+    "why": "Art. 44 Abs. 1 GG schützt die Viertelminderheit.",
+    "source": "Vorlesungsquiz 4, Folie 58 und 284"
+   },
+   {
+    "id": "staatsrecht-04/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Indemnität trifft zu?",
+    "options": [
+     "Der Schutz gilt nur nach Zustimmung des Bundesrates.",
+     "Geschützte parlamentarische Äußerungen bleiben auch nach Mandatsende geschützt.",
+     "Er erfasst jede private Äußerung außerhalb des Parlaments.",
+     "Der Schutz endet stets mit der laufenden Wahlperiode.",
+     "Er schützt auch verleumderische Beleidigungen uneingeschränkt."
+    ],
+    "correct": 1,
+    "why": "Art. 46 Abs. 1 GG schützt Abstimmungen und parlamentarische Äußerungen dauerhaft. Verleumderische Beleidigungen sind ausgenommen.",
+    "source": "Vorlesungsquiz 4, Folie 72"
+   },
+   {
+    "id": "staatsrecht-04/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Abgeordneter wird bei einer Straftat auf frischer Tat betroffen. Welche Besonderheit gilt?",
+    "options": [
+     "Die Strafverfolgung ist für die gesamte Wahlperiode ausgeschlossen.",
+     "Der Bundestag verliert dadurch sein Recht auf Aussetzung.",
+     "Die Genehmigung nach Art. 46 Abs. 2 GG ist dann entbehrlich.",
+     "Die Strafverfolgung setzt zwingend ein Mandatsende voraus.",
+     "Nur der Bundesrat darf die Verfolgung genehmigen."
+    ],
+    "correct": 2,
+    "notes": [
+     "Art. 46 Abs. 2 GG enthält eine Ausnahme.",
+     "Das Aussetzungsrecht bleibt nach Abs. 4 bestehen.",
+     "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
+     "Ein Mandatsende ist nicht erforderlich.",
+     "Der Bundestag kann die Aussetzung verlangen."
+    ],
+    "why": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
+    "source": "Vorlesungsquiz 4, Folie 72 und 73"
+   }
+  ],
+  "staatsrecht-05": [
+   {
+    "id": "staatsrecht-05/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zum Bundesrat ist richtig?",
+    "options": [
+     "Jedes Land hat unabhängig von seiner Bevölkerung dieselbe Stimmenzahl.",
+     "Die Stimmen eines Landes werden nach der Zahl seiner anwesenden Mitglieder aufgeteilt.",
+     "Die Landtage erteilen den Mitgliedern unmittelbar Weisungen.",
+     "Jedes Mitglied stimmt unabhängig nach seinem Gewissen ab.",
+     "Die Stimmen eines Landes können nur einheitlich abgegeben werden."
+    ],
+    "correct": 4,
+    "notes": [
+     "Art. 51 Abs. 2 GG staffelt die Stimmenzahl.",
+     "Die Stimmen eines Landes sind einheitlich abzugeben.",
+     "Die Landtage weisen Mitglieder nicht unmittelbar an.",
+     "Bundesratsmitglieder sind an Weisungen gebunden.",
+     "Art. 51 Abs. 3 GG verlangt einheitliche Stimmabgabe je Land. Die Mitglieder gehören den Landesregierungen an."
+    ],
+    "why": "Art. 51 Abs. 3 GG verlangt einheitliche Stimmabgabe je Land. Die Mitglieder gehören den Landesregierungen an.",
+    "source": "Vorlesungsquiz 5, Folie 87"
+   },
+   {
+    "id": "staatsrecht-05/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Wie viele Stimmen hat ein Land mit mehr als sieben Millionen Einwohnern?",
+    "options": [
+     "Vier Stimmen.",
+     "Fünf Stimmen.",
+     "Sechs Stimmen.",
+     "Drei Stimmen.",
+     "Sieben Stimmen."
+    ],
+    "correct": 2,
+    "notes": [
+     "Vier Stimmen gelten bei mehr als zwei Millionen.",
+     "Fünf Stimmen gelten bei mehr als sechs Millionen.",
+     "Art. 51 Abs. 2 GG gibt Ländern mit mehr als sieben Millionen Einwohnern sechs Stimmen. Die Staffelung ist nicht proportional.",
+     "Drei Stimmen sind die Grundzahl.",
+     "Art. 51 Abs. 2 GG sieht höchstens sechs vor."
+    ],
+    "why": "Art. 51 Abs. 2 GG gibt Ländern mit mehr als sieben Millionen Einwohnern sechs Stimmen. Die Staffelung ist nicht proportional.",
+    "source": "Vorlesungsquiz 5, Folie 84"
+   },
+   {
+    "id": "staatsrecht-05/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Land entsendet drei Mitglieder. Zwei stimmen mit Ja, eines mit Nein. Was gilt für die Stimmabgabe dieses Landes?",
+    "options": [
+     "Die Mehrheit der anwesenden Mitglieder bestimmt alle Stimmen.",
+     "Die Stimme des dienstältesten Mitglieds entscheidet stets.",
+     "Zwei Stimmen werden als Ja und eine als Nein gezählt.",
+     "Die Stimmen zählen als Enthaltung mit drei Stimmen.",
+     "Die Stimmen sind wegen fehlender Einheitlichkeit ungültig."
+    ],
+    "correct": 4,
+    "notes": [
+     "Die Stimmen können nicht mehrheitlich aufgeteilt werden.",
+     "Das Dienstalter entscheidet nicht über die Stimmen.",
+     "Ein Widerspruch verhindert die einheitliche Stimmabgabe.",
+     "Uneinheitliche Stimmen sind keine gültige Enthaltung.",
+     "Art. 51 Abs. 3 Satz 2 GG erlaubt nur einheitliche Stimmabgabe. Ein offener Widerspruch verhindert eine gültige einheitliche Abstimmung."
+    ],
+    "why": "Art. 51 Abs. 3 Satz 2 GG erlaubt nur einheitliche Stimmabgabe. Ein offener Widerspruch verhindert eine gültige einheitliche Abstimmung.",
+    "source": "Vorlesungsquiz 5, Folie 87 und 89"
+   },
+   {
+    "id": "staatsrecht-05/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Mehrheit braucht ein gewöhnlicher Beschluss des Bundesrates?",
+    "options": [
+     "Die Mehrheit der anwesenden Mitglieder.",
+     "Die Mehrheit seiner Stimmen.",
+     "Die Mehrheit der abgegebenen Stimmen ohne Enthaltungen.",
+     "Die Mehrheit der Länder unabhängig von ihrer Stimmenzahl.",
+     "Zwei Drittel der Stimmen aller Länder."
+    ],
+    "correct": 1,
+    "notes": [
+     "Art. 52 Abs. 3 GG zählt Stimmen, keine anwesenden Mitglieder.",
+     "Art. 52 Abs. 3 Satz 1 GG verlangt grundsätzlich die Mehrheit der Stimmen des Bundesrates. Enthaltungen helfen daher nicht, die Mehrheit zu erreichen.",
+     "Die abgegebenen Stimmen allein genügen als Bezugsgröße nicht.",
+     "Die Länder haben unterschiedlich viele Stimmen.",
+     "Zwei Drittel sind nicht die allgemeine Regel."
+    ],
+    "why": "Art. 52 Abs. 3 Satz 1 GG verlangt grundsätzlich die Mehrheit der Stimmen des Bundesrates. Enthaltungen helfen daher nicht, die Mehrheit zu erreichen.",
+    "source": "Vorlesungsquiz 5, Folie 88 und 89"
+   },
+   {
+    "id": "staatsrecht-05/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Wer ist Mitglied des Bundesrates?",
+    "options": [
+     "Ein Landtagspräsident aufgrund seiner Stellung im Landtag.",
+     "Ein Staatssekretär eines Bundesministeriums kraft Amtes.",
+     "Ein Mitglied einer Landesregierung, das diese bestellt hat.",
+     "Ein vom Landtag unmittelbar gewählter Abgeordneter kraft Mandats.",
+     "Ein Bundesminister mit Zuständigkeit für Länderangelegenheiten."
+    ],
+    "correct": 2,
+    "notes": [
+     "Landtagspräsidenten gehören nicht kraft Amtes dazu.",
+     "Auch Staatssekretäre sind keine Mitglieder kraft Bundesamtes.",
+     "Art. 51 Abs. 1 GG bestimmt, dass Landesregierungen ihre Mitglieder in den Bundesrat entsenden und abberufen.",
+     "Landtagsmandate begründen keine Mitgliedschaft.",
+     "Bundesminister sind keine Bundesratsmitglieder kraft Amtes."
+    ],
+    "why": "Art. 51 Abs. 1 GG bestimmt, dass Landesregierungen ihre Mitglieder in den Bundesrat entsenden und abberufen.",
+    "source": "Vorlesungsquiz 5, Folie 87"
+   },
+   {
+    "id": "staatsrecht-05/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Stellung der Bundesratsmitglieder trifft zu?",
+    "options": [
+     "Sie werden unmittelbar vom Landesvolk gewählt.",
+     "Sie sind nur ihrem Gewissen unterworfen.",
+     "Sie bleiben nach Abberufung Mitglied bis zur nächsten Wahl.",
+     "Sie sind an Weisungen ihrer Landesregierung gebunden.",
+     "Sie sind an Weisungen ihres Landtags unmittelbar gebunden."
+    ],
+    "correct": 3,
+    "notes": [
+     "Die Mitglieder werden nicht direkt gewählt.",
+     "Art. 51 GG kennt kein freies Mandat im Bundesrat.",
+     "Die Landesregierung kann Mitglieder abberufen.",
+     "Art. 51 Abs. 1 GG knüpft die Mitgliedschaft an die Landesregierung. Die einheitliche Stimmabgabe setzt Abstimmung innerhalb des Landes voraus.",
+     "Weisungen kommen von der Landesregierung."
+    ],
+    "why": "Art. 51 Abs. 1 GG knüpft die Mitgliedschaft an die Landesregierung. Die einheitliche Stimmabgabe setzt Abstimmung innerhalb des Landes voraus.",
+    "source": "Vorlesungsquiz 5, Folie 87"
+   }
+  ],
+  "staatsrecht-06": [
+   {
+    "id": "staatsrecht-06/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Zwei Bundesminister streiten über eine Ressortfrage. Wer entscheidet nach dem Grundgesetz über ihre Meinungsverschiedenheit?",
+    "options": [
+     "Der Bundesrat in öffentlicher Sitzung.",
+     "Der Vermittlungsausschuss beider Organe.",
+     "Die Bundesregierung als Kollegium.",
+     "Der Bundespräsident allein.",
+     "Der Bundestagspräsident allein."
+    ],
+    "correct": 2,
+    "notes": [
+     "Der Bundesrat entscheidet keine Kabinettsstreitigkeiten.",
+     "Der Vermittlungsausschuss vermittelt in der Gesetzgebung.",
+     "Art. 65 Satz 3 GG weist Meinungsverschiedenheiten zwischen Bundesministern der Bundesregierung zur Entscheidung zu.",
+     "Der Bundespräsident entscheidet den Ressortstreit nicht.",
+     "Der Bundestagspräsident leitet das Parlament."
+    ],
+    "why": "Art. 65 Satz 3 GG weist Meinungsverschiedenheiten zwischen Bundesministern der Bundesregierung zur Entscheidung zu.",
+    "source": "Vorlesungsquiz 6, Folie 98"
+   },
+   {
+    "id": "staatsrecht-06/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Im zweiten Wahlabschnitt des Art. 63 GG wird binnen 14 Tagen ein Kanzler gewählt. Welche Mehrheit ist erforderlich?",
+    "options": [
+     "Die Mehrheit der Mitglieder des Bundestages.",
+     "Zwei Drittel der Mitglieder des Bundestages.",
+     "Die Mehrheit der anwesenden Mitglieder.",
+     "Die Mehrheit der abgegebenen Stimmen.",
+     "Die Mehrheit der Mitglieder des Bundesrates."
+    ],
+    "correct": 0,
+    "why": "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln.",
+    "source": "Vorlesungsquiz 6, Folie 93"
+   },
+   {
+    "id": "staatsrecht-06/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Wie kann der Bundestag nach Art. 67 GG einen Bundeskanzler ablösen?",
+    "options": [
+     "Er wählt mit Mitgliedermehrheit einen Nachfolger und ersucht den Präsidenten um Entlassung.",
+     "Er ersucht mit Mitgliedermehrheit ohne Nachfolger um Entlassung.",
+     "Er beantragt mit Mitgliedermehrheit die Auflösung durch den Präsidenten.",
+     "Er spricht mit Stimmenmehrheit das Misstrauen aus und verlangt die Entlassung.",
+     "Er wählt mit Stimmenmehrheit einen Nachfolger ohne weiteres Verfahren."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen.",
+     "Art. 67 GG verlangt die Wahl eines Nachfolgers.",
+     "Die Auflösung folgt unter Voraussetzungen aus Art. 68 GG.",
+     "Ein bloßes Misstrauensvotum genügt nicht.",
+     "Die Mehrheit der Mitglieder ist erforderlich."
+    ],
+    "why": "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen.",
+    "source": "Vorlesungsquiz 6, Folie 96"
+   },
+   {
+    "id": "staatsrecht-06/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Der Kanzler stellt die Vertrauensfrage. Die Mehrheit der Mitglieder des Bundestages stimmt nicht zu. Welche Folge für den Bundestag ist möglich?",
+    "options": [
+     "Der Bundespräsident kann auf Vorschlag des Kanzlers binnen 21 Tagen auflösen.",
+     "Der Kanzler verliert automatisch sein Amt.",
+     "Der Bundestag ist automatisch am selben Tag aufgelöst.",
+     "Der Bundesrat kann ohne Vorschlag den Bundestag auflösen.",
+     "Der Bundespräsident muss den Kanzler sofort entlassen."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 68 Abs. 1 GG eröffnet die Auflösung innerhalb von 21 Tagen auf Vorschlag des Kanzlers. Das Recht erlischt bei Wahl eines neuen Kanzlers mit Mitgliedermehrheit.",
+     "Die Niederlage beendet das Kanzleramt nicht automatisch.",
+     "Art. 68 GG ordnet keine automatische Auflösung an.",
+     "Der Bundesrat besitzt dieses Auflösungsrecht nicht.",
+     "Der Kanzler wird nicht automatisch entlassen."
+    ],
+    "why": "Art. 68 Abs. 1 GG eröffnet die Auflösung innerhalb von 21 Tagen auf Vorschlag des Kanzlers. Das Recht erlischt bei Wahl eines neuen Kanzlers mit Mitgliedermehrheit.",
+    "source": "Vorlesungsquiz 6, Folie 96 und 116"
+   },
+   {
+    "id": "staatsrecht-06/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Ernennung der Bundesminister trifft zu?",
+    "options": [
+     "Der Bundesrat ernennt sie auf Vorschlag des Kanzlers.",
+     "Der Bundespräsident ernennt sie auf Vorschlag des Bundeskanzlers.",
+     "Der Präsident ernennt sie nach eigener politischer Auswahl.",
+     "Der Bundestag wählt sie mit der Mehrheit seiner Mitglieder.",
+     "Der Kanzler ernennt sie ohne Mitwirkung des Präsidenten."
+    ],
+    "correct": 1,
+    "notes": [
+     "Der Bundesrat ernennt die Minister nicht.",
+     "Art. 64 Abs. 1 GG regelt Ernennung und Entlassung auf Vorschlag des Bundeskanzlers.",
+     "Der Präsident ist an den Vorschlag gebunden.",
+     "Der Bundestag wählt die Minister nicht.",
+     "Der Kanzler schlägt vor, der Präsident ernennt."
+    ],
+    "why": "Art. 64 Abs. 1 GG regelt Ernennung und Entlassung auf Vorschlag des Bundeskanzlers.",
+    "source": "Vorlesungsquiz 6, Folie 93"
+   }
+  ],
+  "staatsrecht-07": [
+   {
+    "id": "staatsrecht-07/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zum Bundespräsidenten ist falsch?",
+    "options": [
+     "Bei Verhinderung vertritt ihn der Präsident des Bundestages.",
+     "Er fertigt verfassungsgemäß zustande gekommene Bundesgesetze aus.",
+     "Er kann einmal unmittelbar wiedergewählt werden.",
+     "Seine Amtszeit beträgt fünf Jahre.",
+     "Er wird von der Bundesversammlung gewählt."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter. Wahl und Amtszeit regelt Art. 54 GG, die Ausfertigung Art. 82 GG.",
+     "Art. 82 GG regelt Ausfertigung und Verkündung.",
+     "Eine anschließende Wiederwahl ist einmal zulässig.",
+     "Art. 54 Abs. 2 GG bestimmt fünf Jahre.",
+     "Art. 54 GG sieht die Bundesversammlung vor."
+    ],
+    "why": "Art. 57 GG bestimmt den Präsidenten des Bundesrates als Vertreter. Wahl und Amtszeit regelt Art. 54 GG, die Ausfertigung Art. 82 GG.",
+    "source": "Vorlesungsquiz 7, Folie 110"
+   },
+   {
+    "id": "staatsrecht-07/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage trifft zu, wenn ein im letzten Wahlgang nach Art. 63 Abs. 4 GG Gewählter nur die meisten Stimmen erhält?",
+    "options": [
+     "Der Bundespräsident muss ihn innerhalb von sieben Tagen ernennen.",
+     "Der Präsident darf binnen sieben Tagen ernennen oder auflösen.",
+     "Der Bundesrat entscheidet über seine Ernennung mit Stimmenmehrheit.",
+     "Der Bundespräsident muss den Bundestag unverzüglich auflösen.",
+     "Der Bundestag muss innerhalb von 14 Tagen erneut abstimmen."
+    ],
+    "correct": 1,
+    "notes": [
+     "Bei Mitgliedermehrheit muss er ernennen, hier besteht Wahlrecht.",
+     "Art. 63 Abs. 4 Satz 3 GG eröffnet die Wahl zwischen Ernennung und Auflösung, wenn die Mehrheit der Mitglieder nicht erreicht ist.",
+     "Art. 63 Abs. 4 GG sieht keine Bundesratswahl vor.",
+     "Die Auflösung ist eine Möglichkeit.",
+     "Der dritte Wahlgang ist bereits erfolgt."
+    ],
+    "why": "Art. 63 Abs. 4 Satz 3 GG eröffnet die Wahl zwischen Ernennung und Auflösung, wenn die Mehrheit der Mitglieder nicht erreicht ist.",
+    "source": "Vorlesungsquiz 7, Folie 116"
+   },
+   {
+    "id": "staatsrecht-07/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Gegenzeichnung ist richtig?",
+    "options": [
+     "Die Ernennung des Bundeskanzlers bedarf stets der Gegenzeichnung des Vorgängers.",
+     "Der Bundesrat zeichnet die Ausfertigung jedes Bundesgesetzes gegen.",
+     "Eine Auflösung nach Art. 63 GG bedarf stets der Gegenzeichnung.",
+     "Kanzler oder zuständiger Minister zeichnen grundsätzlich gegen.",
+     "Jede Äußerung des Bundespräsidenten bedarf der Gegenzeichnung des Kanzlers."
+    ],
+    "correct": 3,
+    "notes": [
+     "Die Ernennung des Kanzlers ist ausgenommen.",
+     "Der Bundesrat zeichnet nicht gegen.",
+     "Die Auflösung nach Art. 63 ist ausgenommen.",
+     "Art. 58 GG enthält das Gegenzeichnungserfordernis und Ausnahmen, darunter Ernennung und Entlassung des Bundeskanzlers sowie die Auflösung nach Art. 63 GG.",
+     "Art. 58 GG betrifft Anordnungen und Verfügungen."
+    ],
+    "why": "Art. 58 GG enthält das Gegenzeichnungserfordernis und Ausnahmen, darunter Ernennung und Entlassung des Bundeskanzlers sowie die Auflösung nach Art. 63 GG.",
+    "source": "Vorlesungsquiz 7, Folie 111"
+   },
+   {
+    "id": "staatsrecht-07/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Zusammensetzung hat die Bundesversammlung nach Art. 54 Abs. 3 GG?",
+    "options": [
+     "Bundestagsmitglieder und sämtliche Mitglieder des Bundesrates.",
+     "Alle Mitglieder von Bundestag und Landtagen gemeinsam.",
+     "Bundesminister und ebenso viele von den Ländern entsandte Mitglieder.",
+     "Bundestagspräsident und die Präsidenten der Landesparlamente.",
+     "Bundestagsmitglieder und ebenso viele gewählte Ländervertreter."
+    ],
+    "correct": 4,
+    "notes": [
+     "Der Bundesrat gehört nicht vollständig zur Bundesversammlung.",
+     "Nicht alle Landtagsmitglieder nehmen teil.",
+     "Bundesminister bilden nicht ihre erste Hälfte.",
+     "Die Präsidenten der Landtage bilden sie nicht.",
+     "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden."
+    ],
+    "why": "Art. 54 Abs. 3 GG stellt auf die Mitglieder des Bundestages und eine gleich große Zahl von Ländervertretern ab, die von den Volksvertretungen gewählt werden.",
+    "source": "Vorlesungsquiz 7, Folie 109 und 138"
+   },
+   {
+    "id": "staatsrecht-07/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Ausfertigung eines Bundesgesetzes ist richtig?",
+    "options": [
+     "Der Bundespräsident muss vor der Ausfertigung eine Volksabstimmung veranlassen.",
+     "Der Bundespräsident fertigt das Gesetz nach Gegenzeichnung aus und verkündet es im Bundesgesetzblatt.",
+     "Der Bundesrat fertigt es nach Abschluss des Vermittlungsverfahrens aus.",
+     "Der Bundestagspräsident verkündet es unmittelbar nach der Schlussabstimmung.",
+     "Die Bundesregierung verkündet es ohne weitere Beteiligung des Bundespräsidenten."
+    ],
+    "correct": 1,
+    "notes": [
+     "Eine Volksabstimmung ist nicht vorgeschrieben.",
+     "Art. 82 Abs. 1 GG regelt Ausfertigung und Verkündung. Die Gegenzeichnung folgt grundsätzlich aus Art. 58 GG.",
+     "Der Bundesrat fertigt sie nicht aus.",
+     "Der Bundestagspräsident verkündet Bundesgesetze nicht.",
+     "Art. 82 GG sieht den Bundespräsidenten vor."
+    ],
+    "why": "Art. 82 Abs. 1 GG regelt Ausfertigung und Verkündung. Die Gegenzeichnung folgt grundsätzlich aus Art. 58 GG.",
+    "source": "Vorlesungsquiz 7, Folie 112 und 188"
+   },
+   {
+    "id": "staatsrecht-07/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Amtszeit des Bundespräsidenten trifft zu?",
+    "options": [
+     "Sie beträgt fünf Jahre; einmalige anschließende Wiederwahl ist zulässig.",
+     "Sie endet zwingend mit jeder Kanzlerwahl.",
+     "Sie beträgt sechs Jahre ohne Möglichkeit der Wiederwahl.",
+     "Sie beträgt vier Jahre mit unbegrenzter unmittelbarer Wiederwahl.",
+     "Sie entspricht stets der Wahlperiode des Bundestages."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 54 Abs. 2 GG regelt fünf Jahre und die einmalige anschließende Wiederwahl.",
+     "Eine Kanzlerwahl beendet die Amtszeit nicht.",
+     "Art. 54 Abs. 2 GG sieht fünf Jahre vor.",
+     "Vier Jahre entsprechen nicht Art. 54 GG.",
+     "Die Amtszeit ist unabhängig von der Wahlperiode."
+    ],
+    "why": "Art. 54 Abs. 2 GG regelt fünf Jahre und die einmalige anschließende Wiederwahl.",
+    "source": "Vorlesungsquiz 7, Folie 109"
+   },
+   {
+    "id": "staatsrecht-07/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Wahl durch die Bundesversammlung trifft zu?",
+    "options": [
+     "Im dritten Wahlgang ist eine Zweidrittelmehrheit erforderlich.",
+     "Im ersten Wahlgang genügt die Mehrheit der Anwesenden.",
+     "Die Wahl bedarf zusätzlich der Zustimmung des Bundesrates.",
+     "In jedem Wahlgang genügt die relative Mehrheit.",
+     "In den ersten beiden Wahlgängen ist die Mehrheit ihrer Mitglieder nötig."
+    ],
+    "correct": 4,
+    "notes": [
+     "Im dritten Wahlgang genügt die höchste Stimmenzahl.",
+     "Im ersten Wahlgang gilt die Mitgliedermehrheit.",
+     "Eine Bundesratszustimmung ist nicht vorgesehen.",
+     "Relative Mehrheit genügt erst nach zwei erfolglosen Wahlgängen.",
+     "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl."
+    ],
+    "why": "Art. 54 Abs. 6 GG verlangt zunächst die Mehrheit der Mitglieder. Wird sie zweimal verfehlt, genügt im nächsten Wahlgang die höchste Stimmenzahl.",
+    "source": "Vorlesungsquiz 7, Folie 109"
+   }
+  ],
+  "staatsrecht-08": [
+   {
+    "id": "staatsrecht-08/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zum Bundesverfassungsgericht ist falsch?",
+    "options": [
+     "Es besteht aus sechs Richtern oberster Bundesgerichte.",
+     "Es entscheidet über konkrete Normenkontrollen nach Art. 100 GG.",
+     "Es besteht aus zwei Senaten mit jeweils acht Richtern.",
+     "Seine Richter sind bei ihrer Rechtsprechung unabhängig.",
+     "Es kann verfassungswidriges Bundesrecht für nichtig erklären."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 93 Abs. 2 GG und § 2 BVerfGG regeln die Senate. Die sechs Richter aus obersten Bundesgerichten gehören zu den Voraussetzungen für die Richterwahl nach § 2 Abs. 3 BVerfGG, nicht zur Gesamtzahl.",
+     "Art. 100 Abs. 1 GG regelt konkrete Normenkontrolle.",
+     "Art. 93 Abs. 2 GG sieht zwei Senate vor.",
+     "Art. 97 Abs. 1 GG gewährleistet richterliche Unabhängigkeit.",
+     "Das Gericht kann Normen für nichtig erklären."
+    ],
+    "why": "Art. 93 Abs. 2 GG und § 2 BVerfGG regeln die Senate. Die sechs Richter aus obersten Bundesgerichten gehören zu den Voraussetzungen für die Richterwahl nach § 2 Abs. 3 BVerfGG, nicht zur Gesamtzahl.",
+    "source": "Vorlesungsquiz 8, Folie 123 und 124"
+   },
+   {
+    "id": "staatsrecht-08/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Gericht hält ein nachkonstitutionelles förmliches Bundesgesetz für verfassungswidrig. Auf dessen Gültigkeit kommt es entscheidend an. Wie handelt es?",
+    "options": [
+     "Aussetzung und Vorlage an das Bundesverfassungsgericht.",
+     "Es verwirft das Gesetz selbst und entscheidet ohne Vorlage.",
+     "Es beantragt beim Bundespräsidenten die Aufhebung des Gesetzes.",
+     "Es legt die Frage dem Bundesrat zur Entscheidung vor.",
+     "Es setzt das Verfahren nur auf Antrag einer Partei aus."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 100 Abs. 1 GG verlangt bei entscheidungserheblicher Überzeugung von der Verfassungswidrigkeit die Vorlage. Bloße Zweifel reichen nicht.",
+     "Fachgerichte dürfen förmliche nachkonstitutionelle Gesetze nicht selbst verwerfen.",
+     "Der Bundespräsident hebt das Gesetz nicht auf Antrag des Gerichts auf.",
+     "Der Bundesrat entscheidet nicht über die Vorlage.",
+     "Art. 100 GG verlangt keinen Parteiantrag."
+    ],
+    "why": "Art. 100 Abs. 1 GG verlangt bei entscheidungserheblicher Überzeugung von der Verfassungswidrigkeit die Vorlage. Bloße Zweifel reichen nicht.",
+    "source": "Vorlesungsquiz 8, Folie 128"
+   },
+   {
+    "id": "staatsrecht-08/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Viertel der Bundestagsmitglieder hält ein Bundesgesetz für nichtig. Welches Verfahren ermöglicht eine Prüfung ohne konkreten Rechtsstreit?",
+    "options": [
+     "Abstrakte Normenkontrolle",
+     "Bund-Länder-Streit",
+     "Konkrete Normenkontrolle",
+     "Organstreitverfahren",
+     "Verfassungsbeschwerde"
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 94 Abs. 1 Nr. 2 GG nennt ein Viertel der Mitglieder als Antragsberechtigte.",
+     "Der Bund-Länder-Streit betrifft Rechte und Pflichten der Ebenen.",
+     "Die konkrete Normenkontrolle setzt ein gerichtliches Verfahren voraus.",
+     "Der Organstreit betrifft Rechte und Pflichten von Beteiligten.",
+     "Die Verfassungsbeschwerde setzt die Behauptung eigener Rechtsverletzung voraus."
+    ],
+    "why": "Art. 94 Abs. 1 Nr. 2 GG nennt ein Viertel der Mitglieder als Antragsberechtigte.",
+    "source": "Vorlesungsquiz 8, Folie 127"
+   },
+   {
+    "id": "staatsrecht-08/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Richterwahl am Bundesverfassungsgericht trifft zu?",
+    "options": [
+     "Jeder Senat wird vollständig vom Bundestag gewählt.",
+     "Alle Richter werden durch den Bundespräsidenten frei ausgewählt.",
+     "Die Länderparlamente wählen sämtliche Richter unmittelbar.",
+     "Je zur Hälfte Bundestag und Bundesrat.",
+     "Die Bundesregierung wählt die Richter auf Vorschlag der Senate."
+    ],
+    "correct": 3,
+    "why": "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG.",
+    "source": "Vorlesungsquiz 8, Folie 123"
+   },
+   {
+    "id": "staatsrecht-08/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Person sieht sich durch einen Behördenbescheid in einem Grundrecht verletzt. Welche Aussage zur Verfassungsbeschwerde trifft grundsätzlich zu?",
+    "options": [
+     "Die Beschwerde ersetzt grundsätzlich das Verfahren vor den Fachgerichten.",
+     "Die Beschwerde kann nur von einem Verfassungsorgan erhoben werden.",
+     "Die Beschwerde richtet sich ausschließlich gegen Gesetze des Bundes.",
+     "Die Beschwerde setzt stets die Zustimmung der zuständigen Behörde voraus.",
+     "Grundsätzlich nach Erschöpfung des Rechtswegs."
+    ],
+    "correct": 4,
+    "notes": [
+     "Fachgerichtlicher Rechtsschutz geht grundsätzlich vor.",
+     "Auch einzelne Personen können Beschwerde erheben.",
+     "Beschwerden können sich gegen unterschiedliche Akte öffentlicher Gewalt richten.",
+     "Eine Behördenzustimmung ist nicht erforderlich.",
+     "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen."
+    ],
+    "why": "Art. 94 Abs. 1 Nr. 4a GG eröffnet die Verfassungsbeschwerde. § 90 Abs. 2 BVerfGG regelt Rechtswegerschöpfung und Ausnahmen.",
+    "source": "Vorlesungsquiz 8, Folie 130 und 242"
+   },
+   {
+    "id": "staatsrecht-08/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Amtszeit der Mitglieder des Bundesverfassungsgerichts trifft zu?",
+    "options": [
+     "Zehn Jahre ohne eine gesetzliche Altersgrenze für die Mitglieder.",
+     "Lebenslang bis zur freiwilligen Aufgabe des Richteramtes.",
+     "Bis zum Ende der Wahlperiode des jeweils wählenden Bundestages.",
+     "Acht Jahre mit einmaliger Wiederwahl bis zum 68. Geburtstag.",
+     "Zwölf Jahre, längstens bis Monatsende beim 68. Geburtstag."
+    ],
+    "correct": 4,
+    "notes": [
+     "Art. 93 Abs. 3 GG bestimmt zwölf Jahre und eine Altersgrenze.",
+     "Art. 93 Abs. 3 GG sieht keine lebenslange Amtszeit vor.",
+     "Die Wahlperiode des Bundestages bestimmt die Amtszeit nicht.",
+     "Art. 93 Abs. 3 GG schließt Wiederwahl aus und bestimmt zwölf Jahre.",
+     "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen."
+    ],
+    "why": "Art. 93 Abs. 3 GG begrenzt die Amtszeit auf zwölf Jahre und bis zum Ende des Monats der Vollendung des 68. Lebensjahres. Wiederwahl ist ausgeschlossen.",
+    "source": "Vorlesungsquiz 8, Folie 124"
+   }
+  ],
+  "staatsrecht-09": [
+   {
+    "id": "staatsrecht-09/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Im Verteidigungsfall können Bundestag und Bundesrat nicht rechtzeitig zusammentreten. Welche Aussage trifft zu?",
+    "options": [
+     "Der Vermittlungsausschuss übernimmt nach Art. 77 GG die Stellung beider Verfassungsorgane.",
+     "Der Gemeinsame Ausschuss übernimmt bereits bei Feststellung des Spannungsfalls die Stellung beider Organe.",
+     "Die Bundesregierung übernimmt nach Feststellung des Verteidigungsfalls die Befugnisse beider Organe.",
+     "Unter den Voraussetzungen des Art. 115e GG kann der Gemeinsame Ausschuss ihre Stellung einnehmen.",
+     "Die Bundesversammlung übernimmt bei Verhinderung beider Organe die Gesetzgebung des Bundes."
+    ],
+    "correct": 3,
+    "notes": [
+     "Art. 77 GG regelt die Vermittlung im Gesetzgebungsverfahren.",
+     "Der Spannungsfall allein löst Art. 115e GG nicht aus.",
+     "Die Bundesregierung erhält diese Ersatzbefugnis nicht.",
+     "Der Gemeinsame Ausschuss übernimmt nur bei Vorliegen der besonderen Voraussetzungen des Art. 115e GG die Stellung beider Organe.",
+     "Die Bundesversammlung dient der Wahl des Bundespräsidenten."
+    ],
+    "why": "Der Gemeinsame Ausschuss übernimmt nur bei Vorliegen der besonderen Voraussetzungen des Art. 115e GG die Stellung beider Organe.",
+    "source": "Vorlesungsquiz 9, Folie 134 und 135 und 136"
+   },
+   {
+    "id": "staatsrecht-09/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Zusammensetzung des Gemeinsamen Ausschusses ist falsch?",
+    "options": [
+     "Bundestag und Bundesrat stellen jeweils die Hälfte der Mitglieder.",
+     "Die Bundestagsmitglieder werden vom Bundestag entsprechend dem Stärkeverhältnis der Fraktionen bestimmt.",
+     "Zwei Drittel der Mitglieder stammen aus dem Bundestag.",
+     "Ein Drittel der Mitglieder stammt aus dem Bundesrat.",
+     "Die Länder werden durch Mitglieder des Bundesrates vertreten."
+    ],
+    "correct": 0,
+    "why": "Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch.",
+    "source": "Vorlesungsquiz 9, Folie 133"
+   },
+   {
+    "id": "staatsrecht-09/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zum Vermittlungsausschuss ist vollständig richtig?",
+    "options": [
+     "Er besteht aus Mitgliedern der Bundesversammlung und des Bundesrates.",
+     "Er besteht aus Mitgliedern des Bundestages und der Bundesregierung.",
+     "Er besteht aus den Ministerpräsidenten und dem Bundespräsidenten.",
+     "Mitglieder beider Organe, die Bundesratsmitglieder ohne Weisung.",
+     "Er besteht aus je einem Mitglied jeder Landesregierung und dem Bundeskanzler."
+    ],
+    "correct": 3,
+    "why": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden.",
+    "source": "Vorlesungsquiz 9, Folie 137"
+   },
+   {
+    "id": "staatsrecht-09/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Bundesversammlung ist richtig?",
+    "options": [
+     "Bundestagsmitglieder und ebenso viele von den Landesparlamenten Gewählte.",
+     "Bundestagsmitglieder und sämtliche Mitglieder des Bundesrates in gemeinsamer Sitzung.",
+     "Bundestagsmitglieder und ebenso viele von den Landesregierungen entsandte Mitglieder.",
+     "Bundestagsmitglieder und ebenso viele von den Ministerpräsidenten benannte Mitglieder.",
+     "Mitglieder des Bundesrates und ebenso viele von der Bundesregierung gewählte Mitglieder."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 54 Abs. 3 GG regelt die Zusammensetzung. Die Bundesversammlung wählt den Bundespräsidenten.",
+     "Der Bundesrat bildet die Bundesversammlung nicht.",
+     "Die Landesparlamente wählen die zusätzlichen Mitglieder.",
+     "Art. 54 Abs. 3 GG sieht die Wahl durch die Landesparlamente vor.",
+     "Die Landesparlamente wählen ebenso viele Mitglieder wie der Bundestag hat."
+    ],
+    "why": "Art. 54 Abs. 3 GG regelt die Zusammensetzung. Die Bundesversammlung wählt den Bundespräsidenten.",
+    "source": "Vorlesungsquiz 9, Folie 138"
+   },
+   {
+    "id": "staatsrecht-09/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Gewaltenteilung trifft zu?",
+    "options": [
+     "Horizontal wird Macht zwischen Parlament und Ländern, vertikal zwischen Regierung und Gerichten verteilt.",
+     "Horizontal werden Staatsfunktionen, vertikal wird staatliche Macht zwischen Bund und Ländern verteilt.",
+     "Horizontal werden Bundesorgane nach Ebenen, vertikal die Staatsfunktionen der Länder verteilt.",
+     "Horizontal werden Gesetzgebung und Verwaltung auf Bund und Länder verteilt, vertikal Gerichte und Parlamente.",
+     "Horizontal wird Macht zwischen Bund und Ländern, vertikal werden Staatsfunktionen verteilt."
+    ],
+    "correct": 1,
+    "notes": [
+     "Gerichte und Parlamente gehören zur funktionalen Gliederung.",
+     "Die funktionale Gliederung in Legislative, Exekutive und Judikative wird durch die bundesstaatliche Machtverteilung ergänzt.",
+     "Die horizontale Teilung betrifft Funktionen.",
+     "Die Ebenen werden vertikal unterschieden, die Funktionen horizontal.",
+     "Die Ebenen gehören zur vertikalen Gewaltenteilung."
+    ],
+    "why": "Die funktionale Gliederung in Legislative, Exekutive und Judikative wird durch die bundesstaatliche Machtverteilung ergänzt.",
+    "source": "Vorlesungsquiz 9, Folie 55 und 315"
+   },
+   {
+    "id": "staatsrecht-09/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur demokratischen Legitimation ist am ehesten zutreffend?",
+    "options": [
+     "Für die Legitimation staatlichen Handelns genügt die Bestellung durch ein beliebiges Staatsorgan.",
+     "Demokratische Legitimation der Verwaltung ergibt sich aus der Kontrolle durch die Gerichte.",
+     "Auch mittelbare Legitimationsketten können staatliches Handeln legitimieren.",
+     "Die Wahl des Bundestages vermittelt den Organen der Länder die demokratische Legitimation.",
+     "Staatliches Handeln muss unmittelbar auf die Wahl jedes einzelnen Amtsträgers zurückgehen."
+    ],
+    "correct": 2,
+    "notes": [
+     "Die Bestellung muss selbst demokratisch legitimiert sein.",
+     "Gerichtliche Kontrolle ersetzt die Rückbindung an das Volk nicht.",
+     "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung.",
+     "Auch die Länder haben eigene demokratische Legitimationszusammenhänge.",
+     "Die Legitimation kann über verfassungsrechtliche Verfahren vermittelt werden."
+    ],
+    "why": "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung.",
+    "source": "Vorlesungsquiz 9, Folie 139 und 288 und 290"
+   },
+   {
+    "id": "staatsrecht-09/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Rechtsfolge kann die Feststellung des Spannungsfalls nach Art. 80a GG haben?",
+    "options": [
+     "Die Länder verlieren für die Dauer des Spannungsfalls ihre Zuständigkeit zur Gesetzesausführung.",
+     "Der Gemeinsame Ausschuss übernimmt die Stellung von Bundestag und Bundesrat bei der Gesetzgebung.",
+     "Die Bundesregierung erhält die Befugnis, Bundesgesetze ohne Beteiligung des Bundestages zu ändern.",
+     "Die Feststellung setzt die Grundrechte außer Kraft, deren Einschränkung im Verteidigungsfall möglich ist.",
+     "Art. 80a GG erlaubt unter den dort genannten Voraussetzungen die Anwendung bestimmter dafür vorgesehener Rechtsvorschriften."
+    ],
+    "correct": 4,
+    "notes": [
+     "Die Kompetenzordnung des Vollzugs wird dadurch nicht pauschal aufgehoben.",
+     "Der Ersatz der Organe setzt den Verteidigungsfall und Art. 115e GG voraus.",
+     "Art. 80a GG gibt der Bundesregierung keine allgemeine Änderungsbefugnis.",
+     "Art. 80a GG setzt Grundrechte nicht außer Kraft.",
+     "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen."
+    ],
+    "why": "Art. 80a Abs. 1 GG ermöglicht die Anwendung bestimmter dafür vorgesehener Vorschriften. Der Bundestag kann die Aufhebung darauf gestützter Maßnahmen verlangen.",
+    "source": "Vorlesungsquiz 9, Folie 135"
+   }
+  ],
+  "staatsrecht-10": [
+   {
+    "id": "staatsrecht-10/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Gesetzesinitiative des Bundes ist richtig?",
+    "options": [
+     "Bundesregierung, Landesregierungen und Bundesrat können Gesetzesvorlagen einbringen.",
+     "Bundestagspräsident, Bundesregierung und Bundesversammlung können Gesetzesvorlagen einbringen.",
+     "Bundesrat, Bundesverfassungsgericht und Bundestag können Gesetzesvorlagen einbringen.",
+     "Bundesregierung, Bundespräsident und Bundesrat können Gesetzesvorlagen einbringen.",
+     "Gesetzesvorlagen können die Bundesregierung, die Mitte des Bundestages und der Bundesrat einbringen."
+    ],
+    "correct": 4,
+    "notes": [
+     "Landesregierungen bringen Vorlagen über den Bundesrat ein.",
+     "Der Bundestagspräsident und die Bundesversammlung sind dort nicht genannt.",
+     "Das Bundesverfassungsgericht besitzt dieses Initiativrecht nicht.",
+     "Der Bundespräsident hat kein eigenes Initiativrecht nach Art. 76 Abs. 1 GG.",
+     "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat."
+    ],
+    "why": "Art. 76 Abs. 1 GG benennt Bundesregierung, Mitte des Bundestages und Bundesrat.",
+    "source": "Vorlesungsquiz 10, Folie 169"
+   },
+   {
+    "id": "staatsrecht-10/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Die Bundesregierung legt einen besonders dringlichen Entwurf vor. Welche Aussage zur ersten Beteiligung des Bundesrates trifft zu?",
+    "options": [
+     "Nach drei Wochen ist die Zuleitung an den Bundestag bei besonderer Dringlichkeit möglich.",
+     "Nach drei Wochen darf die Bundesregierung den Entwurf mit Zustimmung des Bundespräsidenten verkünden.",
+     "Nach drei Wochen kann der Entwurf unabhängig von seiner Dringlichkeit dem Bundestag zugeleitet werden.",
+     "Nach drei Wochen kann der Bundesrat die Vorlage anstelle der Bundesregierung dem Bundestag zuleiten.",
+     "Nach sechs Wochen muss auch bei besonders dringlichen Vorlagen die Stellungnahme abgewartet werden."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 76 Abs. 2 Satz 4 GG ermöglicht die verkürzte Frist. Für Grundgesetzänderungen und Übertragungen von Hoheitsrechten gelten besondere Regeln.",
+     "Eine Verkündung setzt das Gesetzgebungsverfahren voraus.",
+     "Die Verkürzung setzt die besondere Eilbezeichnung voraus.",
+     "Die Bundesregierung leitet ihre Vorlage dem Bundestag zu.",
+     "Die reguläre Frist beträgt sechs Wochen und kann verlängert werden."
+    ],
+    "why": "Art. 76 Abs. 2 Satz 4 GG ermöglicht die verkürzte Frist. Für Grundgesetzänderungen und Übertragungen von Hoheitsrechten gelten besondere Regeln.",
+    "source": "Vorlesungsquiz 10, Folie 171"
+   },
+   {
+    "id": "staatsrecht-10/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Entwurf wurde im Bundestag beraten. Welche Aussage zum Gesetzesbeschluss trifft zu?",
+    "options": [
+     "Die Bundesregierung beschließt das Gesetz nach Beratung durch Bundestag und Bundesrat selbst.",
+     "Den Gesetzesbeschluss fasst der Bundestag; die Beteiligung des Bundesrates richtet sich nach dem Grundgesetz.",
+     "Der Bundespräsident beschließt das Gesetz nach Abschluss der Beratungen im Bundestag.",
+     "Bundestag und Bundesrat beschließen jedes Bundesgesetz in einer gemeinsamen Abstimmung.",
+     "Der Bundesrat beschließt das Gesetz; der Bundestag entscheidet anschließend über dessen Ausfertigung."
+    ],
+    "correct": 1,
+    "notes": [
+     "Die Bundesregierung bringt Vorlagen ein, beschließt das Gesetz aber nicht.",
+     "Art. 77 Abs. 1 GG weist den Gesetzesbeschluss dem Bundestag zu. Die weitere Beteiligung des Bundesrates hängt vom Gesetz ab.",
+     "Der Bundespräsident fertigt aus, beschließt aber das Gesetz nicht.",
+     "Das GG sieht keine gemeinsame Abstimmung beider Organe vor.",
+     "Der Gesetzesbeschluss steht dem Bundestag zu, die Ausfertigung dem Bundespräsidenten."
+    ],
+    "why": "Art. 77 Abs. 1 GG weist den Gesetzesbeschluss dem Bundestag zu. Die weitere Beteiligung des Bundesrates hängt vom Gesetz ab.",
+    "source": "Vorlesungsquiz 10, Folie 177 und 179"
+   },
+   {
+    "id": "staatsrecht-10/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Zustimmungspflicht eines Bundesgesetzes ist falsch?",
+    "options": [
+     "Jedes von den Ländern vollzogene Bundesgesetz ist ein Zustimmungsgesetz.",
+     "Ohne besondere Zustimmungspflicht liegt grundsätzlich ein Einspruchsgesetz vor.",
+     "Eine Stellungnahme des Bundesrates allein begründet keine Zustimmungspflicht.",
+     "Eine besondere Vorschrift des GG kann die Zustimmung verlangen.",
+     "Die Beteiligung des Bundesrates richtet sich nach den Vorschriften des GG."
+    ],
+    "correct": 0,
+    "notes": [
+     "Diese Aussage ist falsch und daher auszuwählen. Die Ausführung durch die Länder begründet für sich keine Zustimmungspflicht. Diese muss sich aus einer besonderen Vorschrift des GG ergeben.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Ohne Zustimmungspflicht gilt grundsätzlich das Einspruchsverfahren.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Eine Stellungnahme löst keine Zustimmungspflicht aus.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Zustimmungspflicht folgt aus einer besonderen GG-Norm.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Beteiligung richtet sich nach dem Grundgesetz."
+    ],
+    "why": "Die Ausführung durch die Länder begründet für sich keine Zustimmungspflicht. Diese muss sich aus einer besonderen Vorschrift des GG ergeben.",
+    "source": "Vorlesungsquiz 10, Folie 179"
+   },
+   {
+    "id": "staatsrecht-10/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Der Bundesrat erhebt nach Abschluss des Vermittlungsverfahrens Einspruch gegen ein Einspruchsgesetz. Was gilt?",
+    "options": [
+     "Der Bundestag kann einen mit Zweidrittelmehrheit erhobenen Einspruch mit der Mehrheit seiner Mitglieder zurückweisen.",
+     "Der Bundespräsident kann den Einspruch bei der Ausfertigung des Gesetzes durch Gegenzeichnung aufheben.",
+     "Der Einspruch kann durch einen erneuten Gesetzesbeschluss des Bundesrates zurückgewiesen werden.",
+     "Der Einspruch kann durch eine einfache Mehrheit der abgegebenen Bundestagsstimmen zurückgewiesen werden.",
+     "Der Bundestag kann den Einspruch mit der nach Art. 77 Abs. 4 GG erforderlichen Mehrheit zurückweisen."
+    ],
+    "correct": 4,
+    "why": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen.",
+    "source": "Vorlesungsquiz 10, Folie 181 und 184"
+   },
+   {
+    "id": "staatsrecht-10/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Der Vermittlungsausschuss schlägt eine Änderung des Gesetzesbeschlusses vor. Welche Folge sieht das GG vor?",
+    "options": [
+     "Der Vorschlag ersetzt unmittelbar den Gesetzesbeschluss.",
+     "Die Bundesregierung entscheidet anstelle des Bundestages über die Änderung.",
+     "Die Bundesregierung muss den Vorschlag unverändert übernehmen.",
+     "Der Bundestag beschließt über die Änderung erneut.",
+     "Der Bundesrat muss den Vorschlag als Gesetz ausfertigen."
+    ],
+    "correct": 3,
+    "why": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages.",
+    "source": "Vorlesungsquiz 10, Folie 184"
+   },
+   {
+    "id": "staatsrecht-10/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Ausfertigung eines Bundesgesetzes trifft zu?",
+    "options": [
+     "Nach der Gegenzeichnung wird das verfassungsgemäß zustande gekommene Gesetz vom Bundestagspräsidenten ausgefertigt und verkündet.",
+     "Nach der Gegenzeichnung wird das verfassungsgemäß zustande gekommene Gesetz vom Bundespräsidenten ausgefertigt und im Bundesgesetzblatt verkündet.",
+     "Nach der Zustimmung des Bundesrates wird das Gesetz von der Bundesregierung ausgefertigt und im Bundesgesetzblatt verkündet.",
+     "Nach der Ausfertigung durch den Bundesrat wird das Gesetz vom Bundespräsidenten gegengezeichnet und verkündet.",
+     "Nach der Verkündung durch den Bundestagspräsidenten wird das Gesetz vom Bundespräsidenten ausgefertigt."
+    ],
+    "correct": 1,
+    "why": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt.",
+    "source": "Vorlesungsquiz 10, Folie 188 und 189"
+   },
+   {
+    "id": "staatsrecht-10/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Mehrheit verlangt eine Änderung des Grundgesetzes grundsätzlich?",
+    "options": [
+     "Die Mehrheit der Bundestagsmitglieder und zwei Drittel der Bundesratsstimmen genügen.",
+     "Zwei Drittel der abgegebenen Bundestagsstimmen und die Mehrheit des Bundesrates.",
+     "Zwei Drittel der Bundestagsmitglieder und zwei Drittel der Stimmen des Bundesrates.",
+     "Die Mehrheit der Bundestagsmitglieder und zwei Drittel der Bundesratsmitglieder.",
+     "Zwei Drittel der Bundestagsmitglieder und die Mehrheit der Stimmen des Bundesrates."
+    ],
+    "correct": 2,
+    "why": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen.",
+    "source": "Vorlesungsquiz 10, Folie 69"
+   },
+   {
+    "id": "staatsrecht-10/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Der Bundesrat lehnt ein Zustimmungsgesetz ab. Wer kann nach Art. 77 Abs. 2 Satz 4 GG ebenfalls den Vermittlungsausschuss anrufen?",
+    "options": [
+     "Nur Bundestag und Bundespräsident gemeinsam.",
+     "Bundestag und Bundespräsident.",
+     "Nur der Bundespräsident.",
+     "Bundestag und Bundesregierung.",
+     "Nur die Bundesregierung."
+    ],
+    "correct": 3,
+    "notes": [
+     "Der Bundespräsident kann den Ausschuss nicht anrufen.",
+     "Der Bundespräsident ist nicht anrufungsberechtigt.",
+     "Neben dem Bundesrat sind Bundestag und Bundesregierung berechtigt.",
+     "Bei Zustimmungsgesetzen können neben dem Bundesrat auch Bundestag und Bundesregierung die Einberufung verlangen.",
+     "Auch der Bundestag darf die Einberufung verlangen."
+    ],
+    "why": "Bei Zustimmungsgesetzen können neben dem Bundesrat auch Bundestag und Bundesregierung die Einberufung verlangen.",
+    "source": "Vorlesungsquiz 10, Folie 181"
+   }
+  ],
+  "staatsrecht-11": [
+   {
+    "id": "staatsrecht-11/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Bundesgesetz enthält keine besondere Regel über seinen Vollzug. Welche Aussage trifft zu?",
+    "options": [
+     "Grundsätzlich führen die Länder es als eigene Angelegenheit aus.",
+     "Grundsätzlich vollziehen es die obersten Bundesbehörden selbst.",
+     "Die Länder vollziehen es nur bei ausdrücklicher Ermächtigung im Einzelgesetz.",
+     "Grundsätzlich bestimmt der Bundesrat im Einzelfall die Vollzugsbehörde.",
+     "Grundsätzlich führen die Länder es im Auftrag des Bundes aus."
+    ],
+    "correct": 0,
+    "why": "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt.",
+    "source": "Vorlesungsquiz 11, Folie 199 und 206"
+   },
+   {
+    "id": "staatsrecht-11/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Landesministerium vollzieht ein Bundesgesetz als eigene Angelegenheit. Welche Aufsicht steht dem Bund grundsätzlich zu?",
+    "options": [
+     "Er kann jede Einzelentscheidung durch Weisung ersetzen.",
+     "Er kann rechtmäßige Landesentscheidungen aus politischen Gründen stets aufheben.",
+     "Er prüft im Rahmen der Rechtsaufsicht nach Art. 84 Abs. 3 GG die rechtmäßige Ausführung der Gesetze.",
+     "Er darf nur die Haushaltsführung des Landes kontrollieren.",
+     "Er prüft regelmäßig auch die Zweckmäßigkeit jeder Entscheidung."
+    ],
+    "correct": 2,
+    "why": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht.",
+    "source": "Vorlesungsquiz 11, Folie 201"
+   },
+   {
+    "id": "staatsrecht-11/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zu allgemeinen Verwaltungsvorschriften bei landeseigener Ausführung ist falsch?",
+    "options": [
+     "Sie betreffen den Vollzug von Bundesgesetzen durch die Länder.",
+     "Die Zustimmung des Bundestages ist nach Art. 84 Abs. 2 GG nicht vorgesehen.",
+     "Art. 84 Abs. 2 GG weist die Befugnis der Bundesregierung zu.",
+     "Die Bundesregierung kann allgemeine Verwaltungsvorschriften ohne Zustimmung des Bundesrates erlassen.",
+     "Der Bundesrat muss ihrem Erlass zustimmen."
+    ],
+    "correct": 3,
+    "why": "Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch.",
+    "source": "Vorlesungsquiz 11, Folie 200"
+   },
+   {
+    "id": "staatsrecht-11/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Bundesgesetz regelt das Verwaltungsverfahren der Länder bei landeseigener Ausführung. Welche Aussage trifft grundsätzlich zu?",
+    "options": [
+     "Die Länder können nur durch Verwaltungsvorschrift abweichen.",
+     "Die Länder können nur abweichen, wenn der Bundesrat dem Landesgesetz zustimmt.",
+     "Die Länder können davon durch Gesetz abweichende Regelungen treffen.",
+     "Die Länder dürfen nur mit Zustimmung der Bundesregierung abweichen.",
+     "Die Länder dürfen von bundesrechtlichen Verfahrensregeln nie abweichen."
+    ],
+    "correct": 2,
+    "why": "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme.",
+    "source": "Vorlesungsquiz 11, Folie 200"
+   },
+   {
+    "id": "staatsrecht-11/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Wann kann der Bund ausnahmsweise das Verwaltungsverfahren ohne Abweichungsmöglichkeit der Länder regeln?",
+    "options": [
+     "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung mit Zustimmung des Bundestages.",
+     "Bei einer bundesweiten Verwaltungsaufgabe durch eine allgemeine Verwaltungsvorschrift der Bundesregierung.",
+     "Bei einem erheblichen Finanzierungsanteil des Bundes mit Zustimmung der betroffenen Landesregierung.",
+     "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung mit Zustimmung des Bundesrates.",
+     "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung ohne Zustimmung des Bundesrates."
+    ],
+    "correct": 3,
+    "why": "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates.",
+    "source": "Vorlesungsquiz 11, Folie 200"
+   },
+   {
+    "id": "staatsrecht-11/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Land führt ein Bundesgesetz im Auftrag des Bundes aus. Wie weit reicht die Bundesaufsicht?",
+    "options": [
+     "Sie umfasst Gesetzmäßigkeit und Zweckmäßigkeit der Ausführung.",
+     "Sie umfasst nur die Zweckmäßigkeit, soweit der Bundesrat zustimmt.",
+     "Sie umfasst ausschließlich die Gesetzmäßigkeit der Ausführung.",
+     "Sie umfasst ausschließlich die Finanzierung der Landesbehörden.",
+     "Sie umfasst ausschließlich die Einhaltung der Haushaltsvorschriften des Bundes."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 85 Abs. 4 GG erstreckt die Aufsicht auf Gesetzmäßigkeit und Zweckmäßigkeit.",
+     "Die Aufsicht ist nicht auf Zweckmäßigkeit begrenzt.",
+     "Art. 85 Abs. 4 GG erfasst auch die Zweckmäßigkeit.",
+     "Die Aufsicht umfasst mehr als die Finanzierung.",
+     "Auch die Gesetzmäßigkeit unterliegt der Aufsicht."
+    ],
+    "why": "Art. 85 Abs. 4 GG erstreckt die Aufsicht auf Gesetzmäßigkeit und Zweckmäßigkeit.",
+    "source": "Vorlesungsquiz 11, Folie 203"
+   },
+   {
+    "id": "staatsrecht-11/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "An wen sind Weisungen des Bundes bei der Auftragsverwaltung grundsätzlich zu richten?",
+    "options": [
+     "An die jeweils zuständige Gemeinde.",
+     "An die obersten Landesbehörden.",
+     "An den Bundesrat als Vertretung der Länder.",
+     "An die Landesparlamente, sofern das Gesetz zustimmungspflichtig ist.",
+     "An den Landtag des ausführenden Landes."
+    ],
+    "correct": 1,
+    "why": "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet.",
+    "source": "Vorlesungsquiz 11, Folie 203"
+   },
+   {
+    "id": "staatsrecht-11/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage beschreibt bundeseigene Verwaltung zutreffend?",
+    "options": [
+     "Die Länder nehmen die Verwaltungsaufgabe durch Bundesbehörden unter ihrer Rechtsaufsicht wahr.",
+     "Der Bund nimmt die Verwaltungsaufgabe durch Landesbehörden als eigene Angelegenheit der Länder wahr.",
+     "Der Bund nimmt die ihm zugewiesene Verwaltungsaufgabe durch eigene Verwaltungsträger wahr.",
+     "Der Bundesrat nimmt die Verwaltungsaufgabe durch die Vertreter der Länder gemeinsam wahr.",
+     "Der Bund nimmt die Verwaltungsaufgabe durch Landesbehörden nach seinen Weisungen wahr."
+    ],
+    "correct": 2,
+    "why": "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz.",
+    "source": "Vorlesungsquiz 11, Folie 205"
+   },
+   {
+    "id": "staatsrecht-11/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Was bedeutet die Inkongruenz von Gesetzgebungs- und Verwaltungskompetenz?",
+    "options": [
+     "Die Zuständigkeit für den Erlass einer Norm richtet sich nach der Finanzierung ihrer Ausführung.",
+     "Die Zuständigkeit für den Vollzug einer Norm bestimmt grundsätzlich die Zuständigkeit für ihren Erlass.",
+     "Die Zuständigkeit für den Vollzug einer Norm richtet sich nach der Verteilung ihrer Steuererträge.",
+     "Die Zuständigkeit für den Erlass einer Norm umfasst grundsätzlich auch die Zuständigkeit für ihren Vollzug.",
+     "Die Zuständigkeit für den Erlass einer Norm bestimmt nicht automatisch die Zuständigkeit für ihren Vollzug."
+    ],
+    "correct": 4,
+    "why": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln.",
+    "source": "Vorlesungsquiz 11, Folie 196 und 206"
+   },
+   {
+    "id": "staatsrecht-11/exam-q10",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine Behörde des Bundes übernimmt gemeinsam mit einer Landesbehörde eine Entscheidung. Welcher Maßstab ist zuerst zu prüfen?",
+    "options": [
+     "Ob der Bundesrat der einzelnen Entscheidung mit der Mehrheit seiner Stimmen zugestimmt hat.",
+     "Ob die Kompetenzordnung eine gemeinsame Aufgabenwahrnehmung durch Bund und Länder zulässt.",
+     "Ob die Zuständigkeit für die Gesetzgebung bei dem finanzierenden Verwaltungsträger liegt.",
+     "Ob die Landesbehörde die Entscheidung aus ihrem Haushalt vollständig finanzieren kann.",
+     "Ob der Bundestag beide Behörden zur gemeinsamen Wahrnehmung im Einzelfall angewiesen hat."
+    ],
+    "correct": 1,
+    "why": "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG.",
+    "source": "Vorlesungsquiz 11, Folie 207 und 208"
+   },
+   {
+    "id": "staatsrecht-11/exam-q11",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Zuordnung nennt ein Beispiel für bundeseigene Verwaltung nach dem GG?",
+    "options": [
+     "Die Landespolizei nach Art. 85 GG.",
+     "Der Auswärtige Dienst nach Art. 87 Abs. 1 GG.",
+     "Die allgemeine Schulverwaltung nach Art. 87 GG.",
+     "Die Landesjustizverwaltung nach Art. 87 GG.",
+     "Die örtliche Bauaufsicht nach Art. 83 GG."
+    ],
+    "correct": 1,
+    "notes": [
+     "Die Landespolizei gehört nicht zur bundeseigenen Verwaltung.",
+     "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung.",
+     "Die allgemeine Schulverwaltung gehört grundsätzlich den Ländern.",
+     "Die Landesjustizverwaltung wird nicht in Art. 87 GG dem Bund zugewiesen.",
+     "Die örtliche Bauaufsicht ist grundsätzlich eine Landes- oder Kommunalaufgabe."
+    ],
+    "why": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung.",
+    "source": "Vorlesungsquiz 11, Folie 205"
+   },
+   {
+    "id": "staatsrecht-11/exam-q12",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Finanzverfassung trifft zu?",
+    "options": [
+     "Die Zuständigkeit für die Steuerverwaltung liegt beim jeweiligen Gesetzgeber der Steuer.",
+     "Die Zuständigkeit für die Steuerverwaltung folgt aus der Zuständigkeit für den Steuerertrag.",
+     "Die Zuständigkeit für den Steuerertrag umfasst die Befugnis zur eigenständigen Gesetzgebung.",
+     "Steuergesetzgebung, Steuerertrag und Steuerverwaltung sind getrennt zu prüfen.",
+     "Die Zuständigkeit für die Steuergesetzgebung entscheidet über die Verteilung des Steuerertrags."
+    ],
+    "correct": 3,
+    "why": "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen.",
+    "source": "Vorlesungsquiz 11, Folie 218"
+   },
+   {
+    "id": "staatsrecht-11/exam-q13",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Zuordnung nennt zwei Bereiche bundeseigener Verwaltung nach Art. 87 Abs. 1 GG?",
+    "options": [
+     "Kommunale Bauaufsicht und allgemeine Schulverwaltung.",
+     "Landespolizei und kommunale Bauaufsicht.",
+     "Landespolizei und Bundesfinanzverwaltung.",
+     "Auswärtiger Dienst und allgemeine Schulverwaltung.",
+     "Auswärtiger Dienst und Bundesfinanzverwaltung."
+    ],
+    "correct": 4,
+    "why": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung.",
+    "source": "Vorlesungsquiz 11, Folie 205"
+   },
+   {
+    "id": "staatsrecht-11/exam-q14",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Land vollzieht ein Bundesgesetz im Auftrag des Bundes. Wer trägt grundsätzlich die Verantwortung für die Einrichtung der Behörden?",
+    "options": [
+     "Das Land, soweit nicht die Bundesregierung durch Verwaltungsvorschrift etwas anderes bestimmt.",
+     "Der Bund, soweit nicht eine Vereinbarung mit den betroffenen Gemeinden etwas anderes bestimmt.",
+     "Das Land, soweit nicht Bundesgesetze mit Zustimmung des Bundesrates etwas anderes bestimmen.",
+     "Der Bundesrat, soweit nicht der Bundestag die Behördeneinrichtung durch Gesetz regelt.",
+     "Die Gemeinden, soweit nicht das Land mit Zustimmung des Bundesrates etwas anderes bestimmt."
+    ],
+    "correct": 2,
+    "why": "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen.",
+    "source": "Vorlesungsquiz 11, Folie 202"
+   },
+   {
+    "id": "staatsrecht-11/exam-q15",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Bundesauftragsverwaltung ist richtig?",
+    "options": [
+     "Die Landesbehörden unterliegen der Rechtsaufsicht des Bundes ohne eine allgemeine Weisungsbefugnis.",
+     "Die Bundesbehörden übernehmen die Ausführung, während die Landesbehörden die Aufsicht führen.",
+     "Die Landesbehörden handeln bei der Ausführung unter der Fachaufsicht des Bundesrates.",
+     "Die Landesbehörden unterliegen den Weisungen der jeweiligen Landesparlamente im Einzelfall.",
+     "Die Landesbehörden unterliegen der Weisungsbefugnis der zuständigen obersten Bundesbehörden."
+    ],
+    "correct": 4,
+    "why": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt.",
+    "source": "Vorlesungsquiz 11, Folie 203"
+   },
+   {
+    "id": "staatsrecht-11/exam-q16",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Die oberste Landesbehörde verweigert die Zustimmung zur Entsendung eines Bundesbeauftragten zu einer nachgeordneten Behörde. Was verlangt Art. 84 Abs. 3 GG?",
+    "options": [
+     "Die Zustimmung des Bundesrates.",
+     "Eine Entscheidung des Bundestages über die Zweckmäßigkeit.",
+     "Die Zustimmung des Landtags.",
+     "Die Zustimmung des Bundespräsidenten.",
+     "Ein vorheriges Urteil des Bundesverfassungsgerichts."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 84 Abs. 3 GG verlangt bei verweigerter Zustimmung der obersten Landesbehörde die Zustimmung des Bundesrates.",
+     "Der Bundestag entscheidet nicht über diese Entsendung.",
+     "Der Landtag ist nicht das zustimmungsberechtigte Organ.",
+     "Der Bundespräsident ist hierfür nicht zuständig.",
+     "Ein Urteil des Bundesverfassungsgerichts ist nicht Voraussetzung."
+    ],
+    "why": "Art. 84 Abs. 3 GG verlangt bei verweigerter Zustimmung der obersten Landesbehörde die Zustimmung des Bundesrates.",
+    "source": "Vorlesungsquiz 11, Folie 201"
+   }
+  ],
+  "staatsrecht-12": [
+   {
+    "id": "staatsrecht-12/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Behörde untersagt einer Person eine öffentliche Meinungsäußerung. Welche Prüfungsfolge ist bei einem klassischen Freiheitseingriff sachgerecht?",
+    "options": [
+     "Rechtfertigung, Schutzbereich und anschließend Gesetzeszweck.",
+     "Schutzbereich, Eingriff und verfassungsrechtliche Rechtfertigung.",
+     "Eingriff, Zuständigkeit des Gerichts und Verfassungsänderung.",
+     "Schutzbereich, Verfassungsänderung und anschließend Rechtsweg.",
+     "Schutzbereich, Rechtsweg und anschließend demokratische Legitimation."
+    ],
+    "correct": 1,
+    "why": "Zunächst sind persönlicher und sachlicher Schutzbereich zu prüfen, dann Eingriff und Rechtfertigung.",
+    "source": "Vorlesungsquiz 12, Folie 229 und 241"
+   },
+   {
+    "id": "staatsrecht-12/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Frage betrifft den personellen Schutzbereich eines Grundrechts?",
+    "options": [
+     "Ob ein milderes Mittel denselben Zweck gleich wirksam erreichen könnte.",
+     "Ob die betroffene Person Trägerin des Grundrechts sein kann.",
+     "Ob die staatliche Maßnahme einen legitimen Zweck verfolgt.",
+     "Ob die konkrete Handlung von der geschützten Freiheit erfasst ist.",
+     "Ob die Maßnahme zur Zweckerreichung geeignet ist."
+    ],
+    "correct": 1,
+    "notes": [
+     "Ein milderes Mittel wird bei der Erforderlichkeit geprüft.",
+     "Der personale Schutzbereich betrifft das Wer. Der sachliche Schutzbereich betrifft das geschützte Gut oder Verhalten.",
+     "Die Zweckprüfung gehört zur Rechtfertigung.",
+     "Die sachliche Reichweite betrifft das geschützte Verhalten.",
+     "Die Geeignetheit ist Teil der Verhältnismäßigkeit."
+    ],
+    "why": "Der personale Schutzbereich betrifft das Wer. Der sachliche Schutzbereich betrifft das geschützte Gut oder Verhalten.",
+    "source": "Vorlesungsquiz 12, Folie 231 und 235"
+   },
+   {
+    "id": "staatsrecht-12/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zu inländischen juristischen Personen trifft zu?",
+    "options": [
+     "Sie sind grundrechtsfähig, soweit ihre Mitglieder deutsche Staatsangehörige sind.",
+     "Sie sind grundrechtsfähig, soweit die betroffenen Rechte natürliche Personen schützen.",
+     "Sie sind grundrechtsfähig, soweit sie öffentliche Aufgaben für den Staat erfüllen.",
+     "Sie sind grundrechtsfähig, soweit sie ihren Sitz außerhalb Deutschlands haben.",
+     "Sie sind grundrechtsfähig, soweit das Grundrecht seinem Wesen nach anwendbar ist."
+    ],
+    "correct": 4,
+    "notes": [
+     "Art. 19 Abs. 3 GG stellt auf die wesensmäßige Anwendbarkeit ab.",
+     "Der Schutz natürlicher Personen ist gerade ein Grund für fehlende Anwendbarkeit.",
+     "Staatliche Aufgabenerfüllung begründet grundsätzlich keine Grundrechtsfähigkeit.",
+     "Art. 19 Abs. 3 GG nennt inländische juristische Personen.",
+     "Art. 19 Abs. 3 GG enthält die Wesensregel. Menschenwürde setzt menschliches Dasein voraus."
+    ],
+    "why": "Art. 19 Abs. 3 GG enthält die Wesensregel. Menschenwürde setzt menschliches Dasein voraus.",
+    "source": "Vorlesungsquiz 12, Folie 232"
+   },
+   {
+    "id": "staatsrecht-12/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Ein Zivilgericht entscheidet über einen Streit zwischen Privaten. Welche Wirkung können Grundrechte entfalten?",
+    "options": [
+     "Sie verpflichten beide Parteien stets unmittelbar wie eine Behörde.",
+     "Sie ersetzen die einschlägigen Vorschriften des Privatrechts unmittelbar.",
+     "Sie bindet den Gesetzgeber unmittelbar, Gerichte dagegen nur mittelbar.",
+     "Sie wirken über die gerichtliche Auslegung des Privatrechts mittelbar.",
+     "Sie bleiben bei privatrechtlichen Streitigkeiten vollständig außer Betracht."
+    ],
+    "correct": 3,
+    "notes": [
+     "Private sind grundsätzlich nicht wie staatliche Organe unmittelbar gebunden.",
+     "Die einschlägigen Privatrechtsnormen bleiben anwendbar.",
+     "Gerichte sind selbst unmittelbar an Grundrechte gebunden.",
+     "Die mittelbare Drittwirkung folgt aus der Bedeutung der Grundrechte für die gesamte Rechtsordnung. Gerichte sind selbst nach Art. 1 Abs. 3 GG gebunden.",
+     "Grundrechte wirken über die Auslegung des Privatrechts auch auf private Streitigkeiten."
+    ],
+    "why": "Die mittelbare Drittwirkung folgt aus der Bedeutung der Grundrechte für die gesamte Rechtsordnung. Gerichte sind selbst nach Art. 1 Abs. 3 GG gebunden.",
+    "source": "Vorlesungsquiz 12, Folie 225"
+   },
+   {
+    "id": "staatsrecht-12/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Behörde veröffentlicht eine Warnung, die den Absatz eines Betriebs erheblich beeinträchtigt. Welche Aussage ist richtig?",
+    "options": [
+     "Eine öffentliche Warnung ist wegen ihrer Informationsform stets grundrechtsneutral.",
+     "Eine staatliche Warnung ist nur bei falschen Tatsachenbehauptungen grundrechtlich relevant.",
+     "Wirtschaftliche Folgen staatlicher Information sind immer rechtswidrig.",
+     "Ein Eingriff liegt nur bei einem förmlichen Verbot gegenüber dem Betrieb vor.",
+     "Auch mittelbare oder tatsächliche Beeinträchtigungen können als Grundrechtseingriff relevant sein."
+    ],
+    "correct": 4,
+    "notes": [
+     "Auch Informationen können grundrechtlich relevant sein.",
+     "Auch zutreffende Informationen können grundrechtlich relevant sein.",
+     "Grundrechtliche Relevanz bedeutet noch keine Rechtswidrigkeit.",
+     "Der Eingriff kann auch faktisch oder mittelbar erfolgen.",
+     "Der moderne Eingriffsbegriff kann auch mittelbare und faktische Wirkungen erfassen. Zurechnung und Intensität sind im Einzelfall zu prüfen."
+    ],
+    "why": "Der moderne Eingriffsbegriff kann auch mittelbare und faktische Wirkungen erfassen. Zurechnung und Intensität sind im Einzelfall zu prüfen.",
+    "source": "Vorlesungsquiz 12, Folie 236"
+   },
+   {
+    "id": "staatsrecht-12/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine Person stimmt einer Untersuchung nach verständlicher Aufklärung freiwillig zu. Welche Aussage ist zutreffend?",
+    "options": [
+     "Eine Einwilligung schließt bei jedem Grundrecht eine spätere Prüfung aus.",
+     "Eine Einwilligung bleibt auch bei fehlender Aufklärung stets in vollem Umfang wirksam.",
+     "Eine Einwilligung kann fehlende Freiwilligkeit durch eine schriftliche Erklärung ersetzen.",
+     "Eine wirksame Einwilligung kann bei einem verfügbaren Schutz einen Eingriff ausschließen.",
+     "Eine wirksame Einwilligung setzt bei jedem Grundrecht eine richterliche Genehmigung voraus."
+    ],
+    "correct": 3,
+    "notes": [
+     "Die Wirkung einer Einwilligung hängt vom betroffenen Grundrecht ab.",
+     "Fehlende Aufklärung kann die Einwilligung unwirksam machen.",
+     "Schriftform ersetzt Freiwilligkeit nicht.",
+     "Einwilligungsfähigkeit, Freiwilligkeit, Kenntnis und Disponibilität sind entscheidend. Die genaue Einordnung hängt vom Grundrecht ab.",
+     "Eine richterliche Genehmigung ist nicht generell erforderlich."
+    ],
+    "why": "Einwilligungsfähigkeit, Freiwilligkeit, Kenntnis und Disponibilität sind entscheidend. Die genaue Einordnung hängt vom Grundrecht ab.",
+    "source": "Vorlesungsquiz 12, Folie 237"
+   },
+   {
+    "id": "staatsrecht-12/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein vorbehaltlos gewährleistetes Grundrecht kollidiert mit einem anderen Verfassungsgut. Welche Aussage trifft zu?",
+    "options": [
+     "Eine Verwaltungsvorschrift kann den fehlenden Gesetzesvorbehalt selbstständig ersetzen.",
+     "Kollidierendes Verfassungsrecht kann eine verhältnismäßige Begrenzung rechtfertigen.",
+     "Ein einfaches Gesetz kann ohne verfassungsrechtlichen Bezug jede Begrenzung rechtfertigen.",
+     "Ein vorbehaltloses Grundrecht kann bei keinem Konflikt mit anderem Verfassungsrecht begrenzt werden.",
+     "Ein öffentliches Interesse hat bei jeder Kollision mit einem vorbehaltlosen Grundrecht Vorrang."
+    ],
+    "correct": 1,
+    "notes": [
+     "Eine Verwaltungsvorschrift schafft keine eigenständige Schranke.",
+     "Verfassungsimmanente Schranken beruhen auf kollidierendem Verfassungsrecht. Die Begrenzung muss insbesondere verhältnismäßig sein.",
+     "Ein einfaches Gesetz braucht einen Bezug zu kollidierendem Verfassungsrecht.",
+     "Kollidierendes Verfassungsrecht kann eine Begrenzung erlauben.",
+     "Ein öffentliches Interesse hat nicht pauschal Vorrang."
+    ],
+    "why": "Verfassungsimmanente Schranken beruhen auf kollidierendem Verfassungsrecht. Die Begrenzung muss insbesondere verhältnismäßig sein.",
+    "source": "Vorlesungsquiz 12, Folie 239"
+   },
+   {
+    "id": "staatsrecht-12/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Zwei Maßnahmen erreichen denselben legitimen Zweck gleich gut. Eine greift weniger stark in das Grundrecht ein. Was folgt grundsätzlich?",
+    "options": [
+     "Beide Maßnahmen sind wegen gleicher Wirksamkeit angemessen.",
+     "Die stärker belastende Maßnahme ist bereits ungeeignet.",
+     "Die stärker belastende Maßnahme ist nicht erforderlich.",
+     "Die stärker belastende Maßnahme ist erforderlich, sobald sie gesetzlich vorgesehen ist.",
+     "Der Zweck verliert durch die mildere Maßnahme seine Legitimität."
+    ],
+    "correct": 2,
+    "notes": [
+     "Gleiche Wirksamkeit entscheidet noch nicht über die Angemessenheit.",
+     "Die stärker belastende Maßnahme kann durchaus geeignet sein.",
+     "Erforderlichkeit verlangt das Fehlen eines gleich wirksamen, milderen Mittels.",
+     "Eine gesetzliche Regelung ersetzt die Erforderlichkeitsprüfung nicht.",
+     "Der legitime Zweck bleibt durch ein milderes Mittel unberührt."
+    ],
+    "why": "Erforderlichkeit verlangt das Fehlen eines gleich wirksamen, milderen Mittels.",
+    "source": "Vorlesungsquiz 12, Folie 240"
+   },
+   {
+    "id": "staatsrecht-12/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Maßnahme ist geeignet und erforderlich, belastet die Betroffenen aber außer Verhältnis zum Zweck. Welche Prüfung scheitert?",
+    "options": [
+     "Die Angemessenheit.",
+     "Der personelle Schutzbereich.",
+     "Die Erforderlichkeit, weil die Maßnahme eine Belastung verursacht.",
+     "Die Erforderlichkeit.",
+     "Die Geeignetheit."
+    ],
+    "correct": 0,
+    "notes": [
+     "Die Angemessenheit verlangt eine Abwägung zwischen Eingriffsgewicht und Bedeutung des verfolgten Zwecks.",
+     "Der personelle Schutzbereich betrifft die Grundrechtsberechtigung.",
+     "Die Belastung allein lässt die Erforderlichkeit unberührt.",
+     "Die Erforderlichkeit ist nach der Fallannahme gegeben.",
+     "Die Geeignetheit ist nach der Fallannahme gegeben."
+    ],
+    "why": "Die Angemessenheit verlangt eine Abwägung zwischen Eingriffsgewicht und Bedeutung des verfolgten Zwecks.",
+    "source": "Vorlesungsquiz 12, Folie 240"
+   },
+   {
+    "id": "staatsrecht-12/exam-q10",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage bezeichnet eine grundrechtliche Schutzpflicht?",
+    "options": [
+     "Der Staat muss ausschließlich eigene Eingriffe in die geschützte Freiheit unterlassen.",
+     "Der Staat muss jede von Betroffenen gewünschte Leistung in gleicher Höhe bereitstellen.",
+     "Der Staat muss grundrechtlich geschützte Güter vor bestimmten Gefährdungen, etwa durch Private, angemessen schützen.",
+     "Der Staat muss bei Gefahren stets genau die von Betroffenen verlangte Maßnahme ergreifen.",
+     "Der Staat muss jede Gefährdung geschützter Güter unabhängig von den Umständen vollständig beseitigen."
+    ],
+    "correct": 2,
+    "notes": [
+     "Das Unterlassen eigener Eingriffe beschreibt die Abwehrfunktion.",
+     "Die Bereitstellung gewünschter Leistungen ist nicht generell geschuldet.",
+     "Schutzpflichten verpflichten den Staat zum angemessenen Schutz, etwa vor Übergriffen Dritter. Bei der Wahl der Mittel besteht regelmäßig Spielraum.",
+     "Bei der Wahl der Schutzmittel besteht regelmäßig Spielraum.",
+     "Angemessener Schutz ist geschuldet, vollständige Gefahrenbeseitigung regelmäßig nicht."
+    ],
+    "why": "Schutzpflichten verpflichten den Staat zum angemessenen Schutz, etwa vor Übergriffen Dritter. Bei der Wahl der Mittel besteht regelmäßig Spielraum.",
+    "source": "Vorlesungsquiz 12, Folie 224"
+   },
+   {
+    "id": "staatsrecht-12/exam-q11",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage über grundrechtliche Schutzpflichten ist falsch?",
+    "options": [
+     "Bei der Wahl geeigneter Schutzmaßnahmen besteht regelmäßig Spielraum.",
+     "Der Staat muss jede Gefahr für ein geschütztes Gut vollständig ausschließen.",
+     "Der Staat muss ein angemessenes Schutzniveau gewährleisten.",
+     "Schutzpflichten können sich etwa auf Gefährdungen durch Private beziehen.",
+     "Schutzpflichten beruhen auf der objektivrechtlichen Bedeutung von Grundrechten."
+    ],
+    "correct": 1,
+    "notes": [
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Bei der Wahl der Schutzmittel besteht regelmäßig Spielraum.",
+     "Diese Aussage ist falsch und daher auszuwählen. Schutzpflichten verlangen angemessenen Schutz. Eine vollständige Beseitigung jeder Gefahr ist regelmäßig nicht geschuldet.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Ein angemessenes Schutzniveau ist erforderlich.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Gefährdungen durch Private können eine Schutzpflicht auslösen.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Schutzpflichten sind in der objektivrechtlichen Bedeutung der Grundrechte begründet."
+    ],
+    "why": "Schutzpflichten verlangen angemessenen Schutz. Eine vollständige Beseitigung jeder Gefahr ist regelmäßig nicht geschuldet.",
+    "source": "Vorlesungsquiz 12, Folie 224"
+   },
+   {
+    "id": "staatsrecht-12/exam-q13",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Zuordnung von Grundrechten zu ihrer hauptsächlichen Schutzrichtung ist richtig?",
+    "options": [
+     "Art. 5 Abs. 1 GG ist ein Justizrecht, Art. 3 Abs. 1 GG ein Freiheitsrecht.",
+     "Art. 5 Abs. 1 GG ist ein Justizrecht, Art. 3 Abs. 1 GG ein Gleichheitsrecht.",
+     "Art. 5 Abs. 1 GG ist ein Gleichheitsrecht, Art. 3 Abs. 1 GG ein Freiheitsrecht.",
+     "Art. 5 Abs. 1 GG ist ein Freiheitsrecht, Art. 3 Abs. 1 GG ein Gleichheitsrecht.",
+     "Art. 5 Abs. 1 GG ist ein Gleichheitsrecht, Art. 3 Abs. 1 GG ein Justizrecht."
+    ],
+    "correct": 3,
+    "notes": [
+     "Art. 5 Abs. 1 GG ist kein Justizrecht und Art. 3 Abs. 1 GG kein Freiheitsrecht.",
+     "Art. 5 Abs. 1 GG ist kein Justizrecht.",
+     "Art. 5 Abs. 1 GG schützt die Meinungsfreiheit.",
+     "Art. 5 Abs. 1 GG schützt insbesondere die Meinungsfreiheit. Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz.",
+     "Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz."
+    ],
+    "why": "Art. 5 Abs. 1 GG schützt insbesondere die Meinungsfreiheit. Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz.",
+    "source": "Vorlesungsquiz 12, Folie 226"
+   },
+   {
+    "id": "staatsrecht-12/exam-q15",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zu einem qualifizierten Gesetzesvorbehalt trifft zu?",
+    "options": [
+     "Die Verfassung nennt besondere Voraussetzungen für die zulässige gesetzliche Beschränkung.",
+     "Die Verfassung lässt jede Beschränkung ohne weitere Voraussetzungen zu.",
+     "Jedes Gesetz zur Beschränkung muss mit Zweidrittelmehrheit beschlossen werden.",
+     "Die Verwaltung darf das Grundrecht ohne gesetzliche Grundlage beschränken.",
+     "Ein qualifizierter Vorbehalt enthält keine zusätzlichen Anforderungen gegenüber einem einfachen."
+    ],
+    "correct": 0,
+    "notes": [
+     "Ein qualifizierter Vorbehalt stellt besondere Anforderungen an die Beschränkung, etwa bestimmte Zwecke oder Mittel.",
+     "Die Verfassung stellt gerade zusätzliche Anforderungen.",
+     "Der qualifizierte Vorbehalt verlangt keine allgemeine Zweidrittelmehrheit.",
+     "Eine gesetzliche Grundlage bleibt erforderlich.",
+     "Ein qualifizierter Vorbehalt enthält zusätzliche Anforderungen."
+    ],
+    "why": "Ein qualifizierter Vorbehalt stellt besondere Anforderungen an die Beschränkung, etwa bestimmte Zwecke oder Mittel.",
+    "source": "Vorlesungsquiz 12, Folie 239"
+   },
+   {
+    "id": "staatsrecht-12/exam-q16",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Verfassungsbeschwerde und Rechtswegerschöpfung trifft grundsätzlich zu?",
+    "options": [
+     "Vor einer Verfassungsbeschwerde muss die Bundesregierung dem Rechtsweg zustimmen.",
+     "Die Verfassungsbeschwerde setzt grundsätzlich ein Urteil des Bundesgerichtshofs voraus.",
+     "Grundsätzlich sind zuvor die fachgerichtlichen Rechtswege auszuschöpfen.",
+     "Die Verfassungsbeschwerde ersetzt grundsätzlich das Verfahren vor den Fachgerichten.",
+     "Vor einer Verfassungsbeschwerde muss der Bundestag die Rechtsverletzung feststellen."
+    ],
+    "correct": 2,
+    "notes": [
+     "Die Bundesregierung genehmigt den Rechtsweg nicht.",
+     "Ein Urteil des Bundesgerichtshofs ist nicht stets erforderlich.",
+     "§ 90 Abs. 2 BVerfGG verlangt grundsätzlich die Rechtswegerschöpfung und sieht Ausnahmen vor.",
+     "Die Beschwerde ist kein allgemeiner Ersatz fachgerichtlichen Rechtsschutzes.",
+     "Der Bundestag entscheidet nicht vorab über die Rechtsverletzung."
+    ],
+    "why": "§ 90 Abs. 2 BVerfGG verlangt grundsätzlich die Rechtswegerschöpfung und sieht Ausnahmen vor.",
+    "source": "Vorlesungsquiz 12, Folie 242"
+   },
+   {
+    "id": "staatsrecht-12/exam-q17",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zu grundrechtsgleichen Rechten trifft zu?",
+    "options": [
+     "Grundrechtsgleiche Rechte können ausschließlich im Organstreit geltend gemacht werden.",
+     "Grundrechtsgleiche Rechte stehen im ersten Abschnitt des Grundgesetzes neben den Grundrechten.",
+     "Alle Rechte außerhalb der Art. 1 bis 19 GG sind mit Verfassungsbeschwerde rügbar.",
+     "Grundrechtsgleiche Rechte setzen stets die Mitgliedschaft in einem Verfassungsorgan voraus.",
+     "Bestimmte Rechte außerhalb der Art. 1 bis 19 GG sind mit Verfassungsbeschwerde rügbar."
+    ],
+    "correct": 4,
+    "notes": [
+     "Sie können auch mit Verfassungsbeschwerde geltend gemacht werden.",
+     "Grundrechtsgleiche Rechte stehen auch außerhalb des ersten Abschnitts.",
+     "Nicht jedes Recht außerhalb des Grundrechtsabschnitts ist grundrechtsgleich.",
+     "Art. 38 GG schützt Rechte von Wahlberechtigten.",
+     "Art. 94 Abs. 1 Nr. 4a GG nennt neben Grundrechten weitere Rechte, etwa Art. 38 GG."
+    ],
+    "why": "Art. 94 Abs. 1 Nr. 4a GG nennt neben Grundrechten weitere Rechte, etwa Art. 38 GG.",
+    "source": "Vorlesungsquiz 12, Folie 226 und 242"
+   }
+  ],
+  "staatsrecht-13": [
+   {
+    "id": "staatsrecht-13/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Menschenwürde ist falsch?",
+    "options": [
+     "Öffentliche Interessen rechtfertigen eine Verletzung der Menschenwürde.",
+     "Art. 1 Abs. 1 GG verpflichtet die staatliche Gewalt auch zum Schutz der Menschenwürde.",
+     "Die Menschenwürde steht jedem Menschen unabhängig von seiner Staatsangehörigkeit zu.",
+     "Die Menschenwürde ist einer Abwägung mit anderen öffentlichen Interessen entzogen.",
+     "Art. 1 Abs. 1 GG verpflichtet alle staatliche Gewalt zur Achtung der Menschenwürde."
+    ],
+    "correct": 0,
+    "notes": [
+     "Diese Aussage ist falsch und daher auszuwählen. Eine festgestellte Menschenwürdeverletzung ist nicht durch Abwägung zu rechtfertigen. Art. 1 Abs. 1 GG bindet alle staatliche Gewalt.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 1 Abs. 1 GG enthält auch eine Schutzpflicht.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Menschenwürde steht jedem Menschen zu.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Menschenwürde ist einer Interessenabwägung entzogen.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Achtungspflicht bindet alle staatliche Gewalt."
+    ],
+    "why": "Eine festgestellte Menschenwürdeverletzung ist nicht durch Abwägung zu rechtfertigen. Art. 1 Abs. 1 GG bindet alle staatliche Gewalt.",
+    "source": "Vorlesungsquiz 13, Folie 249 und 250"
+   },
+   {
+    "id": "staatsrecht-13/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine staatliche Stelle setzt den Namen eines Verstorbenen grober Herabwürdigung aus. Welche Aussage trifft zu?",
+    "options": [
+     "Die Menschenwürde kann nur von lebenden Angehörigen des Staates geschützt werden.",
+     "Der Schutz der Menschenwürde kann nach Art. 1 Abs. 1 GG auch nach dem Tod fortwirken.",
+     "Ein Schutz ist nur möglich, wenn der Verstorbene deutscher Staatsangehöriger war.",
+     "Mit dem Tod entfällt jeder verfassungsrechtliche Schutz der Persönlichkeit.",
+     "Das allgemeine Persönlichkeitsrecht besteht unverändert als Grundrecht des Verstorbenen fort."
+    ],
+    "correct": 1,
+    "why": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung.",
+    "source": "Vorlesungsquiz 13, Folie 248"
+   },
+   {
+    "id": "staatsrecht-13/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Grundrechtsfähigkeit einer GmbH ist richtig?",
+    "options": [
+     "Art. 1 Abs. 1 GG schützt sie allein wegen ihrer Rechtsfähigkeit.",
+     "Art. 19 Abs. 3 GG schließt alle juristischen Personen vom Grundrechtsschutz aus.",
+     "Art. 1 Abs. 1 GG gilt für sie wie für jede natürliche Person.",
+     "Art. 1 Abs. 1 GG ist ihrem Wesen nach grundsätzlich nicht auf sie anwendbar.",
+     "Art. 19 Abs. 3 GG verleiht ihr sämtliche Grundrechte ohne Einschränkung."
+    ],
+    "correct": 3,
+    "notes": [
+     "Rechtsfähigkeit allein vermittelt keine Menschenwürde.",
+     "Art. 19 Abs. 3 GG ermöglicht Grundrechtsschutz für juristische Personen.",
+     "Menschenwürde setzt menschliches Dasein voraus.",
+     "Menschenwürde knüpft an menschliches Dasein an. Andere Grundrechte können nach Art. 19 Abs. 3 GG auf inländische juristische Personen anwendbar sein.",
+     "Für andere Grundrechte ist die Wesensregel maßgeblich."
+    ],
+    "why": "Menschenwürde knüpft an menschliches Dasein an. Andere Grundrechte können nach Art. 19 Abs. 3 GG auf inländische juristische Personen anwendbar sein.",
+    "source": "Vorlesungsquiz 13, Folie 247 und 248 und 232"
+   },
+   {
+    "id": "staatsrecht-13/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine Person möchte eine alltägliche Tätigkeit ausüben, für die kein spezielleres Grundrecht greift. Welches Recht kommt grundsätzlich in Betracht?",
+    "options": [
+     "Das Wahlrecht aus Art. 38 Abs. 1 GG bei jeder privaten Entscheidung.",
+     "Die Wohnungsfreiheit aus Art. 13 GG unabhängig vom Wohnungsbezug.",
+     "Art. 2 Abs. 1 GG schützt die allgemeine Handlungsfreiheit.",
+     "Die Eigentumsfreiheit aus Art. 14 GG schützt jede private Entscheidung.",
+     "Die Berufsfreiheit aus Art. 12 Abs. 1 GG unabhängig von einer beruflichen Tätigkeit."
+    ],
+    "correct": 2,
+    "notes": [
+     "Art. 38 GG betrifft insbesondere die Bundestagswahl.",
+     "Art. 13 GG schützt die räumliche Privatsphäre.",
+     "Art. 2 Abs. 1 GG schützt grundsätzlich menschliches Handeln als Auffanggrundrecht.",
+     "Art. 14 GG schützt vermögenswerte Rechtspositionen.",
+     "Art. 12 GG setzt einen Berufsbezug voraus."
+    ],
+    "why": "Art. 2 Abs. 1 GG schützt grundsätzlich menschliches Handeln als Auffanggrundrecht.",
+    "source": "Vorlesungsquiz 13, Folie 251"
+   },
+   {
+    "id": "staatsrecht-13/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Normen bilden die Grundlage des Rechts auf informationelle Selbstbestimmung?",
+    "options": [
+     "Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG.",
+     "Art. 12 Abs. 1 in Verbindung mit Art. 14 Abs. 1 GG.",
+     "Art. 10 Abs. 1 in Verbindung mit Art. 13 Abs. 1 GG.",
+     "Art. 1 Abs. 1 und Art. 3 Abs. 1 GG bilden die ausdrückliche Datenschutzgarantie.",
+     "Art. 5 Abs. 1 in Verbindung mit Art. 8 Abs. 1 GG."
+    ],
+    "correct": 0,
+    "notes": [
+     "Das allgemeine Persönlichkeitsrecht aus Art. 2 Abs. 1 und Art. 1 Abs. 1 GG schützt grundsätzlich die Entscheidung über die Preisgabe und Verwendung persönlicher Daten.",
+     "Art. 12 und 14 GG schützen Beruf und Eigentum.",
+     "Art. 10 und 13 GG schützen Kommunikation und Wohnung.",
+     "Die Grundlage ist Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG.",
+     "Art. 5 und 8 GG schützen Kommunikation und Versammlungen."
+    ],
+    "why": "Das allgemeine Persönlichkeitsrecht aus Art. 2 Abs. 1 und Art. 1 Abs. 1 GG schützt grundsätzlich die Entscheidung über die Preisgabe und Verwendung persönlicher Daten.",
+    "source": "Vorlesungsquiz 13, Folie 255"
+   },
+   {
+    "id": "staatsrecht-13/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage beschreibt das Grundrecht auf Vertraulichkeit und Integrität informationstechnischer Systeme?",
+    "options": [
+     "Es gilt ausschließlich für die Veröffentlichung bereits öffentlich zugänglicher Daten.",
+     "Es schützt persönlichkeitsrelevante IT-Systeme vor bestimmten staatlichen Zugriffen.",
+     "Es schützt sämtliche technischen Geräte unabhängig von ihrem Persönlichkeitsbezug gleich stark.",
+     "Es ersetzt bei jeder Kommunikation den Schutz aus Art. 10 GG.",
+     "Es schützt nur Daten, die bereits in einem öffentlichen Register stehen."
+    ],
+    "correct": 1,
+    "notes": [
+     "Es schützt nicht nur öffentlich zugängliche Daten.",
+     "Das Grundrecht ist eine Ausprägung des allgemeinen Persönlichkeitsrechts. Erfasst sind Systeme, die umfassende Einblicke in die Persönlichkeit ermöglichen können.",
+     "Das IT-Grundrecht setzt einen besonderen Persönlichkeitsbezug voraus.",
+     "Art. 10 GG bleibt für laufende Kommunikation bedeutsam.",
+     "Der Schutz richtet sich auf persönlichkeitsrelevante Systeme."
+    ],
+    "why": "Das Grundrecht ist eine Ausprägung des allgemeinen Persönlichkeitsrechts. Erfasst sind Systeme, die umfassende Einblicke in die Persönlichkeit ermöglichen können.",
+    "source": "Vorlesungsquiz 13, Folie 259 und 260"
+   },
+   {
+    "id": "staatsrecht-13/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Bürgerin äußert eine scharfe wertende Kritik an einem Gesetz. Welches Grundrecht ist für die Äußerung vorrangig zu prüfen?",
+    "options": [
+     "Die Versammlungsfreiheit aus Art. 8 GG auch ohne Zusammenkunft.",
+     "Die Berufsfreiheit aus Art. 12 Abs. 1 GG unabhängig vom Beruf.",
+     "Sie schützt ausschließlich wahre Tatsachenbehauptungen unabhängig von Wertungen.",
+     "Die Meinungsfreiheit aus Art. 5 Abs. 1 Satz 1 GG schützt die wertende Äußerung.",
+     "Die Eigentumsfreiheit aus Art. 14 GG wegen der Gesetzeskritik."
+    ],
+    "correct": 3,
+    "notes": [
+     "Art. 8 GG betrifft die Teilnahme an Versammlungen.",
+     "Art. 12 GG setzt berufliche Betätigung voraus.",
+     "Art. 5 Abs. 1 Satz 1 GG schützt die wertende Äußerung.",
+     "Die Meinungsfreiheit schützt wertende Stellungnahmen. Grenzen ergeben sich insbesondere aus Art. 5 Abs. 2 GG.",
+     "Art. 14 GG schützt Eigentum."
+    ],
+    "why": "Die Meinungsfreiheit schützt wertende Stellungnahmen. Grenzen ergeben sich insbesondere aus Art. 5 Abs. 2 GG.",
+    "source": "Vorlesungsquiz 13, Folie 265"
+   },
+   {
+    "id": "staatsrecht-13/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zum Schutzbereich des Art. 10 GG trifft zu?",
+    "options": [
+     "Er schützt die räumliche Privatsphäre gegenüber dem Betreten einer Wohnung.",
+     "Er schützt personenbezogene Daten nach Abschluss jedes Kommunikationsvorgangs umfassend.",
+     "Er schützt die Verbreitung gedruckter Zeitungen gegenüber staatlichen Vertriebsverboten.",
+     "Er schützt die Äußerung wertender Stellungnahmen in öffentlich zugänglichen Medien.",
+     "Art. 10 GG schützt die Vertraulichkeit laufender Telekommunikation."
+    ],
+    "correct": 4,
+    "why": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab.",
+    "source": "Vorlesungsquiz 13, Folie 267 und 268"
+   },
+   {
+    "id": "staatsrecht-13/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Behörde betritt gegen den Willen des Bewohners dessen Wohnung. Welches Grundrecht ist besonders betroffen?",
+    "options": [
+     "Die allgemeine Gleichheit aus Art. 3 Abs. 1 GG allein wegen des Betretens.",
+     "Die Meinungsfreiheit aus Art. 5 GG wegen der behördlichen Maßnahme.",
+     "Die Versammlungsfreiheit ist bei jedem Betreten einer Wohnung betroffen.",
+     "Die Freizügigkeit aus Art. 11 GG wegen jeder Ortsveränderung.",
+     "Art. 13 GG schützt die räumliche Privatsphäre der Wohnung."
+    ],
+    "correct": 4,
+    "notes": [
+     "Art. 3 GG betrifft Gleichbehandlung.",
+     "Art. 5 GG betrifft unter anderem Meinungsäußerungen.",
+     "Art. 13 GG schützt vor staatlichen Zugriffen auf die Wohnung.",
+     "Art. 11 GG schützt die Freizügigkeit.",
+     "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken."
+    ],
+    "why": "Art. 13 GG schützt die räumliche Privatsphäre. Je nach Art der Maßnahme gelten unterschiedliche Schranken.",
+    "source": "Vorlesungsquiz 13, Folie 269 und 270"
+   },
+   {
+    "id": "staatsrecht-13/exam-q10",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zum Richtervorbehalt bei Wohnungsdurchsuchungen ist richtig?",
+    "options": [
+     "Grundsätzlich ist eine richterliche Anordnung auch bei Gefahr im Verzug ohne Ausnahme erforderlich.",
+     "Grundsätzlich genügt die Anordnung der zuständigen Behörde, wenn die Wohnung nicht dauerhaft bewohnt wird.",
+     "Der Richter ordnet an, bei Gefahr im Verzug auch gesetzlich bestimmte Organe.",
+     "Grundsätzlich ordnet die Staatsanwaltschaft die Durchsuchung an, der Richter nur bei Gefahr im Verzug.",
+     "Grundsätzlich ordnet der Richter die Durchsuchung an, bei Gefahr im Verzug der Bundesrat."
+    ],
+    "correct": 2,
+    "why": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug.",
+    "source": "Vorlesungsquiz 13, Folie 269 und 270"
+   }
+  ],
+  "staatsrecht-14": [
+   {
+    "id": "staatsrecht-14/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zu Staatszielen ist falsch?",
+    "options": [
+     "Staatsziele verpflichten den Staat zur Verfolgung eines verfassungsrechtlich festgelegten Ziels.",
+     "Ein Staatsziel vermittelt jeder Person unmittelbar einen Anspruch auf eine bestimmte staatliche Maßnahme.",
+     "Staatsziele lassen bei der Wahl geeigneter Maßnahmen regelmäßig Gestaltungsspielraum.",
+     "Art. 20a GG enthält einen verfassungsrechtlichen Schutzauftrag an staatliche Organe.",
+     "Staatsziele können bei der Rechtfertigung grundrechtlicher Eingriffe Bedeutung gewinnen."
+    ],
+    "correct": 1,
+    "notes": [
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Staatsziele verpflichten den Staat objektivrechtlich.",
+     "Diese Aussage ist falsch und daher auszuwählen. Staatsziele verpflichten den Staat objektivrechtlich. Ein unmittelbarer Anspruch auf eine bestimmte Maßnahme folgt daraus regelmäßig nicht.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Bei der Umsetzung besteht regelmäßig Gestaltungsspielraum.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 20a GG enthält einen verfassungsrechtlichen Schutzauftrag.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Staatsziele können bei der Abwägung Bedeutung gewinnen."
+    ],
+    "why": "Staatsziele verpflichten den Staat objektivrechtlich. Ein unmittelbarer Anspruch auf eine bestimmte Maßnahme folgt daraus regelmäßig nicht.",
+    "source": "Vorlesungsquiz 14, Folie 273 und 274"
+   },
+   {
+    "id": "staatsrecht-14/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zu Art. 20a GG ist zutreffend?",
+    "options": [
+     "Art. 20a GG verpflichtet nur den Bund zum Schutz der Tiere und künftiger Generationen.",
+     "Art. 20a GG bindet ausschließlich die Länder beim Schutz der natürlichen Lebensgrundlagen.",
+     "Art. 20a GG schützt die wirtschaftliche Nutzung natürlicher Ressourcen als Staatsziel.",
+     "Art. 20a GG gibt jeder Person einen Anspruch auf eine bestimmte Umweltmaßnahme.",
+     "Art. 20a GG verpflichtet den Staat zum Schutz der natürlichen Lebensgrundlagen und der Tiere."
+    ],
+    "correct": 4,
+    "notes": [
+     "Die Norm bindet den Staat und nennt künftige Generationen.",
+     "Art. 20a GG bindet Bund und Länder nach ihren Zuständigkeiten.",
+     "Die Norm schützt Lebensgrundlagen und Tiere.",
+     "Ein Anspruch auf eine bestimmte Maßnahme folgt regelmäßig nicht.",
+     "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich."
+    ],
+    "why": "Art. 20a GG enthält einen Schutzauftrag. Er nennt die Verantwortung für künftige Generationen ausdrücklich.",
+    "source": "Vorlesungsquiz 14, Folie 273"
+   },
+   {
+    "id": "staatsrecht-14/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Ein Gesetz beschränkt eine grundrechtliche Freiheit zum Schutz der Umwelt. Welche Rolle kann Art. 20a GG spielen?",
+    "options": [
+     "Art. 20a GG geht bei einem Konflikt grundsätzlich jedem Freiheitsrecht vor.",
+     "Art. 20a GG verpflichtet zur Berücksichtigung des Umweltschutzes ausschließlich in der Gesetzgebung.",
+     "Umweltschutz kann nach Art. 20a GG als Verfassungsgut in die Abwägung eingehen.",
+     "Art. 20a GG erlaubt Einschränkungen ohne Prüfung der Verhältnismäßigkeit.",
+     "Art. 20a GG hat für die verfassungsrechtliche Rechtfertigung von Freiheitseingriffen keine Bedeutung."
+    ],
+    "correct": 2,
+    "notes": [
+     "Umweltschutz hat keinen pauschalen Vorrang.",
+     "Art. 20a GG bindet auch Verwaltung und Rechtsprechung.",
+     "Der Schutzauftrag kann Eingriffe rechtfertigen helfen. Die betroffenen Grundrechte und die Verhältnismäßigkeit bleiben zu prüfen.",
+     "Die Verhältnismäßigkeit bleibt zu prüfen.",
+     "Art. 20a GG kann als Verfassungsgut Bedeutung gewinnen."
+    ],
+    "why": "Der Schutzauftrag kann Eingriffe rechtfertigen helfen. Die betroffenen Grundrechte und die Verhältnismäßigkeit bleiben zu prüfen.",
+    "source": "Vorlesungsquiz 14, Folie 274"
+   },
+   {
+    "id": "staatsrecht-14/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine Person verlangt allein aus Art. 20a GG den Bau einer bestimmten Schutzanlage. Welche Aussage trifft zu?",
+    "options": [
+     "Art. 20a GG verpflichtet die Gerichte zur unmittelbaren Errichtung der Schutzanlage.",
+     "Art. 20a GG gibt bei jeder Umweltgefährdung einen Anspruch auf eine konkrete staatliche Maßnahme.",
+     "Art. 20a GG begründet einen Anspruch auf die kostengünstigste geeignete Schutzanlage.",
+     "Art. 20a GG begründet grundsätzlich keinen Anspruch auf den Bau genau dieser Anlage.",
+     "Art. 20a GG begründet für jede betroffene Person einen Anspruch auf die gewünschte Anlage."
+    ],
+    "correct": 3,
+    "notes": [
+     "Gerichte müssen Schutzanlagen nicht selbst errichten.",
+     "Nicht jede Gefährdung begründet einen konkreten Individualanspruch.",
+     "Ein Anspruch auf die kostengünstigste Anlage folgt daraus nicht.",
+     "Der objektive Schutzauftrag lässt regelmäßig Spielraum bei der Wahl der Mittel. Grundrechte können daneben subjektive Schutzpositionen begründen.",
+     "Art. 20a GG gewährt grundsätzlich keinen Anspruch auf eine bestimmte Anlage."
+    ],
+    "why": "Der objektive Schutzauftrag lässt regelmäßig Spielraum bei der Wahl der Mittel. Grundrechte können daneben subjektive Schutzpositionen begründen.",
+    "source": "Vorlesungsquiz 14, Folie 274"
+   },
+   {
+    "id": "staatsrecht-14/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Behörde meint, Art. 20a GG binde nur den Gesetzgeber. Welche Aussage trifft zu?",
+    "options": [
+     "Auch Verwaltung und Gerichte sind nach Maßgabe des Art. 20a GG an den Schutzauftrag gebunden.",
+     "Art. 20a GG bindet die Bundesbehörden, während die Länder eigene Staatsziele bestimmen.",
+     "Art. 20a GG bindet die Gesetzgebung unmittelbar, schließt aber eine Bindung der Verwaltung aus.",
+     "Art. 20a GG bindet ausschließlich den Gesetzgeber bei der Verabschiedung von Gesetzen.",
+     "Art. 20a GG bindet nur die Gerichte bei der Auslegung von Rechtsvorschriften."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 20a GG nennt Gesetzgebung, vollziehende Gewalt und Rechtsprechung mit ihren jeweiligen Bindungen.",
+     "Auch die Länder sind an das Grundgesetz gebunden.",
+     "Art. 20a GG bindet die vollziehende Gewalt ebenfalls.",
+     "Art. 20a GG bindet auch Verwaltung und Gerichte.",
+     "Die Norm bindet neben Gerichten auch die anderen Gewalten."
+    ],
+    "why": "Art. 20a GG nennt Gesetzgebung, vollziehende Gewalt und Rechtsprechung mit ihren jeweiligen Bindungen.",
+    "source": "Vorlesungsquiz 14, Folie 273 und 274"
+   }
+  ],
+  "staatsrecht-15": [
+   {
+    "id": "staatsrecht-15/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zum Verhältnis von Staatsprinzipien und Verfassungsänderung trifft zu?",
+    "options": [
+     "Art. 79 Abs. 3 GG erlaubt die Abschaffung der Demokratie bei einstimmigem Beschluss.",
+     "Art. 79 Abs. 3 GG schützt nur die Gliederung in Länder, nicht die Grundsätze aus Art. 20 GG.",
+     "Art. 79 Abs. 3 GG schützt lediglich die Geschäftsordnung des Bundestages vor Änderungen.",
+     "Art. 79 Abs. 3 GG schützt jede einzelne Ausgestaltung aller Grundrechte unverändert.",
+     "Art. 79 Abs. 3 GG schützt unter anderem die Grundsätze aus Art. 1 und 20 GG."
+    ],
+    "correct": 4,
+    "notes": [
+     "Auch Einstimmigkeit hebt die Ewigkeitsklausel nicht auf.",
+     "Die Grundsätze aus Art. 1 und 20 GG sind ebenfalls geschützt.",
+     "Die Geschäftsordnung ist nicht Schutzgegenstand der Ewigkeitsklausel.",
+     "Art. 79 Abs. 3 GG schützt Grundsätze, nicht jede Einzelausgestaltung.",
+     "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung."
+    ],
+    "why": "Die Ewigkeitsklausel schützt die genannten Grundsätze sowie die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung.",
+    "source": "Vorlesungsquiz 15, Folie 277 und 278"
+   },
+   {
+    "id": "staatsrecht-15/exam-q2",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Volkssouveränität ist richtig?",
+    "options": [
+     "Alle Staatsgewalt geht vom Parlament aus, das keiner Rückbindung an den Volkswillen bedarf.",
+     "Nur die Gesetzgebung, nicht die Verwaltung, bedarf einer demokratischen Legitimation.",
+     "Der Bundestag darf seine Legitimation unabhängig vom Volk aus seiner eigenen Stellung begründen.",
+     "Alle Staatsgewalt geht vom Volk aus und wird in den Formen des Art. 20 Abs. 2 GG ausgeübt.",
+     "Jede staatliche Entscheidung muss durch eine unmittelbare Volksabstimmung bestätigt werden."
+    ],
+    "correct": 3,
+    "why": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung.",
+    "source": "Vorlesungsquiz 15, Folie 282"
+   },
+   {
+    "id": "staatsrecht-15/exam-q3",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zu den Wahlgrundsätzen des Art. 38 Abs. 1 Satz 1 GG ist falsch?",
+    "options": [
+     "Die Wahl der Abgeordneten erfolgt allgemein und unmittelbar.",
+     "Die Abgeordneten werden mittelbar gewählt.",
+     "Die Wahl der Abgeordneten erfolgt gleich und geheim.",
+     "Die Wahl der Abgeordneten erfolgt frei und gleich.",
+     "Die Wahl der Abgeordneten erfolgt geheim und unmittelbar."
+    ],
+    "correct": 1,
+    "why": "Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar.",
+    "source": "Vorlesungsquiz 15, Folie 283"
+   },
+   {
+    "id": "staatsrecht-15/exam-q4",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Eine parlamentarische Mehrheit möchte sämtliche Kontrollrechte der Opposition abschaffen. Welcher Grundsatz ist besonders betroffen?",
+    "options": [
+     "Die Garantie einer bestimmten Sitzverteilung in der Bundesversammlung nach Art. 54 GG.",
+     "Die gleiche Behandlung der Länder bei der Stimmenabgabe im Bundesrat nach Art. 51 GG.",
+     "Der demokratische Minderheitenschutz als Ergänzung des Mehrheitsprinzips im Parlament.",
+     "Die kommunale Selbstverwaltung nach Art. 28 Abs. 2 GG und ihre institutionelle Sicherung.",
+     "Die bundesstaatliche Verteilung der Gesetzgebungskompetenzen zwischen Bund und Ländern."
+    ],
+    "correct": 2,
+    "notes": [
+     "Die Bundesversammlung wählt den Bundespräsidenten.",
+     "Die Stimmenabgabe im Bundesrat betrifft die Länder.",
+     "Demokratie verlangt wirksame Möglichkeiten parlamentarischer Kontrolle. Einzelne Minderheitenrechte folgen aus konkreten Verfassungsnormen.",
+     "Kommunale Selbstverwaltung betrifft die Gemeinden.",
+     "Das Minderheitenrecht betrifft parlamentarische Kontrolle."
+    ],
+    "why": "Demokratie verlangt wirksame Möglichkeiten parlamentarischer Kontrolle. Einzelne Minderheitenrechte folgen aus konkreten Verfassungsnormen.",
+    "source": "Vorlesungsquiz 15, Folie 284"
+   },
+   {
+    "id": "staatsrecht-15/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur Rolle politischer Parteien ist richtig?",
+    "options": [
+     "Sie ersetzen bei jeder parlamentarischen Entscheidung die gewählten Abgeordneten.",
+     "Sie nehmen die politische Willensbildung ausschließlich durch verbindliche staatliche Entscheidungen wahr.",
+     "Sie sind als staatliche Behörden den Weisungen der Bundesregierung unterworfen.",
+     "Sie wirken nach Art. 21 Abs. 1 GG an der politischen Willensbildung des Volkes mit.",
+     "Sie üben als Staatsorgane sämtliche Staatsgewalt anstelle des Volkes aus."
+    ],
+    "correct": 3,
+    "notes": [
+     "Abgeordnete behalten ihr freies Mandat.",
+     "Die Willensbildung erfolgt auch gesellschaftlich und öffentlich.",
+     "Parteien sind keinen Weisungen der Bundesregierung unterworfen.",
+     "Parteien vermitteln politische Willensbildung und sind gesellschaftlich verankert. Art. 21 GG regelt ihre verfassungsrechtliche Stellung.",
+     "Parteien wirken an der Willensbildung mit und sind keine Staatsorgane."
+    ],
+    "why": "Parteien vermitteln politische Willensbildung und sind gesellschaftlich verankert. Art. 21 GG regelt ihre verfassungsrechtliche Stellung.",
+    "source": "Vorlesungsquiz 15, Folie 285"
+   },
+   {
+    "id": "staatsrecht-15/exam-q6",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Warum hat die Meinungsfreiheit für die Demokratie besonderes Gewicht?",
+    "options": [
+     "Sie schützt nur Äußerungen, die bereits von einer Mehrheit der Bevölkerung unterstützt werden.",
+     "Sie verpflichtet die Bevölkerung zur Zustimmung zu demokratischen Mehrheitsentscheidungen.",
+     "Sie ermöglicht öffentliche Auseinandersetzung und trägt zur politischen Willensbildung bei.",
+     "Sie gewährt den politischen Parteien ein Monopol auf öffentliche politische Stellungnahmen.",
+     "Sie macht parlamentarische Mehrheitsentscheidungen bei öffentlicher Kritik rechtlich entbehrlich."
+    ],
+    "correct": 2,
+    "notes": [
+     "Kritische Minderheitsmeinungen sind ebenfalls geschützt.",
+     "Meinungsfreiheit schützt auch Ablehnung von Mehrheitsentscheidungen.",
+     "Die freie öffentliche Diskussion ist für demokratische Willensbildung wesentlich. Art. 5 GG schützt auch kritische Meinungen.",
+     "Auch Einzelne können öffentlich Stellung nehmen.",
+     "Die öffentliche Diskussion ersetzt parlamentarische Entscheidungen nicht."
+    ],
+    "why": "Die freie öffentliche Diskussion ist für demokratische Willensbildung wesentlich. Art. 5 GG schützt auch kritische Meinungen.",
+    "source": "Vorlesungsquiz 15, Folie 286 und 287"
+   },
+   {
+    "id": "staatsrecht-15/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Eine Behörde wird durch gesetzlich geregelte Ernennung besetzt. Welche Aussage zur Legitimation trifft zu?",
+    "options": [
+     "Die Ernennung genügt auch ohne jede Rückbindung des Amtsträgers an den Volkswillen.",
+     "Demokratische Legitimation setzt stets die unmittelbare Wahl aller Behördenmitglieder voraus.",
+     "Eine Ernennung vermittelt nur dann Legitimation, wenn zuvor eine unmittelbare Volkswahl stattgefunden hat.",
+     "Die Bindung der Verwaltung an Gesetze ist für ihre demokratische Legitimation ohne Bedeutung.",
+     "Demokratische Legitimation kann durch Bestellung und rechtliche Bindungen vermittelt werden."
+    ],
+    "correct": 4,
+    "notes": [
+     "Die Bestellung braucht demokratische Rückbindung.",
+     "Nicht jeder Amtsträger muss unmittelbar gewählt werden.",
+     "Mittelbare personelle Legitimation ist möglich.",
+     "Gesetzesbindung trägt zur sachlich-inhaltlichen Legitimation bei.",
+     "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen."
+    ],
+    "why": "Art. 20 Abs. 2 und 3 GG sind Ausgangspunkte. Personelle und sachlich-inhaltliche Legitimation wirken zusammen.",
+    "source": "Vorlesungsquiz 15, Folie 288 und 290"
+   },
+   {
+    "id": "staatsrecht-15/exam-q8",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zum staatlichen Gewaltmonopol ist zutreffend?",
+    "options": [
+     "Das Gewaltmonopol erlaubt Behörden den Einsatz von Gewalt ohne gesetzliche Grundlage.",
+     "Jede Person darf staatliche Entscheidungen nach eigenem Ermessen gewaltsam durchsetzen.",
+     "Das Gewaltmonopol schließt gesetzlich geregelte Ausnahmen wie die Notwehr grundsätzlich aus.",
+     "Physische Gewalt ist grundsätzlich staatlichen Stellen vorbehalten, mit gesetzlichen Ausnahmen.",
+     "Das Gewaltmonopol erlaubt jede hoheitliche Maßnahme unabhängig von ihrer rechtlichen Bindung."
+    ],
+    "correct": 3,
+    "notes": [
+     "Auch staatliches Handeln braucht eine Rechtsgrundlage.",
+     "Die Durchsetzung staatlicher Entscheidungen ist grundsätzlich staatlichen Stellen zugeordnet.",
+     "Gesetzlich geregelte Ausnahmen sind möglich.",
+     "Das Gewaltmonopol steht in Verbindung mit rechtsstaatlicher Bindung. Gesetzliche Ausnahmen wie Notwehr bleiben möglich.",
+     "Das Gewaltmonopol hebt die Rechtsbindung nicht auf."
+    ],
+    "why": "Das Gewaltmonopol steht in Verbindung mit rechtsstaatlicher Bindung. Gesetzliche Ausnahmen wie Notwehr bleiben möglich.",
+    "source": "Vorlesungsquiz 15, Folie 292 und 294"
+   },
+   {
+    "id": "staatsrecht-15/exam-q9",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Aussage zur wehrhaften Demokratie ist richtig?",
+    "options": [
+     "Das Grundgesetz enthält rechtlich geregelte Instrumente zum Schutz der freiheitlichen demokratischen Grundordnung.",
+     "Der Schutz der Demokratie erlaubt Eingriffe ohne die dafür erforderliche Rechtsgrundlage.",
+     "Jede Kritik an der Verfassung führt unmittelbar zum Verlust von Grundrechten.",
+     "Das Bundesverfassungsgericht kann jede verfassungsändernde Mehrheit durch ein Parteiverbot ersetzen.",
+     "Jede Behörde kann eine missliebige Partei ohne das vorgesehene Verfahren verbieten."
+    ],
+    "correct": 0,
+    "notes": [
+     "Art. 21 Abs. 2 und 4 GG regelt etwa das Parteiverbot und die Zuständigkeit des Bundesverfassungsgerichts.",
+     "Auch Demokratieschutz unterliegt rechtlichen Bindungen.",
+     "Verfassungskritik führt nicht automatisch zum Grundrechtsverlust.",
+     "Das Parteiverbot ersetzt keine Verfassungsänderung.",
+     "Parteiverbote unterliegen dem Verfahren nach Art. 21 GG."
+    ],
+    "why": "Art. 21 Abs. 2 und 4 GG regelt etwa das Parteiverbot und die Zuständigkeit des Bundesverfassungsgerichts.",
+    "source": "Vorlesungsquiz 15, Folie 295 und 297"
+   },
+   {
+    "id": "staatsrecht-15/exam-q10",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur freiheitlichen demokratischen Grundordnung im Sinne der neueren Parteiverbotsrechtsprechung trifft zu?",
+    "options": [
+     "Ausschließlich die föderale Ordnung und das Steuerrecht bestimmen ihre zentralen Grundelemente.",
+     "Jede einzelne Regel des Grundgesetzes gehört in unveränderlicher Form zu ihrer Ordnung.",
+     "Menschenwürde, Demokratie und Rechtsstaatlichkeit zählen zu ihren zentralen Grundelementen.",
+     "Die unveränderliche Ausgestaltung aller Verfassungsorgane bildet ihren wesentlichen Inhalt.",
+     "Jede Vorschrift, deren Änderung eine Zweidrittelmehrheit benötigt, zählt zu ihren Grundelementen."
+    ],
+    "correct": 2,
+    "notes": [
+     "Die Kernprinzipien reichen über Föderalismus und Steuerrecht hinaus.",
+     "Nicht jede GG-Regel gehört zur freiheitlichen demokratischen Grundordnung.",
+     "Das Bundesverfassungsgericht konzentriert den Begriff auf die für den freiheitlichen Verfassungsstaat unentbehrlichen Grundprinzipien.",
+     "Die Organisation der Verfassungsorgane ist nicht in jeder Einzelheit unveränderlich.",
+     "Eine Zweidrittelmehrheit macht eine Vorschrift nicht zum Kernprinzip."
+    ],
+    "why": "Das Bundesverfassungsgericht konzentriert den Begriff auf die für den freiheitlichen Verfassungsstaat unentbehrlichen Grundprinzipien.",
+    "source": "Vorlesungsquiz 15, Folie 296"
+   },
+   {
+    "id": "staatsrecht-15/exam-q11",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welchen Wahlgrundsatz berührt § 35 BWahlG durch die Zulassung von Wahlgeräten besonders in der Diskussion um die Entscheidung des BVerfG von 2009?",
+    "options": [
+     "Die Öffentlichkeit der Wahl, insbesondere die Nachprüfbarkeit wesentlicher Wahlschritte.",
+     "Die Unmittelbarkeit der Wahl, weil Geräte zwischen Wähler und Abgeordneten treten.",
+     "Die Gleichheit der Wahl, weil § 35 BWahlG unterschiedliche Stimmengewichte vorsieht.",
+     "Die Allgemeinheit der Wahl, weil Geräte das Wahlalter festlegen.",
+     "Die Wahlfreiheit, weil Geräte stets eine bestimmte Stimmabgabe erzwingen."
+    ],
+    "correct": 0,
+    "notes": [
+     "Die Öffentlichkeit folgt aus den demokratischen und rechtsstaatlichen Verfassungsgrundsätzen. Das BVerfG beanstandete 2009 die fehlende hinreichende öffentliche Kontrolle, nicht § 35 BWahlG als solchen.",
+     "Die Unmittelbarkeit betrifft die Wahl ohne zwischengeschaltete Wahlmänner.",
+     "Die Entscheidung betraf die öffentliche Nachprüfbarkeit.",
+     "Das Wahlalter bestimmt nicht die Allgemeinheit der technischen Stimmabgabe.",
+     "Wahlgeräte erzwingen nicht schon als solche eine bestimmte Stimme."
+    ],
+    "why": "Die Öffentlichkeit folgt aus den demokratischen und rechtsstaatlichen Verfassungsgrundsätzen. Das BVerfG beanstandete 2009 die fehlende hinreichende öffentliche Kontrolle, nicht § 35 BWahlG als solchen.",
+    "source": "Vorlesungsquiz 15, Folie 62"
+   },
+   {
+    "id": "staatsrecht-15/exam-q12",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur Entscheidung des BVerfG über Wahlgeräte von 2009 ist richtig?",
+    "options": [
+     "Eine technische Zulassung genügt stets als Ersatz für die öffentliche Überprüfbarkeit.",
+     "Wesentliche Schritte der Wahl müssen grundsätzlich ohne besondere Sachkenntnis überprüfbar sein.",
+     "Die öffentliche Kontrolle darf stets vollständig auf technische Sachverständige übertragen werden.",
+     "Der Grundsatz der Öffentlichkeit verlangt die Offenlegung der individuellen Stimmabgabe.",
+     "Die Nutzung jedes Wahlgeräts ist unabhängig von seiner Ausgestaltung verfassungswidrig."
+    ],
+    "correct": 1,
+    "notes": [
+     "Die technische Zulassung ersetzt die öffentliche Nachprüfung nicht.",
+     "Das BVerfG hielt § 35 BWahlG grundsätzlich für vereinbar mit der Öffentlichkeit der Wahl. Das Wahlgeheimnis bleibt gewahrt.",
+     "Die Kontrolle muss grundsätzlich auch ohne technische Spezialkenntnisse möglich sein.",
+     "Die Öffentlichkeit betrifft den Wahlvorgang unter Wahrung des Wahlgeheimnisses.",
+     "Die Ausgestaltung und öffentliche Kontrolle sind entscheidend."
+    ],
+    "why": "Das BVerfG hielt § 35 BWahlG grundsätzlich für vereinbar mit der Öffentlichkeit der Wahl. Das Wahlgeheimnis bleibt gewahrt.",
+    "source": "Vorlesungsquiz 15, Folie 62"
+   }
+  ]
+ }
+}

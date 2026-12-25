@@ -1,0 +1,569 @@
+{
+ "topics": {
+  "staatsrecht-13": [
+   {
+    "id": "staatsrecht-13/grundrecht-im-alltag",
+    "type": "match",
+    "level": 1,
+    "prompt": "Welches Grundrecht schützt welche Alltagssituation?",
+    "pairs": [
+     [
+      "Art. 5 Abs. 1 GG",
+      "Ein neues Gesetz öffentlich kritisieren"
+     ],
+     [
+      "Art. 8 GG",
+      "Mit anderen friedlich demonstrieren"
+     ],
+     [
+      "Art. 10 GG",
+      "Vertraulich telefonieren"
+     ],
+     [
+      "Art. 12 GG",
+      "Den Ausbildungsplatz frei wählen"
+     ],
+     [
+      "Art. 13 GG",
+      "In den eigenen vier Wänden Ruhe haben"
+     ]
+    ],
+    "why": "Frag immer nach dem Kern der Handlung: äußern, sich versammeln, vertraulich kommunizieren, wohnen oder einen Beruf wählen.",
+    "source": "Art. 5, 8, 10, 12, 13 GG; Vorlesungsquiz 13"
+   },
+   {
+    "id": "staatsrecht-13/freiheitsentziehung-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Jemand sitzt im Polizeigewahrsam. Welcher Artikel regelt, dass über die Freiheitsentziehung nur der Richter zu entscheiden hat?",
+    "book": "gg",
+    "answer": 104,
+    "why": "Art. 104 Abs. 2 GG verlangt unverzüglich eine richterliche Entscheidung. Allein darf die Polizei niemanden länger als bis zum Ende des Tages nach dem Ergreifen festhalten.",
+    "source": "Art. 104 Abs. 2 GG"
+   },
+   {
+    "id": "staatsrecht-13/versammlungsfreiheit-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Wer ist geschützt, und welche zwei Bedingungen gelten für die Versammlung? Markiere die drei Wörter.",
+    "law": "Art. 8 Abs. 1 GG",
+    "text": "Alle {Deutschen|wer} haben das Recht, sich ohne Anmeldung oder Erlaubnis {friedlich|Bedingung 1} und ohne {Waffen|Bedingung 2} zu versammeln.",
+    "why": "Geschützt sind Deutsche, die sich friedlich und ohne Waffen versammeln. Eine Anmeldung ist nach Absatz 1 keine Bedingung des Grundrechts.",
+    "source": "Art. 8 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-13/scharfe-kritik-geschuetzt",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Die Meinungsfreiheit schützt auch scharfe und unbequeme Werturteile.",
+    "truth": true,
+    "why": "Richtig. Eine Meinung muss weder vernünftig noch höflich sein. Grenzen ziehen erst die Schranken des Art. 5 Abs. 2 GG, zum Beispiel das Recht der persönlichen Ehre.",
+    "source": "Art. 5 Abs. 1 Satz 1 und Abs. 2 GG; Vorlesungsquiz 13, Folie 265"
+   },
+   {
+    "id": "staatsrecht-13/mieter-haben-wohnungsfreiheit",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Die Unverletzlichkeit der Wohnung schützt nur Menschen, denen die Wohnung gehört.",
+    "truth": false,
+    "why": "Falsch. Art. 13 GG schützt die räumliche Privatsphäre, nicht das Eigentum. Auch wer zur Miete wohnt, ist geschützt, das WG-Zimmer inklusive.",
+    "source": "Art. 13 Abs. 1 GG; Vorlesungsquiz 13, Folie 269"
+   },
+   {
+    "id": "staatsrecht-13/durchsuchung-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "In dieser Regel zur Wohnungsdurchsuchung ist genau ein Wort falsch.",
+    "parts": [
+     "Durchsuchungen ordnet grundsätzlich der",
+     [
+      "Staatsanwalt",
+      "Richter",
+      "Bürgermeister"
+     ],
+     "an. Bei Gefahr im",
+     [
+      "Verzug",
+      "Parlament",
+      "Winter"
+     ],
+     "dürfen das auch andere Organe, die ein",
+     [
+      "Gesetz",
+      "Dienstplan",
+      "Zeuge"
+     ],
+     "dafür vorsieht."
+    ],
+    "answer": [
+     1,
+     1
+    ],
+    "why": "Durchsuchungen ordnet grundsätzlich der Richter an. Nur bei Gefahr im Verzug dürfen das auch andere Organe, die das Gesetz vorsieht.",
+    "source": "Art. 13 Abs. 2 GG; Vorlesungsquiz 13, Folie 269 und 270"
+   },
+   {
+    "id": "staatsrecht-13/deutsche-oder-alle",
+    "type": "swipe",
+    "level": 2,
+    "prompt": "Wen schützt das Grundrecht nach seinem Wortlaut: jeden Menschen oder nur Deutsche?",
+    "bins": [
+     "Jeder Mensch",
+     "Nur Deutsche"
+    ],
+    "items": [
+     [
+      "Meinungsfreiheit",
+      0
+     ],
+     [
+      "Versammlungsfreiheit",
+      1
+     ],
+     [
+      "Berufsfreiheit",
+      1
+     ],
+     [
+      "Freie Entfaltung der Persönlichkeit",
+      0
+     ],
+     [
+      "Vereinigungsfreiheit",
+      1
+     ],
+     [
+      "Unverletzlichkeit der Wohnung",
+      0
+     ],
+     [
+      "Freizügigkeit im Bundesgebiet",
+      1
+     ]
+    ],
+    "why": "Achte auf den Satzanfang. „Alle Deutschen“ steht bei Versammlung, Vereinigung, Freizügigkeit und Beruf. „Jeder“ oder eine neutrale Formulierung schützt alle Menschen.",
+    "source": "Art. 2 Abs. 1, 5 Abs. 1, 8 Abs. 1, 9 Abs. 1, 11 Abs. 1, 12 Abs. 1, 13 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-13/spontane-demo",
+    "type": "criteria",
+    "level": 2,
+    "prompt": "Fällt diese Demo in den Schutzbereich des Art. 8 Abs. 1 GG? Prüfe Punkt für Punkt.",
+    "case": "Nach der Nachricht, dass ihr Schwimmbad schließen soll, ziehen 40 Deutsche noch am selben Abend gemeinsam vor das Rathaus. Sie halten Schilder hoch und rufen Sprüche. Alles bleibt ruhig, niemand hat eine Waffe dabei. Angemeldet ist nichts.",
+    "criteria": [
+     "Die Teilnehmenden sind Deutsche",
+     "Sie kommen gemeinsam zusammen, um ihre Meinung kundzutun",
+     "Sie bleiben friedlich",
+     "Sie haben keine Waffen dabei"
+    ],
+    "answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "stamps": [
+     "GESCHÜTZT",
+     "NICHT GESCHÜTZT"
+    ],
+    "why": "Alle Voraussetzungen liegen vor. Die fehlende Anmeldung nimmt den Schutz nicht weg, denn Art. 8 Abs. 1 GG schützt Versammlungen ausdrücklich ohne Anmeldung oder Erlaubnis.",
+    "source": "Art. 8 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-13/digitale-eingriffe",
+    "type": "swipe",
+    "level": 3,
+    "prompt": "Der Staat greift auf Daten zu. Welches Grundrecht ist jeweils vorrangig betroffen?",
+    "bins": [
+     "Art. 10 GG",
+     "IT-Grundrecht",
+     "Informationelle Selbstbestimmung"
+    ],
+    "items": [
+     [
+      "Ein laufendes Telefonat wird abgehört",
+      0
+     ],
+     [
+      "Ein privater Laptop wird heimlich online durchsucht",
+      1
+     ],
+     [
+      "Eine Behörde speichert deine Adresse in einer Datei",
+      2
+     ],
+     [
+      "Ein Brief wird auf dem Postweg geöffnet",
+      0
+     ],
+     [
+      "Spähsoftware liest das ganze Smartphone aus",
+      1
+     ],
+     [
+      "Bei einer Volkszählung werden persönliche Angaben erhoben",
+      2
+     ]
+    ],
+    "why": "Art. 10 GG schützt die laufende Kommunikation, das IT-Grundrecht das ganze System vor heimlichem Zugriff. Für sonstige persönliche Daten gilt die informationelle Selbstbestimmung.",
+    "source": "Art. 10 Abs. 1; Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG; Vorlesungsquiz 13, Folie 255, 259, 260 und 267"
+   }
+  ],
+  "staatsrecht-14": [
+   {
+    "id": "staatsrecht-14/schutzgueter-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Was schützt der Staat nach diesem Artikel, und für wen trägt er Verantwortung? Markiere die drei Hauptwörter.",
+    "law": "Art. 20a GG",
+    "text": "Der Staat schützt auch in Verantwortung für die künftigen {Generationen|für wen} die natürlichen {Lebensgrundlagen|Schutzgut 1} und die {Tiere|Schutzgut 2} im Rahmen der verfassungsmäßigen Ordnung durch die Gesetzgebung und nach Maßgabe von Gesetz und Recht durch die vollziehende Gewalt und die Rechtsprechung.",
+    "why": "Geschützt werden die natürlichen Lebensgrundlagen und die Tiere, auch für die künftigen Generationen. Der Rest des Satzes sagt, wie die drei Gewalten das umsetzen.",
+    "source": "Art. 20a GG; Vorlesungsquiz 14, Folie 273"
+   },
+   {
+    "id": "staatsrecht-14/grundrecht-oder-staatsziel",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Grundrecht oder Staatsziel? Sortiere.",
+    "bins": [
+     "Grundrecht",
+     "Staatsziel"
+    ],
+    "items": [
+     [
+      "Schutz der Tiere",
+      1
+     ],
+     [
+      "Meinungsfreiheit",
+      0
+     ],
+     [
+      "Schutz der natürlichen Lebensgrundlagen",
+      1
+     ],
+     [
+      "Unverletzlichkeit der Wohnung",
+      0
+     ],
+     [
+      "Verwirklichung eines vereinten Europas",
+      1
+     ],
+     [
+      "Versammlungsfreiheit",
+      0
+     ]
+    ],
+    "why": "Auf Grundrechte kannst du dich persönlich berufen. Staatsziele geben dem Staat einen Auftrag, aber dir allein noch keinen Anspruch.",
+    "source": "Art. 5, 8, 13, 20a, 23 Abs. 1 GG; Vorlesungsquiz 14"
+   },
+   {
+    "id": "staatsrecht-14/kein-anspruch-auf-windrad",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Allein aus Art. 20a GG kann jeder verlangen, dass der Staat ein bestimmtes Windrad baut.",
+    "truth": false,
+    "why": "Falsch. Art. 20a GG ist ein Staatsziel und verpflichtet den Staat objektiv. Einen persönlichen Anspruch auf eine bestimmte Maßnahme gibt er grundsätzlich nicht.",
+    "source": "Art. 20a GG; Vorlesungsquiz 14, Folie 274"
+   },
+   {
+    "id": "staatsrecht-14/tierschutz-im-grundgesetz",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Der Tierschutz steht ausdrücklich im Grundgesetz.",
+    "truth": true,
+    "why": "Richtig. Art. 20a GG nennt die Tiere ausdrücklich neben den natürlichen Lebensgrundlagen. Semi findet das als Marienkäfer völlig angemessen.",
+    "source": "Art. 20a GG"
+   },
+   {
+    "id": "staatsrecht-14/staatsziel-definition-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "In dieser Erklärung zum Staatsziel ist genau ein Wort falsch.",
+    "parts": [
+     "Ein Staatsziel verpflichtet den",
+     [
+      "Bürger",
+      "Staat",
+      "Verein"
+     ],
+     "zur Verfolgung eines Ziels. Bei der Wahl der Mittel bleibt meist",
+     [
+      "Spielraum",
+      "Zwang",
+      "Stillstand"
+     ],
+     "und Einzelne haben daraus allein grundsätzlich keinen",
+     [
+      "Anspruch",
+      "Nachteil",
+      "Respekt"
+     ],
+     "auf eine bestimmte Maßnahme."
+    ],
+    "answer": [
+     1,
+     1
+    ],
+    "why": "Staatsziele richten sich an den Staat, nicht an einzelne Bürger. Wie er das Ziel erreicht, darf er weitgehend selbst entscheiden.",
+    "source": "Vorlesungsquiz 14, Folie 273 und 274"
+   },
+   {
+    "id": "staatsrecht-14/artikel-umweltschutz",
+    "type": "input",
+    "level": 1,
+    "prompt": "In welchem Artikel des Grundgesetzes steht das Staatsziel Umwelt- und Tierschutz?",
+    "answer": "Art. 20a",
+    "accept": [
+     "20a",
+     "20 a",
+     "Art 20a",
+     "Art. 20 a",
+     "Artikel 20a",
+     "Art. 20a GG",
+     "Art 20a GG",
+     "Artikel 20a GG",
+     "20a GG"
+    ],
+    "why": "Es ist Art. 20a GG. Das kleine a ist wichtig, denn Art. 20 GG enthält die Staatsprinzipien.",
+    "source": "Art. 20a GG"
+   },
+   {
+    "id": "staatsrecht-14/was-folgt-aus-20a",
+    "type": "swipe",
+    "level": 2,
+    "prompt": "Was folgt aus Art. 20a GG und was nicht?",
+    "bins": [
+     "Folgt daraus",
+     "Folgt nicht daraus"
+    ],
+    "items": [
+     [
+      "Umweltschutz darf bei einer Abwägung berücksichtigt werden",
+      0
+     ],
+     [
+      "Umweltschutz geht Freiheitsrechten immer vor",
+      1
+     ],
+     [
+      "Auch Behörden und Gerichte sind gebunden",
+      0
+     ],
+     [
+      "Nur der Bund ist verpflichtet, die Länder nicht",
+      1
+     ],
+     [
+      "Der Gesetzgeber hat Spielraum bei den Mitteln",
+      0
+     ],
+     [
+      "Eingriffe brauchen keine Prüfung der Verhältnismäßigkeit mehr",
+      1
+     ]
+    ],
+    "why": "Der Umweltschutz ist ein Verfassungsgut und zählt in der Abwägung mit. Einen automatischen Vorrang vor Grundrechten hat er aber nicht, die Verhältnismäßigkeit bleibt zu prüfen.",
+    "source": "Art. 20a GG; Vorlesungsquiz 14, Folie 273 und 274"
+   },
+   {
+    "id": "staatsrecht-14/staatsziel-und-grundrecht-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Erkläre am Beispiel des Art. 20a GG den Unterschied zwischen einem Staatsziel und einem Grundrecht.",
+    "points": [
+     "Ein Staatsziel verpflichtet alle Staatsgewalt objektiv, ein Ziel zu verfolgen",
+     "Ein Grundrecht gibt der einzelnen Person ein subjektives Recht, das sie einklagen kann",
+     "Bei Staatszielen hat der Staat Spielraum, eine bestimmte Maßnahme kann man daraus allein grundsätzlich nicht verlangen",
+     "Art. 20a GG kann aber helfen, Eingriffe in Grundrechte zu rechtfertigen, soweit sie verhältnismäßig sind"
+    ],
+    "why": "Das Stichwort lautet objektive Verpflichtung gegen subjektives Recht. Mit der Rolle in der Abwägung zeigst du, dass Staatsziele trotzdem Gewicht haben.",
+    "source": "Art. 20a GG; Art. 94 Abs. 1 Nr. 4a GG; Vorlesungsquiz 14, Folie 273 und 274"
+   }
+  ],
+  "staatsrecht-15": [
+   {
+    "id": "staatsrecht-15/staatsprinzipien-paare",
+    "type": "match",
+    "level": 1,
+    "prompt": "Welche Aussage passt zu welchem Staatsprinzip?",
+    "pairs": [
+     [
+      "Demokratie",
+      "Alle Staatsgewalt geht vom Volk aus"
+     ],
+     [
+      "Rechtsstaat",
+      "Behörden und Gerichte sind an Gesetz und Recht gebunden"
+     ],
+     [
+      "Bundesstaat",
+      "Bund und Länder teilen sich die Staatsaufgaben"
+     ],
+     [
+      "Sozialstaat",
+      "Der Staat sorgt für soziale Sicherung"
+     ],
+     [
+      "Republik",
+      "Es gibt keinen König als Staatsoberhaupt"
+     ]
+    ],
+    "why": "Alle fünf Prinzipien stecken in Art. 20 GG, die Republik im Namen Bundesrepublik und der Rechtsstaat vor allem in Absatz 3.",
+    "source": "Art. 20 Abs. 1 bis 3, Art. 28 Abs. 1 GG; Vorlesungsquiz 15, Folie 277"
+   },
+   {
+    "id": "staatsrecht-15/wahlgrundsaetze-paare",
+    "type": "match",
+    "level": 1,
+    "prompt": "Was bedeuten die fünf Wahlgrundsätze?",
+    "pairs": [
+     [
+      "allgemein",
+      "Keine Gruppe wird unberechtigt vom Wählen ausgeschlossen"
+     ],
+     [
+      "unmittelbar",
+      "Keine Wahlleute stehen dazwischen"
+     ],
+     [
+      "frei",
+      "Niemand setzt dich unter Druck"
+     ],
+     [
+      "gleich",
+      "Jede Stimme hat denselben Zählwert"
+     ],
+     [
+      "geheim",
+      "Niemand erfährt, wo dein Kreuz war"
+     ]
+    ],
+    "why": "Allgemein und gleich werden oft verwechselt: Allgemein fragt, wer wählen darf. Gleich fragt, wie viel die Stimme zählt.",
+    "source": "Art. 38 Abs. 1 Satz 1 GG; Vorlesungsquiz 15, Folie 283"
+   },
+   {
+    "id": "staatsrecht-15/prinzipien-im-text-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Vier Staatsprinzipien stecken in diesem kurzen Satz. Markiere sie.",
+    "law": "Art. 20 Abs. 1 GG",
+    "text": "Die {Bundesrepublik|Republik} Deutschland ist ein {demokratischer|Demokratie} und {sozialer|Sozialstaat} {Bundesstaat|Bundesstaat}.",
+    "why": "Republik, Demokratie, Sozialstaat und Bundesstaat stehen in einem einzigen Satz. Der Rechtsstaat fehlt hier, er folgt vor allem aus Absatz 3.",
+    "source": "Art. 20 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-15/parteien-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Welcher Artikel sagt, dass Parteien bei der politischen Willensbildung des Volkes mitwirken?",
+    "book": "gg",
+    "answer": 21,
+    "why": "Art. 21 GG ist der Parteienartikel. Absatz 1 regelt die Mitwirkung und die freie Gründung, die Absätze 2 und 4 regeln das Verbot.",
+    "source": "Art. 21 Abs. 1 GG; Vorlesungsquiz 15, Folie 285"
+   },
+   {
+    "id": "staatsrecht-15/parteiverbot-zustaendigkeit",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Der Bundestag kann eine verfassungsfeindliche Partei durch Beschluss selbst verbieten.",
+    "truth": false,
+    "why": "Falsch. Über die Verfassungswidrigkeit entscheidet allein das Bundesverfassungsgericht. Sonst könnte eine Mehrheit ihre Konkurrenz einfach abschaffen.",
+    "source": "Art. 21 Abs. 2 und 4 GG; Vorlesungsquiz 15, Folie 295"
+   },
+   {
+    "id": "staatsrecht-15/gewaltmonopol-und-notwehr",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Trotz des staatlichen Gewaltmonopols darf man sich in Notwehr selbst verteidigen.",
+    "truth": true,
+    "why": "Richtig. Gewalt ist grundsätzlich dem Staat vorbehalten. Gesetzliche Ausnahmen wie die Notwehr bleiben aber möglich.",
+    "source": "§ 32 StGB; Vorlesungsquiz 15, Folie 292 und 294"
+   },
+   {
+    "id": "staatsrecht-15/legitimation-sortieren",
+    "type": "swipe",
+    "level": 2,
+    "prompt": "Wie wird staatliches Handeln demokratisch legitimiert: über Personen oder über den Inhalt?",
+    "bins": [
+     "Personell",
+     "Sachlich-inhaltlich"
+    ],
+    "items": [
+     [
+      "Der Bundestag wählt den Kanzler",
+      0
+     ],
+     [
+      "Die Verwaltung ist an Gesetze gebunden",
+      1
+     ],
+     [
+      "Eine Ministerin ernennt einen Beamten",
+      0
+     ],
+     [
+      "Das Ministerium erteilt fachliche Weisungen",
+      1
+     ],
+     [
+      "Das Volk wählt den Landtag",
+      0
+     ],
+     [
+      "Das Parlament kontrolliert die Regierung",
+      1
+     ]
+    ],
+    "why": "Personell heißt: Eine Kette von Bestellungen führt bis zum Volk zurück. Sachlich-inhaltlich heißt: Gesetze, Weisungen und Kontrolle steuern, was entschieden wird.",
+    "source": "Art. 20 Abs. 2 und 3 GG; Vorlesungsquiz 15, Folie 288 und 290"
+   },
+   {
+    "id": "staatsrecht-15/laender-ohne-mitwirkung",
+    "type": "criteria",
+    "level": 3,
+    "prompt": "Ist diese Änderung des Grundgesetzes verfassungsmäßig? Prüfe alle Punkte.",
+    "case": "Ein Gesetz ändert ausdrücklich den Wortlaut des Grundgesetzes: Die Länder wirken künftig an der Gesetzgebung des Bundes überhaupt nicht mehr mit. Im Bundestag stimmen 430 von 630 Mitgliedern zu, im Bundesrat 50 von 69 Stimmen.",
+    "criteria": [
+     "Der Wortlaut des Grundgesetzes wird ausdrücklich geändert",
+     "Zwei Drittel der Mitglieder des Bundestages stimmen zu",
+     "Zwei Drittel der Stimmen des Bundesrates stimmen zu",
+     "Die Ewigkeitsklausel ist gewahrt"
+    ],
+    "answer": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "stamps": [
+     "VERFASSUNGSMÄSSIG",
+     "VERFASSUNGSWIDRIG"
+    ],
+    "why": "Die Mehrheiten stimmen: 420 Mitglieder und 46 Stimmen hätten gereicht. Die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung schützt aber die Ewigkeitsklausel. Dagegen hilft auch Einstimmigkeit nicht.",
+    "source": "Art. 79 Abs. 1 bis 3 GG; Vorlesungsquiz 3 und 15, Folie 277"
+   },
+   {
+    "id": "staatsrecht-15/wehrhafte-demokratie-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Was bedeutet wehrhafte Demokratie? Nenne Instrumente aus dem Grundgesetz mit Artikel.",
+    "points": [
+     "Idee: Das Grundgesetz schützt die freiheitliche demokratische Grundordnung vor ihren Feinden",
+     "Parteiverbot durch das Bundesverfassungsgericht, Art. 21 Abs. 2 und 4 GG",
+     "Ausschluss von der staatlichen Parteienfinanzierung, Art. 21 Abs. 3 GG",
+     "Verwirkung von Grundrechten, Art. 18 GG, oder Widerstandsrecht, Art. 20 Abs. 4 GG"
+    ],
+    "why": "Die Demokratie darf sich wehren, aber nur mit den Mitteln des Rechts. Deshalb entscheidet beim Parteiverbot das Bundesverfassungsgericht.",
+    "source": "Art. 18, Art. 20 Abs. 4, Art. 21 Abs. 2 bis 4 GG; Vorlesungsquiz 15, Folie 295 bis 297"
+   }
+  ]
+ }
+}

@@ -1,0 +1,288 @@
+{
+  "topics": {
+    "mathe-07": [
+      {
+        "id": "mathe-07/teilerbild-20",
+        "type": "hasse",
+        "level": 1,
+        "prompt": "Baue das Teilerbild (Hasse-Diagramm) von 20.",
+        "n": 20,
+        "why": "20 = 2² · 5, also (2 + 1) · (1 + 1) = 6 Teiler: 1, 2, 4, 5, 10, 20. Jede Kante nach oben ist „mal 2“ oder „mal 5“.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/teiler-von-28",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "Welche Zahlen stehen im Teilerbild von 28? Fang sie alle.",
+        "items": ["1", "2", "3", "4", "6", "7", "8", "12", "14", "21", "28"],
+        "targets": ["1", "2", "4", "7", "14", "28"],
+        "why": "Such Paare, deren Produkt 28 ist: 1 · 28, 2 · 14, 4 · 7. Genau diese sechs Zahlen sind die Punkte im Bild.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3; Übung 11: Elementare Zahlentheorie I, Aufgabe 11_1"
+      },
+      {
+        "id": "mathe-07/abkuerzung-verboten",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Es geht um das Teilerbild von 18. Stimmt das?",
+        "statement": "2 teilt 18, also zeichnest du eine Kante direkt von 2 nach 18.",
+        "truth": false,
+        "why": "Dazwischen liegt die 6: 2 → 6 → 18. Im Hasse-Diagramm lässt du Abkürzungen weg, jede Kante ist „mal eine Primzahl“.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/teilt-ist-ordnung",
+        "type": "match",
+        "level": 1,
+        "prompt": "„a teilt b“ ist auf den positiven ganzen Zahlen eine Ordnungsrelation. Welcher Satz zeigt welche Eigenschaft?",
+        "pairs": [["reflexiv", "6 teilt 6."], ["antisymmetrisch", "Teilen a und b sich gegenseitig, dann ist a = b."], ["transitiv", "3 teilt 6 und 6 teilt 12, also teilt 3 auch 12."]],
+        "why": "Eine Ordnungsrelation ist reflexiv, antisymmetrisch und transitiv. Weil Reflexivität und Transitivität sowieso gelten, lässt das Hasse-Diagramm Schlingen und Abkürzungen weg.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3; Übungsklausur, Aufgabe 11"
+      },
+      {
+        "id": "mathe-07/kante-oder-keine",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Teilerbild von 60: Gibt es zwischen den beiden Zahlen eine direkte Kante?",
+        "bins": ["direkte Kante", "keine Kante"],
+        "items": [["3 und 6", 0], ["2 und 12", 1], ["4 und 20", 0], ["1 und 4", 1], ["4 und 6", 1], ["30 und 60", 0]],
+        "why": "Teile die größere durch die kleinere Zahl: Kommt eine Primzahl heraus, gibt es eine Kante. 12 : 2 = 6 und 4 : 1 = 4 sind nicht prim, und 4 teilt 6 gar nicht.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/teilerbild-54",
+        "type": "hasse",
+        "level": 2,
+        "prompt": "Baue das Teilerbild von 54. Zerlege die Zahl zuerst in Primfaktoren.",
+        "n": 54,
+        "why": "54 = 2 · 3³, also 2 · 4 = 8 Teiler: 1, 2, 3, 6, 9, 18, 27, 54. Es entsteht eine Leiter: dreimal „mal 3“ hoch, einmal „mal 2“ zur Seite.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3; Übungsklausur, Aufgabe 12"
+      },
+      {
+        "id": "mathe-07/teiler-zaehlen",
+        "type": "input",
+        "level": 2,
+        "prompt": "Wie viele Punkte hat das Teilerbild von n = 2³ · 7²?",
+        "answer": "12",
+        "accept": ["zwölf", "12 Punkte"],
+        "why": "Der Exponent der 2 kann 0, 1, 2 oder 3 sein, der Exponent der 7 kann 0, 1 oder 2 sein. Also gibt es (3 + 1) · (2 + 1) = 12 Teiler.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/weg-nach-oben",
+        "type": "order",
+        "level": 2,
+        "prompt": "Geh im Teilerbild von 90 von ganz unten nach ganz oben, immer entlang der Kanten. Zwei Zahlen passen nicht auf den Weg.",
+        "items": ["1", "5", "15", "45", "90"],
+        "extra": ["10", "12"],
+        "why": "Jeder Schritt ist „mal eine Primzahl“: mal 5, mal 3, mal 3, mal 2. Von 10 käme man nur über 30 weiter, und 12 ist gar kein Teiler von 90.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/kanten-von-50-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "So gehen die Kanten im Teilerbild von 50 nach oben. Eine Angabe ist falsch.",
+        "parts": ["Von 1 nach ", ["2 und 5", "2 und 10", "5 und 25"], ", von 2 nach ", ["10", "5", "25"], ", von 5 nach ", ["10 und 50", "10 und 25", "25 und 50"], ", von 10 nach ", ["50", "25", "20"], ", von 25 nach ", ["50", "10", "100"], "."],
+        "answer": [5, 1],
+        "why": "Von 5 geht es mit „mal 2“ zur 10 und mit „mal 5“ zur 25. Direkt zur 50 wäre „mal 10“, und 10 ist keine Primzahl.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/aequivalenz-oder-ordnung",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Welche Art von Relation ist das? Ordnung heißt: reflexiv, antisymmetrisch und transitiv.",
+        "bins": ["Äquivalenz", "Ordnung", "keins von beiden"],
+        "items": [["x ≤ y auf ℤ", 1], ["gleiche Quersumme auf ℕ", 0], ["x teilt y auf {1, …, 20}", 1], ["x < y auf ℤ", 2], ["gleicher Rest mod 5 auf ℤ", 0], ["x ≠ y auf ℤ", 2]],
+        "why": "Reflexiv müssen beide sein, daran scheitern < und ≠. „Gleiches Irgendwas“ ist symmetrisch und damit eine Äquivalenz, ≤ und „teilt“ gehen nur in eine Richtung.",
+        "source": "Übung 10: Mengen und Relationen IV, Aufgabe 10_1; Übungsklausur, Aufgabe 11"
+      },
+      {
+        "id": "mathe-07/ordnung-aus-matrix",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Die Matrix beschreibt R auf {a, b, c, d}, Zeile vorne, Spalte hinten. Ist R eine Ordnungsrelation?",
+        "code": "    a  b  c  d\na   1  0  1  0\nb   0  1  1  0\nc   0  0  1  1\nd   0  0  0  1",
+        "case": "R = {(a,a), (a,c), (b,b), (b,c), (c,c), (c,d), (d,d)}",
+        "criteria": ["R ist reflexiv", "R ist antisymmetrisch", "R ist transitiv"],
+        "answer": [true, true, false],
+        "stamps": ["ORDNUNGSRELATION", "KEINE"],
+        "why": "Die Diagonale ist voll, und kein Paar gibt es in beide Richtungen. Aber (a, c) und (c, d) sind in R, (a, d) nicht. Auch (b, d) fehlt.",
+        "source": "Übungsklausur, Aufgabe 11; Übung 09: Mengen und Relationen III, Aufgabe 09_4"
+      },
+      {
+        "id": "mathe-07/teilerbild-36",
+        "type": "hasse",
+        "level": 3,
+        "prompt": "Baue das Teilerbild von 36.",
+        "n": 36,
+        "why": "36 = 2² · 3², also 3 · 3 = 9 Teiler: 1, 2, 3, 4, 6, 9, 12, 18, 36. Das Bild ist ein Gitter auf der Spitze, die 6 sitzt genau in der Mitte.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3; Übungsklausur, Aufgabe 12"
+      },
+      {
+        "id": "mathe-07/teilerbild-30",
+        "type": "hasse",
+        "level": 3,
+        "prompt": "Baue das Teilerbild von 30. Diesmal sind es drei verschiedene Primfaktoren.",
+        "n": 30,
+        "why": "30 = 2 · 3 · 5, also 2 · 2 · 2 = 8 Teiler: 1, 2, 3, 5, 6, 10, 15, 30. Drei Richtungen ergeben einen Würfel.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      },
+      {
+        "id": "mathe-07/kette-mit-fuenf-punkten",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Ein Teilerbild ist eine einzige Kette mit genau fünf Punkten. Zu welcher Zahl gehört es?",
+        "options": ["32", "10", "81", "48"],
+        "correct": 2,
+        "notes": ["32 = 2⁵ ist eine Kette, hat aber sechs Punkte.", "10 = 2 · 5 ist eine Raute mit vier Punkten.", "81 = 3⁴: 1, 3, 9, 27, 81.", "48 = 2⁴ · 3 hat zwei Primfaktoren, also keine Kette."],
+        "why": "Eine Kette gibt es nur bei einer Primzahlpotenz pᵏ, und sie hat k + 1 Punkte. Fünf Punkte heißt k = 4, und 81 = 3⁴.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3"
+      }
+    ],
+    "mathe-08": [
+      {
+        "id": "mathe-08/teiler-von-45",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "Fang alle Elemente der Teilermenge T₄₅.",
+        "items": ["1", "2", "3", "5", "6", "7", "9", "10", "15", "25", "45"],
+        "targets": ["1", "3", "5", "9", "15", "45"],
+        "why": "Teiler kommen in Paaren: 1 · 45, 3 · 15, 5 · 9. Die 1 und die Zahl selbst sind immer dabei.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_1"
+      },
+      {
+        "id": "mathe-08/rest-38-mod-7",
+        "type": "input",
+        "level": 1,
+        "prompt": "Berechne 38 mod 7.",
+        "answer": "3",
+        "accept": ["drei", "Rest 3"],
+        "why": "7 passt fünfmal in 38, das sind 35. Übrig bleibt 38 − 35 = 3. Die 5 ist der Quotient, danach fragt mod nicht.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_2; Übungsklausur, Aufgabe 6"
+      },
+      {
+        "id": "mathe-08/reste-paare",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welcher Rest gehört zu welcher Aufgabe?",
+        "pairs": [["24 mod 6", "0"], ["9 mod 8", "1"], ["17 mod 5", "2"], ["3 mod 10", "3"]],
+        "why": "Zieh das größte Vielfache ab, das hineinpasst: 24 − 24, 9 − 8, 17 − 15. In die 3 passt keine 10 hinein, also bleibt sie ganz übrig.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_2"
+      },
+      {
+        "id": "mathe-08/rest-sechs",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "a ist eine ganze Zahl. Stimmt das?",
+        "statement": "Bei a mod 6 kann als Ergebnis 6 herauskommen.",
+        "truth": false,
+        "why": "Der Rest r erfüllt immer 0 ≤ r < 6. Wäre er 6, würde die 6 noch einmal hineinpassen.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_2"
+      },
+      {
+        "id": "mathe-08/teilermenge-50",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Welche Menge ist die Teilermenge T₅₀?",
+        "options": ["{2, 5, 10, 25}", "{1, 2, 5, 10, 25, 50}", "{1, 2, 5, 10, 20, 25, 50}", "{0, 1, 2, 5, 10, 25, 50}"],
+        "correct": 1,
+        "notes": ["1 und 50 fehlen.", "1 · 50, 2 · 25, 5 · 10.", "20 teilt 50 nicht, 50 : 20 = 2,5.", "0 ist kein Teiler von 50."],
+        "why": "Schreib die Paare auf: 1 · 50, 2 · 25, 5 · 10. Das sind sechs Teiler, mehr gibt es nicht.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_1; Übungsklausur, Aufgabe 5"
+      },
+      {
+        "id": "mathe-08/restklassen-modulo-vier",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "In welcher Restklasse modulo 4 liegt die Zahl? Vorsicht bei den negativen.",
+        "bins": ["[0]", "[1]", "[2]"],
+        "items": [["13", 1], ["−8", 0], ["22", 2], ["−3", 1], ["40", 0], ["−6", 2]],
+        "why": "Schreib die Zahl als 4k + r mit r = 0, 1, 2 oder 3. Bei negativen gehst du zum nächstkleineren Vielfachen: −3 = 4 · (−1) + 1 und −6 = 4 · (−2) + 2.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_5"
+      },
+      {
+        "id": "mathe-08/euklid-132-84",
+        "type": "order",
+        "level": 2,
+        "prompt": "Berechne ggT(132, 84) mit dem euklidischen Algorithmus. Bring die Zeilen in die richtige Reihenfolge.",
+        "items": ["132 = 1 · 84 + 48", "84 = 1 · 48 + 36", "48 = 1 · 36 + 12", "36 = 3 · 12 + 0", "ggT(132, 84) = 12"],
+        "why": "In jeder neuen Zeile rutschen Divisor und Rest eine Stelle nach links. Bei Rest 0 hörst du auf, der letzte Rest davor ist der ggT.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_3"
+      },
+      {
+        "id": "mathe-08/negativer-modulo",
+        "type": "input",
+        "level": 2,
+        "prompt": "Berechne −22 mod 6. Der Rest r soll 0 ≤ r < 6 erfüllen.",
+        "answer": "2",
+        "accept": ["zwei", "Rest 2"],
+        "why": "Das nächstkleinere Vielfache von 6 ist −24. Von dort sind es 2 Schritte bis −22, denn −22 = 6 · (−4) + 2.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgaben 11_2 und 11_5"
+      },
+      {
+        "id": "mathe-08/euklid-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Hier wird ggT(154, 63) berechnet. In genau einer Zeile steckt ein Fehler.",
+        "lines": true,
+        "parts": [["154 = 2 · 63 + 28", "154 = 2 · 63 + 26", "154 = 3 · 63 + 28"], ["63 = 2 · 28 + 9", "63 = 2 · 28 + 7", "63 = 3 · 28 + 7"], ["28 = 4 · 7 + 0", "28 = 3 · 7 + 0", "28 = 4 · 6 + 0"], ["ggT(154, 63) = 7", "ggT(154, 63) = 0", "ggT(154, 63) = 28"]],
+        "answer": [1, 1],
+        "why": "2 · 28 = 56, und 63 − 56 = 7, nicht 9. Rechne jede Zeile einmal rückwärts, dann fällt so etwas sofort auf.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_3"
+      },
+      {
+        "id": "mathe-08/durch-vier-durch-sechs",
+        "type": "matrix",
+        "level": 2,
+        "prompt": "Ist die Zahl durch 4, durch 6, durch beide oder durch keine von beiden teilbar?",
+        "columns": ["durch 4 teilbar", "nicht durch 4"],
+        "rows": ["durch 6 teilbar", "nicht durch 6"],
+        "names": ["durch 4 und durch 6", "nur durch 6", "nur durch 4", "durch keine von beiden"],
+        "items": [["36", 0], ["18", 1], ["20", 2], ["15", 3], ["12", 0], ["30", 1], ["28", 2]],
+        "why": "Oben links stehen genau die Vielfachen von kgV(4, 6) = 12. Nicht erst die von 24, denn 4 und 6 teilen sich schon eine 2.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_4"
+      },
+      {
+        "id": "mathe-08/euklid-erklaeren",
+        "type": "talk",
+        "level": 2,
+        "prompt": "Erkläre laut, wie du mit dem euklidischen Algorithmus einen ggT findest. Nimm ein Beispiel dazu.",
+        "points": ["Die größere Zahl durch die kleinere teilen und den Rest aufschreiben", "Mit der kleineren Zahl und dem Rest weitermachen", "Aufhören, sobald der Rest 0 ist", "Der letzte Rest vor der 0 ist der ggT"],
+        "seconds": 60,
+        "why": "Das klappt, weil ggT(a, b) = ggT(b, a mod b) ist: Was a und b teilt, teilt auch den Rest. Deshalb darfst du mit immer kleineren Zahlen weiterrechnen.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_3"
+      },
+      {
+        "id": "mathe-08/ggt-1001-364",
+        "type": "input",
+        "level": 3,
+        "prompt": "Berechne ggT(1001, 364). Zettel und Euklid sind erlaubt.",
+        "answer": "91",
+        "why": "1001 = 2 · 364 + 273, dann 364 = 1 · 273 + 91, dann 273 = 3 · 91 + 0. Der letzte Rest vor der 0 ist 91.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_3"
+      },
+      {
+        "id": "mathe-08/kgv-48-180",
+        "type": "input",
+        "level": 3,
+        "prompt": "Berechne kgV(48, 180).",
+        "answer": "720",
+        "why": "Erst der ggT: 180 = 3 · 48 + 36, 48 = 1 · 36 + 12, 36 = 3 · 12 + 0, also 12. Dann kgV = 48 · 180 / 12 = 4 · 180 = 720.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgabe 11_4"
+      },
+      {
+        "id": "mathe-08/wenn-a-teiler-von-b",
+        "type": "choice",
+        "level": 3,
+        "prompt": "a und b sind natürliche Zahlen mit 1 < a < b, und a teilt b. Was gilt dann?",
+        "options": ["ggT(a, b) = b und kgV(a, b) = a", "ggT(a, b) = 1 und kgV(a, b) = a · b", "ggT(a, b) = a und kgV(a, b) = a · b", "ggT(a, b) = a und kgV(a, b) = b"],
+        "correct": 3,
+        "notes": ["Vertauscht: b teilt a nicht, denn b ist größer.", "Das gilt für teilerfremde Zahlen.", "Der ggT stimmt, aber b ist schon ein kleineres gemeinsames Vielfaches.", "Zum Beispiel ggT(4, 12) = 4 und kgV(4, 12) = 12."],
+        "why": "a teilt sich selbst und b, und größer als a kann ein Teiler von a nicht sein. b ist ein Vielfaches von beiden, und kleiner geht es nicht.",
+        "source": "Übung 11: Elementare Zahlentheorie I, Aufgaben 11_3 und 11_4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "topics": {
+    "informatik-05": [
+      {
+        "id": "informatik-05/eckige-klammern",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Achte auf die eckigen Klammern: Was macht welcher Befehl?",
+        "pairs": [
+          [
+            "LDA 2",
+            "lädt die Zahl 2"
+          ],
+          [
+            "LDA [2]",
+            "lädt den Inhalt von Zelle 2"
+          ],
+          [
+            "STA [2]",
+            "speichert in Zelle 2"
+          ],
+          [
+            "OUT [2]",
+            "gibt Zelle 2 aus"
+          ]
+        ],
+        "why": "Mit Klammern ist eine Speicherzelle gemeint, ohne Klammern die Zahl selbst. LDA holt in den Akkumulator, STA legt daraus ab.",
+        "source": "Übung 05: Maschinensprache und Assembler; Übungsklausur WiSe 2026/27, Aufgabe 10"
+      },
+      {
+        "id": "informatik-05/befehle-zuordnen",
+        "type": "match",
+        "level": 1,
+        "prompt": "Verbinde jeden Befehl mit seiner Wirkung.",
+        "pairs": [
+          [
+            "INP [0]",
+            "Eingabe in Zelle 0 schreiben"
+          ],
+          [
+            "DIV 4",
+            "Akkumulator ganzzahlig durch 4 teilen"
+          ],
+          [
+            "JMP 03",
+            "immer zu Zeile 03 springen"
+          ],
+          [
+            "JEZ 03",
+            "nur bei Akkumulator = 0 zu Zeile 03 springen"
+          ],
+          [
+            "HLT",
+            "Programm beenden"
+          ]
+        ],
+        "why": "JMP springt ohne Bedingung. JEZ springt nur, wenn im Akkumulator eine 0 steht. INP schreibt direkt in den Speicher, nicht in den Akkumulator.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/wohin-wird-geschrieben",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Was wird durch diesen Befehl verändert?",
+        "bins": [
+          "Akkumulator",
+          "Speicherzelle",
+          "weder noch"
+        ],
+        "items": [
+          [
+            "LDA [1]",
+            0
+          ],
+          [
+            "STA [0]",
+            1
+          ],
+          [
+            "ADD 3",
+            0
+          ],
+          [
+            "INP [2]",
+            1
+          ],
+          [
+            "MUL [1]",
+            0
+          ],
+          [
+            "OUT [0]",
+            2
+          ],
+          [
+            "JMP 02",
+            2
+          ]
+        ],
+        "why": "Laden und Rechnen passiert im Akkumulator. Nur INP und STA schreiben in den Speicher. OUT zeigt nur an, und JMP ändert nur die nächste Zeile.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/akku-schritt-fuer-schritt",
+        "type": "trace",
+        "level": 1,
+        "prompt": "Führe das Programm aus. Was steht nach jeder Zeile im Akkumulator?",
+        "listing": [
+          "00  LDA 6",
+          "01  ADD 4",
+          "02  MUL 3",
+          "03  DIV 5"
+        ],
+        "line": 0,
+        "variable": "Akkumulator",
+        "first": "–",
+        "steps": [
+          "nach Zeile 00",
+          "nach Zeile 01",
+          "nach Zeile 02",
+          "nach Zeile 03"
+        ],
+        "answer": [
+          "6",
+          "10",
+          "30",
+          "6"
+        ],
+        "why": "Jeder Befehl arbeitet mit dem Wert, den der vorige hinterlassen hat: 6, dann 6 + 4 = 10, dann 10 · 3 = 30, dann 30 : 5 = 6.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/lda-7-ist-konstante",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "LDA 7 lädt den Inhalt von Speicherzelle 7 in den Akkumulator.",
+        "why": "Ohne Klammern ist die Zahl selbst gemeint: Danach steht 7 im Akkumulator. Für die Speicherzelle müsste es LDA [7] heißen.",
+        "source": "Übung 05: Maschinensprache und Assembler; Übungsklausur WiSe 2026/27, Aufgabe 10"
+      },
+      {
+        "id": "informatik-05/wann-springt-jez",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Wann springt JEZ 09 zur Zeile 09?",
+        "correct": 2,
+        "options": [
+          "Immer.",
+          "Wenn Speicherzelle 9 den Wert 0 hat.",
+          "Wenn der Akkumulator 0 ist.",
+          "Wenn der Akkumulator nicht 0 ist."
+        ],
+        "notes": [
+          "Das wäre JMP 09.",
+          "Die 09 ist eine Zeilennummer, keine Speicherzelle.",
+          "Richtig: EZ steht für „equals zero“.",
+          "Genau umgekehrt."
+        ],
+        "why": "JEZ schaut nur auf den Akkumulator. Steht dort 0, geht es bei Zeile 09 weiter, sonst einfach mit der nächsten Zeile.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/ausgabe-4x-minus-y",
+        "type": "input",
+        "level": 2,
+        "prompt": "Du gibst zuerst 7 und dann 5 ein. Welche Zahl gibt das Programm aus?",
+        "answer": "23",
+        "mono": true,
+        "code": "00  INP [0]\n01  INP [1]\n02  LDA [0]\n03  MUL 4\n04  SUB [1]\n05  STA [2]\n06  OUT [2]\n07  HLT",
+        "why": "Der Akkumulator lädt 7, mal 4 ist 28, minus Zelle 1 (also 5) ist 23. STA legt die 23 in Zelle 2, OUT zeigt sie an.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/programm-3x-plus-y",
+        "type": "order",
+        "level": 2,
+        "prompt": "x steht in [1], y in [2]. Bau ein Programm, das 3 · x + y berechnet, in [0] speichert und ausgibt.",
+        "mono": true,
+        "items": [
+          "LDA [1]",
+          "MUL 3",
+          "ADD [2]",
+          "STA [0]",
+          "OUT [0]",
+          "HLT"
+        ],
+        "extra": [
+          "ADD 2",
+          "LDA 1"
+        ],
+        "why": "Erst x laden, dann mal 3, dann y dazu. OUT zeigt eine Speicherzelle, also musst du vorher mit STA speichern. ADD 2 würde nur die Zahl 2 addieren.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/halbieren-in-schleife",
+        "type": "trace",
+        "level": 2,
+        "prompt": "In [0] steht 45. Welchen Wert hat [0] nach jedem Durchlauf der Zeile 03?",
+        "listing": [
+          "00  LDA [0]",
+          "01  DIV 2",
+          "02  JEZ 05",
+          "03  STA [0]",
+          "04  JMP 00",
+          "05  OUT [0]"
+        ],
+        "line": 3,
+        "variable": "[0]",
+        "first": "45",
+        "steps": [
+          "1. Durchlauf",
+          "2. Durchlauf",
+          "3. Durchlauf",
+          "4. Durchlauf",
+          "5. Durchlauf"
+        ],
+        "answer": [
+          "22",
+          "11",
+          "5",
+          "2",
+          "1"
+        ],
+        "why": "DIV teilt ganzzahlig, der Rest fällt weg: 45, 22, 11, 5, 2, 1. Beim nächsten Mal ergibt 1 : 2 = 0, dann springt JEZ aus der Schleife.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/fehlende-klammer",
+        "type": "fix",
+        "level": 2,
+        "prompt": "x steht in [1], y in [2]. Das Programm soll (x + y) · 5 ausgeben. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          [
+            "LDA [1]",
+            "LDA 1",
+            "STA [1]"
+          ],
+          [
+            "ADD 2",
+            "ADD [1]",
+            "ADD [2]"
+          ],
+          [
+            "MUL 5",
+            "MUL [5]",
+            "ADD 5"
+          ],
+          [
+            "STA [0]",
+            "LDA [0]",
+            "OUT [0]"
+          ],
+          "OUT [0]",
+          "HLT"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "ADD 2 addiert die Zahl 2 und nicht y. Der Wert von y liegt in der Speicherzelle, also ADD [2]. Zwei kleine Klammern, großer Ärger.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/zahl-und-zelle-gemischt",
+        "type": "input",
+        "level": 2,
+        "prompt": "In Speicherzelle [1] steht 9. Welche Zahl wird ausgegeben?",
+        "answer": "90",
+        "mono": true,
+        "code": "00  LDA [1]\n01  ADD 1\n02  MUL [1]\n03  STA [0]\n04  OUT [0]\n05  HLT",
+        "why": "LDA [1] holt die 9. ADD 1 addiert die Zahl 1, das gibt 10. MUL [1] nimmt mal Zelle 1, also 10 · 9 = 90.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/klausurtabelle",
+        "type": "input",
+        "level": 3,
+        "prompt": "Was steht nach Zeile 03, nach Zeile 04 und nach Zeile 05 im Akkumulator? Schreib die drei Zahlen nacheinander auf.",
+        "mono": true,
+        "answer": "13 39 36",
+        "accept": [
+          "13, 39, 36",
+          "13,39,36",
+          "13 → 39 → 36",
+          "13→39→36",
+          "13 -> 39 -> 36",
+          "13->39->36",
+          "13 - 39 - 36",
+          "13; 39; 36",
+          "13 und 39 und 36",
+          "[13, 39, 36]",
+          "[13,39,36]",
+          "[13 39 36]"
+        ],
+        "code": "00  INP [0]    Eingabe: 3\n01  INP [1]    Eingabe: 8\n02  LDA 5\n03  ADD [1]\n04  MUL 3\n05  SUB [0]\n06  STA [2]\n07  OUT [2]\n08  HLT",
+        "why": "LDA 5 lädt die Zahl 5. Plus Zelle 1 (8) ist 13, mal 3 ist 39, minus Zelle 0 (3) ist 36.",
+        "source": "Übung 05: Maschinensprache und Assembler; Übungsklausur WiSe 2026/27, Aufgabe 10"
+      },
+      {
+        "id": "informatik-05/zaehler-durch-drei",
+        "type": "input",
+        "level": 3,
+        "prompt": "Du gibst 100 ein. Welche Zahl gibt das Programm aus?",
+        "answer": "4",
+        "mono": true,
+        "code": "00  INP [0]\n01  LDA 0\n02  STA [1]\n03  LDA [0]\n04  DIV 3\n05  JEZ 11\n06  STA [0]\n07  LDA [1]\n08  ADD 1\n09  STA [1]\n10  JMP 03\n11  OUT [1]\n12  HLT",
+        "why": "100 : 3 = 33, dann 11, 3, 1 und zuletzt 0. Der Zähler in [1] steigt nur, wenn das Ergebnis nicht 0 ist, also viermal. Bei 0 springt JEZ sofort zur Ausgabe.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      },
+      {
+        "id": "informatik-05/was-berechnet-die-schleife",
+        "type": "choice",
+        "level": 3,
+        "prompt": "In [0] steht x, in [1] steht y, beide sind positive ganze Zahlen. Was gibt das Programm aus?",
+        "correct": 1,
+        "code": "00  LDA 0\n01  STA [2]\n02  LDA [1]\n03  JEZ 10\n04  SUB 1\n05  STA [1]\n06  LDA [2]\n07  ADD [0]\n08  STA [2]\n09  JMP 02\n10  OUT [2]\n11  HLT",
+        "options": [
+          "x + y",
+          "x · y",
+          "x − y",
+          "y"
+        ],
+        "notes": [
+          "x wird nicht nur einmal addiert, sondern in jedem Durchlauf.",
+          "Richtig: x wird y-mal addiert.",
+          "SUB 1 zählt nur den Zähler y herunter.",
+          "Ausgegeben wird [2], und dort kommt in jedem Durchlauf x dazu."
+        ],
+        "why": "[1] ist der Zähler und läuft von y bis 0. In jedem Durchlauf kommt x zu [2] dazu. y-mal x addieren ist x · y.",
+        "source": "Übung 05: Maschinensprache und Assembler"
+      }
+    ],
+    "informatik-06": [
+      {
+        "id": "informatik-06/summe-laufen-lassen",
+        "type": "trace",
+        "level": 1,
+        "prompt": "Lass die Schleife laufen. Welchen Wert hat sum nach jedem Durchlauf?",
+        "listing": [
+          "let sum = 0",
+          "for (let i = 1; i <= 4; i++) {",
+          "  sum = sum + i",
+          "}"
+        ],
+        "line": 2,
+        "variable": "sum",
+        "first": "0",
+        "steps": [
+          "i = 1",
+          "i = 2",
+          "i = 3",
+          "i = 4"
+        ],
+        "answer": [
+          "1",
+          "3",
+          "6",
+          "10"
+        ],
+        "why": "In jedem Durchlauf kommt i zum alten Wert dazu: 0 + 1 = 1, 1 + 2 = 3, 3 + 3 = 6, 6 + 4 = 10.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/bedingungen-lesen",
+        "type": "match",
+        "level": 1,
+        "prompt": "Was bedeutet der Code auf Deutsch?",
+        "pairs": [
+          [
+            "i % 2 === 0",
+            "i ist gerade"
+          ],
+          [
+            "i % 2 !== 0",
+            "i ist ungerade"
+          ],
+          [
+            "i % 5 === 0",
+            "i ist durch 5 teilbar"
+          ],
+          [
+            "i++",
+            "i wird um 1 größer"
+          ]
+        ],
+        "why": "% liefert den Rest beim Teilen. Rest 0 heißt: Es geht glatt auf. Bei 2 bedeutet das gerade, bei 5 durch 5 teilbar.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/wozu-basisfall",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Wozu braucht eine rekursive Funktion einen Basisfall?",
+        "correct": 1,
+        "options": [
+          "Damit sie schneller rechnet.",
+          "Damit sie irgendwann aufhört, sich selbst aufzurufen.",
+          "Damit sie mehrere Werte zurückgeben kann.",
+          "Damit sie ohne Parameter auskommt."
+        ],
+        "notes": [
+          "Tempo ist nicht der Grund.",
+          "Richtig: Der Basisfall hat eine direkte Antwort ohne neuen Aufruf.",
+          "Mit der Zahl der Rückgabewerte hat das nichts zu tun.",
+          "Im Gegenteil: Der Parameter muss bei jedem Aufruf näher an den Basisfall rücken."
+        ],
+        "why": "Der Basisfall, zum Beispiel sum(0) = 0, wird direkt beantwortet. Ohne ihn ruft sich die Funktion immer weiter auf, bis der Speicher voll ist.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/durchlaeufe-zaehlen",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "Die Schleife for (let i = 2; i < 6; i++) läuft fünfmal.",
+        "why": "i nimmt die Werte 2, 3, 4 und 5 an, das sind vier Durchläufe. Bei i = 6 ist i < 6 falsch. Mit i <= 6 wären es fünf.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/grundbausteine",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welcher Baustein ist gemeint?",
+        "pairs": [
+          [
+            "Sequenz",
+            "Befehle nacheinander"
+          ],
+          [
+            "Selektion",
+            "if und else"
+          ],
+          [
+            "Iteration",
+            "for-Schleife"
+          ],
+          [
+            "Rekursion",
+            "Funktion ruft sich selbst"
+          ]
+        ],
+        "why": "Sequenz ist der Reihe nach, Selektion ist eine Entscheidung, Iteration ist eine Wiederholung. Rekursion wiederholt auch, aber durch Selbstaufruf.",
+        "source": "Übung 06: Grundlagen der Programmierung; MC-Quiz Informatik, Thema Programmierkonzepte"
+      },
+      {
+        "id": "informatik-06/wahr-oder-falsch-bei-7",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Es gilt i = 7. Ist die Bedingung wahr oder falsch?",
+        "bins": [
+          "wahr",
+          "falsch"
+        ],
+        "items": [
+          [
+            "i % 2 === 0",
+            1
+          ],
+          [
+            "i <= 7",
+            0
+          ],
+          [
+            "i < 7",
+            1
+          ],
+          [
+            "i % 3 === 1",
+            0
+          ],
+          [
+            "i !== 7",
+            1
+          ],
+          [
+            "i > 5",
+            0
+          ]
+        ],
+        "why": "7 : 2 lässt Rest 1, 7 : 3 lässt auch Rest 1. Und <= erlaubt die 7 selbst, < nicht. An diesem einen Zeichen hängen erstaunlich viele Klausurpunkte.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/konsole-ungerade",
+        "type": "input",
+        "level": 2,
+        "prompt": "Was steht auf der Konsole? Schreib alle Zeilen genau so auf.",
+        "mono": true,
+        "lines": 4,
+        "answer": "2 | Summe: 0\n3 | Summe: 3\n4 | Summe: 3\n5 | Summe: 8",
+        "code": "let sum = 0;\nfor (let i = 2; i <= 5; i++) {\n  if (i % 2 !== 0) {\n    sum = sum + i;\n  }\n  console.log(i + \" | Summe: \" + sum);\n}",
+        "why": "Ausgegeben wird in jedem Durchlauf, addiert aber nur bei ungeradem i. So kommen nur 3 und 5 dazu: 0, 3, 3, 8.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/fibonacci-7",
+        "type": "input",
+        "level": 2,
+        "prompt": "Welchen Wert hat fib(7)?",
+        "answer": "13",
+        "accept": [
+          "fib(7) = 13",
+          "fib(7)=13"
+        ],
+        "code": "fib(0) = 0\nfib(1) = 1\nfib(n) = fib(n - 1) + fib(n - 2)   für n >= 2",
+        "why": "Bau die Folge von unten auf: 0, 1, 1, 2, 3, 5, 8, 13. Jede Zahl ist die Summe der beiden davor. Zähl ab fib(0), nicht ab fib(1).",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/rekursiv-einsetzen",
+        "type": "order",
+        "level": 2,
+        "prompt": "sum(0) = 0 und sum(n) = n + sum(n − 1). Ordne die Schritte vom Aufruf bis zum Ergebnis.",
+        "mono": true,
+        "items": [
+          "sum(3)",
+          "3 + sum(2)",
+          "3 + 2 + sum(1)",
+          "3 + 2 + 1 + sum(0)",
+          "3 + 2 + 1 + 0",
+          "6"
+        ],
+        "why": "Du ersetzt immer den letzten Aufruf durch die Definition. Erst wenn sum(0) durch 0 ersetzt ist, wird wirklich gerechnet.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/ungerade-summe-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Das Programm soll die ungeraden Zahlen von 1 bis 9 addieren. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          [
+            "let sum = 0;",
+            "let sum = 1;",
+            "let sum = 9;"
+          ],
+          [
+            "for (let i = 1; i <= 9; i++) {",
+            "for (let i = 1; i < 9; i++) {",
+            "for (let i = 3; i <= 9; i++) {"
+          ],
+          [
+            "  if (i % 2 === 0) {",
+            "  if (i % 2 !== 0) {",
+            "  if (i / 2 === 0) {"
+          ],
+          [
+            "    sum = sum + i;",
+            "    sum = i;",
+            "    sum = sum + 1;"
+          ],
+          "  }",
+          "}"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "i % 2 === 0 trifft die geraden Zahlen, heraus käme 20. Für ungerade Zahlen muss der Rest ungleich 0 sein, dann sind es 1 + 3 + 5 + 7 + 9 = 25.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/rekursion-klausur",
+        "type": "input",
+        "level": 3,
+        "prompt": "Welchen Wert hat f(4)? Bestimme ihn durch rekursives Ersetzen.",
+        "answer": "26",
+        "accept": [
+          "f(4) = 26",
+          "f(4)=26"
+        ],
+        "code": "function f(n) {\n  if (n <= 1)\n    return n + 1;\n  else\n    return f(n - 1) + 3 * f(n - 2);\n}",
+        "why": "Fang unten an: f(0) = 1, f(1) = 2. Dann f(2) = 2 + 3 · 1 = 5, f(3) = 5 + 3 · 2 = 11 und f(4) = 11 + 3 · 5 = 26.",
+        "source": "Übung 06: Grundlagen der Programmierung; Übungsklausur WiSe 2026/27, Aufgabe 7"
+      },
+      {
+        "id": "informatik-06/ausgabe-nach-dem-aufruf",
+        "type": "input",
+        "level": 3,
+        "prompt": "Was wird ausgegeben? Schreib jede Zahl in eine eigene Zeile.",
+        "mono": true,
+        "lines": 3,
+        "answer": "2\n4\n6",
+        "accept": [
+          "2 4 6"
+        ],
+        "code": "function g(n) {\n  if (n === 0) return;\n  g(n - 1);\n  console.log(n * 2);\n}\ng(3);",
+        "why": "Der Selbstaufruf kommt vor der Ausgabe. g(3) wartet also auf g(2), und g(2) auf g(1). Zuerst druckt g(1) die 2, dann kommen 4 und 6.",
+        "source": "Übung 06: Grundlagen der Programmierung"
+      },
+      {
+        "id": "informatik-06/groesster-wert",
+        "type": "trace",
+        "level": 3,
+        "prompt": "Es gilt werte = [3, 9, 4, 12, 7]. Welchen Wert hat wert nach jedem Durchlauf?",
+        "listing": [
+          "let wert = 0;",
+          "for (let i = 0; i < werte.length; i++) {",
+          "  if (wert < werte[i]) {",
+          "    wert = werte[i];",
+          "  }",
+          "}"
+        ],
+        "line": 2,
+        "variable": "wert",
+        "first": "0",
+        "steps": [
+          "i = 0",
+          "i = 1",
+          "i = 2",
+          "i = 3",
+          "i = 4"
+        ],
+        "answer": [
+          "3",
+          "9",
+          "9",
+          "12",
+          "12"
+        ],
+        "why": "wert merkt sich das bisher größte Element. Nur wenn etwas Größeres kommt, wird es ersetzt: 4 und 7 ändern nichts. Am Ende steht das Maximum 12.",
+        "source": "Übung 06: Grundlagen der Programmierung; Übungsklausur WiSe 2026/27, Aufgabe 15"
+      },
+      {
+        "id": "informatik-06/deterministisch-erklaeren",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Erkläre laut: Warum ist eine Funktion, die das Maximum einer Liste sucht, deterministisch, und warum ist ein KI-Chatbot meistens anders?",
+        "seconds": 60,
+        "points": [
+          "Deterministisch heißt: gleiche Eingabe, gleiche Schritte, gleiches Ergebnis",
+          "Im Code der Funktion kommt kein Zufall vor",
+          "Ein Chatbot wählt das nächste Wort nach Wahrscheinlichkeiten aus",
+          "Deshalb kann dieselbe Frage verschiedene Antworten bekommen"
+        ],
+        "why": "Genau das wird in der Übungsklausur gefragt. Der Kern: Die Funktion lässt keine Wahl, das Sprachmodell kann bei der Wortwahl Zufall nutzen.",
+        "source": "Übungsklausur WiSe 2026/27, Aufgabe 15"
+      }
+    ]
+  }
+}

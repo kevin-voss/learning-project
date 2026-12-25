@@ -1,0 +1,391 @@
+{
+  "topics": {
+    "java-03": [
+      {
+        "id": "java-03/result-type",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Welchen Typ hat das Ergebnis?",
+        "bins": ["int","double","String"],
+        "items": [["7 / 2",0],["7 / 2.0",1],["7 % 2",0],["\"7\" + 2",2],["(double) 7",1],["(int) 7.9",0],["7 + \" Kekse\"",2]],
+        "why": "int mit int bleibt int, auch beim Teilen. Ist ein double dabei, wird das Ergebnis double. Ist ein Text dabei, klebt + alles zu einem String.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/divide-and-rest",
+        "type": "match",
+        "level": 1,
+        "prompt": "Teilen und Rest: Was kommt heraus?",
+        "pairs": [["17 / 5","3"],["17 % 5","2"],["17 / 5.0","3.4"],["5 / 17","0"],["5 % 17","5"]],
+        "why": "5 passt dreimal ganz in 17, 2 bleiben übrig. 17 passt keinmal in 5, also bleibt die ganze 5 als Rest. Nur mit 5.0 kommen Nachkommastellen dazu.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/too-late-double",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Nach double x = 9 / 2; hat x den Wert 4.5.",
+        "truth": false,
+        "why": "Java rechnet zuerst rechts: 9 / 2 ist int durch int, also 4. Erst danach wird daraus 4.0. Mit 9 / 2.0 wären es 4.5.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/cast-cuts",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "prompt": "Was gibt die Zeile aus?",
+        "code": "System.out.println((int) 14.99);",
+        "answer": "14",
+        "why": "(int) rundet nicht, es schneidet alles nach dem Punkt ab. Da hilft auch .99 nicht.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/little-helpers",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde das Werkzeug mit seiner Aufgabe.",
+        "pairs": [
+          ["final","Wert steht für immer fest"],
+          ["%","Rest der Division"],
+          ["(int)","schneidet Kommateil ab"],
+          ["scanner.nextInt()","liest eine ganze Zahl ein"]
+        ],
+        "why": "final ist der Kugelschreiber unter den Variablen: einmal gesetzt, nie geändert. % liefert, was beim Teilen übrig bleibt.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/precedence",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 2,
+        "prompt": "Punkt vor Strich, und alles mit int. Was wird ausgegeben?",
+        "code": "System.out.println(2 + 3 * 4 - 10 / 4);\nSystem.out.println((2 + 3) * 4 % 6);",
+        "answer": "12\n2",
+        "why": "Oben: 3 * 4 ist 12 und 10 / 4 ist 2, also 2 + 12 - 2 = 12. Unten: 5 * 4 ist 20, und 20 % 6 lässt 2 übrig, denn * und % werden von links nach rechts gerechnet.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/piggy-bank",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 2,
+        "prompt": "Das Sparschwein ist offen. Was steht auf der Konsole?",
+        "code": "int cent = 1234;\nSystem.out.println(cent / 100 + \" Euro \"\n  + cent % 100);\nSystem.out.println(cent / 100.0);",
+        "answer": "12 Euro 34\n12.34",
+        "why": "cent / 100 zählt die vollen Euro, cent % 100 ist der Rest. Erst durch 100.0 wird mit Kommastellen geteilt.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/fix-average",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Der Schnitt soll 3.5 sein, das Programm druckt aber 3.0. Finde die falsche Zeile.",
+        "parts": [
+          ["int punkte = 7;","double punkte = 7 / 2;","int punkte = 7.0;"],
+          ["int tests = 2;","int tests = 2.0;","double tests = \"2\";"],
+          ["double schnitt = punkte / tests;","double schnitt = (double) punkte / tests;","double schnitt = (double) (punkte / tests);"],
+          ["System.out.println(schnitt);","System.out.println(\"schnitt\");","System.out.println((int) schnitt);"]
+        ],
+        "answer": [2,1],
+        "why": "Der Cast muss vor der Division wirken: (double) punkte / tests rechnet 7.0 / 2. Klammerst du die Division zuerst ein, ist die halbe Portion schon weg.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/final-price",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Der Kaffee wird teurer. Was passiert mit diesem Programm?",
+        "code": "final double PREIS = 1.2;\nPREIS = 1.5;\nSystem.out.println(PREIS);",
+        "options": ["Es gibt 1.2 aus","Es gibt 1.5 aus","Es stürzt beim Ausführen ab","Es kompiliert nicht"],
+        "correct": 3,
+        "notes": [
+          "So weit kommt es nicht.",
+          "Dafür müsste final weg.",
+          "Den Fehler findet schon javac.",
+          "final erlaubt nur eine Zuweisung."
+        ],
+        "why": "final heißt: Der Wert wird genau einmal gesetzt. Die zweite Zuweisung lehnt schon der Compiler ab.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/scanner-order",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Lies die Kilometer ein und gib die Kosten bei 0.5 Euro je Kilometer aus.",
+        "items": [
+          "Scanner scanner = new Scanner(System.in);",
+          "int km = scanner.nextInt();",
+          "double kosten = km * 0.5;",
+          "System.out.println(kosten);"
+        ],
+        "extra": ["double kosten = km * \"0.5\";"],
+        "why": "Jede Zeile braucht etwas aus der Zeile davor: erst der Scanner, dann die Zahl, dann die Rechnung, dann die Ausgabe. Mit Text in Anführungszeichen kann man nicht malnehmen.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/clock-text",
+        "type": "tokens",
+        "level": 3,
+        "mono": true,
+        "prompt": "Aus int minuten = 135 soll der Text 2:15 werden. Bau den Ausdruck.",
+        "tiles": ["minuten / 60","+ \":\" +","minuten % 60","+ ':' +","minuten * 60","minuten - 60"],
+        "answers": [["minuten / 60","+ \":\" +","minuten % 60"]],
+        "why": "/ 60 zählt die vollen Stunden, % 60 lässt die übrigen Minuten stehen. Mit ':' würde Java rechnen statt kleben, denn ein char zählt beim + als Zahl.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/round-too-late",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "prompt": "1550 Cent, kaufmännisch gerundet? Schau genau hin: Was gibt das Programm aus?",
+        "code": "int cent = 1550;\ndouble euro = cent / 100;\nint rund = (int) (euro + 0.5);\nSystem.out.println(euro + \" / \" + rund);",
+        "answer": "15.0 / 15",
+        "why": "cent / 100 ist int durch int und ergibt 15, in double also 15.0. Die 50 Cent sind da schon weg, und (int) 15.5 bleibt 15. Mit 100.0 käme 15.5 / 16 heraus.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      },
+      {
+        "id": "java-03/exactly-42",
+        "type": "hunt",
+        "level": 3,
+        "seconds": 60,
+        "prompt": "double x = …; Fang alle Ausdrücke, nach denen x den Wert 42.0 hat.",
+        "items": [
+          "6 * 7",
+          "85 / 2",
+          "85 / 2.0",
+          "40 + 4 / 2",
+          "(40 + 4) / 2",
+          "(int) 42.9",
+          "1 + 1 * 41.0",
+          "142 % 100",
+          "42 / 100 * 100",
+          "Math.pow(7, 2) - 7"
+        ],
+        "targets": ["6 * 7","85 / 2","40 + 4 / 2","(int) 42.9","1 + 1 * 41.0","142 % 100","Math.pow(7, 2) - 7"],
+        "hint": "Math.pow(7, 2) ist 7 hoch 2. Achte auf int durch int.",
+        "why": "Bei 85 / 2 fällt die Hälfte weg, bei (int) 42.9 der Rest nach dem Punkt. 42 / 100 ist als int schon 0, da hilft auch * 100 nicht mehr.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 5"
+      },
+      {
+        "id": "java-03/fix-tariff",
+        "type": "fix",
+        "level": 3,
+        "lines": true,
+        "prompt": "10 Euro im Monat, 5 GB frei, jedes weitere GB 2 Euro. Für 7 GB muss im Jahr 168.0 herauskommen. Welche Zeile ist falsch?",
+        "parts": [
+          "int gb = 7;",
+          ["final double GEBUEHR = 10.0;","final double GEBUEHR = 120.0;","final int GEBUEHR = 10.0;"],
+          ["int extra = gb - 5;","int extra = gb;","int extra = 5 - gb;"],
+          ["double monat = (GEBUEHR + extra) * 2.0;","double monat = GEBUEHR + extra * 2.0;","double monat = GEBUEHR * extra + 2.0;"],
+          ["double jahr = monat * 12;","double jahr = monat + 12;","double jahr = monat / 12;"],
+          "System.out.println(jahr);"
+        ],
+        "answer": [3,1],
+        "why": "Nur die extra GB kosten 2 Euro, die Grundgebühr wird nicht verdoppelt. Ohne Klammern gilt Punkt vor Strich: 10 + 2 * 2 = 14, mal 12 sind 168.",
+        "source": "Übung 03: Operationen und Ausdrücke"
+      }
+    ],
+    "java-04": [
+      {
+        "id": "java-04/operator-words",
+        "type": "match",
+        "level": 1,
+        "prompt": "Übersetz die Zeichen in Worte.",
+        "pairs": [[">=","größer oder gleich"],["!=","ungleich"],["==","gleich"],["&&","und"],["||","oder"]],
+        "why": "Ein Vergleich mit gleich hat immer zwei Zeichen, denn ein einzelnes = weist nur zu. && verlangt beide Seiten, bei || reicht eine.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/age-border",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Es gilt int alter = 18. Was liefert der Vergleich?",
+        "bins": ["true","false"],
+        "items": [["alter > 18",1],["alter >= 18",0],["alter == 18",0],["alter != 18",1],["!(alter < 18)",0],["alter <= 17",1]],
+        "why": "An der Grenze entscheidet das Gleichheitszeichen: >= nimmt die 18 mit, > nicht. alter < 18 ist false, das ! dreht es zu true.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/single-equals",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Mit int x = 5; kompiliert die Zeile if (x = 5) { x = 6; }",
+        "truth": false,
+        "why": "x = 5 ist eine Zuweisung und liefert die Zahl 5, if braucht aber true oder false. Für den Vergleich nimmst du ==.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/jacket-or-shirt",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "prompt": "Es sind genau 20 Grad. Was rät das Programm?",
+        "code": "int grad = 20;\nif (grad > 20) {\n  System.out.println(\"T-Shirt\");\n} else {\n  System.out.println(\"Jacke\");\n}",
+        "answer": "Jacke",
+        "why": "20 > 20 ist false, denn die 20 selbst zählt bei > nicht mit. Also läuft der else-Zweig.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/switch-parts",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Wer macht was im switch?",
+        "pairs": [
+          ["switch (note)","legt den Prüfwert fest"],
+          ["case 3:","Einstieg bei Wert 3"],
+          ["break;","verlässt den switch"],
+          ["default:","fängt alle übrigen Werte"]
+        ],
+        "why": "switch springt zum passenden case und läuft dort weiter, bis ein break kommt. Passt keiner, geht es bei default los.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/order-of-questions",
+        "type": "choice",
+        "level": 2,
+        "mono": true,
+        "prompt": "85 Punkte, eigentlich sehr gut. Was gibt das Programm aus?",
+        "code": "int punkte = 85;\nif (punkte >= 50) {\n  System.out.println(\"bestanden\");\n} else if (punkte >= 80) {\n  System.out.println(\"sehr gut\");\n} else {\n  System.out.println(\"nochmal\");\n}",
+        "options": ["sehr gut","bestanden","bestanden und sehr gut","nochmal"],
+        "correct": 1,
+        "notes": [
+          "Die Frage nach 80 wird nie gestellt.",
+          "Der erste wahre Zweig gewinnt.",
+          "Es läuft immer nur ein Zweig.",
+          "Das wäre erst unter 50 dran."
+        ],
+        "why": "Java nimmt den ersten wahren Zweig und überspringt den Rest. 85 ist schon >= 50. Deshalb fragt man die größte Grenze zuerst.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/missing-break",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Achte auf jedes break, auch auf die fehlenden. Was wird ausgegeben?",
+        "code": "int tag = 2;\nswitch (tag) {\n  case 1: System.out.println(\"Mo\");\n  case 2: System.out.println(\"Di\");\n  case 3: System.out.println(\"Mi\");\n    break;\n  default: System.out.println(\"frei\");\n}",
+        "answer": "Di\nMi",
+        "why": "Der Einstieg ist case 2. Dort fehlt ein break, also läuft Java in case 3 weiter und hört erst danach auf.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/discount-ladder",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Ab 100 Stück gibt es 5 Prozent Rabatt, ab 50 Stück 1 Prozent. Bau die Verzweigung, rabatt ist am Anfang 0.",
+        "items": ["if (menge >= 100) {","rabatt = 0.05;","} else if (menge >= 50) {","rabatt = 0.01;","}"],
+        "extra": ["if (menge >= 50) {","} else if (menge => 100) {"],
+        "indent": [0,1,0,1,0],
+        "why": "Die größte Grenze kommt zuerst, sonst bleiben auch 200 Stück bei 1 Prozent hängen. Und das Zeichen heißt >=, nicht =>.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/leap-years",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Ist das nach dieser Regel ein Schaltjahr?",
+        "code": "(jahr % 4 == 0 && jahr % 100 != 0)\n  || jahr % 400 == 0",
+        "bins": ["Schaltjahr","keins"],
+        "items": [["2024",0],["1900",1],["2000",0],["2026",1],["2100",1],["1996",0]],
+        "why": "Durch 4 teilbar reicht, außer bei vollen Hundertern. Die zählen nur, wenn auch 400 aufgeht: 2000 ja, 1900 und 2100 nein.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/valid-hour",
+        "type": "tokens",
+        "level": 2,
+        "mono": true,
+        "prompt": "Bau die Bedingung: stunde liegt zwischen 0 und 23, beide Grenzen zählen mit.",
+        "tiles": ["stunde >= 0","&&","stunde <= 23","||","stunde > 0","stunde < 23"],
+        "answers": [["stunde >= 0","&&","stunde <= 23"],["stunde <= 23","&&","stunde >= 0"]],
+        "why": "Beide Grenzen müssen gleichzeitig gelten, also &&. Mit || wäre jede Zahl erlaubt, denn eine der beiden Seiten stimmt immer.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/date-check",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Gibt es dieses Datum? Prüf jede Bedingung einzeln.",
+        "case": "31.4.2026, also tag = 31, monat = 4, jahr = 2026",
+        "criteria": ["monat >= 1 && monat <= 12","tag >= 1","tag <= letzter Tag des Monats"],
+        "answer": [true,true,false],
+        "stamps": ["gültig","ungültig"],
+        "why": "Der April hat nur 30 Tage, die dritte Bedingung ist also false. Mit && verknüpft reicht ein false, und das ganze Datum ist ungültig.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/boolean-mix",
+        "type": "swipe",
+        "level": 3,
+        "prompt": "Es gilt int x = 7 und int y = 12. Was kommt heraus?",
+        "bins": ["true","false"],
+        "items": [
+          ["x > y || x < y",0],
+          ["y != x && x == y",1],
+          ["!(x < y) == (x > y)",0],
+          ["x + 5 == y",0],
+          ["!(x == 7 || y == 0)",1],
+          ["x > 5 && x > y || y == 12",0]
+        ],
+        "why": "Setz erst die Zahlen ein, dann kommen die Vergleiche, dann && und zuletzt ||. Zwei boolean-Werte darf man auch mit == vergleichen: false == false ist true.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 6"
+      },
+      {
+        "id": "java-04/fix-shipping",
+        "type": "fix",
+        "level": 3,
+        "lines": true,
+        "prompt": "Ein Stück kostet 10 Euro, dazu kommen 50 Euro Versand, außer der Preis liegt über 1000 Euro. Welche Zeile ist falsch?",
+        "parts": [
+          ["double preis = menge * 10.0;","double preis = menge + 10.0;","double preis = 10.0;"],
+          ["if (preis < 1000) {","if (preis <= 1000) {","if (preis > 1000) {"],
+          ["  preis = preis + 50;","  preis = 50;","  preis = preis - 50;"],
+          "}",
+          ["System.out.println(preis);","System.out.println(\"preis\");","System.out.println(preis + 50);"]
+        ],
+        "answer": [1,1],
+        "why": "Frei ist der Versand erst über 1000. Bei genau 1000 Euro zahlt man ihn also noch, darum muss die Grenze mit <= dabei sein.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/nested-branches",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Verfolge den Weg durch die Verzweigungen. Was steht auf der Konsole?",
+        "code": "int a = 4;\nint b = 9;\nif (a > 5 && b > 5) {\n  System.out.println(\"A\");\n} else if (a > 5 || b > 5) {\n  if (a % 2 == 0) {\n    System.out.println(\"B\");\n  }\n  System.out.println(\"C\");\n} else {\n  System.out.println(\"D\");\n}",
+        "answer": "B\nC",
+        "why": "Nur b ist größer als 5, also greift der Zweig mit ||. Die 4 ist gerade, das gibt B. C steht hinter dem inneren if und wird danach immer ausgegeben.",
+        "source": "Übung 04: Verzweigungen"
+      },
+      {
+        "id": "java-04/almost-equal",
+        "type": "choice",
+        "level": 3,
+        "mono": true,
+        "prompt": "x und y sind double. Welche Bedingung prüft zuverlässig, ob beide praktisch gleich sind?",
+        "options": ["x == y","x - y < 0.000001","Math.abs(x - y) > 0.000001","Math.abs(x - y) < 0.000001"],
+        "correct": 3,
+        "notes": [
+          "Scheitert schon an 0.1 + 0.2 und 0.3.",
+          "Wird auch wahr, wenn x viel kleiner ist als y.",
+          "Das prüft, ob sie verschieden sind.",
+          "Der Abstand ohne Vorzeichen ist winzig."
+        ],
+        "why": "double-Werte sind oft um ein Haar daneben, 0.1 + 0.2 ergibt 0.30000000000000004. Deshalb prüfst du, ob der Abstand sehr klein ist. Math.abs nimmt ihm das Minus.",
+        "source": "Übung 04: Verzweigungen"
+      }
+    ]
+  }
+}

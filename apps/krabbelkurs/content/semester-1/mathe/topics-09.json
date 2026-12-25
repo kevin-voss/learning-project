@@ -1,0 +1,145 @@
+{
+  "topics": {
+    "mathe-09": [
+      {
+        "id": "mathe-09/primzahlen-fangen",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "Fang alle Primzahlen.",
+        "items": ["1", "2", "9", "11", "15", "17", "21", "23", "27", "29", "33"],
+        "targets": ["2", "11", "17", "23", "29"],
+        "why": "Prim heißt: genau zwei positive Teiler. Die 1 hat nur einen, 9, 15, 21, 27 und 33 sind alle durch 3 teilbar.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/zerlegung-paare",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welche Primfaktorzerlegung gehört zu welcher Zahl?",
+        "pairs": [["12", "2² · 3"], ["18", "2 · 3²"], ["20", "2² · 5"], ["50", "2 · 5²"]],
+        "why": "Rechne die Potenzen aus: 4 · 3 = 12, 2 · 9 = 18, 4 · 5 = 20, 2 · 25 = 50. Es kommt darauf an, an welcher Zahl der Exponent klebt.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/gerade-primzahl",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Es gibt genau eine gerade Primzahl.",
+        "truth": true,
+        "why": "Das ist die 2. Jede größere gerade Zahl hat außer 1 und sich selbst auch noch den Teiler 2.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/zahl-aus-faktoren",
+        "type": "input",
+        "level": 1,
+        "prompt": "Welche Zahl hat die Primfaktorzerlegung 2² · 3 · 7?",
+        "answer": "84",
+        "why": "Erst die Potenz, dann malnehmen: 4 · 3 = 12 und 12 · 7 = 84.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/prim-oder-getarnt",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Prim oder nur gut getarnt?",
+        "bins": ["prim", "zusammengesetzt"],
+        "items": [["51", 1], ["53", 0], ["57", 1], ["59", 0], ["91", 1], ["97", 0]],
+        "why": "Teste nur Primzahlen bis zur Wurzel, hier 2, 3, 5 und 7. So fliegen auf: 51 = 3 · 17, 57 = 3 · 19 und 91 = 7 · 13.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/ggt-aus-exponenten",
+        "type": "input",
+        "level": 2,
+        "prompt": "a = 2³ · 3 · 5² und b = 2² · 3² · 5. Welche Zahl ist ggT(a, b)?",
+        "answer": "60",
+        "accept": ["2² · 3 · 5", "2²·3·5", "2^2 · 3 · 5", "2^2·3·5", "2^2*3*5", "2² * 3 * 5"],
+        "why": "Für den ggT nimmst du bei jeder Primzahl den kleineren Exponenten: 2² · 3 · 5 = 60.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_2"
+      },
+      {
+        "id": "mathe-09/zerlegung-360",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Baue die Primfaktorzerlegung von 360.",
+        "tiles": ["2²", "2³", "3", "3²", "5", "5²", "·", "·"],
+        "answers": [["2³", "·", "3²", "·", "5"], ["2³", "·", "5", "·", "3²"], ["3²", "·", "2³", "·", "5"], ["3²", "·", "5", "·", "2³"], ["5", "·", "2³", "·", "3²"], ["5", "·", "3²", "·", "2³"]],
+        "why": "360 : 2 = 180, dann 90, dann 45: dreimal die 2. Danach 45 = 3 · 3 · 5. Also 2³ · 3² · 5, die Reihenfolge der Faktoren ist egal.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/zerlegen-in-schritten",
+        "type": "order",
+        "level": 2,
+        "prompt": "Zerlege 756 und spalte immer die kleinste mögliche Primzahl ab. Sortiere die Schritte.",
+        "items": ["756 = 2 · 378", "378 = 2 · 189", "189 = 3 · 63", "63 = 3 · 21", "21 = 3 · 7", "756 = 2² · 3³ · 7"],
+        "why": "Der Rest der einen Zeile ist der Start der nächsten. Am Ende zählst du: zwei Zweien, drei Dreien, eine Sieben.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/zerlegung-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Vier Zahlen, vier Primfaktorzerlegungen, eine davon ist falsch.",
+        "parts": ["60 = ", ["2² · 3 · 5", "2 · 3 · 5", "2² · 3² · 5"], ", 90 = ", ["2 · 3² · 5", "2² · 3 · 5", "2 · 3 · 5²"], ", 96 = ", ["2⁴ · 3", "2⁵ · 3", "2⁴ · 3²"], ", 99 = ", ["3² · 11", "3 · 11", "3 · 11²"], "."],
+        "answer": [5, 1],
+        "why": "2⁴ · 3 ist erst 48. Für 96 brauchst du noch eine 2 mehr: 2⁵ · 3 = 32 · 3 = 96.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/kgv-aus-exponenten",
+        "type": "choice",
+        "level": 2,
+        "prompt": "a = 2² · 3 und b = 2 · 3³ · 5. Was ist kgV(a, b)?",
+        "options": ["2² · 3³ · 5", "2 · 3", "2³ · 3⁴ · 5", "2² · 3³"],
+        "correct": 0,
+        "notes": ["Überall der größere Exponent, auch die 5 kommt mit.", "Das ist der ggT mit den kleineren Exponenten.", "Das ist a · b, da wurden die Exponenten addiert.", "Die 5 aus b fehlt, also ist es kein Vielfaches von b."],
+        "why": "Für das kgV nimmst du bei jeder Primzahl den größeren Exponenten: 2², 3³ und 5¹. Das ergibt 4 · 27 · 5 = 540.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_2"
+      },
+      {
+        "id": "mathe-09/teilerbild-56",
+        "type": "hasse",
+        "level": 3,
+        "prompt": "Zerlege 56 in Primfaktoren und baue das Teilerbild.",
+        "n": 56,
+        "why": "56 = 2³ · 7, also 4 · 2 = 8 Teiler: 1, 2, 4, 7, 8, 14, 28, 56. Jede Kante ist „mal 2“ oder „mal 7“.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_3; Übungsklausur, Aufgabe 12"
+      },
+      {
+        "id": "mathe-09/kgv-84-360",
+        "type": "input",
+        "level": 3,
+        "prompt": "Berechne kgV(84, 360) mit Primfaktoren.",
+        "answer": "2520",
+        "accept": ["2.520", "2 520", "2³ · 3² · 5 · 7", "2³·3²·5·7", "2^3 · 3^2 · 5 · 7", "2^3·3^2·5·7", "2^3*3^2*5*7"],
+        "why": "84 = 2² · 3 · 7 und 360 = 2³ · 3² · 5. Immer der größere Exponent: 2³ · 3² · 5 · 7 = 8 · 9 · 35 = 2520.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_2"
+      },
+      {
+        "id": "mathe-09/ist-221-prim",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Ist 221 eine Primzahl? Weil 15² = 225 größer als 221 ist, reichen die Primzahlen bis 13.",
+        "case": "n = 221",
+        "criteria": ["Weder 2 noch 3 noch 5 teilt 221", "7 teilt 221 nicht", "11 teilt 221 nicht", "13 teilt 221 nicht"],
+        "answer": [true, true, true, false],
+        "stamps": ["PRIM", "NICHT PRIM"],
+        "why": "221 = 13 · 17. Bei 7 bleibt Rest 4, bei 11 bleibt Rest 1, erst die 13 geht auf. Wer bei 11 aufhört, fällt darauf herein.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_1"
+      },
+      {
+        "id": "mathe-09/fehlende-zahl",
+        "type": "input",
+        "level": 3,
+        "prompt": "Es ist ggT(30, b) = 6 und kgV(30, b) = 180. Wie groß ist b?",
+        "answer": "36",
+        "accept": ["b = 36", "b=36"],
+        "why": "Es gilt ggT(a, b) · kgV(a, b) = a · b. Also 6 · 180 = 1080 = 30 · b und damit b = 36.",
+        "source": "Übung 12: Elementare Zahlentheorie II, Aufgabe 12_2; Übung 11: Elementare Zahlentheorie I, Aufgabe 11_4"
+      }
+    ]
+  }
+}

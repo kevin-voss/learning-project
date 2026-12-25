@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab: one task at a time</title>
+<link rel="stylesheet" href="/src/styles/base.css">
+<link rel="stylesheet" href="/src/styles/path.css">
+<link rel="stylesheet" href="/src/styles/round.css">
+<link rel="stylesheet" href="/src/styles/tasks/text.css">
+<link rel="stylesheet" href="/src/styles/tasks/cards.css">
+<link rel="stylesheet" href="/src/styles/tasks/law.css">
+<link rel="stylesheet" href="/src/styles/tasks/math.css">
+<link rel="stylesheet" href="/src/styles/tasks/machine.css">
+</head>
+<body>
+<section id="lesson" class="screen"><div class="stagebox"><article id="card" class="card"></article></div><footer class="foot"><div id="footin"></div></footer></section>
+<script type="module">
+// Test bench, not part of the app. Open /lab after `npm run dev` and use it from the console or a test:
+//   await lab.show({ id, type, prompt, … }, 'mathe')   lab.solve()   lab.fail()   lab.check() → true/false
+// /lab#mathe-07/hasse-12 shows that task from the course.
+import { esc } from '/src/tasks/shared.js'
+const GROUPS = { choice: 'text', stamp: 'text', order: 'text', match: 'text', input: 'text', talk: 'cards', yarn: 'cards', criteria: 'cards', swipe: 'cards', matrix: 'cards', mark: 'law', fix: 'law', seats: 'law', book: 'law', truth: 'math', venn: 'math', hasse: 'math', tokens: 'math', hunt: 'math', circuit: 'machine', tree: 'machine', wave: 'machine', bits: 'machine', parity: 'machine', trace: 'code', bars: 'code' }
+let task, module, view, ready
+window.lab = {
+  get ready() { return ready },
+  get view() { return view },
+  async show(next, theme = 'staat') {
+    view?.destroy?.()
+    task = next
+    ready = false
+    module = await import(`/src/tasks/${GROUPS[task.type]}/${task.type}.js`)
+    document.querySelector('#lesson').className = `screen k-${theme}`
+    const card = document.querySelector('#card')
+    card.innerHTML = `<span class="tape">${esc(module.title)}</span>${task.code ? `<pre>${esc(task.code)}</pre>` : ''}<h2>${esc(task.prompt)}</h2><p class="hint">${esc(task.hint ?? module.hint ?? '')}</p><div id="body"></div>`
+    document.querySelector('#footin').innerHTML = '<button class="btn" id="check" disabled>Prüfen</button>'
+    const button = document.querySelector('#check')
+    button.onclick = () => lab.check()
+    view = module.mount(task, document.querySelector('#body'), { ready: (on) => { ready = on; button.disabled = !on }, play() {}, calm: matchMedia('(prefers-reduced-motion: reduce)').matches, random: Math.random })
+  },
+  solve() { view.fill(module.solution(task)) },
+  fail() { view.fill(module.mistake(task)) },
+  check() {
+    const ok = module.grade(task, view.answer())
+    const body = document.querySelector('#body')
+    view.reveal(ok)
+    body.classList.add('locked')
+    body.querySelectorAll('button, input').forEach((item) => { item.disabled = true })
+    document.querySelector('.foot').className = `foot ${ok ? 'ok' : 'no'}`
+    return ok
+  },
+}
+async function fromHash() {
+  const id = decodeURIComponent(location.hash.slice(1))
+  if (!id) return
+  const course = await (await fetch('/content/semester-1.json')).json()
+  for (const subject of course.subjects) for (const topic of subject.topics) for (const item of topic.tasks) if (item.id === id) return lab.show(item, subject.theme)
+}
+addEventListener('hashchange', fromHash)
+fromHash()
+window.labReady = true
+</script>
+</body>
+</html>

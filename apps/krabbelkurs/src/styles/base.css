@@ -1,0 +1,65 @@
+/* Fonts are served by the app itself, no outside requests. */
+@font-face { font-family: 'Lilita One'; src: url(/fonts/lilita-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url(/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url(/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url(/fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url(/fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --desk: #0f6d73;
+  --desk-deep: #084850;
+  --lamp: #ffd25a;
+  --paper: #f8faf6;
+  --ink: #14272c;
+  --ink-soft: #4b6066;
+  --semi: #ea4530;
+  --pink: #ffa9bf;
+  --good: #14794f;
+  --good-bg: #d3f3e2;
+  --bad: #97265c;
+  --bad-bg: #ffdce9;
+  --display: 'Lilita One', 'Arial Rounded MT Bold', system-ui, sans-serif;
+  --body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --spring: cubic-bezier(.3, 1.5, .5, 1);
+  --out: cubic-bezier(.2, .8, .2, 1);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+pre, code, .code, .fixcode button, .varbox, .tile { font-variant-ligatures: none !important; }
+.nb { white-space: nowrap; }
+svg [tabindex]:focus { outline: none; } svg [tabindex]:focus-visible { outline: 3px solid var(--semi); }
+html, body { height: 100%; margin: 0; overflow: hidden; }
+body { font: 400 17px/1.45 var(--body); color: var(--ink); background: var(--desk-deep); -webkit-tap-highlight-color: transparent; }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.1; text-wrap: balance; }
+ol, ul { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { border: 0; background: none; padding: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; border-radius: 8px; }
+svg { display: block; }
+.screen { position: fixed; inset: 0; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 10px 24px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; transition: transform .25s var(--spring), background .2s, opacity .2s; }
+.btn:hover { transform: scale(1.03) rotate(-.6deg); }
+.btn:active { transform: scale(.95); }
+.btn:disabled { opacity: .35; cursor: default; transform: none; }
+.btn.light { background: var(--lamp); color: var(--ink); }
+.btn.quiet { background: transparent; box-shadow: inset 0 0 0 2px currentColor; color: var(--ink); }
+
+/* Dymo-Beschriftung für Gegenstände */
+.tape { display: inline-block; padding: 3px 10px 4px; background: #1b2023; color: #fff; font-weight: 700; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; border-radius: 2px; white-space: nowrap; }
+
+/* ---------- Kopfzeile ---------- */
+.hud { position: fixed; z-index: 30; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 10px; padding: 12px 20px; pointer-events: none; }
+.hud > * { pointer-events: auto; }
+.hud .grow { flex: 1; pointer-events: none; }
+.brand { font: 400 25px/1 var(--display); color: #fff; }
+.chip { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 14px; border-radius: 999px; background: var(--paper); color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; transition: transform .25s var(--spring); }
+button.chip:hover { transform: translateY(-2px); }
+.chip svg { width: 22px; height: 22px; }
+.bulb { fill: #b9c4c4; transition: fill .4s; }
+.lit .bulb { fill: #f5b301; }
+#sound[aria-pressed=false] .waves, #sound[aria-pressed=true] .mute { display: none; }
+

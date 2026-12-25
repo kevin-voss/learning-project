@@ -1,0 +1,46 @@
+/* Task types in src/tasks/law/ */
+
+/* mark */
+.law { padding: 22px 24px 26px; background: #fff; border-left: 9px solid #c2323f; font-size: clamp(20px, 3vw, 25px); line-height: 2.3; }
+.law small { display: block; font: 700 16px/1.3 var(--body); margin-bottom: 4px; }
+/* Words stay whole, only one that is longer than the line may break. */
+.law .chunk { display: inline-block; max-width: 100%; } .law button + span { margin-left: -3px; }
+.law button { position: relative; max-width: 100%; min-width: 32px; min-height: 44px; padding: 0 3px; line-height: 1.3; hyphens: auto; overflow-wrap: break-word; border-radius: 3px; background: linear-gradient(100deg, #ffe04a, #ffe97a) no-repeat 0 55% / 0 1.15em; transition: background-size .3s var(--out); }
+.law button:hover { box-shadow: 0 -8px 0 -5px #ffe04a inset; } .law button.on { background-size: 100% 1.15em; }
+.law ruby { ruby-align: center; } .law ruby button { min-width: 0; min-height: 0; padding-block: 2px; }
+.law button.wrong { background: var(--bad-bg); text-decoration: line-through; } .law button.miss { outline: 3px dashed var(--good); outline-offset: 0; }
+.law rt { padding: 0 4px 3px; font: 700 13px/1.1 var(--body); color: var(--good); white-space: nowrap; animation: pop .3s var(--spring); } .law rt.wrong { font-size: 16px; color: var(--bad); }
+
+/* fix */
+.fixtext { padding: 26px 24px; background: #fff; border: 2px solid #c8d3d0; font-size: 22px; line-height: 2; margin-bottom: 14px; }
+.fixtext .part { cursor: pointer; padding: 7px 3px; border-radius: 4px; background-clip: content-box; text-decoration: underline 3px dotted #7d9091; text-underline-offset: 6px; } .fixtext .short { display: inline-block; min-width: 38px; text-align: center; line-height: 1.3; } .fixtext .part:hover { background-color: #ffe3dd; }
+.fixtext .sel { color: var(--semi); font-weight: 700; text-decoration: underline 3px var(--semi); }
+.fixtext .right, .fixtext .wrong { font-weight: 700; text-decoration: none; padding: 3px 6px; background-clip: border-box; } .fixtext .right { background: var(--good-bg); color: var(--good); } .fixtext .wrong { background: var(--bad-bg); color: var(--bad); }
+.fixcode { padding: 12px 0; background: #1a2c33; border-radius: 12px; overflow-x: auto; margin-bottom: 14px; }
+.fixcode .part { position: relative; display: block; min-width: 100%; padding: 9px 18px 9px 30px; white-space: pre-wrap; overflow-wrap: break-word; color: #e9f3ef; font: 500 16px/1.6 var(--mono); font-variant-ligatures: none; }
+.fixcode [data-i] { cursor: pointer; } .fixcode [data-i]:hover { background: #29434c; } .fixcode [data-i]::before { content: ''; position: absolute; left: 12px; top: 18px; width: 8px; height: 8px; border-radius: 50%; background: #7f9aa3; }
+.fixcode .sel { background: #35505a; box-shadow: inset 5px 0 0 var(--lamp); } .fixcode .sel::before { background: var(--lamp) !important; } .fixcode .right { background: #0f6844; } .fixcode .wrong { background: #7d1f4c; }
+.fixes { min-height: 106px; } .fixes p { font-weight: 700; margin-bottom: 8px; } .fixes .pool { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; } .fixes .opt { max-width: 100%; min-width: 0; min-height: 46px; padding: 6px 14px; font-size: 16px; overflow-wrap: break-word; }
+
+/* seats */
+.board.plenum { width: min(100%, max(250px, (100dvh - 510px) * var(--ar))); touch-action: manipulation; }
+.seat { fill: #cbd6d4; } .seat.on { fill: var(--ink); } .seat.gold { fill: #e0a100; stroke: var(--ink); stroke-width: 2; }
+.board .count { font: 400 54px var(--display); } .board .mine { font-size: 17px; fill: var(--bad); }
+.slide { display: flex; align-items: center; gap: 10px; max-width: 560px; margin: 8px auto 0; } .slide input { flex: 1; min-width: 0; height: 44px; accent-color: var(--semi); } .slide .small { min-width: 48px; min-height: 48px; font-size: 22px; }
+.result { min-height: 26px; margin-top: 8px; text-align: center; font-weight: 700; }
+
+/* book */
+.codex { display: grid; grid-template-columns: minmax(150px, 1fr) 1.5fr; height: clamp(330px, 100dvh - 400px, 520px); background: #c2323f; border-radius: 10px 16px 16px 10px; padding: 10px; }
+.toc, .leafpage { position: relative; hyphens: auto; hyphenate-limit-chars: 26; overflow-wrap: break-word; min-width: 0; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.toc { background: #f0f2ea; padding: 10px 6px; border-radius: 6px 0 0 6px; }
+.toc button { display: block; width: 100%; min-height: 44px; padding: 7px 9px; text-align: left; font-size: 15px; line-height: 1.2; font-weight: 700; border-radius: 6px; } .toc button small { display: block; font-size: 13px; font-weight: 400; } .toc button:hover { background: #ffe97a; color: var(--ink); } .toc .open { background: var(--ink); color: #fff; }
+.leafpage { background: #fff; padding: 16px 18px; border-radius: 0 10px 10px 0; box-shadow: inset 16px 0 18px -16px rgba(0, 0, 0, .35); transform-origin: 0 50%; animation: flip .45s var(--out); } @keyframes flip { from { transform: perspective(900px) rotateY(-75deg); } }
+.leafpage h3 { font-size: 19px; margin-bottom: 8px; } .leafpage .mine { margin-bottom: 8px; font-weight: 700; color: var(--bad); }
+.leafpage button { display: block; width: 100%; min-height: 44px; text-align: left; padding: 8px; border-top: 1.5px solid #d5deda; font-size: 16px; line-height: 1.25; } .leafpage button:hover { background: #fff3c9; } .leafpage .sel { background: #ffe04a; } .leafpage .right { background: var(--good-bg); font-weight: 700; } .leafpage .wrong { background: var(--bad-bg); }
+
+@media (max-width: 560px) {
+  .law { padding: 16px 14px 20px; } .fixtext { padding: 16px 14px; font-size: 20px; } .fixcode .part { padding: 10px 12px 10px 24px; font-size: 14px; } .fixcode [data-i]::before { left: 9px; }
+  /* Two columns would break most of the long words, so the book opens upwards. */
+  .codex { grid-template: minmax(0, 1fr) minmax(0, 1.2fr) / minmax(0, 1fr); height: clamp(420px, 100dvh - 330px, 560px); padding: 7px; } .codex .toc { padding: 6px; border-radius: 6px 10px 0 0; } .leafpage { padding: 12px 10px 12px 14px; border-radius: 0 0 10px 6px; border-top: 3px solid #c2323f; box-shadow: none; transform-origin: 50% 0; animation-name: flipdown; }
+  @keyframes flipdown { from { transform: perspective(900px) rotateX(-75deg); } }
+}

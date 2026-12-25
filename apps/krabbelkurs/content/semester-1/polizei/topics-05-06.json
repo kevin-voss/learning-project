@@ -1,0 +1,619 @@
+{
+  "topics": {
+    "polizei-05": [
+      {
+        "id": "polizei-05/fachbereiche-verbinden",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welcher Fachbereich macht was? Verbinde.",
+        "pairs": [
+          [
+            "Öffnungstechnik",
+            "Türen unbemerkt öffnen"
+          ],
+          [
+            "Unbemannte Luftfahrt",
+            "Drohnen"
+          ],
+          [
+            "Audiotechnik",
+            "Lauschtechnik"
+          ],
+          [
+            "Werkstatt",
+            "3D-Druck und Holzarbeiten"
+          ]
+        ],
+        "why": "So stellst du die Bereiche auf Folie 16 vor. Zur Werkstatt gehören auch 3D-Scan und Metallverarbeitung.",
+        "source": "Präsentation und Sprechernotizen, Folie 16"
+      },
+      {
+        "id": "polizei-05/bao-ausgeschrieben",
+        "type": "input",
+        "level": 1,
+        "prompt": "Wofür steht die Abkürzung BAO?",
+        "answer": "Besondere Aufbauorganisation",
+        "accept": [
+          "Besondere Aufbau-Organisation",
+          "Besondere Aufbau Organisation",
+          "eine Besondere Aufbauorganisation"
+        ],
+        "why": "BAO heißt Besondere Aufbauorganisation. Sprich die Abkürzung im Vortrag einmal aus, nicht alle im Raum kennen sie.",
+        "source": "Präsentation und Sprechernotizen, Folie 16"
+      },
+      {
+        "id": "polizei-05/nur-spezialanfertigungen",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das laut deiner Folie?",
+        "statement": "Meist nutzt die Operativtechnik Spezialanfertigungen, Standardprodukte sind die Ausnahme.",
+        "truth": false,
+        "why": "Es ist umgekehrt: Meist werden Standardprodukte angepasst, Spezialanfertigungen sind seltener. James Bond muss jetzt stark sein.",
+        "source": "Präsentation und Sprechernotizen, Folie 17"
+      },
+      {
+        "id": "polizei-05/haendler-ueberprueft",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das laut deiner Folie?",
+        "statement": "Die Händler werden sicherheitsüberprüft.",
+        "truth": true,
+        "why": "Außerdem ist die Zusammenarbeit oft langfristig. Deshalb kennen die Händler den rechtlichen Rahmen.",
+        "source": "Präsentation und Sprechernotizen, Folie 17"
+      },
+      {
+        "id": "polizei-05/luft-video-werkstatt",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Zu welchem Fachbereich gehört das auf Folie 16?",
+        "bins": [
+          "Luftfahrt (ULS)",
+          "Video",
+          "Werkstatt"
+        ],
+        "items": [
+          [
+            "Gelände von oben aufklären",
+            0
+          ],
+          [
+            "Das zentrale Videonetzwerk betreuen",
+            1
+          ],
+          [
+            "3D-Scan",
+            2
+          ],
+          [
+            "Fahrzeuge und Personen per Drohne lokalisieren",
+            0
+          ],
+          [
+            "Videoaufbauten",
+            1
+          ],
+          [
+            "Metall verarbeiten",
+            2
+          ]
+        ],
+        "why": "ULS steht für Unbemanntes Luftfahrtsystem, also Drohnen. Video und Werkstatt sind eigene Bereiche.",
+        "source": "Präsentation, Folie 16"
+      },
+      {
+        "id": "polizei-05/dauer-der-einarbeitung",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Wie lange dauert die Einarbeitung laut deiner Folie?",
+        "options": [
+          "Rund zwei Wochen",
+          "Rund ein halbes Jahr",
+          "Rund drei Jahre",
+          "Rund ein Wochenende"
+        ],
+        "correct": 1,
+        "notes": [
+          "Das reicht laut Folie nicht.",
+          "Genau.",
+          "So lange dauert eher ein Studium.",
+          "Schön wäre es."
+        ],
+        "why": "Rund ein halbes Jahr. Das trägt laut Folie teilweise zum Mangel an Fachpersonal bei.",
+        "source": "Präsentation und Sprechernotizen, Folie 17"
+      },
+      {
+        "id": "polizei-05/stichwort-und-aussage",
+        "type": "match",
+        "level": 2,
+        "prompt": "Welche Aussage von Folie 17 gehört zu welchem Stichwort?",
+        "pairs": [
+          [
+            "Föderalismus",
+            "Erschwert die Zusammenarbeit zwischen den Ländern"
+          ],
+          [
+            "Rufbereitschaft",
+            "Deckt jeweils nur einen Fachbereich ab"
+          ],
+          [
+            "Soll-Ausstattung",
+            "Gibt vor, welche Technik benötigt wird"
+          ],
+          [
+            "Deutschlandweite Vernetzung",
+            "Ist geplant"
+          ]
+        ],
+        "why": "Zwei Probleme, eine Vorgabe, ein Plan. Bei der Vernetzung ist das Wort „geplant“ wichtig.",
+        "source": "Präsentation und Sprechernotizen, Folie 17"
+      },
+      {
+        "id": "polizei-05/ist-oder-soll",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Beschreibt der Satz den Stand oder etwas, das erst kommen soll?",
+        "bins": [
+          "Stand",
+          "Planung oder Ziel"
+        ],
+        "items": [
+          [
+            "Die Operativtechnik testet die Geräte",
+            0
+          ],
+          [
+            "Die Länder werden deutschlandweit vernetzt",
+            1
+          ],
+          [
+            "Technik kommt meist von regulären Anbietern",
+            0
+          ],
+          [
+            "Das duale Studium wirkt dem Fachkräftemangel entgegen",
+            1
+          ],
+          [
+            "Die Rufbereitschaft deckt jeweils einen Fachbereich ab",
+            0
+          ]
+        ],
+        "why": "Vernetzung und Wirkung des Studiums sind Planung und Hoffnung. Sag im Vortrag „ist geplant“ und „soll“, nicht „ist so“.",
+        "source": "Präsentation, Folie 17; Präsentation üben, Frage zu Folie 17"
+      },
+      {
+        "id": "polizei-05/kleiner-oder-grosser",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Kleiner oder großer Lauschangriff? Entscheidend ist der Ort des Gesprächs.",
+        "bins": [
+          "Klein: außerhalb (§ 100f)",
+          "Groß: Wohnung (§ 100c)"
+        ],
+        "items": [
+          [
+            "Gespräch auf der Parkbank",
+            0
+          ],
+          [
+            "Gespräch in der Mietwohnung",
+            1
+          ],
+          [
+            "Gespräch im fahrenden Auto",
+            0
+          ],
+          [
+            "Gespräch im eigenen Schlafzimmer",
+            1
+          ],
+          [
+            "Gespräch auf dem Supermarktparkplatz",
+            0
+          ]
+        ],
+        "why": "Außerhalb von Wohnungen gilt § 100f StPO, innerhalb der strengere § 100c. Klein und groß meint den Eingriff, nicht das Mikrofon.",
+        "source": "§§ 100c, 100f StPO; Präsentation, Folie 16"
+      },
+      {
+        "id": "polizei-05/technikauswahl-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "In deiner Zusammenfassung von Folie 17 ist ein Wort falsch. Finde und ersetze es.",
+        "parts": [
+          "Die ",
+          [
+            "Soll-Ausstattung",
+            "Kantine",
+            "Presse"
+          ],
+          " der Spezialeinheiten gibt den Bedarf vor. Die Operativtechnik ",
+          [
+            "verlost",
+            "testet",
+            "verleiht"
+          ],
+          " die Geräte. Meist werden ",
+          [
+            "Standardprodukte",
+            "Einzelstücke",
+            "Prototypen"
+          ],
+          [
+            "angepasst",
+            "weggeworfen",
+            "vergraben"
+          ],
+          "."
+        ],
+        "answer": [
+          3,
+          1
+        ],
+        "why": "Bedarf, Test, Anpassung: Das ist die Kurzfassung des Abschnitts Technik.",
+        "source": "Präsentation und Sprechernotizen, Folie 17"
+      },
+      {
+        "id": "polizei-05/rueckfrage-woher",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Woher haben Sie das über die Fachbereiche?“ Antworte frei.",
+        "seconds": 45,
+        "points": [
+          "Aus eigenen Notizen aus dem Vorpraktikum",
+          "Stelle und Zeitpunkt so nennen, wie sie auf der Folie stehen",
+          "Es sind einzelne Beobachtungen, keine Aussage über alle Länder",
+          "Geplantes ist als Planung gekennzeichnet"
+        ],
+        "why": "Eine Beobachtung ist eine gute Quelle, wenn du sie als Beobachtung kennzeichnest. Mehr, als auf der Folie steht, musst du nicht erzählen.",
+        "source": "Präsentation, Folien 16, 17 und 21; Präsentation üben, Frage zu Folie 17"
+      },
+      {
+        "id": "polizei-05/folie-17-vortragen",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Trag Folie 17 frei vor: Wandel der Technik.",
+        "seconds": 60,
+        "points": [
+          "Reguläre Anbieter, Händler werden sicherheitsüberprüft",
+          "Meist angepasste Standardprodukte, die Operativtechnik testet",
+          "Probleme: Föderalismus, lange Einarbeitung, Rufbereitschaft nur je Fachbereich",
+          "Zukunft: Vernetzung ist geplant, das duale Studium soll helfen"
+        ],
+        "why": "Händler, Technik, Probleme, Zukunft: Folge den vier Feldern der Folie. Dafür planst du eine Minute.",
+        "source": "Präsentation und Sprechernotizen, Folie 17"
+      },
+      {
+        "id": "polizei-05/ueberall-so",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Jemand fragt: „Ist das in ganz Deutschland so organisiert?“ Welche Antwort ist sauber?",
+        "options": [
+          "„Ja, das ist überall gleich, das weiß ich aus dem Praktikum.“",
+          "„Ja, sonst hätte ich es ja nicht auf die Folie geschrieben.“",
+          "„Nein, alle anderen Länder machen es schlechter.“",
+          "„Das kann ich nicht sagen. Meine Notizen beschreiben eine Stelle zu einem Zeitpunkt.“"
+        ],
+        "correct": 3,
+        "notes": [
+          "Aus einer Beobachtung folgt keine Regel für alle.",
+          "Das ist keine Quelle, sondern Selbstvertrauen.",
+          "Dafür fehlt jeder Beleg.",
+          "Genau. Ehrlich, klar und nicht angreifbar."
+        ],
+        "why": "Aus einer Einzelbeobachtung lässt sich nichts Allgemeines ableiten. „Das kann ich nicht sagen“ ist eine gute Antwort, wenn der Grund dabei ist.",
+        "source": "Präsentation üben, Frage zu Folie 17"
+      },
+      {
+        "id": "polizei-05/frage-nach-einsatz",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Solltest du diese Frage inhaltlich beantworten? Prüfe Punkt für Punkt.",
+        "case": "Nach dem Vortrag fragt jemand: „Bei welchem Einsatz wurde so eine Drohne zuletzt benutzt, wo war das und wer war dabei?“",
+        "criteria": [
+          "Hat mit dem Thema Operativtechnik zu tun",
+          "Die Antwort steht auf deinen Folien",
+          "Kommt ohne Einzelheiten zu Einsätzen und Personen aus"
+        ],
+        "answer": [
+          true,
+          false,
+          false
+        ],
+        "stamps": [
+          "ANTWORTEN",
+          "ABLEHNEN"
+        ],
+        "why": "Zum Thema passt die Frage, aber sie zielt auf Einzelheiten. Freundlich ablehnen und auf das verweisen, was auf den Folien steht.",
+        "source": "Präsentation, Folien 16 und 17; Präsentation üben, Frage zu Folie 17"
+      }
+    ],
+    "polizei-06": [
+      {
+        "id": "polizei-06/antwort-auf-die-leitfrage",
+        "type": "choice",
+        "level": 1,
+        "prompt": "„Am Zahn der Zeit?“ Wie lautet die Antwort auf deiner Fazit-Folie?",
+        "options": [
+          "Nein, die Technik ist hoffnungslos veraltet",
+          "Das lässt sich nicht beantworten",
+          "Ja, im Rahmen der Möglichkeiten",
+          "Ja, ohne jede Einschränkung"
+        ],
+        "correct": 2,
+        "notes": [
+          "Das wäre das Gegenteil deines Fazits.",
+          "Doch, du beantwortest die Frage klar.",
+          "Genau. Positiv, aber bewusst begrenzt.",
+          "Die Einschränkung ist gerade der Punkt."
+        ],
+        "why": "Die Operativtechnik entwickelt sich stetig weiter, aber an Recht, Haushalt und Einsatzbedarf gebunden. Darum „im Rahmen der Möglichkeiten“.",
+        "source": "Präsentation und Sprechernotizen, Folie 20"
+      },
+      {
+        "id": "polizei-06/zitat-vom-gericht",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Das Schlusszitat auf Folie 20 stammt vom Bundesverfassungsgericht.",
+        "truth": false,
+        "why": "Es stammt vom LfD Niedersachsen, also von der Datenschutzaufsicht des Landes, aus der Pressemitteilung vom 26.02.2026.",
+        "source": "Präsentation, Folien 20 und 21"
+      },
+      {
+        "id": "polizei-06/privat-mit-grenzen",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Auch für private Aufnahmen können Straf- und Datenschutzrecht Grenzen setzen.",
+        "truth": true,
+        "why": "Zum Beispiel §§ 201 und 201a StGB oder die DSGVO. Privat heißt nicht rechtsfrei.",
+        "source": "Präsentation, Folien 4, 5 und 19"
+      },
+      {
+        "id": "polizei-06/staat-oder-privat",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Staat oder Privat? Sortiere wie auf Folie 19.",
+        "bins": [
+          "Staat",
+          "Privat"
+        ],
+        "items": [
+          [
+            "Plant Ausgaben in der Regel vorab im Haushalt",
+            0
+          ],
+          [
+            "Kauft frei aus eigenen Mitteln",
+            1
+          ],
+          [
+            "Hat gesetzlich geregelte Sonderbefugnisse",
+            0
+          ],
+          [
+            "Hat keine polizeilichen Eingriffsbefugnisse",
+            1
+          ],
+          [
+            "Braucht für Operativtechnik eine Rechtsgrundlage",
+            0
+          ]
+        ],
+        "why": "Der Staat darf mehr, muss dafür aber mehr begründen: jede Maßnahme und jede Ausgabe.",
+        "source": "Präsentation, Folie 19"
+      },
+      {
+        "id": "polizei-06/zitat-ergaenzen",
+        "type": "input",
+        "level": 1,
+        "prompt": "Ergänze das letzte Wort deines Schlusszitats: „Nicht alles, was technisch möglich ist, ist …“",
+        "answer": "legitimierbar",
+        "why": "Das Zitat stammt vom LfD Niedersachsen. Nicht „legal“ und nicht „erlaubt“: Beim Zitieren zählt der genaue Wortlaut.",
+        "source": "Präsentation, Folie 20 (LfD Niedersachsen, Pressemitteilung vom 26.02.2026)"
+      },
+      {
+        "id": "polizei-06/betraege-verbinden",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Wofür steht welcher Betrag auf Folie 19? Verbinde.",
+        "pairs": [
+          [
+            "15,11 Mio. €",
+            "Drohnen und Drohnenabwehr"
+          ],
+          [
+            "7,65 Mio. €",
+            "Ausstattung des KTI im LKA"
+          ],
+          [
+            "100 Mio. €",
+            "gesamtes Paket"
+          ]
+        ],
+        "why": "Beide Einzelbeträge sind Gesamtbedarfe ab 2026 und Teil des 100-Millionen-Pakets. Zum Drohnen-Posten gehört auch die Einsatzfähigkeit.",
+        "source": "Präsentation, Folie 19 (Niedersächsischer Haushaltsplan 2026)"
+      },
+      {
+        "id": "polizei-06/aussage-und-quelle",
+        "type": "match",
+        "level": 2,
+        "prompt": "Womit belegst du welche Aussage? Ordne die Quelle zu.",
+        "pairs": [
+          [
+            "Ausstattung privater Haushalte",
+            "Destatis"
+          ],
+          [
+            "15,11 Millionen Euro für Drohnen",
+            "Haushaltsplan Niedersachsen 2026"
+          ],
+          [
+            "Fachbereiche der Operativtechnik",
+            "Notizen aus dem Vorpraktikum"
+          ],
+          [
+            "Schlusszitat",
+            "LfD Niedersachsen"
+          ]
+        ],
+        "why": "Zu jeder Aussage gehört eine Fundstelle. Folie 21 ist dein Spickzettel, wenn jemand nachfragt.",
+        "source": "Präsentation, Folien 2, 16, 19, 20 und 21"
+      },
+      {
+        "id": "polizei-06/haushalt-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "In deinem Satz zu Folie 19 ist eine Angabe falsch. Finde und ersetze sie.",
+        "parts": [
+          "Die Beträge sind Gesamtbedarfe ab ",
+          [
+            "2026",
+            "1926",
+            "2062"
+          ],
+          " laut ",
+          [
+            "Haushaltsplan",
+            "Hörensagen",
+            "Horoskop"
+          ],
+          ". Sie gehören zu einem Paket von ",
+          [
+            "10",
+            "100",
+            "1.000"
+          ],
+          " Millionen Euro für Polizei und ",
+          [
+            "Katastrophenschutz",
+            "Gartenbau",
+            "Schifffahrt"
+          ],
+          "."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "Es sind 100 Millionen Euro. Gegenprobe: Schon der Drohnen-Posten allein kostet 15,11 Millionen, das passt in kein 10-Millionen-Paket.",
+        "source": "Präsentation und Sprechernotizen, Folie 19"
+      },
+      {
+        "id": "polizei-06/bindung-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere drei Wörter: das Wort, das die Polizei als Staatsgewalt beschreibt, und die beiden Dinge, an die sie gebunden ist.",
+        "law": "Art. 20 Abs. 3 GG",
+        "text": "Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die {vollziehende|Polizei} Gewalt und die Rechtsprechung sind an {Gesetz|1. Bindung} und {Recht|2. Bindung} gebunden.",
+        "why": "Die Polizei gehört zur vollziehenden Gewalt. Mit diesem Satz belegst du die linke Spalte von Folie 19.",
+        "source": "Art. 20 Abs. 3 GG; Präsentation, Folie 19"
+      },
+      {
+        "id": "polizei-06/gute-antwort",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Rückfragerunde: Welche Antwort ist sauber, welche lässt du lieber?",
+        "bins": [
+          "Sauber",
+          "Lieber nicht"
+        ],
+        "items": [
+          [
+            "„Laut Destatis, für private Haushalte, Jahr 2025.“",
+            0
+          ],
+          [
+            "„Das machen bestimmt alle Länder genauso.“",
+            1
+          ],
+          [
+            "„Das weiß ich nicht sicher, das müsste ich nachlesen.“",
+            0
+          ],
+          [
+            "„Dazu habe ich mal irgendwo etwas gesehen.“",
+            1
+          ],
+          [
+            "„Die Grundlage steht auf Folie 15, § 100i StPO.“",
+            0
+          ],
+          [
+            "„Das ist geplant, aber noch nicht umgesetzt.“",
+            0
+          ]
+        ],
+        "why": "Quelle, Norm oder ein ehrliches „weiß ich nicht“ sind immer besser als geraten. Bestimmt, irgendwo und alle sind Warnwörter.",
+        "source": "Präsentation üben, Fragen zu den Folien 2, 15 und 17"
+      },
+      {
+        "id": "polizei-06/privat-darf-mehr",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Jemand sagt: „Privatleute dürfen dann ja mehr als die Polizei.“ Welche Antwort stimmt?",
+        "options": [
+          "„Nein. Privatpersonen haben keine Eingriffsbefugnisse, und auch für sie gelten Straf- und Datenschutzrecht.“",
+          "„Ja, für Privatpersonen gelten bei Technik keine Gesetze.“",
+          "„Ja, wer ein Gerät legal kauft, darf es auch überall einsetzen.“",
+          "„Nein, Privatpersonen dürfen gar keine Technik kaufen.“"
+        ],
+        "correct": 0,
+        "notes": [
+          "Genau, das ist der Kern von Folie 19.",
+          "Doch, zum Beispiel §§ 201, 201a und 202a StGB.",
+          "Kauf und Einsatz sind zwei verschiedene Fragen.",
+          "Frei erhältliche Geräte darf man grundsätzlich kaufen."
+        ],
+        "why": "Der Kauf ist oft leichter als beim Staat, der Einsatz nicht freier. Die Polizei hat Befugnisse, braucht dafür aber eine Rechtsgrundlage.",
+        "source": "Präsentation, Folien 7, 8 und 19"
+      },
+      {
+        "id": "polizei-06/fazit-begruenden",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Wie begründen Sie Ihr Fazit?“ Antworte frei.",
+        "seconds": 60,
+        "points": [
+          "Fazit: Ja, im Rahmen der Möglichkeiten",
+          "Ein Nutzen, zum Beispiel Beweise gewinnen oder Straftaten aufklären",
+          "Eine rechtliche Grenze, zum Beispiel Kernbereich oder Daten Dritter",
+          "Zitat dem LfD Niedersachsen zuordnen"
+        ],
+        "why": "Ein Nutzen, eine Grenze, ein Beleg: Damit steht das Fazit auf drei Beinen.",
+        "source": "Präsentation, Folie 20; Präsentation üben, Frage zu den Folien 20 und 21"
+      },
+      {
+        "id": "polizei-06/vier-massnahmen-am-stueck",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Nenne deine vier Maßnahmen mit Rechtsgrundlage und sag zu jeder einen Satz.",
+        "seconds": 75,
+        "points": [
+          "Wohnraumüberwachung, § 100c StPO: Gespräche in Wohnungen",
+          "TKÜ, §§ 100a, 100d und 100e StPO: Inhalte der Kommunikation",
+          "Postbeschlagnahme und Auskunft, § 99 StPO: Sendungen und ihre Daten",
+          "IMSI-Catcher, § 100i StPO: Geräte- und Kartennummer, Standort"
+        ],
+        "why": "Wenn das ohne Zettel klappt, sitzt der Hauptteil. Die Reihenfolge ist die von Folie 11.",
+        "source": "Präsentation, Folien 11 bis 15; §§ 99, 100a, 100c, 100d, 100e, 100i StPO"
+      },
+      {
+        "id": "polizei-06/rueckfrage-polizeigesetz",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Warum zitieren Sie die StPO und nicht das Polizeigesetz?“ Antworte frei.",
+        "seconds": 60,
+        "points": [
+          "Die StPO regelt die Verfolgung von Straftaten, darum geht es auf den Folien",
+          "Die Abwehr von Gefahren regeln vor allem die Polizeigesetze der Länder",
+          "In Niedersachsen ist das das NPOG, in Hessen das HSOG",
+          "Auch dort braucht jede Maßnahme eine eigene Rechtsgrundlage"
+        ],
+        "why": "Repressiv heißt StPO, präventiv heißt Polizeigesetz. Das steht nicht auf deinen Folien, ist aber eine naheliegende Rückfrage.",
+        "source": "§§ 161, 163 StPO; NPOG; HSOG; Präsentation, Folie 11"
+      }
+    ]
+  }
+}

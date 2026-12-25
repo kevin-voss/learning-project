@@ -1,0 +1,289 @@
+{
+  "topics": {
+    "mathe-01": [
+      {
+        "id": "mathe-01/verknuepfungen-paare",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welche Beschreibung gehört zu welcher Verknüpfung?",
+        "pairs": [["A ∧ B", "nur wahr, wenn beide wahr sind"], ["A ∨ B", "nur falsch, wenn beide falsch sind"], ["A ⇒ B", "nur falsch bei A = 1 und B = 0"], ["A ⇔ B", "nur wahr, wenn beide gleich sind"]],
+        "why": "Merk dir pro Verknüpfung den seltenen Fall: ∧ hat eine wahre Zeile, ∨ und ⇒ haben je eine falsche. ⇔ vergleicht nur, ob beide Werte gleich sind.",
+        "source": "Übung 04: Logik II, Aufgabe 04_1"
+      },
+      {
+        "id": "mathe-01/tafel-implikation-nicht-b",
+        "type": "truth",
+        "level": 1,
+        "prompt": "Fülle die Wahrheitstafel aus. Der Pfeil → ist das ⇒ vom Übungsblatt.",
+        "vars": ["A", "B"],
+        "formula": "A → ¬B",
+        "why": "Ein Pfeil ist nur falsch, wenn links 1 und rechts 0 steht. Rechts steht ¬B, also passiert das genau bei A = 1 und B = 1.",
+        "source": "Übung 04: Logik II, Aufgabe 04_1"
+      },
+      {
+        "id": "mathe-01/umkehrung-ist-keine-folgerung",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Es gilt: „Wenn es regnet, ist die Straße nass.“ Stimmt dann auch der Satz auf der Karte?",
+        "statement": "Wenn die Straße nass ist, dann regnet es.",
+        "truth": false,
+        "why": "Das ist die Umkehrung B ⇒ A, und die folgt nicht aus A ⇒ B. Vielleicht war es nur die Straßenreinigung. Gleichwertig wäre die Kontraposition: Ist die Straße nicht nass, dann regnet es nicht.",
+        "source": "Übung 04: Logik II, Aufgabe 04_1"
+      },
+      {
+        "id": "mathe-01/tautologie-sortieren",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Ist die Formel immer wahr, egal was A und B sind?",
+        "bins": ["Tautologie", "keine Tautologie"],
+        "items": [["A ∨ ¬A", 0], ["A ∨ B", 1], ["(A ∧ B) ⇒ A", 0], ["A ⇒ ¬A", 1], ["¬(A ∧ ¬A)", 0], ["A ⇒ (A ∧ B)", 1]],
+        "why": "Suche eine Zeile, in der die Formel falsch ist. A ∨ B scheitert bei 0, 0, A ⇒ ¬A bei A = 1 und A ⇒ (A ∧ B) bei A = 1, B = 0. Bei den anderen findest du keine.",
+        "source": "Übung 04: Logik II, Aufgabe 04_1"
+      },
+      {
+        "id": "mathe-01/gleichwertige-formeln",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde die Formeln, die immer denselben Wahrheitswert haben.",
+        "pairs": [["A ⇒ B", "¬B ⇒ ¬A"], ["¬(A ∨ B)", "¬A ∧ ¬B"], ["¬(A ∧ B)", "¬A ∨ ¬B"], ["¬¬A", "A"]],
+        "why": "Bei De Morgan geht das ¬ in die Klammer und dreht ∨ und ∧ um. Die Kontraposition tauscht beide Seiten und verneint sie.",
+        "source": "Übung 04: Logik II, Aufgaben 04_1 und 04_2"
+      },
+      {
+        "id": "mathe-01/zeilen-bei-vier-variablen",
+        "type": "input",
+        "level": 1,
+        "prompt": "Wie viele Zeilen hat die Wahrheitstafel einer Formel mit vier Variablen?",
+        "answer": "16",
+        "accept": ["16 Zeilen", "sechzehn", "2^4", "2⁴"],
+        "why": "Jede Variable ist 0 oder 1, und jede weitere Variable verdoppelt die Zeilen: 2 · 2 · 2 · 2 = 2⁴ = 16.",
+        "source": "Übung 04: Logik II, Aufgabe 04_3"
+      },
+      {
+        "id": "mathe-01/tafel-genau-eins",
+        "type": "truth",
+        "level": 2,
+        "prompt": "Fülle die Wahrheitstafel aus. Rechne zuerst beide Klammern.",
+        "vars": ["A", "B"],
+        "formula": "(A ∨ B) ∧ ¬(A ∧ B)",
+        "why": "Links brauchst du mindestens eine 1, rechts verbietest du zwei Einsen. Übrig bleibt: genau eine von beiden ist wahr.",
+        "source": "Übung 04: Logik II, Aufgabe 04_3"
+      },
+      {
+        "id": "mathe-01/kontraposition-bauen",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Baue die Kontraposition von ¬A ⇒ B. Eine doppelte Verneinung ist schon gekürzt.",
+        "tiles": ["A", "¬A", "B", "¬B", "⇒", "∧"],
+        "answers": [["¬B", "⇒", "A"]],
+        "why": "Seiten tauschen und beide verneinen: ¬B ⇒ ¬¬A. Aus ¬¬A wird A, also ¬B ⇒ A.",
+        "source": "Übung 04: Logik II, Aufgabe 04_1"
+      },
+      {
+        "id": "mathe-01/vereinfachen-schritte",
+        "type": "order",
+        "level": 2,
+        "prompt": "Vereinfache F = (A ⇒ B) ⇒ A. Bring die Umformungen in die richtige Reihenfolge, die Ausgangsformel zuerst.",
+        "items": ["(A ⇒ B) ⇒ A", "¬(A ⇒ B) ∨ A", "¬(¬A ∨ B) ∨ A", "(¬¬A ∧ ¬B) ∨ A", "(A ∧ ¬B) ∨ A", "A"],
+        "why": "Erst den äußeren, dann den inneren Pfeil auflösen, danach De Morgan und die doppelte Verneinung. Zum Schluss schluckt die Absorption den Rest: (A ∧ ¬B) ∨ A = A.",
+        "source": "Übung 04: Logik II, Aufgabe 04_2"
+      },
+      {
+        "id": "mathe-01/de-morgan-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Hier wurde ¬(A ⇒ B) umgeformt, und ein Schritt ist falsch. Finde ihn und tausche ihn aus.",
+        "parts": ["¬(A ⇒ B)  =  ", ["¬(¬A ∨ B)", "¬(A ∨ ¬B)", "¬(¬A ∧ B)"], "  =  ", ["¬¬A ∨ ¬B", "¬¬A ∧ ¬B", "¬A ∧ ¬B"], "  =  ", ["A ∧ ¬B", "A ∨ ¬B", "¬A ∧ B"]],
+        "answer": [3, 1],
+        "why": "De Morgan dreht das Zeichen um: Aus ¬(¬A ∨ B) wird ¬¬A ∧ ¬B, nicht ∨. Das passt auch zur Tafel: A ⇒ B ist nur bei A = 1, B = 0 falsch.",
+        "source": "Übung 04: Logik II, Aufgabe 04_2"
+      },
+      {
+        "id": "mathe-01/knf-klammern-zaehlen",
+        "type": "input",
+        "level": 2,
+        "prompt": "Eine Formel mit drei Variablen ist in genau 5 Zeilen der Tafel wahr. Aus wie vielen Klammern besteht die KNF, die du direkt aus der Tafel abliest?",
+        "answer": "3",
+        "accept": ["drei", "3 Klammern"],
+        "why": "Die Tafel hat 2³ = 8 Zeilen, davon sind 8 − 5 = 3 falsch. Die KNF bekommt eine Klammer pro falscher Zeile, die DNF eine pro wahrer.",
+        "source": "Übung 04: Logik II, Aufgabe 04_3"
+      },
+      {
+        "id": "mathe-01/tafel-drei-variablen",
+        "type": "truth",
+        "level": 3,
+        "prompt": "Fülle die Wahrheitstafel mit drei Variablen aus. → ist wieder das ⇒ vom Blatt.",
+        "vars": ["A", "B", "C"],
+        "formula": "(A ∨ B) → ¬C",
+        "why": "Falsch wird es nur, wenn links 1 und rechts 0 steht: C = 1 und dazu A oder B. Das sind genau drei Zeilen, alle anderen sind wahr.",
+        "source": "Übung 04: Logik II, Aufgabe 04_3; Übungsklausur, Aufgabe 7"
+      },
+      {
+        "id": "mathe-01/dnf-aus-zwei-zeilen",
+        "type": "tokens",
+        "level": 3,
+        "prompt": "G ist nur in zwei Zeilen wahr: A = 1, B = 1 und A = 0, B = 0. Baue die DNF von G.",
+        "tiles": ["(A ∧ B)", "(¬A ∧ ¬B)", "(A ∨ ¬B)", "(¬A ∨ B)", "∨", "∧"],
+        "answers": [["(A ∧ B)", "∨", "(¬A ∧ ¬B)"], ["(¬A ∧ ¬B)", "∨", "(A ∧ B)"]],
+        "why": "Jede wahre Zeile wird eine Und-Klammer: A ∧ B und ¬A ∧ ¬B. Diese verbindest du mit ∨. Mit den beiden Oder-Klammern und ∧ bekommst du dieselbe Aussage, aber als KNF.",
+        "source": "Übung 04: Logik II, Aufgabe 04_3"
+      },
+      {
+        "id": "mathe-01/lina-luegt-nie",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Lina lügt nie. Sie sagt: „Ich habe Mathe oder Java bestanden.“ und „Es stimmt nicht, dass ich Java bestanden habe oder bei BWL durchgefallen bin.“ Was hat sie bestanden?",
+        "options": ["Nur Mathe", "Mathe und BWL", "Nur BWL", "Java und BWL"],
+        "correct": 1,
+        "notes": ["Der zweite Satz sagt auch, dass sie bei BWL nicht durchgefallen ist.", "Aus Satz 2 folgt ¬J ∧ W, aus Satz 1 dann M.", "Dann wäre der erste Satz falsch.", "Der zweite Satz schließt Java aus."],
+        "why": "Satz 2 ist ¬(J ∨ ¬W), nach De Morgan also ¬J ∧ W: Java nein, BWL ja. In Satz 1, M ∨ J, muss dann M wahr sein.",
+        "source": "Übung 04: Logik II, Aufgabe 04_4"
+      }
+    ],
+    "mathe-02": [
+      {
+        "id": "mathe-02/quantoren-in-worten",
+        "type": "match",
+        "level": 1,
+        "prompt": "S(x) heißt: x schläft in der Vorlesung. Was bedeuten die Formeln?",
+        "pairs": [["∀x S(x)", "Alle schlafen."], ["∃x S(x)", "Mindestens eine Person schläft."], ["¬∃x S(x)", "Niemand schläft."], ["∃x ¬S(x)", "Mindestens eine Person ist wach."]],
+        "why": "∀ heißt „für alle“, ∃ heißt „es gibt mindestens eine“. Achte darauf, ob das ¬ vor dem Quantor steht (keine schläft) oder dahinter (eine schläft nicht).",
+        "source": "Übung 05: Logik III, Aufgabe 05_1"
+      },
+      {
+        "id": "mathe-02/nicht-alle-ist-nicht-niemand",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Die Verneinung von „Alle hören zu“ ist „Niemand hört zu“.",
+        "truth": false,
+        "why": "Aus ¬∀x Z(x) wird ∃x ¬Z(x): Mindestens eine Person hört nicht zu. Dafür reicht schon eine einzige Schlafmütze.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3"
+      },
+      {
+        "id": "mathe-02/einfaches-verneinen",
+        "type": "tokens",
+        "level": 1,
+        "prompt": "Verneine ∃x S(x). Baue die Formel so, dass vor keinem Quantor ein ¬ steht.",
+        "tiles": ["∀x", "∃x", "S(x)", "¬S(x)"],
+        "answers": [["∀x", "¬S(x)"]],
+        "why": "Wandert das ¬ an ∃ vorbei, wird daraus ∀. „Niemand schläft“ heißt also: Für jedes x gilt, x schläft nicht.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3"
+      },
+      {
+        "id": "mathe-02/vergleiche-verneinen",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Links steht eine Aussage über ganze Zahlen x und y. Verbinde sie mit ihrer Verneinung.",
+        "pairs": [["x < y", "x ≥ y"], ["x ≤ y", "x > y"], ["x = y", "x ≠ y"], ["x ist gerade", "x ist ungerade"]],
+        "why": "Die Verneinung muss alle übrigen Fälle abdecken. Bei „nicht kleiner“ bleibt „größer oder gleich“, das Gleich darfst du nicht verlieren.",
+        "source": "Übung 05: Logik III, Aufgabe 05_2"
+      },
+      {
+        "id": "mathe-02/alle-haben-jemanden",
+        "type": "choice",
+        "level": 1,
+        "prompt": "A(x, y) heißt: x arbeitet gut mit y zusammen. Was bedeutet ∀x ∃y A(x, y)?",
+        "options": ["Alle arbeiten mit allen gut zusammen.", "Es gibt eine Person, die mit allen gut zusammenarbeitet.", "Zu jeder Person gibt es mindestens eine, mit der sie gut zusammenarbeitet.", "Mindestens zwei Personen arbeiten gut zusammen."],
+        "correct": 2,
+        "notes": ["Das wäre ∀x ∀y A(x, y).", "Das wäre ∃x ∀y A(x, y).", "Außen „für jede“, innen „gibt es eine“.", "So eine schwache Aussage beginnt mit ∃, nicht mit ∀."],
+        "why": "Lies von außen nach innen: für jedes x gibt es ein y. Das y darf für jedes x ein anderes sein.",
+        "source": "Übung 05: Logik III, Aufgabe 05_1"
+      },
+      {
+        "id": "mathe-02/kleiner-verneinen",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "x und y sind natürliche Zahlen. Verneine ∀x ∃y (x < y), ohne dass ein ¬ übrig bleibt.",
+        "tiles": ["∀x", "∃x", "∀y", "∃y", "(x > y)", "(x ≥ y)"],
+        "answers": [["∃x", "∀y", "(x ≥ y)"]],
+        "why": "Beide Quantoren kippen: ∃x ∀y ¬(x < y). Und „nicht kleiner“ ist „größer oder gleich“, also x ≥ y.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3"
+      },
+      {
+        "id": "mathe-02/wahr-ueber-n",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "x und y sind natürliche Zahlen, die 0 gehört dazu. Wahr oder falsch?",
+        "bins": ["wahr", "falsch"],
+        "items": [["∀x (x ≥ 0)", 0], ["∃x (x + 1 = 0)", 1], ["∃x (x² = 9)", 0], ["∀x (x² > x)", 1], ["∀x ∃y (y > x)", 0], ["∃y ∀x (y > x)", 1]],
+        "why": "Für ∃ brauchst du ein Beispiel, gegen ∀ ein Gegenbeispiel: x² > x scheitert schon bei 0 und 1. Eine größere Zahl gibt es zu jedem x, aber keine, die größer als alle ist.",
+        "source": "Übung 05: Logik III, Aufgaben 05_1 und 05_2"
+      },
+      {
+        "id": "mathe-02/nicht-wandert-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Das ¬ soll bis vor P wandern. An genau einer Stelle ist etwas schiefgegangen: Tausche sie aus.",
+        "parts": ["¬ ∀x ∃y ∀z P(x, y, z)  =  ", ["∃x ¬ ∃y ∀z P(x, y, z)", "∀x ¬ ∃y ∀z P(x, y, z)", "∃x ¬ ∀y ∀z P(x, y, z)"], "  =  ", ["∃x ∃y ¬ ∀z P(x, y, z)", "∃x ∀y ¬ ∀z P(x, y, z)", "∀x ∀y ¬ ∀z P(x, y, z)"], "  =  ", ["∃x ∀y ∃z ¬P(x, y, z)", "∃x ∀y ∀z ¬P(x, y, z)", "∃x ∃y ∃z ¬P(x, y, z)"]],
+        "answer": [3, 1],
+        "why": "Jeder Quantor, an dem das ¬ vorbeigeht, kippt. Beim zweiten Schritt läuft es an ∃y vorbei, also muss dort ∀y stehen.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3"
+      },
+      {
+        "id": "mathe-02/nicht-wandert-reihenfolge",
+        "type": "order",
+        "level": 2,
+        "prompt": "Zieh das ¬ Schritt für Schritt nach innen. Eine Zeile gehört nicht dazu.",
+        "items": ["¬ ∃x ∀y ∃z Q(x, y, z)", "∀x ¬ ∀y ∃z Q(x, y, z)", "∀x ∃y ¬ ∃z Q(x, y, z)", "∀x ∃y ∀z ¬Q(x, y, z)"],
+        "extra": ["∀x ∀y ¬ ∃z Q(x, y, z)"],
+        "why": "Immer nur der Quantor direkt hinter dem ¬ kippt. Aus ∃ ∀ ∃ wird so am Ende ∀ ∃ ∀.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3"
+      },
+      {
+        "id": "mathe-02/wenn-dann-verneinen",
+        "type": "choice",
+        "level": 2,
+        "prompt": "S(x) heißt: x schläft, Z(x) heißt: x hört zu. Was ist die Verneinung von ∀x (S(x) ⇒ ¬Z(x))?",
+        "options": ["∃x (S(x) ∧ Z(x))", "∀x (S(x) ⇒ Z(x))", "∃x (S(x) ⇒ Z(x))", "∀x (S(x) ∧ Z(x))"],
+        "correct": 0,
+        "notes": ["Aus ∀ wird ∃, und nicht (A ⇒ B) ist A ∧ ¬B.", "Der Quantor ist nicht gekippt.", "Eine verneinte Implikation ist keine Implikation mehr.", "Zu stark: Eine einzige Person reicht."],
+        "why": "Der Quantor kippt zu ∃x, und ¬(A ⇒ B) ist A ∧ ¬B. Mit B = ¬Z(x) bleibt S(x) ∧ Z(x): Jemand schläft und hört trotzdem zu. Respekt.",
+        "source": "Übung 05: Logik III, Aufgaben 05_1 und 05_3"
+      },
+      {
+        "id": "mathe-02/filme-klausurfrage",
+        "type": "choice",
+        "level": 3,
+        "prompt": "P ist eine Menge von Personen, F eine Menge von Filmen. Was sagt ¬∀p ∈ P ∃f ∈ F (p hat f gesehen)?",
+        "options": ["Keine Person hat einen der Filme gesehen.", "Mindestens eine Person hat nicht alle Filme gesehen.", "Jede Person hat mindestens einen Film nicht gesehen.", "Mindestens eine Person hat keinen einzigen der Filme gesehen."],
+        "correct": 3,
+        "notes": ["Das wäre ¬∃p ∃f, also viel stärker.", "Das wäre ∃p ∃f ¬(…). Hier ist innen aber ein ∀.", "Das wäre ∀p ∃f ¬(…).", "∃p ∀f ¬(p hat f gesehen)."],
+        "why": "Zieh das ¬ nach innen: ∃p ∀f ¬(p hat f gesehen). Also gibt es eine Person, für die bei jedem Film gilt: nicht gesehen.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3; Übungsklausur, Aufgabe 3"
+      },
+      {
+        "id": "mathe-02/nicht-monoton",
+        "type": "tokens",
+        "level": 3,
+        "prompt": "f: ℝ → ℝ heißt monoton steigend, wenn ∀x ∀y (x ≤ y ⇒ f(x) ≤ f(y)). Baue die Formel für „f ist nicht monoton steigend“.",
+        "tiles": ["∀x", "∀y", "∃x", "∃y", "(x ≤ y ∧ f(x) > f(y))", "(x ≤ y ⇒ f(x) > f(y))", "(x > y ∧ f(x) > f(y))"],
+        "answers": [["∃x", "∃y", "(x ≤ y ∧ f(x) > f(y))"], ["∃y", "∃x", "(x ≤ y ∧ f(x) > f(y))"]],
+        "why": "Beide ∀ werden zu ∃, und ¬(A ⇒ B) wird zu A ∧ ¬B. Du suchst also ein Paar, bei dem x ≤ y gilt und f trotzdem fällt.",
+        "source": "Übung 05: Logik III, Aufgabe 05_2"
+      },
+      {
+        "id": "mathe-02/vorschlag-pruefen",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Jemand hat verneint und ist stolz darauf. Prüfe den Vorschlag Punkt für Punkt.",
+        "case": "Aufgabe: Verneine ∀x ∃y ∀z P(x, y, z). Vorschlag: ∃x ∀y ∀z ¬P(x, y, z).",
+        "criteria": ["∀x ist richtig umgewandelt", "∃y ist richtig umgewandelt", "∀z ist richtig umgewandelt", "Das ¬ steht direkt vor P"],
+        "answer": [true, true, false, true],
+        "stamps": ["RICHTIG", "FALSCH"],
+        "why": "Alle drei Quantoren müssen kippen, weil das ¬ an allen vorbeiwandert. Richtig ist ∃x ∀y ∃z ¬P(x, y, z), im Vorschlag blieb ∀z stehen.",
+        "source": "Übung 05: Logik III, Aufgabe 05_3"
+      },
+      {
+        "id": "mathe-02/quantoren-tauschen",
+        "type": "stamp",
+        "level": 3,
+        "prompt": "x und y sind ganze Zahlen. Stimmt das?",
+        "statement": "∃x ∀y (x ≤ y) und ∀y ∃x (x ≤ y) haben denselben Wahrheitswert.",
+        "truth": false,
+        "why": "Die erste Formel verlangt eine kleinste ganze Zahl, die gibt es nicht: falsch. Die zweite ist wahr, nimm einfach x = y. ∃ und ∀ darfst du also nicht einfach vertauschen.",
+        "source": "Übung 05: Logik III, Aufgabe 05_1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "topics": {
+    "polizei-01": [
+      {
+        "id": "polizei-01/zahlen-2025",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welche Zahl steht für 2025 auf deiner Folie? Verbinde.",
+        "pairs": [
+          [
+            "Smartphones",
+            "91,9 %"
+          ],
+          [
+            "Mobile PCs mit Tablets",
+            "89,8 %"
+          ],
+          [
+            "Tablets",
+            "63,2 %"
+          ],
+          [
+            "Internetzugang",
+            "98,9 %"
+          ]
+        ],
+        "why": "Alle vier Werte nennen den Anteil privater Haushalte mit dieser Ausstattung im Jahr 2025. Quelle ist Destatis.",
+        "source": "Präsentation, Folie 2 (Destatis)"
+      },
+      {
+        "id": "polizei-01/sicherheitssysteme-2025",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das laut deiner Folie?",
+        "statement": "2025 hatten 12,9 Prozent der privaten Haushalte ein smartes Sicherheitssystem.",
+        "truth": true,
+        "why": "Der Wert stieg von 9,5 Prozent im Jahr 2022 auf 12,9 Prozent im Jahr 2025.",
+        "source": "Präsentation, Folie 2 (Destatis)"
+      },
+      {
+        "id": "polizei-01/drei-dinge-am-anfang",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Um welche drei Dinge geht es laut deiner Einleitung?",
+        "options": [
+          "Technische Möglichkeiten, rechtliche Grenzen, praktische Arbeit",
+          "Personal, Uniformen, Fahrzeuge",
+          "Geschichte, Gegenwart, Science-Fiction",
+          "Kosten, Lieferanten, Lagerhaltung"
+        ],
+        "correct": 0,
+        "notes": [
+          "Genau so kündigst du das Thema an.",
+          "Darum geht es im Vortrag nicht.",
+          "Die Akte 007 auf der Titelfolie ist nur Dekoration.",
+          "Kosten kommen vor, sind aber nicht der rote Faden."
+        ],
+        "why": "Mit diesem Dreiklang weiß das Publikum sofort, was kommt. Danach setzt du kurz die Leitfrage.",
+        "source": "Sprechernotizen, Folie 1"
+      },
+      {
+        "id": "polizei-01/wert-2022",
+        "type": "input",
+        "level": 1,
+        "prompt": "Wie viel Prozent der Haushalte hatten 2022 laut deiner Folie smarte Sicherheitssysteme?",
+        "answer": "9,5",
+        "accept": [
+          "9,5 %",
+          "9,5%",
+          "9,5 Prozent",
+          "9.5 %",
+          "9.5%"
+        ],
+        "why": "9,5 Prozent im Jahr 2022, 12,9 Prozent im Jahr 2025. Nenne beim Vortrag immer das Jahr dazu.",
+        "source": "Präsentation, Folie 2 (Destatis)"
+      },
+      {
+        "id": "polizei-01/smartphones-und-straftaten",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Die 91,9 Prozent bei Smartphones zeigen, wie viele Straftaten mit dem Handy begangen werden.",
+        "truth": false,
+        "why": "Die Zahl beschreibt nur die Ausstattung privater Haushalte. Über Straftaten sagt sie nichts.",
+        "source": "Präsentation, Folie 2; Präsentation üben, Frage zu Folie 2"
+      },
+      {
+        "id": "polizei-01/was-kann-das-geraet",
+        "type": "match",
+        "level": 1,
+        "prompt": "Was können diese Bastelprojekte laut deiner Folie? Ordne zu.",
+        "pairs": [
+          [
+            "ESP32-CAM",
+            "Kameramodul mit WLAN"
+          ],
+          [
+            "WLAN-CSI-Radar",
+            "Bewegung und Atmung durch Wände, ohne Linse"
+          ],
+          [
+            "BadUSB / O.MG",
+            "Kann Tastatureingaben aufzeichnen"
+          ],
+          [
+            "Flipper Zero + Marauder",
+            "Protokolliert MAC-Adressen und Beacons"
+          ]
+        ],
+        "why": "Der Name hilft: CAM steht für Kamera, USB steckt am Rechner. Das Radar braucht keine Linse, nur WLAN-Signale.",
+        "source": "Präsentation, Folie 8"
+      },
+      {
+        "id": "polizei-01/diy-oder-fertigware",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Eigenbau oder Fertigware? Sortiere wie auf deinen Folien.",
+        "bins": [
+          "DIY-Projekt",
+          "Fertigware"
+        ],
+        "items": [
+          [
+            "ESP32-CAM",
+            0
+          ],
+          [
+            "DJI Mini 4K",
+            1
+          ],
+          [
+            "WLAN-CSI-Radar",
+            0
+          ],
+          [
+            "Plaud",
+            1
+          ],
+          [
+            "Raspberry Pi + Kali",
+            0
+          ],
+          [
+            "Apple AirTag",
+            1
+          ]
+        ],
+        "why": "Folie 8 zeigt Bastelprojekte aus Maker-Komponenten, Folie 9 Geräte aus dem freien Handel.",
+        "source": "Präsentation, Folien 7 bis 9"
+      },
+      {
+        "id": "polizei-01/preise-fertigware",
+        "type": "match",
+        "level": 2,
+        "prompt": "Welcher Preis steht auf deiner Folie? Ordne zu.",
+        "pairs": [
+          [
+            "DJI Mini 4K Combo",
+            "329 €"
+          ],
+          [
+            "Plaud",
+            "ab 151,90 €"
+          ],
+          [
+            "Ein AirTag",
+            "35 €"
+          ],
+          [
+            "Vier AirTags im Pack",
+            "119 €"
+          ]
+        ],
+        "why": "Es sind Herstellerangaben, abgerufen am 16.12.2026. Preise ändern sich, also sag das Abrufdatum dazu, wenn jemand nachfragt.",
+        "source": "Präsentation, Folie 9"
+      },
+      {
+        "id": "polizei-01/anstieg-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "In deinem Satz zu Folie 2 hat sich ein Fehler eingeschlichen. Finde und ersetze ihn.",
+        "parts": [
+          "Der Anteil der Haushalte mit smarten ",
+          [
+            "Sicherheitssystemen",
+            "Kaffeemaschinen",
+            "Türmatten"
+          ],
+          " stieg von ",
+          [
+            "9,5",
+            "95",
+            "0,95"
+          ],
+          " Prozent im Jahr ",
+          [
+            "2022",
+            "2012",
+            "2002"
+          ],
+          " auf ",
+          [
+            "21,9",
+            "12,9",
+            "92,1"
+          ],
+          " Prozent im Jahr 2025."
+        ],
+        "answer": [
+          7,
+          1
+        ],
+        "why": "Richtig sind 12,9 Prozent. Zahlendreher passieren vor Publikum am liebsten, also übe die Zahl laut.",
+        "source": "Präsentation, Folie 2 (Destatis)"
+      },
+      {
+        "id": "polizei-01/aufbau-des-vortrags",
+        "type": "order",
+        "level": 2,
+        "prompt": "Bring die Teile deines Vortrags in die richtige Reihenfolge.",
+        "items": [
+          "Ausgangslage: Warum gibt es die Operativtechnik?",
+          "Spionagetechnik im privaten Bereich",
+          "Operativtechnik der Polizei",
+          "Verknüpfung und Fazit",
+          "Quellen und Rückfragen"
+        ],
+        "why": "Erst privat, dann Polizei, dann der Vergleich. So ist der Rechtsrahmen schon bekannt, wenn die Maßnahmen kommen.",
+        "source": "Präsentation, Folien 2, 3, 10, 18 und 21"
+      },
+      {
+        "id": "polizei-01/folie-2-vortragen",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Trag Folie 2 frei vor: Warum gibt es die Operativtechnik?",
+        "seconds": 60,
+        "points": [
+          "Zahlen für 2025 mit Quelle: 91,9 % Smartphones, 98,9 % Internetzugang",
+          "Folge: Der Alltag hinterlässt mehr digitale Spuren",
+          "Ziel: Beweise gewinnen, auch entlastende Umstände",
+          "Schwierigkeiten: zum Beispiel Verschlüsselung, Datenmengen, Datenschutz"
+        ],
+        "why": "Zahlen, Folge, Ziel, Schwierigkeiten: Diese Reihenfolge trägt die Folie. Du planst dafür 55 Sekunden.",
+        "source": "Präsentation und Sprechernotizen, Folie 2"
+      },
+      {
+        "id": "polizei-01/rueckfrage-prozentzahl",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage aus dem Publikum: „Was genau bedeuten Ihre 91,9 Prozent?“ Antworte frei.",
+        "seconds": 45,
+        "points": [
+          "Anteil privater Haushalte mit mindestens einem Smartphone",
+          "Erhebungsjahr 2025",
+          "Quelle: Destatis",
+          "Die Zahl sagt nichts über Straftaten"
+        ],
+        "why": "Bezugsgröße, Jahr und Quelle gehören zu jeder Zahl. Wer dann noch sagt, was sie nicht belegt, wirkt souverän.",
+        "source": "Präsentation, Folie 2; Präsentation üben, Frage zu Folie 2"
+      },
+      {
+        "id": "polizei-01/rueckfrage-ist-das-legal",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Darf man solche Bausätze und Geräte überhaupt kaufen?“ Antworte frei.",
+        "seconds": 60,
+        "points": [
+          "Die Komponenten sind nicht automatisch verboten",
+          "Entscheidend ist der konkrete Einsatz",
+          "Beispiel aus dem Strafrecht: heimliche Aufnahmen (§§ 201, 201a) oder Ausspähen von Daten (§ 202a StGB)",
+          "Auch der Datenschutz kann eine Grenze setzen"
+        ],
+        "why": "Der Kauf ist meist nicht das Problem, der Einsatz schon. Bleib bei „kann strafbar sein“, denn es kommt auf den Fall an.",
+        "source": "Präsentation und Sprechernotizen, Folien 7 bis 9; §§ 201, 201a, 202a StGB"
+      }
+    ],
+    "polizei-02": [
+      {
+        "id": "polizei-02/welcher-paragraf-schuetzt",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welcher Paragraf betrifft was? Verbinde.",
+        "pairs": [
+          [
+            "§ 201 StGB",
+            "gesprochenes Wort"
+          ],
+          [
+            "§ 201a StGB",
+            "Bildaufnahmen"
+          ],
+          [
+            "§ 202a StGB",
+            "Ausspähen von Daten"
+          ],
+          [
+            "§ 202b StGB",
+            "Abfangen von Daten"
+          ]
+        ],
+        "why": "201 ist das Ohr, 201a das Auge, ab 202a geht es um Daten. Ausspähen überwindet eine Sicherung, Abfangen greift in die Übertragung.",
+        "source": "§§ 201, 201a, 202a, 202b StGB; Präsentation, Folie 4"
+      },
+      {
+        "id": "polizei-02/herleitung-persoenlichkeitsrecht",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Woraus leitet das Bundesverfassungsgericht das allgemeine Persönlichkeitsrecht ab?",
+        "options": [
+          "Art. 5 Abs. 1 GG",
+          "Art. 20 Abs. 3 GG",
+          "Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG",
+          "Art. 14 Abs. 1 in Verbindung mit Art. 12 Abs. 1 GG"
+        ],
+        "correct": 2,
+        "notes": [
+          "Das ist unter anderem die Meinungsfreiheit.",
+          "Das ist die Bindung an Gesetz und Recht.",
+          "Genau: freie Entfaltung plus Menschenwürde.",
+          "Das sind Eigentum und Berufsfreiheit."
+        ],
+        "why": "Freie Entfaltung der Persönlichkeit und Menschenwürde zusammen. Dazu gehört auch die informationelle Selbstbestimmung.",
+        "source": "Präsentation, Folie 4; Art. 1 Abs. 1, Art. 2 Abs. 1 GG"
+      },
+      {
+        "id": "polizei-02/nur-anfertigen",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "§ 22 KunstUrhG regelt schon das bloße Anfertigen eines Fotos.",
+        "truth": false,
+        "why": "§ 22 KunstUrhG betrifft das Verbreiten und das öffentliche Zurschaustellen. Für das Anfertigen gelten andere Regeln, etwa § 201a StGB oder die DSGVO.",
+        "source": "§ 22 Satz 1 KunstUrhG; Präsentation, Folie 4"
+      },
+      {
+        "id": "polizei-02/widerruf-jederzeit",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Eine Einwilligung nach der DSGVO kann man jederzeit widerrufen.",
+        "truth": true,
+        "why": "So steht es in Art. 7 Abs. 3 DSGVO. Der Widerruf muss außerdem so einfach sein wie die Einwilligung.",
+        "source": "Art. 7 Abs. 3 DSGVO; Präsentation, Folie 6"
+      },
+      {
+        "id": "polizei-02/vier-bedingungen",
+        "type": "match",
+        "level": 1,
+        "prompt": "Vier Bedingungen für eine wirksame Einwilligung: Was steckt dahinter?",
+        "pairs": [
+          [
+            "Freiwillig",
+            "Ein Nein bringt keinen Nachteil"
+          ],
+          [
+            "Informiert",
+            "Die Person weiß, was, wozu und wie lange"
+          ],
+          [
+            "Vorher und eindeutig",
+            "Klare Erklärung oder Handlung vor der Aufnahme"
+          ],
+          [
+            "Widerrufbar",
+            "Auch später kann man jederzeit Schluss machen"
+          ]
+        ],
+        "why": "Fehlt Freiwilligkeit oder Information, ist die Einwilligung unwirksam. Schweigen ist keine eindeutige Handlung.",
+        "source": "Präsentation, Folie 6; Art. 4 Nr. 11, Art. 7 DSGVO"
+      },
+      {
+        "id": "polizei-02/freie-entfaltung",
+        "type": "book",
+        "level": 1,
+        "prompt": "Ein Teil des allgemeinen Persönlichkeitsrechts ist die freie Entfaltung der Persönlichkeit. Schlag den Artikel auf.",
+        "book": "gg",
+        "answer": 2,
+        "why": "Art. 2 Abs. 1 GG schützt die freie Entfaltung. Zusammen mit der Menschenwürde aus Art. 1 Abs. 1 GG ergibt sich das allgemeine Persönlichkeitsrecht.",
+        "source": "Art. 2 Abs. 1 GG; Präsentation, Folie 4"
+      },
+      {
+        "id": "polizei-02/paragraf-22-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere drei Wörter: was man braucht, und je ein Wort für die beiden Handlungen, um die es geht.",
+        "law": "§ 22 Satz 1 KunstUrhG",
+        "text": "Bildnisse dürfen nur mit {Einwilligung|Voraussetzung} des Abgebildeten {verbreitet|1. Handlung} oder öffentlich zur {Schau|2. Handlung} gestellt werden.",
+        "hint": "Bei „zur Schau gestellt“ reicht das Wort Schau.",
+        "why": "Verbreiten und öffentlich zur Schau stellen: Nur um diese beiden Handlungen geht es. Vom Fotografieren steht hier nichts.",
+        "source": "§ 22 Satz 1 KunstUrhG"
+      },
+      {
+        "id": "polizei-02/einwilligung-oder-ausnahme",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Das Foto soll veröffentlicht werden. Einwilligung nötig, oder greift typischerweise eine Ausnahme nach § 23 KunstUrhG?",
+        "bins": [
+          "Einwilligung nötig",
+          "Ausnahme § 23"
+        ],
+        "items": [
+          [
+            "Porträt einer Kommilitonin auf einem Werbeplakat",
+            0
+          ],
+          [
+            "Wanderer winzig am Rand eines Alpenpanoramas",
+            1
+          ],
+          [
+            "Übersichtsbild einer großen Demonstration",
+            1
+          ],
+          [
+            "Nahaufnahme des Nachbarn beim Grillen",
+            0
+          ],
+          [
+            "Der Bundeskanzler bei seiner Regierungserklärung",
+            1
+          ],
+          [
+            "Foto eines Kollegen auf der Firmenseite",
+            0
+          ]
+        ],
+        "why": "§ 23 nennt unter anderem Zeitgeschichte, Personen als Beiwerk und Versammlungen. Auch dann dürfen nach Absatz 2 keine berechtigten Interessen verletzt werden.",
+        "source": "§§ 22, 23 KunstUrhG; Präsentation, Folie 4"
+      },
+      {
+        "id": "polizei-02/fall-schichtplan",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Ist die Einwilligung wirksam? Prüfe Punkt für Punkt.",
+        "case": "Der Chef eines Cafés will Teamgespräche aufzeichnen. Er erklärt vorher genau, was aufgenommen wird, wozu und wie lange er es speichert. Dann sagt er: „Wer nicht zustimmt, bekommt keine Schichten mehr.“ Alle sagen vor der Aufnahme laut Ja.",
+        "criteria": [
+          "Freiwillig",
+          "Informiert",
+          "Vorher und eindeutig erklärt"
+        ],
+        "answer": [
+          false,
+          true,
+          true
+        ],
+        "stamps": [
+          "WIRKSAM",
+          "UNWIRKSAM"
+        ],
+        "why": "Wer bei einem Nein seine Schichten verliert, stimmt nicht freiwillig zu. Da hilft auch das lauteste Ja nicht.",
+        "source": "Art. 4 Nr. 11, Art. 7 Abs. 4 DSGVO; Präsentation, Folie 6"
+      },
+      {
+        "id": "polizei-02/interessen-abwaegen",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Der Satz beschreibt Art. 6 Abs. 1 lit. f DSGVO. Ein Wort ist falsch. Finde und ersetze es.",
+        "parts": [
+          "Eine Verarbeitung kann erlaubt sein, wenn sie für ein ",
+          [
+            "berechtigtes",
+            "geheimes",
+            "lustiges"
+          ],
+          " Interesse ",
+          [
+            "erforderlich",
+            "bequem",
+            "üblich"
+          ],
+          " ist und die Rechte der ",
+          [
+            "betroffenen",
+            "berühmten",
+            "abwesenden"
+          ],
+          " Person nicht ",
+          [
+            "bestehen",
+            "überwiegen",
+            "verjähren"
+          ],
+          "."
+        ],
+        "answer": [
+          7,
+          1
+        ],
+        "why": "Es ist eine Abwägung: Rechte haben die Betroffenen immer. Entscheidend ist, ob ihre Interessen überwiegen.",
+        "source": "Art. 6 Abs. 1 lit. f DSGVO; Präsentation, Folie 5"
+      },
+      {
+        "id": "polizei-02/kamera-an-der-tuer",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Eine private Kamera filmt dauerhaft auch den Gehweg und das Nachbargrundstück. Was sagst du dazu?",
+        "options": [
+          "Private Kameras sind grundsätzlich verboten",
+          "Das ist immer erlaubt, denn die Kamera hängt am eigenen Haus",
+          "Das regelt allein das KunstUrhG",
+          "Die Haushaltsausnahme kann entfallen, dann ist die DSGVO zu beachten"
+        ],
+        "correct": 3,
+        "notes": [
+          "Ein generelles Verbot gibt es nicht.",
+          "Entscheidend ist, was gefilmt wird, nicht wo die Kamera hängt.",
+          "Das KunstUrhG betrifft Verbreitung und Zurschaustellung.",
+          "Genau. Dann braucht es zum Beispiel ein berechtigtes Interesse und eine Abwägung."
+        ],
+        "why": "Die Haushaltsausnahme gilt nur für ausschließlich persönliche oder familiäre Tätigkeiten. Der Gehweg gehört nicht zum Wohnzimmer.",
+        "source": "Art. 2 Abs. 2 lit. c, Art. 6 Abs. 1 lit. f DSGVO; Präsentation, Folie 5"
+      },
+      {
+        "id": "polizei-02/fall-parkbank",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Prüfe § 201a Abs. 1 Nr. 1 StGB Punkt für Punkt.",
+        "case": "Jemand fotografiert in einem öffentlichen Park ungefragt eine fremde Person, die auf einer Bank sitzt und ein Eis isst.",
+        "criteria": [
+          "Bildaufnahme einer anderen Person hergestellt",
+          "Person ist in einer Wohnung oder einem besonders geschützten Raum",
+          "Höchstpersönlicher Lebensbereich ist verletzt"
+        ],
+        "answer": [
+          true,
+          false,
+          false
+        ],
+        "stamps": [
+          "ERFÜLLT",
+          "NICHT ERFÜLLT"
+        ],
+        "why": "§ 201a Abs. 1 Nr. 1 schützt nur bestimmte Situationen, etwa in der Wohnung. Höflich ist das Foto trotzdem nicht, und Datenschutz und Persönlichkeitsrecht bleiben zu prüfen.",
+        "source": "§ 201a Abs. 1 Nr. 1 StGB; Präsentation, Folie 4"
+      },
+      {
+        "id": "polizei-02/rueckfrage-selbstbestimmung",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Was schützt die informationelle Selbstbestimmung eigentlich?“ Antworte frei.",
+        "seconds": 60,
+        "points": [
+          "Grundlage: Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG",
+          "Jeder bestimmt grundsätzlich selbst über seine persönlichen Daten",
+          "Bekannt aus dem Volkszählungsurteil von 1983",
+          "Sie gilt nicht grenzenlos: Eingriffe brauchen eine gesetzliche Grundlage und müssen verhältnismäßig sein"
+        ],
+        "why": "Herkunft, Inhalt, Urteil, Grenze: Mit diesen vier Punkten ist die Antwort rund. Die Grenze wird am häufigsten vergessen.",
+        "source": "Präsentation, Folien 4 und 21; Präsentation üben, Frage zu Folie 4; BVerfG, Urteil vom 15.12.1983"
+      },
+      {
+        "id": "polizei-02/rueckfrage-widerruf",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Rückfrage: „Und wenn jemand seine Einwilligung widerruft?“ Antworte frei.",
+        "seconds": 45,
+        "points": [
+          "Der Widerruf ist jederzeit möglich",
+          "Ab dann endet die Aufzeichnung, die auf der Einwilligung beruht",
+          "Was vorher rechtmäßig war, bleibt rechtmäßig",
+          "Weitermachen ginge nur mit einer anderen, eigenen Rechtsgrundlage"
+        ],
+        "why": "Der Widerruf wirkt nach vorn, nicht zurück. So steht es in Art. 7 Abs. 3 Satz 2 DSGVO.",
+        "source": "Art. 7 Abs. 3 DSGVO; Präsentation, Folie 6; Präsentation üben, Frage zu Folie 6"
+      }
+    ]
+  }
+}

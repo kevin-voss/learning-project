@@ -1,0 +1,48 @@
+/* Task types in src/tasks/machine/ and code/ */
+/* circuit */
+.circuit { width: min(100%, max(300px, (100dvh - 440px) * var(--ar, 1.8)), var(--wide) * 1.5px); margin: 0 auto; background: #123a78; border-radius: 18px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.circuit text { font: 700 17px var(--mono); font-variant-ligatures: none; fill: #fff; text-anchor: middle; pointer-events: none; }
+.circuit .gap { fill: none; stroke: #123a78; stroke-width: 11; } .circuit .wire { fill: none; stroke: #6f96d0; stroke-width: 4; stroke-linecap: square; transition: stroke .2s; } .circuit .wire.on { stroke: #ffc04d; stroke-width: 5.5; }
+.circuit .dot { fill: #6f96d0; transition: fill .2s; } .circuit .dot.on { fill: #ffc04d; }
+.circuit .gate rect { fill: #f8faf6; } .circuit .gate text { font-size: 21px; fill: var(--ink); } .circuit .inv { fill: #123a78; stroke: #f8faf6; stroke-width: 3; }
+.circuit .sw { cursor: pointer; } .circuit .hit { fill: transparent; } .circuit .case { fill: #0b2552; stroke: #fff; stroke-width: 3; } .circuit .sw circle { fill: #90a9cf; transition: transform .25s var(--spring), fill .2s; } .circuit .sw.on circle { fill: #ffc04d; transform: translateY(-22px); } .circuit .sw.moved .case { stroke: #ffc04d; stroke-dasharray: 7 4; }
+.circuit .lampe { fill: #0b2552; stroke: #fff; stroke-width: 3; transition: fill .2s; } .circuit .lampe.on { fill: #ffd25a; filter: drop-shadow(0 0 12px #ffd25a); } .circuit .lampe.on + .bit0 { fill: var(--ink); }
+.kind { margin-bottom: 10px; text-align: center; font-weight: 700; }
+
+/* tree */
+.board.tree { width: min(100%, max(250px, (100dvh - 480px) * var(--ar))); }
+.board.tree, .board.wave { touch-action: manipulation; }
+.leaf { fill: #123a78; } .leafn { fill: #fff !important; font-size: 20px !important; } .leaf.new { fill: #ffc04d; } .leafn.new { fill: var(--ink) !important; } .twig { stroke: #7f93b5; stroke-width: 5; }
+.leaf.right { fill: var(--good); } .leaf.wrong { fill: var(--bad); } .leaf.miss { fill: #fff; stroke: var(--good); stroke-width: 4; stroke-dasharray: 8 5; } .leafn.miss { fill: var(--good) !important; }
+.leafs { font-size: 22px !important; stroke: var(--paper); stroke-width: 6; paint-order: stroke; } .leafs.right, .leafs.miss { fill: var(--good) !important; } .leafs.wrong { fill: var(--bad) !important; }
+.carry { transition: transform .45s var(--out); }
+
+/* wave */
+.sig { fill: none; stroke: #123a78; stroke-width: 4.5; stroke-linejoin: round; stroke-linecap: round; } .sig.q { stroke: var(--semi); stroke-width: 6; } .sig.none { stroke: #8fa19e; stroke-dasharray: 3 9; stroke-width: 4; } .sig.fixed { stroke: var(--good); stroke-width: 5; stroke-dasharray: 9 8; } .qs { pointer-events: none; }
+.col { fill: rgba(255, 192, 77, .12); cursor: pointer; } .col:hover { fill: rgba(255, 192, 77, .3); } .col.right { fill: rgba(20, 121, 79, .17); } .col.wrong { fill: rgba(151, 38, 92, .2); } .gridl { stroke: #c5d1cf; stroke-width: 1.5; }
+.wave .lane { text-anchor: start; } .wave .lane.q { fill: #c5301d; } .wave .step { font-size: 14px; } .wave .ask { fill: var(--ink-soft); } .wave .sign { font-size: 20px; stroke: var(--paper); stroke-width: 6; paint-order: stroke; } .wave .good { fill: var(--good); } .wave .bad { fill: var(--bad); }
+
+/* bits */
+.bits { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; padding: 18px 14px; background: #123a78; border-radius: 16px; } .bit { display: grid; align-content: start; justify-items: center; gap: 8px; min-width: 0; color: #fff; font: 700 clamp(13px, 2.4vw, 17px) var(--mono); padding: 6px 0; border-radius: 10px; }
+.bit u { display: block; width: 78%; max-width: 38px; height: 66px; border-radius: 20px; background: #0b2552; box-shadow: inset 0 0 0 3px #fff; position: relative; } .bit u::after { content: ''; position: absolute; left: 50%; bottom: 7px; width: 56%; aspect-ratio: 1; border-radius: 50%; background: #90a9cf; transform: translateX(-50%); transition: bottom .25s var(--spring), background .2s; } .bit.on u::after { bottom: 36px; background: #ffc04d; } .bit b { font-size: 21px; } .bit b s { opacity: .7; font-size: 16px; } .bit i { display: block; height: 26px; font: 700 19px/26px var(--body); text-align: center; } .bit.right { background: var(--good); } .bit.wrong { background: var(--bad); }
+.goal { font: 400 78px/1 var(--display); text-align: center; margin: 0 0 16px; } .goal.long { font-size: 44px; }
+
+/* parity */
+.parity { display: grid; grid-template-columns: repeat(var(--cols, 5), minmax(44px, 62px)); gap: 6px; justify-content: center; } .parity button { position: relative; aspect-ratio: 1; border-radius: 10px; background: #123a78; color: #fff; font: 700 24px var(--mono); transition: transform .2s var(--spring); } .parity button:hover { transform: scale(1.08); } .parity .par { background: #dfe8f3; color: #123a78; box-shadow: inset 0 0 0 2px #9db4cf; } .parity .sel { background: var(--lamp); color: var(--ink); transform: rotate(-6deg) scale(1.08); } .parity .ray { box-shadow: 0 0 0 4px #ffc04d; } .parity .right { background: var(--good); color: #fff; } .parity .wrong { background: var(--bad); color: #fff; } .parity i { position: absolute; right: 4px; bottom: 2px; font: 700 15px/1 var(--body); }
+
+@media (max-width: 560px) {
+  .bits { gap: 2px; padding: 14px 3px; } .bit b s { font-size: 13px; margin-right: -5px; } .goal.long { font-size: 34px; }
+}
+
+/* trace, bars */
+.desktest { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; align-items: start; } .desktest pre { margin: 0; padding: 16px 0; } .desktest pre span { display: block; padding: 0 18px; } .desktest pre .cur { background: #35505a; box-shadow: inset 5px 0 0 var(--lamp); }
+.varbox { padding: 12px 16px; background: #fff; border: 2.5px solid #c8d3d0; border-radius: 12px; margin-bottom: 10px; font: 700 21px var(--mono); overflow-wrap: anywhere; } .varbox small { display: block; font: 700 15px var(--body); color: var(--ink-soft); } .varbox s { color: #66787a; margin-right: 10px; text-decoration-color: var(--semi); text-decoration-thickness: 3px; }
+.enter { display: flex; gap: 8px; } .enter input { width: 100%; min-width: 0; min-height: 50px; padding: 6px 12px; font: 700 22px var(--mono); border: 2.5px solid #7d9091; border-radius: 12px; background: #fff; } .enter input::placeholder { font: 400 16px var(--body); color: var(--ink-soft); }
+.desktest .undo { margin-top: 8px; } .desktest .small, .barbox + .tool .small { min-height: 44px; }
+.laps { display: grid; gap: 6px; margin-top: 8px; } .laps li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 6px 10px; border-radius: 8px; } .laps small { min-width: 52px; } .laps li::after { margin-left: auto; font: 400 20px/1 var(--display); } .laps span { order: 1; flex-basis: 100%; font: 400 16px var(--body); } .laps span b { font-family: var(--mono); }
+.laps .right { background: var(--good-bg); color: var(--good); } .laps .right::after { content: '✓'; content: '✓' / 'richtig'; } .laps .wrong { background: var(--bad-bg); color: var(--bad); } .laps .wrong::after { content: '✗'; content: '✗' / 'falsch'; }
+.barbox { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; align-items: end; height: 256px; max-width: 460px; margin: 0 auto; border-bottom: 5px solid var(--ink); } .bar { display: flex; align-items: flex-end; height: 100%; border-radius: 10px 10px 0 0; } .bar span { display: flex; flex-direction: column; align-items: center; width: 100%; height: calc(38px + var(--h) * 23px); padding-top: 8px; background: #6d3c1f; color: #fff; border-radius: 10px 10px 0 0; font: 400 26px/1 var(--display); pointer-events: none; transition: background .2s; }
+.bar:hover span { background: #8d5330; } .bar.sel span { background: var(--semi); box-shadow: 0 0 0 4px var(--lamp); } .bar.right span { background: var(--good); } .bar.wrong span { background: var(--bad); }
+.bar.right span::after, .bar.wrong span::after { font-size: 18px; margin-top: 3px; } .bar.right span::after { content: '✓'; content: '✓' / 'richtig'; } .bar.wrong span::after { content: '✗'; content: '✗' / 'falsch'; }
+.bargoal { text-align: center; font-weight: 700; margin-top: 12px; } .barrow { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; max-width: 460px; margin: 4px auto 0; } .barrow li { padding: 6px 0; text-align: center; font: 400 24px/1.1 var(--display); color: var(--good); background: var(--good-bg); border-radius: 8px; }
+@media (max-width: 560px) { .desktest { grid-template-columns: minmax(0, 1fr); } .desktest pre { font-size: 14px; } .desktest pre span { padding: 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; } .barbox, .barrow { gap: 3px; } }

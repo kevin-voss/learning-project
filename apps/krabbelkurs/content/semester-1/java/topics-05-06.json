@@ -1,0 +1,433 @@
+{
+  "topics": {
+    "java-05": [
+      {
+        "id": "java-05/count-laps",
+        "type": "match",
+        "level": 1,
+        "prompt": "Wie oft läuft der Rumpf der Schleife?",
+        "pairs": [
+          ["for (int i = 0; i < 5; i++)","5-mal"],
+          ["for (int i = 1; i < 5; i++)","4-mal"],
+          ["for (int i = 0; i <= 5; i++)","6-mal"],
+          ["for (int i = 5; i > 2; i--)","3-mal"]
+        ],
+        "why": "Schreib dir die Werte von i auf, für die die Bedingung noch stimmt, und zähl sie. Bei <= ist die Grenze mit dabei, bei < nicht.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/for-parts",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Wann läuft welcher Teil von for (int i = 3; i < 9; i++)?",
+        "pairs": [["int i = 3","einmal, ganz am Anfang"],["i < 9","vor jedem Durchlauf"],["i++","nach jedem Durchlauf"]],
+        "why": "Erst der Start, dann abwechselnd Prüfen, Rumpf, Weiterzählen. Ist die Prüfung false, ist Schluss.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/while-at-the-door",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt die Aussage zu diesem Code?",
+        "code": "int zahl = -1;\nwhile (zahl >= 0) {\n  System.out.println(\"drin\");\n  zahl = zahl - 1;\n}",
+        "statement": "Der Rumpf läuft kein einziges Mal.",
+        "truth": true,
+        "why": "while prüft schon vor dem ersten Durchlauf. -1 >= 0 ist false, also kommt niemand hinein.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/trace-sum",
+        "type": "trace",
+        "level": 1,
+        "prompt": "Sammle die Zahlen ein. Welchen Wert hat summe nach jedem Durchlauf?",
+        "listing": ["int summe = 0;","for (int i = 1; i <= 4; i++) {","  summe = summe + i;","}"],
+        "line": 2,
+        "variable": "summe",
+        "first": "0",
+        "steps": ["i = 1","i = 2","i = 3","i = 4"],
+        "answer": ["1","3","6","10"],
+        "why": "Jeder Durchlauf legt das aktuelle i auf den alten Wert: 0 + 1, 1 + 2, 3 + 3, 6 + 4.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/countdown",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Drei, zwei, … Was gibt die Schleife aus?",
+        "code": "for (int i = 3; i >= 1; i--) {\n  System.out.println(i);\n}",
+        "answer": "3\n2\n1",
+        "why": "i-- zählt nach jedem Durchlauf eins herunter. Bei 1 stimmt i >= 1 noch, bei 0 nicht mehr.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/shrinking-word",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 5,
+        "prompt": "Hier wird ein Keks aufgegessen. Was steht auf der Konsole?",
+        "code": "String wort = \"Keks\";\nfor (int n = wort.length(); n >= 2; n--) {\n  System.out.println(wort.substring(0, n));\n}",
+        "answer": "Keks\nKek\nKe",
+        "why": "substring(0, n) behält die ersten n Buchstaben. n läuft 4, 3, 2 und hört vor der 1 auf.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/nested-laps",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Wie viele Sterne druckt diese Schleife in der Schleife?",
+        "code": "for (int a = 1; a <= 3; a++) {\n  for (int b = 1; b <= a; b++) {\n    System.out.print(\"*\");\n  }\n}",
+        "options": ["9","3","6","12"],
+        "correct": 2,
+        "notes": [
+          "Das wären es bei b <= 3.",
+          "So oft läuft nur die äußere Schleife.",
+          "1 + 2 + 3 Sterne.",
+          "So viele Durchläufe gibt es nicht."
+        ],
+        "why": "Die innere Schleife läuft jedes Mal komplett, aber nur bis a. Das macht 1, dann 2, dann 3 Sterne, zusammen 6.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/trace-halving",
+        "type": "trace",
+        "level": 2,
+        "prompt": "Halbieren mit int. Welchen Wert hat n nach jedem Durchlauf?",
+        "listing": ["int n = 45;","while (n > 3) {","  n = n / 2;","}"],
+        "line": 2,
+        "variable": "n",
+        "first": "45",
+        "steps": ["Runde 1","Runde 2","Runde 3","Runde 4"],
+        "answer": ["22","11","5","2"],
+        "why": "int durch int wirft die Hälfte weg: 45 / 2 ist 22, 11 / 2 ist 5. Bei 5 > 3 läuft noch eine Runde, bei 2 ist Schluss.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/average-order",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Berechne den genauen Durchschnitt der Zahlen von 1 bis n. Ordne die Zeilen.",
+        "items": [
+          "int summe = 0;",
+          "for (int i = 1; i <= n; i++) {",
+          "summe = summe + i;",
+          "}",
+          "double schnitt = (double) summe / n;",
+          "System.out.println(schnitt);"
+        ],
+        "extra": ["double schnitt = summe / n;"],
+        "indent": [0,0,1,0,0,0],
+        "why": "Die Summe muss vor der Schleife auf 0 stehen und darf erst danach geteilt werden. Ohne den Cast teilt Java zwei int und die Kommastellen fehlen.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/fix-endless",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Der Countdown soll 3, 2, 1 ausgeben, hört aber nicht auf. Finde die falsche Zeile.",
+        "parts": [
+          ["int n = 3;","int n = 1;","int n = -3;"],
+          ["while (n > 0) {","while (n = 0) {","while (n >= 0) {"],
+          ["  System.out.println(n);","  System.out.println(\"n\");","  System.out.println(n - 1);"],
+          ["  n = n + 1;","  n = n - 1;","  n = n / 2;"],
+          "}"
+        ],
+        "answer": [3,1],
+        "why": "n wird immer größer, also bleibt n > 0 wahr. Mit n = n - 1 läuft n auf die 0 zu. n / 2 wäre zu schnell und lässt die 2 aus.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/exactly-four",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Läuft der Rumpf genau 4-mal?",
+        "bins": ["genau 4-mal","nicht 4-mal"],
+        "items": [
+          ["for (int i = 0; i < 8; i = i + 2)",0],
+          ["for (int i = 1; i <= 8; i = i + 2)",0],
+          ["for (int i = 0; i <= 4; i++)",1],
+          ["for (int i = 10; i > 6; i--)",0],
+          ["for (int i = 1; i < 4; i++)",1],
+          ["for (int i = 0; i != 4; i++)",0]
+        ],
+        "why": "Zähl die Werte von i: 0, 2, 4, 6 oder 1, 3, 5, 7 oder 10, 9, 8, 7 sind je vier. i <= 4 ab 0 macht fünf, i < 4 ab 1 nur drei.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 7"
+      },
+      {
+        "id": "java-05/word-with-stars",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Aus der Klausur-Werkstatt: Welche Ausgabe entsteht?",
+        "hint": "charAt(i) liefert das Zeichen an Stelle i, gezählt ab 0.",
+        "code": "String wort = \"Tasse\";\nfor (int i = 0; i < wort.length(); i++) {\n  if (i % 3 == 0) {\n    System.out.print(\"*\");\n  } else {\n    System.out.print(wort.charAt(i));\n  }\n  if (i % 2 == 1) {\n    System.out.println();\n  }\n}",
+        "answer": "*a\ns*\ne",
+        "why": "Bei i = 0 und i = 3 kommt ein Stern, sonst der Buchstabe. Umgebrochen wird nur nach ungeradem i, also nach 1 und 3.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 9"
+      },
+      {
+        "id": "java-05/times-triangle",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Ein Einmaleins als Dreieck. Was gibt das Programm aus?",
+        "code": "for (int a = 1; a <= 3; a++) {\n  for (int b = 1; b <= a; b++) {\n    System.out.print(a * b);\n  }\n  System.out.println();\n}",
+        "answer": "1\n24\n369",
+        "why": "Pro Zeile bleibt a fest und b läuft von 1 bis a. Zeile 3 besteht also aus 3, 6 und 9, ohne Leerzeichen dazwischen.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/trace-two-variables",
+        "type": "trace",
+        "level": 3,
+        "prompt": "Zwei Variablen tanzen umeinander. Welchen Wert hat a nach jedem Durchlauf?",
+        "listing": ["int a = 1;","int b = 3;","for (int i = 0; i < 4; i++) {","  a = a + b;","  b = a - b;","}"],
+        "line": 3,
+        "variable": "a",
+        "first": "1",
+        "steps": ["i = 0","i = 1","i = 2","i = 3"],
+        "answer": ["4","5","9","14"],
+        "why": "b bekommt jedes Mal den alten Wert von a, denn a - b macht die Addition rückgängig. Schreib beide Werte mit: b ist nacheinander 1, 4, 5, 9.",
+        "source": "Übung 05: Schleifen"
+      },
+      {
+        "id": "java-05/star-stairs",
+        "type": "order",
+        "level": 3,
+        "mono": true,
+        "prompt": "Drei Zeilen Sterne: erst einer, dann zwei, dann drei. Bau die Schleifen, die letzte Klammer steht schon da.",
+        "items": [
+          "for (int z = 1; z <= 3; z++) {",
+          "for (int s = 1; s <= z; s++) {",
+          "System.out.print(\"*\");",
+          "}",
+          "System.out.println();"
+        ],
+        "extra": ["for (int s = 1; s <= 3; s++) {"],
+        "indent": [0,1,2,1,1],
+        "why": "Die äußere Schleife zählt die Zeilen, die innere druckt so viele Sterne, wie die Zeile Nummer hat. Der Umbruch kommt erst nach der inneren Schleife.",
+        "source": "Übung 05: Schleifen"
+      }
+    ],
+    "java-06": [
+      {
+        "id": "java-06/valid-access",
+        "type": "hunt",
+        "level": 1,
+        "seconds": 30,
+        "prompt": "int[] a = new int[6]; Fang alle Zugriffe, die ein Fach treffen.",
+        "items": ["a[0]","a[5]","a[3]","a[2 + 2]","a[a.length - 1]","a[6]","a[-1]","a[a.length]","a[3 * 2]"],
+        "targets": ["a[0]","a[5]","a[3]","a[2 + 2]","a[a.length - 1]"],
+        "why": "Sechs Fächer haben die Nummern 0 bis 5. a.length ist 6 und liegt damit schon daneben, ebenso 3 * 2.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/default-values",
+        "type": "match",
+        "level": 1,
+        "prompt": "Frisch angelegt und nichts eingetragen: Was steht in Fach 0?",
+        "pairs": [["new int[3]","0"],["new double[3]","0.0"],["new boolean[3]","false"],["new String[3]","null"]],
+        "why": "Java füllt neue Arrays selbst: Zahlen mit 0, boolean mit false. Bei String steht null, also noch gar kein Text.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/last-index",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Das letzte Element eines Arrays a steht in a[a.length].",
+        "truth": false,
+        "why": "Gezählt wird ab 0, das letzte Fach ist also a[a.length - 1]. a[a.length] führt zu einer ArrayIndexOutOfBoundsException.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/read-boxes",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "prompt": "Was gibt das Programm aus?",
+        "code": "int[] a = {4, 8, 15, 16};\nSystem.out.println(a[1] + a.length);",
+        "answer": "12",
+        "why": "a[1] ist das zweite Fach, also 8. a.length zählt alle Fächer, das sind 4. Zusammen 12.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/array-words",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde Begriff und Bedeutung.",
+        "pairs": [
+          ["Index","Nummer eines Fachs"],
+          ["Element","Wert in einem Fach"],
+          ["a.length","Anzahl der Fächer"],
+          ["int[][]","Tabelle aus Zahlen"]
+        ],
+        "why": "Der Index sagt, wo etwas liegt, das Element ist das, was dort liegt. Zwei Klammerpaare bedeuten Zeilen und Spalten.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/compile-crash-fine",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Läuft es, meckert javac, oder stürzt es erst beim Ausführen ab?",
+        "bins": ["läuft","Compilerfehler","Absturz"],
+        "items": [
+          ["int[] a = {1, 2, 3};",0],
+          ["int[] a = new int[];",1],
+          ["int[] a = new int[2]; a[2] = 1;",2],
+          ["String[] s = {\"Tee\", 1};",1],
+          ["int[] a = new int[4]; a[0] = a[3];",0],
+          ["int[] a = {5}; a[1] = a[0];",2]
+        ],
+        "why": "Falsche Typen und eine fehlende Größe sieht schon der Compiler. Ob ein Index passt, prüft Java erst beim Ausführen.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/trace-max",
+        "type": "trace",
+        "level": 2,
+        "prompt": "Such das Maximum. Welchen Wert hat max nach jedem Durchlauf?",
+        "listing": [
+          "int[] a = {3, 8, 5, 9};",
+          "int max = a[0];",
+          "for (int i = 1; i < a.length; i++) {",
+          "  if (a[i] > max) { max = a[i]; }",
+          "}"
+        ],
+        "line": 3,
+        "variable": "max",
+        "first": "3",
+        "steps": ["i = 1","i = 2","i = 3"],
+        "answer": ["8","8","9"],
+        "why": "8 schlägt 3, die 5 schlägt niemanden, 9 schlägt 8. max ändert sich nur, wenn das neue Element größer ist.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/fix-off-by-one",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Die Summe soll 12 sein, stattdessen gibt es eine ArrayIndexOutOfBoundsException. Welche Zeile ist schuld?",
+        "parts": [
+          ["int[] a = {2, 4, 6};","int a = {2, 4, 6};","int[] a = new int[3];"],
+          ["int summe = 0;","int summe;","int summe = a.length;"],
+          ["for (int i = 0; i <= a.length; i++) {","for (int i = 0; i < a.length; i++) {","for (int i = 1; i <= a.length; i++) {"],
+          ["  summe = summe + a[i];","  summe = summe + i;","  summe = a[i];"],
+          "}",
+          "System.out.println(summe);"
+        ],
+        "answer": [2,1],
+        "why": "Mit <= wird auch i = 3 noch versucht, aber die Fächer heißen 0, 1 und 2. Merksatz: ab 0 mit < a.length.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/grid-output",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Zeile zuerst, dann Spalte. Was wird ausgegeben?",
+        "code": "int[][] a = { {3, 1, 4}, {1, 5, 9} };\nSystem.out.println(a.length);\nSystem.out.println(a[1].length);\nSystem.out.println(a[1][2]);\nSystem.out.println(a[0][1] + a[1][1]);",
+        "answer": "2\n3\n9\n6",
+        "why": "a.length zählt die Zeilen, a[1].length die Spalten in Zeile 1. a[1][2] ist zweite Zeile, dritte Spalte. Zuletzt 1 + 5.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 10"
+      },
+      {
+        "id": "java-06/fill-squares",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Füll ein Array mit den Quadratzahlen 0, 1, 4, 9, 16 und gib danach die letzte aus.",
+        "items": [
+          "int[] q = new int[5];",
+          "for (int i = 0; i < q.length; i++) {",
+          "q[i] = i * i;",
+          "}",
+          "System.out.println(q[4]);"
+        ],
+        "extra": ["for (int i = 0; i <= q.length; i++) {","System.out.println(q[5]);"],
+        "indent": [0,0,1,0,0],
+        "why": "Erst das Regal bauen, dann in der Schleife füllen, dann ablesen. Fünf Fächer enden bei Index 4, darum < und q[4].",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/safe-index",
+        "type": "choice",
+        "level": 2,
+        "mono": true,
+        "prompt": "Du liest nummer ein und willst namen[nummer - 1] ausgeben. Welche Bedingung lässt genau die gültigen Nummern durch?",
+        "options": [
+          "nummer >= 0 && nummer < namen.length",
+          "nummer >= 1 && nummer <= namen.length",
+          "nummer >= 1 || nummer <= namen.length",
+          "nummer > 1 && nummer < namen.length"
+        ],
+        "correct": 1,
+        "notes": [
+          "Die 0 führt zu namen[-1], und die letzte Nummer fehlt.",
+          "Passt genau zu den Fächern 0 bis length - 1.",
+          "Mit || kommt jede Zahl durch.",
+          "Erste und letzte Nummer fehlen."
+        ],
+        "why": "Der Index nummer - 1 muss zwischen 0 und length - 1 liegen. Also läuft nummer von 1 bis length, beide Grenzen eingeschlossen.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/index-in-index",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 3,
+        "prompt": "Ein Index aus dem Array selbst. Was gibt das Programm aus?",
+        "code": "int[] a = {2, 0, 3, 1};\nSystem.out.println(a[a[0]]);\na[a[3]] = 7;\nSystem.out.println(a[1]);\nSystem.out.println(a[a[1] - 5]);",
+        "answer": "3\n7\n3",
+        "why": "Rechne von innen nach außen: a[0] ist 2, also a[2] = 3. a[3] ist 1, also landet die 7 in a[1]. Zuletzt 7 - 5 = 2, wieder a[2].",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 10"
+      },
+      {
+        "id": "java-06/trace-running-sum",
+        "type": "trace",
+        "level": 3,
+        "prompt": "Jedes Fach nimmt seinen linken Nachbarn mit. Welchen Wert hat a[i] nach jedem Durchlauf?",
+        "listing": ["int[] a = {5, 1, 4, 2};","for (int i = 1; i < a.length; i++) {","  a[i] = a[i] + a[i - 1];","}"],
+        "line": 2,
+        "variable": "a[i]",
+        "first": "5",
+        "steps": ["i = 1","i = 2","i = 3"],
+        "answer": ["6","10","12"],
+        "hint": "Die 5 steht in a[0] und ist der Startwert.",
+        "why": "Der linke Nachbar ist schon verändert, wenn das nächste Fach dran ist: 1 + 5 = 6, 4 + 6 = 10, 2 + 10 = 12.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/fill-grid",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Eine 3-mal-3-Tabelle wird gefüllt und gedruckt. Was steht auf der Konsole?",
+        "code": "int[][] m = new int[3][3];\nfor (int z = 0; z < 3; z++) {\n  for (int s = 0; s < 3; s++) {\n    if (z == s) {\n      m[z][s] = 1;\n    } else {\n      m[z][s] = z + s;\n    }\n    System.out.print(m[z][s]);\n  }\n  System.out.println();\n}",
+        "answer": "112\n113\n231",
+        "why": "Auf der Diagonalen steht 1, sonst Zeile plus Spalte. Zeile 0: 1, 1, 2. Zeile 1: 1, 1, 3. Zeile 2: 2, 3, 1.",
+        "source": "Übung 06: Arrays"
+      },
+      {
+        "id": "java-06/column-sum",
+        "type": "tokens",
+        "level": 3,
+        "mono": true,
+        "prompt": "z läuft über alle Zeilen von m. Bau die Zeile für den Schleifenrumpf, die Spalte 2 aufsummiert.",
+        "tiles": ["summe =","summe +","m[z][2]",";","m[2][z]","m.length"],
+        "answers": [["summe =","summe +","m[z][2]",";"]],
+        "why": "Die erste Klammer ist die Zeile und läuft mit z mit, die zweite bleibt fest auf Spalte 2. Ohne summe + würde der alte Wert überschrieben.",
+        "source": "Übung 06: Arrays"
+      }
+    ]
+  }
+}

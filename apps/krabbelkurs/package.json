@@ -1,0 +1,27 @@
+{
+  "name": "krabbelkurs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Learning game for Becky: daily rounds, paths, bug jar, reminders. Installable, works offline.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check-content.mjs",
+    "test": "node --test 'test/**/*.test.mjs'",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --live",
+    "import": "node scripts/import-quizzes.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@upstash/qstash": "^2.13.0",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1"
+  }
+}

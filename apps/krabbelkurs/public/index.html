@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krabbelkurs</title>
+<meta name="description" content="Kleine Lernrunden für das Studium.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f6d73">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-180.png">
+<link rel="stylesheet" href="/src/styles/base.css">
+<link rel="stylesheet" href="/src/styles/desk.css">
+<link rel="stylesheet" href="/src/styles/path.css">
+<link rel="stylesheet" href="/src/styles/round.css">
+<link rel="stylesheet" href="/src/styles/tasks/text.css">
+<link rel="stylesheet" href="/src/styles/tasks/cards.css">
+<link rel="stylesheet" href="/src/styles/tasks/law.css">
+<link rel="stylesheet" href="/src/styles/tasks/math.css">
+<link rel="stylesheet" href="/src/styles/tasks/machine.css">
+<link rel="stylesheet" href="/src/styles/dialogs.css">
+<script type="module" src="/src/app/main.js"></script>
+</head>
+<body>
+<header class="hud" id="hud">
+  <span class="brand" id="brand">Krabbelkurs</span>
+  <button class="chip" id="back" aria-label="Zurück zum Schreibtisch" hidden>← <span class="hide-s">Schreibtisch</span></button>
+  <span class="grow"></span>
+  <button class="chip" id="streakchip" aria-label="Lampenserie erklären"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bulb" d="M12 2a7 7 0 0 0-4 12.700V17h8v-2.300A7 7 0 0 0 12 2Z"/><path fill="#14272c" d="M8.500 18.500h7v2h-7zM10 21.500h4V23h-4z"/></svg><span class="streak">0</span><span class="hide-s streakword">Tage</span></button>
+  <span class="chip" title="Krümel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#c98b4b" d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-4 4 4 0 0 1-5-6Z"/><g fill="#5a2f14"><circle cx="8" cy="10" r="1.700"/><circle cx="13" cy="14" r="1.700"/><circle cx="8.500" cy="16" r="1.400"/></g></svg><span id="crumbs">0</span><span class="hide-s">Krümel</span></span>
+  <button class="chip" id="sound" aria-pressed="false" aria-label="Ton"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#14272c" d="M3 9h5l6-5v16l-6-5H3z"/><path class="waves" d="M17 8q3 4 0 8M20 5q5 7 0 14" fill="none" stroke="#14272c" stroke-width="2.200" stroke-linecap="round"/><path class="mute" d="m17 9 5 6m0-6-5 6" stroke="#14272c" stroke-width="2.200" stroke-linecap="round"/></svg><span class="hide-s" id="soundtext">Ton aus</span></button>
+</header>
+
+<main class="screen" id="desk"><div class="top" id="top">
+  <section class="notecol">
+    <button class="lamp" id="lamp" aria-label="Lampenserie erklären">
+      <svg viewBox="0 0 150 120" aria-hidden="true"><ellipse class="glow" cx="84" cy="98" rx="56" ry="20" fill="#ffe58f"/><path d="M0 14h38l24 22" fill="none" stroke="#14272c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="14" r="9" fill="#ea4530"/><path d="M60 26q26-14 48 10l24 46q-48 26-94 4Z" fill="#ffd25a"/><path d="M38 86q46 22 94-4-10 18-48 18T38 86Z" fill="#fff3c4"/></svg>
+      <span><b><span class="streak">0</span> <span class="streakword">Tage</span></b><span id="lampstate"></span></span>
+    </button>
+    <div class="note">
+      <p id="date"></p>
+      <h1 id="headline"></h1>
+      <ul id="tasks"></ul>
+      <button class="btn" id="go">Loskrabbeln</button>
+      <button class="install" id="install" hidden></button>
+    </div>
+  </section>
+  <div id="things" style="display:contents"></div>
+  <button class="drawer" id="drawer"><i></i><span id="semester"></span> <span class="hide-s">und was noch kommt</span></button>
+  <div id="walker" role="button" tabindex="0" aria-label="Semi antippen"></div>
+</div></main>
+
+<main class="screen" id="world" hidden><div class="worldgrid"><aside class="side" id="side"></aside><div id="road"></div></div></main>
+
+<main class="screen" id="lesson" hidden>
+  <div class="trail"><button class="close" id="quit" aria-label="Runde beenden">×</button><div class="crumbs" id="crumbtrail" role="progressbar" aria-label="Fortschritt der Runde" aria-valuemin="0"><i id="eaten"></i><div class="mini" id="mini"></div><svg class="cookie" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#c98b4b"/><g fill="#5a2f14"><circle cx="14" cy="15" r="3.500"/><circle cx="28" cy="13" r="3"/><circle cx="30" cy="27" r="3.500"/><circle cx="17" cy="29" r="3"/></g></svg></div><span class="timer" id="timer" hidden></span></div>
+  <div class="stagebox" id="stage"><div class="card" id="card"></div></div>
+  <div class="foot" id="foot" aria-live="polite"><div id="footin"></div></div>
+</main>
+
+<main class="screen" id="finish" hidden></main>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<noscript><p style="padding:40px;color:#fff">Der Krabbelkurs braucht JavaScript.</p></noscript>
+</body>
+</html>

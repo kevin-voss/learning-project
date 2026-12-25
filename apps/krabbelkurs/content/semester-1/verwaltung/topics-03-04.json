@@ -1,0 +1,675 @@
+{
+  "topics": {
+    "verwaltung-03": [
+      {
+        "id": "verwaltung-03/guetermatrix-grundlage",
+        "type": "matrix",
+        "level": 1,
+        "prompt": "Sortiere die vier Beispiele in die Gütermatrix.",
+        "columns": [
+          "Rivalität",
+          "Keine Rivalität"
+        ],
+        "rows": [
+          "Ausschluss möglich",
+          "Ausschluss kaum möglich"
+        ],
+        "names": [
+          "Privates Gut",
+          "Klubgut",
+          "Allmendegut",
+          "Öffentliches Gut"
+        ],
+        "items": [
+          [
+            "Belegtes Brötchen",
+            0
+          ],
+          [
+            "Pay-TV",
+            1
+          ],
+          [
+            "Frei zugänglicher Fischbestand",
+            2
+          ],
+          [
+            "Straßenbeleuchtung",
+            3
+          ]
+        ],
+        "why": "Frag immer zweimal: Kann ich andere ausschließen? Und nimmt meine Nutzung anderen etwas weg? Beim Brötchen lautet die Antwort zweimal ja.",
+        "source": "Altklausur 2025, Aufgaben 8 und 13, Block 10; Training Verwaltungshandeln, Aufgabe 8"
+      },
+      {
+        "id": "verwaltung-03/zwei-pruefbegriffe",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Was bedeuten diese Begriffe? Verbinde.",
+        "pairs": [
+          [
+            "Ausschließbarkeit",
+            "andere fernhalten können"
+          ],
+          [
+            "Rivalität",
+            "nimmt anderen etwas weg"
+          ],
+          [
+            "Trittbrettfahrer",
+            "nutzt, ohne mitzuzahlen"
+          ]
+        ],
+        "why": "Ausschließbarkeit und Rivalität prüfst du immer getrennt. Trittbrettfahrer gibt es dort, wo man niemanden ausschließen kann.",
+        "source": "Altklausur 2025, Aufgabe 8; Lernübersicht, Güter"
+      },
+      {
+        "id": "verwaltung-03/oeffentliches-gut-rivalitaet",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Bei einem reinen öffentlichen Gut nimmt meine Nutzung anderen nichts weg.",
+        "truth": true,
+        "why": "Reine öffentliche Güter sind nicht rivalisierend, und der Ausschluss ist kaum möglich. Unter der Laterne sehen zehn Leute so gut wie einer.",
+        "source": "Training Verwaltungshandeln, Block 2"
+      },
+      {
+        "id": "verwaltung-03/pay-tv-keine-allmende",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Pay-TV ist ein Allmendegut, weil viele gleichzeitig zuschauen können.",
+        "truth": false,
+        "why": "Pay-TV ist ein Klubgut: Wer nicht zahlt, bleibt draußen, und Zuschauer stören sich kaum. Beim Allmendegut ist es genau umgekehrt.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 10"
+      },
+      {
+        "id": "verwaltung-03/ausschluss-moeglich",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Lassen sich andere von der Nutzung ausschließen?",
+        "bins": [
+          "Ausschluss möglich",
+          "Ausschluss kaum möglich"
+        ],
+        "items": [
+          [
+            "Fitnessstudio mit Chipkarte",
+            0
+          ],
+          [
+            "Schutz durch einen Deich",
+            1
+          ],
+          [
+            "Film im Kinosaal",
+            0
+          ],
+          [
+            "Licht der Straßenlaterne",
+            1
+          ],
+          [
+            "Streaming-Abo mit Passwort",
+            0
+          ],
+          [
+            "Fischbestand im offenen Meer ohne Fangregeln",
+            1
+          ]
+        ],
+        "why": "Entscheidend ist, ob eine Tür, eine Karte oder ein Passwort andere fernhalten kann. Der Deich schützt auch den Nachbarn, der nie dafür war.",
+        "source": "Altklausur 2025, Aufgabe 8; Lernübersicht, Güter"
+      },
+      {
+        "id": "verwaltung-03/guetermatrix-alltag",
+        "type": "matrix",
+        "level": 2,
+        "prompt": "Jetzt mit mehr Beispielen: Welches Gut ist was?",
+        "columns": [
+          "Rivalität",
+          "Keine Rivalität"
+        ],
+        "rows": [
+          "Ausschluss möglich",
+          "Ausschluss kaum möglich"
+        ],
+        "names": [
+          "Privates Gut",
+          "Klubgut",
+          "Allmendegut",
+          "Öffentliches Gut"
+        ],
+        "items": [
+          [
+            "Eigenes Fahrrad",
+            0
+          ],
+          [
+            "Dein Döner",
+            0
+          ],
+          [
+            "Fitnessstudio mit freien Geräten",
+            1
+          ],
+          [
+            "Streaming-Abo",
+            1
+          ],
+          [
+            "Verstopfte Autobahn ohne Maut",
+            2
+          ],
+          [
+            "Frei zugängliche Pilze im Wald",
+            2
+          ],
+          [
+            "Schutz durch einen Deich",
+            3
+          ],
+          [
+            "Landesverteidigung",
+            3
+          ]
+        ],
+        "why": "Verstopfte Autobahn und Pilze: Jeder darf hin, aber es reicht nicht für alle. Das macht sie zu Allmendegütern.",
+        "source": "Altklausur 2025, Aufgabe 8; Lernübersicht, Güter"
+      },
+      {
+        "id": "verwaltung-03/gesuchtes-gut",
+        "type": "input",
+        "level": 2,
+        "prompt": "Der Ausschluss ist möglich, die Rivalität bis zur Auslastungsgrenze gering. Wie heißt diese Güterart?",
+        "answer": "Klubgut",
+        "accept": [
+          "Klubgüter",
+          "Clubgut",
+          "Clubgüter",
+          "Klub-Gut",
+          "Club-Gut",
+          "ein Klubgut",
+          "Mautgut"
+        ],
+        "why": "Beim Klubgut kommt nur herein, wer dazugehört oder zahlt. Drinnen stört man sich kaum, bis es zu voll wird.",
+        "source": "Training Verwaltungshandeln, Aufgabe 35; Altklausur 2025, Aufgabe 13, Block 10"
+      },
+      {
+        "id": "verwaltung-03/ueberfischung",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Ein See ist für alle frei zugänglich, und bald ist er leer gefischt. Warum passiert das gerade bei Allmendegütern?",
+        "options": [
+          "Weil niemand Interesse an der Nutzung hat",
+          "Weil ein Eigentümer zu hohen Eintritt verlangt",
+          "Weil jeder Zugang hat und jeder Fang den anderen fehlt",
+          "Weil sich die Nutzer gegenseitig nichts wegnehmen"
+        ],
+        "correct": 2,
+        "notes": [
+          "Im Gegenteil, das Interesse ist zu groß.",
+          "Beim Allmendegut kann gerade niemand am Eingang kassieren.",
+          "Genau: kaum Ausschluss, aber Rivalität.",
+          "Das wäre fehlende Rivalität, also ein öffentliches Gut."
+        ],
+        "why": "Beim Allmendegut treffen freier Zugang und Rivalität zusammen. Jeder nimmt sich seinen Teil, am Ende ist für alle nichts mehr da.",
+        "source": "Altklausur 2025, Aufgabe 8; Training Verwaltungshandeln, Aufgabe 8"
+      },
+      {
+        "id": "verwaltung-03/allmende-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Ein Wort in dieser Definition ist falsch. Finde und ersetze es.",
+        "parts": [
+          "Beim ",
+          [
+            "Allmendegut",
+            "Privatgut",
+            "Klubgut"
+          ],
+          " ist der Ausschluss anderer ",
+          [
+            "kaum",
+            "leicht",
+            "gesetzlich"
+          ],
+          " möglich. Im Konsum besteht ",
+          [
+            "keine",
+            "deutliche",
+            "steuerliche"
+          ],
+          " Rivalität: Was einer entnimmt, ",
+          [
+            "fehlt",
+            "gehört",
+            "nützt"
+          ],
+          " den anderen."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "Kaum Ausschluss, aber Rivalität: Das ist das Allmendegut. Ohne Rivalität wäre es ein reines öffentliches Gut.",
+        "source": "Altklausur 2025, Aufgabe 8"
+      },
+      {
+        "id": "verwaltung-03/freibad-im-hochsommer",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Ist das Freibad an diesem Tag noch ein typisches Klubgut? Prüfe beide Merkmale.",
+        "case": "Das Freibad verkauft Tageskarten am Drehkreuz. Am heißesten Tag des Jahres liegen die Handtücher dreilagig. Wer jetzt ins Becken will, muss warten, bis jemand herauskommt.",
+        "criteria": [
+          "Andere können ausgeschlossen werden",
+          "Die Gäste nehmen sich gegenseitig kaum etwas weg"
+        ],
+        "answer": [
+          true,
+          false
+        ],
+        "stamps": [
+          "KLUBGUT",
+          "KEIN KLUBGUT"
+        ],
+        "why": "Das Drehkreuz macht den Ausschluss möglich. Aber die Auslastungsgrenze ist überschritten, also herrscht Rivalität. An einem Regentag sähe es anders aus.",
+        "source": "Training Verwaltungshandeln, Aufgabe 35; Lernübersicht, Güter"
+      },
+      {
+        "id": "verwaltung-03/strasse-im-berufsverkehr",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Eine Straße ohne Maut ist nachts leer und morgens verstopft. Was ändert sich zwischen Nacht und Morgen?",
+        "options": [
+          "Nur die Rivalität: Aus dem öffentlichen Gut wird ein Allmendegut",
+          "Nur die Ausschließbarkeit: Aus dem öffentlichen Gut wird ein Klubgut",
+          "Beides: Aus dem öffentlichen Gut wird ein privates Gut",
+          "Nichts: Eine Straße ist immer ein reines öffentliches Gut"
+        ],
+        "correct": 0,
+        "notes": [
+          "Genau. Im Stau nimmt jedes Auto den anderen Platz weg.",
+          "Der Ausschluss bleibt ohne Maut kaum möglich, Tag und Nacht.",
+          "Der Zugang bleibt frei, also ist es kein privates Gut.",
+          "Bei Überfüllung kommt Rivalität dazu."
+        ],
+        "why": "Der Zugang bleibt frei, aber im Berufsverkehr behindern sich die Nutzer. Stau auf der Straße ist das Lehrbuchbeispiel für ein Allmendegut.",
+        "source": "Altklausur 2025, Aufgabe 8"
+      },
+      {
+        "id": "verwaltung-03/problem-und-loesung",
+        "type": "match",
+        "level": 3,
+        "prompt": "Welche Lösung passt am besten zu welchem Problem?",
+        "pairs": [
+          [
+            "Frei zugänglicher See wird überfischt",
+            "Fangmengen begrenzen"
+          ],
+          [
+            "Niemand will freiwillig für den Deich zahlen",
+            "Aus Steuern finanzieren"
+          ],
+          [
+            "Innenstadtstraße ohne Maut ist ständig verstopft",
+            "Zufahrt kostenpflichtig machen"
+          ],
+          [
+            "Leere Plätze im Kurs, aber Nichtmitglieder wollen gratis hinein",
+            "Mitgliedskarte am Eingang prüfen"
+          ]
+        ],
+        "why": "Gegen Trittbrettfahrer hilft Pflichtfinanzierung, gegen Übernutzung eine Begrenzung oder ein Preis. Beim Klubgut reicht die Kontrolle an der Tür.",
+        "source": "Lernübersicht, Güter; Altklausur 2025, Aufgaben 8 und 13, Block 10"
+      },
+      {
+        "id": "verwaltung-03/mitbestimmen-durch-wahlen",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Klausurfrage zum Vorsprechen: Wie kann eine Bürgerin über den Umfang öffentlicher Güter mitbestimmen?",
+        "seconds": 45,
+        "points": [
+          "Mittelbar, vor allem durch Wahlen",
+          "Gewählte Vertretungen entscheiden über Haushalt und Leistungen",
+          "So wird festgelegt, welche öffentlichen Güter es in welchem Umfang gibt",
+          "Sie kauft das Gut nicht einzeln wie im Laden"
+        ],
+        "why": "Der Kern ist das Wort mittelbar: Bürger wählen die Gremien, und die Gremien entscheiden über das Angebot.",
+        "source": "Altklausur 2025, Aufgabe 9; Training Verwaltungshandeln, Aufgabe 9"
+      }
+    ],
+    "verwaltung-04": [
+      {
+        "id": "verwaltung-04/fall-baugenehmigung",
+        "type": "criteria",
+        "level": 1,
+        "prompt": "Ist das ein Verwaltungsakt? Prüfe die fünf Merkmale.",
+        "case": "Das Bauamt erteilt Herrn Schröder per Bescheid die Genehmigung für seinen Carport.",
+        "criteria": [
+          "Behörde",
+          "Hoheitliche Maßnahme im öffentlichen Recht",
+          "Regelung",
+          "Einzelfall",
+          "Außenwirkung"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "why": "Alle fünf Merkmale des § 35 Satz 1 VwVfG liegen vor. Die Genehmigung ist ein begünstigender Verwaltungsakt. Der Carport freut sich.",
+        "source": "§ 35 Satz 1 VwVfG; Training Verwaltungshandeln, Block 1"
+      },
+      {
+        "id": "verwaltung-04/immer-schriftlich",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Ein Verwaltungsakt muss nach dem VwVfG immer schriftlich ergehen.",
+        "truth": false,
+        "why": "§ 37 Abs. 2 VwVfG erlaubt schriftlich, elektronisch, mündlich oder in anderer Weise. Auch die Handzeichen einer Polizistin auf der Kreuzung zählen.",
+        "source": "§ 37 Abs. 2 Satz 1 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/wirksam-mit-bekanntgabe",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Ein Verwaltungsakt wird grundsätzlich mit der Bekanntgabe wirksam.",
+        "truth": true,
+        "why": "So steht es in § 43 Abs. 1 VwVfG. Solange der Bescheid nur in der Schublade liegt, wirkt er nicht.",
+        "source": "§ 43 Abs. 1 VwVfG; Altklausur 2025, Aufgabe 13, Block 8"
+      },
+      {
+        "id": "verwaltung-04/vier-paragrafen",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welcher Paragraf regelt was? Verbinde.",
+        "pairs": [
+          [
+            "§ 35 VwVfG",
+            "Begriff"
+          ],
+          [
+            "§ 37 VwVfG",
+            "Bestimmtheit und Form"
+          ],
+          [
+            "§ 39 VwVfG",
+            "Begründung"
+          ],
+          [
+            "§ 43 VwVfG",
+            "Wirksamkeit"
+          ]
+        ],
+        "why": "Erst die Frage, ob es ein Verwaltungsakt ist (§ 35), dann Form (§ 37), Begründung (§ 39) und Wirksamkeit (§ 43).",
+        "source": "§§ 35, 37, 39, 43 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/definition-markieren",
+        "type": "mark",
+        "level": 1,
+        "prompt": "Markiere fünf Schlüsselwörter: Art der Maßnahme, wer handelt, was sie bewirkt, wofür sie gilt und wohin sie wirkt.",
+        "law": "§ 35 Satz 1 VwVfG",
+        "text": "Verwaltungsakt ist jede Verfügung, Entscheidung oder andere {hoheitliche|Art der Maßnahme} Maßnahme, die eine {Behörde|Wer handelt} zur {Regelung|Was sie bewirkt} eines {Einzelfalls|Wofür} auf dem Gebiet des öffentlichen Rechts trifft und die auf unmittelbare Rechtswirkung nach {außen|Wohin} gerichtet ist.",
+        "why": "Hoheitlich, Behörde, Regelung, Einzelfall, außen: Damit hast du das Prüfschema schon im Wortlaut. Das öffentliche Recht gehört zur hoheitlichen Maßnahme dazu.",
+        "source": "§ 35 Satz 1 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/fall-interne-weisung",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Ist das ein Verwaltungsakt? Prüfe die fünf Merkmale.",
+        "case": "Die Leiterin des Ordnungsamts weist einen Beamten ihres Amts an, die Akten auf seinem Schreibtisch bis Freitag nach Datum zu sortieren.",
+        "criteria": [
+          "Behörde",
+          "Hoheitliche Maßnahme im öffentlichen Recht",
+          "Regelung",
+          "Einzelfall",
+          "Außenwirkung"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "why": "Die Weisung betrifft nur den inneren Dienstbetrieb. Ohne Außenwirkung gibt es keinen Verwaltungsakt, auch wenn der Beamte seufzt.",
+        "source": "§ 35 Satz 1 VwVfG; Training Verwaltungshandeln, Block 1"
+      },
+      {
+        "id": "verwaltung-04/fall-rechtsverordnung",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Ist das ein Verwaltungsakt? Prüfe die fünf Merkmale.",
+        "case": "Ein Landesministerium erlässt eine Rechtsverordnung: Wer im Land einen Hund ausführt, muss ihn künftig in jedem Naturschutzgebiet anleinen.",
+        "criteria": [
+          "Behörde",
+          "Hoheitliche Maßnahme im öffentlichen Recht",
+          "Regelung",
+          "Einzelfall",
+          "Außenwirkung"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "why": "Die Verordnung gilt für unbestimmt viele Fälle und Personen. Sie ist eine allgemeine Regel, kein Einzelfall, und damit kein Verwaltungsakt.",
+        "source": "§ 35 Satz 1 VwVfG; Altklausur 2025, Aufgabe 13, Block 5"
+      },
+      {
+        "id": "verwaltung-04/ruecknahme-oder-widerruf",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Die Behörde will den Bescheid beseitigen. Rücknahme oder Widerruf?",
+        "bins": [
+          "Rücknahme (§ 48)",
+          "Widerruf (§ 49)"
+        ],
+        "items": [
+          [
+            "Der Bescheid war von Anfang an rechtswidrig",
+            0
+          ],
+          [
+            "Die Erlaubnis ist rechtmäßig, eine Auflage wurde aber nicht erfüllt",
+            1
+          ],
+          [
+            "Das Amt hatte das Gesetz falsch angewendet",
+            0
+          ],
+          [
+            "Die Förderung war rechtmäßig, das Geld floss aber in den Urlaub",
+            1
+          ],
+          [
+            "Die Voraussetzungen fehlten, die Angaben waren erschwindelt",
+            0
+          ],
+          [
+            "Die rechtmäßige Genehmigung enthält einen Widerrufsvorbehalt",
+            1
+          ]
+        ],
+        "why": "Rechtswidrige Verwaltungsakte werden zurückgenommen, rechtmäßige widerrufen. Es zählt, ob der Bescheid bei Erlass in Ordnung war.",
+        "source": "§ 48 Abs. 1, § 49 Abs. 2 und 3 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/weg-zum-bescheid",
+        "type": "order",
+        "level": 2,
+        "prompt": "Eine Behörde will jemandem etwas verbieten. Bring die typischen Schritte in Reihenfolge.",
+        "items": [
+          "Verfahren beginnen",
+          "Sachverhalt ermitteln",
+          "Betroffene Person anhören",
+          "Entscheiden und Bescheid begründen",
+          "Bescheid bekannt geben"
+        ],
+        "why": "Die Anhörung (§ 28) kommt vor dem Erlass, sonst ist sie keine. Mit der Bekanntgabe (§ 41) wird der Bescheid wirksam. Die Paragrafen im VwVfG folgen derselben Reihenfolge: 22, 24, 28, 39, 41.",
+        "source": "§§ 22, 24, 28, 39, 41, 43 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/nichtigkeit-finden",
+        "type": "book",
+        "level": 2,
+        "prompt": "Ein schriftlicher Bescheid lässt nicht erkennen, welche Behörde ihn erlassen hat. Wo steht, was das bedeutet?",
+        "book": "vwvfg",
+        "answer": 44,
+        "why": "§ 44 Abs. 2 Nr. 1 VwVfG: Ein solcher Verwaltungsakt ist nichtig. § 37 Abs. 3 verlangt die Angabe, die Folge steht aber in § 44.",
+        "source": "§ 44 Abs. 2 Nr. 1 VwVfG; Altklausur 2025, Aufgabe 13, Block 4"
+      },
+      {
+        "id": "verwaltung-04/wirksamkeit-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "In diesem Satz aus § 43 VwVfG ist ein Wort falsch. Finde und ersetze es.",
+        "parts": [
+          "Ein Verwaltungsakt bleibt ",
+          [
+            "wirksam",
+            "geheim",
+            "kostenlos"
+          ],
+          ", solange und soweit er nicht ",
+          [
+            "zurückgenommen",
+            "abgeheftet",
+            "übersetzt"
+          ],
+          ", widerrufen, anderweitig ",
+          [
+            "begründet",
+            "aufgehoben",
+            "kopiert"
+          ],
+          " oder durch ",
+          [
+            "Zeitablauf",
+            "Urlaub",
+            "Umzug"
+          ],
+          " oder auf andere Weise erledigt ist."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "§ 43 Abs. 2 VwVfG: anderweitig aufgehoben. Eine Begründung beendet die Wirksamkeit nicht, sie gehört nach § 39 sogar dazu.",
+        "source": "§ 43 Abs. 2 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/fall-bombenfund",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Ist das ein Verwaltungsakt? Achte besonders auf den Einzelfall.",
+        "case": "Bei Bauarbeiten wird eine Fliegerbombe gefunden. Die Stadt ordnet an: Alle Personen, die sich am Sonntag im Umkreis von 500 Metern um die Fundstelle aufhalten, müssen das Gebiet bis 8 Uhr verlassen.",
+        "criteria": [
+          "Behörde",
+          "Hoheitliche Maßnahme im öffentlichen Recht",
+          "Regelung",
+          "Einzelfall",
+          "Außenwirkung"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "why": "Es ist eine Allgemeinverfügung: ein konkreter Anlass und ein nach allgemeinen Merkmalen bestimmbarer Personenkreis. § 35 Satz 2 VwVfG zählt sie ausdrücklich zu den Verwaltungsakten.",
+        "source": "§ 35 Satz 1 und 2 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/nichtig-oder-nur-fehlerhaft",
+        "type": "swipe",
+        "level": 3,
+        "prompt": "Führt der Fehler zur Nichtigkeit, oder reicht er allein dafür nicht aus?",
+        "bins": [
+          "Nichtig",
+          "Allein nicht nichtig"
+        ],
+        "items": [
+          [
+            "Der schriftliche Bescheid lässt die Behörde nicht erkennen",
+            0
+          ],
+          [
+            "Die Anhörung wurde vergessen",
+            1
+          ],
+          [
+            "Der Bescheid verlangt, eine Straftat zu begehen",
+            0
+          ],
+          [
+            "Die Begründung fehlt",
+            1
+          ],
+          [
+            "Der Bescheid verstößt gegen die guten Sitten",
+            0
+          ],
+          [
+            "Das örtlich falsche Amt hat ein Gewerbe untersagt",
+            1
+          ]
+        ],
+        "why": "§ 44 Abs. 2 VwVfG nennt die klaren Fälle der Nichtigkeit. Fehlende Anhörung oder Begründung lässt sich nach § 45 nachholen, falsche örtliche Zuständigkeit genügt nach § 44 Abs. 3 Nr. 1 allein nicht.",
+        "source": "§ 44 Abs. 2 Nr. 1, 5, 6, Abs. 3 Nr. 1, § 45 Abs. 1 VwVfG"
+      },
+      {
+        "id": "verwaltung-04/rechtswidrig-und-trotzdem",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Ein bekannt gegebener Bescheid ist rechtswidrig, aber nicht nichtig. Niemand unternimmt etwas. Was gilt?",
+        "options": [
+          "Er ist von selbst unwirksam",
+          "Er gilt nur, wenn der Empfänger zustimmt",
+          "Er wird nach einem Monat automatisch nichtig",
+          "Er ist und bleibt wirksam"
+        ],
+        "correct": 3,
+        "notes": [
+          "Unwirksam ist nach § 43 Abs. 3 nur der nichtige Verwaltungsakt.",
+          "Auf Zustimmung kommt es nicht an.",
+          "Nach Ablauf der Frist wird er unanfechtbar, nicht nichtig.",
+          "Genau, bis er aufgehoben wird oder sich erledigt."
+        ],
+        "why": "Rechtswidrig heißt nicht unwirksam. Wer nichts tut, muss sich an den Bescheid halten, bis er aufgehoben wird oder sich erledigt.",
+        "source": "§ 43 Abs. 2 und 3, § 44 VwVfG; § 70 VwGO"
+      },
+      {
+        "id": "verwaltung-04/bekanntgabe-per-post",
+        "type": "input",
+        "level": 3,
+        "prompt": "Eine Bundesbehörde schickt einen Bescheid im Inland per Post. Am wievielten Tag nach der Aufgabe gilt er nach § 41 Abs. 2 VwVfG des Bundes als bekannt gegeben?",
+        "answer": "4",
+        "accept": [
+          "vier",
+          "vierter",
+          "vierten",
+          "vierten Tag",
+          "am vierten",
+          "am vierten Tag",
+          "vierter Tag",
+          "4. Tag",
+          "am 4. Tag",
+          "am 4."
+        ],
+        "why": "Seit 2025 ist es im Bundesrecht der vierte Tag. Vorsicht in Hessen: § 41 Abs. 2 HVwVfG nennt weiterhin den dritten Tag. Schau also zuerst, welche Behörde handelt.",
+        "source": "§ 41 Abs. 2 Satz 1 VwVfG; § 41 Abs. 2 Satz 1 HVwVfG (Stand Dezember 2026)"
+      }
+    ]
+  }
+}

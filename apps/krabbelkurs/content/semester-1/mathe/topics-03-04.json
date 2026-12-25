@@ -1,0 +1,289 @@
+{
+  "topics": {
+    "mathe-03": [
+      {
+        "id": "mathe-03/beweisarten",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welche Idee steckt hinter welcher Beweisart?",
+        "pairs": [["Direkter Beweis", "A annehmen und daraus B herleiten"], ["Kontraposition", "¬B annehmen und daraus ¬A herleiten"], ["Widerspruch", "Gegenteil annehmen, bis etwas Unmögliches folgt"], ["Vollständige Induktion", "Anfang prüfen, dann von n auf n + 1 schließen"]],
+        "why": "Direkt und Kontraposition beweisen beide A ⇒ B, nur von verschiedenen Enden aus. Induktion passt zu „für alle natürlichen n“.",
+        "source": "Übung 06: Logik IV, Aufgaben 06_1 bis 06_3"
+      },
+      {
+        "id": "mathe-03/zahlen-als-formel",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "So wird aus Worten Algebra (k ist eine ganze Zahl). Verbinde.",
+        "pairs": [["n ist gerade", "n = 2k"], ["n ist ungerade", "n = 2k + 1"], ["5 teilt n", "n = 5k"], ["n mod 5 = 2", "n = 5k + 2"]],
+        "why": "„a teilt n“ heißt n = a · k. Bleibt ein Rest, kommt er einfach dazu. Mit diesen Formen beginnt fast jeder direkte Beweis.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_1"
+      },
+      {
+        "id": "mathe-03/beispiele-reichen-nicht",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "n² + n ist für n = 1, 2, 3 und 4 gerade. Damit ist bewiesen, dass es für alle natürlichen Zahlen gilt.",
+        "truth": false,
+        "why": "Vier Beispiele sind vier Beispiele. Für „alle n“ brauchst du ein Argument mit dem Buchstaben n, zum Beispiel Induktion.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_3"
+      },
+      {
+        "id": "mathe-03/gegenbeispiele-fangen",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "Behauptung: „Jede ungerade Zahl größer als 1 ist prim.“ Fang alle Gegenbeispiele.",
+        "items": ["3", "5", "9", "11", "13", "15", "17", "21", "25", "27"],
+        "targets": ["9", "15", "21", "25", "27"],
+        "why": "Ein Gegenbeispiel ist ungerade, größer als 1 und nicht prim: 9 = 3 · 3, 15 = 3 · 5, 21 = 3 · 7, 25 = 5 · 5, 27 = 3 · 9. Schon eines davon widerlegt die Behauptung.",
+        "source": "Übung 06: Logik IV (Beispiele und Beweis)"
+      },
+      {
+        "id": "mathe-03/immer-gerade",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "n ist eine beliebige ganze Zahl. Ist der Ausdruck immer gerade oder immer ungerade?",
+        "bins": ["immer gerade", "immer ungerade"],
+        "items": [["2n + 4", 0], ["2n + 1", 1], ["n + (n + 1)", 1], ["n² + n", 0], ["4n + 3", 1], ["6n", 0]],
+        "why": "Kannst du eine 2 ausklammern, ist es gerade: 2n + 4 = 2(n + 2). Bleibt dabei 1 übrig, ist es ungerade. Und n² + n = n(n + 1) enthält immer eine gerade Zahl.",
+        "source": "Übung 06: Logik IV, Aufgaben 06_2 und 06_3"
+      },
+      {
+        "id": "mathe-03/summe-ungerader-zahlen",
+        "type": "order",
+        "level": 2,
+        "prompt": "Direkter Beweis: Die Summe zweier ungerader Zahlen ist gerade. Sortiere die Schritte.",
+        "items": ["Seien m und n ungerade.", "Dann gibt es k, l ∈ ℤ mit m = 2k + 1 und n = 2l + 1.", "Addieren: m + n = 2k + 1 + 2l + 1 = 2k + 2l + 2.", "Ausklammern: m + n = 2 · (k + l + 1).", "k + l + 1 ist ganz, also ist m + n gerade."],
+        "why": "Voraussetzung, Definition einsetzen, rechnen, 2 ausklammern, Schluss. Wichtig sind zwei Buchstaben k und l, denn m und n müssen nicht gleich sein.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_2"
+      },
+      {
+        "id": "mathe-03/kontraposition-quadrat",
+        "type": "order",
+        "level": 2,
+        "prompt": "Zeige: Ist n² gerade, dann ist auch n gerade. Sortiere den Beweis per Kontraposition.",
+        "items": ["Wir zeigen stattdessen: Ist n ungerade, dann ist n² ungerade.", "Sei also n ungerade, n = 2k + 1 mit k ∈ ℤ.", "Quadrieren: n² = 4k² + 4k + 1.", "Ausklammern: n² = 2 · (2k² + 2k) + 1.", "Also ist n² ungerade, und die Behauptung ist bewiesen."],
+        "why": "Von n² auf n zu schließen ist unhandlich, andersherum ist es nur Quadrieren. Die Kontraposition ¬B ⇒ ¬A ist gleichwertig zu A ⇒ B.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_1; Übung 04: Logik II, Aufgabe 04_1"
+      },
+      {
+        "id": "mathe-03/vier-nachbarn-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Es geht um vier aufeinanderfolgende Zahlen. Genau eine Stelle ist falsch: Tausche sie aus.",
+        "parts": ["n + (n + 1) + (n + 2) + (n + 3)  =  ", ["4n + 6", "4n + 4", "3n + 6"], "  =  ", ["2 · (2n + 3)", "2 · (2n + 6)", "4 · (n + 2)"], ". Die Summe ist also für jedes n ∈ ℕ ", ["durch 4 teilbar", "gerade", "durch 3 teilbar"], "."],
+        "answer": [5, 1],
+        "why": "4n + 6 = 2 · (2n + 3) zeigt nur den Faktor 2. Durch 4 geht es nie, denn 2n + 3 ist ungerade. Probe mit n = 1: 1 + 2 + 3 + 4 = 10.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_2"
+      },
+      {
+        "id": "mathe-03/induktion-neuer-summand",
+        "type": "input",
+        "level": 2,
+        "prompt": "Du zeigst per Induktion 1 + 2 + … + n = n(n + 1)/2. Welcher Summand kommt im Schritt von n auf n + 1 links neu dazu?",
+        "answer": "n + 1",
+        "accept": ["n+1", "(n+1)", "(n + 1)", "+ (n + 1)", "+(n+1)", "+ n + 1", "+n+1", "1 + n", "1+n"],
+        "why": "Die Summe bis n + 1 ist die alte Summe plus der letzte Summand n + 1. Für die alte Summe darfst du die Induktionsannahme einsetzen.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_3"
+      },
+      {
+        "id": "mathe-03/kontraposition-in-worten",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Baue die Kontraposition von: „Wenn n² ungerade ist, dann ist n ungerade.“ (n ist eine ganze Zahl.)",
+        "tiles": ["Wenn", "n gerade ist,", "n ungerade ist,", "dann ist", "n² gerade.", "n² ungerade."],
+        "answers": [["Wenn", "n gerade ist,", "dann ist", "n² gerade."]],
+        "why": "Seiten tauschen und beide verneinen. Das Gegenteil von ungerade ist bei ganzen Zahlen gerade.",
+        "source": "Übung 04: Logik II, Aufgabe 04_1; Übung 06: Logik IV"
+      },
+      {
+        "id": "mathe-03/wurzel-zwei",
+        "type": "order",
+        "level": 3,
+        "prompt": "Widerspruchsbeweis: √2 ist kein Bruch. Sortiere die Schritte.",
+        "items": ["Annahme: √2 = p/q mit ganzen Zahlen p und q, vollständig gekürzt.", "Quadrieren und umstellen: p² = 2q². Also ist p² gerade und damit auch p.", "Setze p = 2k ein: 4k² = 2q², also q² = 2k².", "Damit ist q² gerade und deshalb auch q.", "p und q sind beide gerade, der Bruch war also doch nicht gekürzt.", "Widerspruch! Also ist √2 kein Bruch."],
+        "why": "Du nimmst das Gegenteil an und rechnest ehrlich weiter, bis es knallt. Der Knall ist hier: gekürzt und trotzdem beide durch 2 teilbar.",
+        "source": "Übung 06: Logik IV (Beweismethoden)"
+      },
+      {
+        "id": "mathe-03/induktion-teilbar-durch-vier",
+        "type": "order",
+        "level": 3,
+        "prompt": "Zeige per Induktion: 4 teilt 5ⁿ − 1 für alle n ∈ ℕ (mit 0). Sortiere den Beweis.",
+        "items": ["Anfang, n = 0: 5⁰ − 1 = 0, und 4 teilt 0.", "Annahme: Für ein festes n gilt 5ⁿ − 1 = 4t mit t ∈ ℤ, also 5ⁿ = 4t + 1.", "Schritt: 5ⁿ⁺¹ − 1 = 5 · 5ⁿ − 1 = 5 · (4t + 1) − 1.", "Ausrechnen und ausklammern: 20t + 4 = 4 · (5t + 1).", "Also teilt 4 auch 5ⁿ⁺¹ − 1.", "Nach vollständiger Induktion gilt die Aussage für alle n ∈ ℕ."],
+        "why": "Anfang, Annahme, Schritt, Schluss. Im Schritt spaltest du 5ⁿ⁺¹ in 5 · 5ⁿ auf, damit du die Annahme einsetzen kannst.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_3"
+      },
+      {
+        "id": "mathe-03/ungerade-summen-fehler",
+        "type": "fix",
+        "level": 3,
+        "prompt": "Induktion für 1 + 3 + 5 + … + (2n − 1) = n² mit n ≥ 1. Genau eine Stelle ist falsch.",
+        "parts": ["Anfang, n = 1: Beide Seiten sind ", ["1", "0", "2"], ". Annahme: Für ein festes n ist die Summe ", ["n²", "2n", "(n − 1)²"], ". Schritt: Neu dazu kommt ", ["2n − 1", "2n + 1", "2n + 2"], ". Neue Summe: ", ["(n + 1)²", "n² + 1", "(n + 2)²"], ". Fertig."],
+        "answer": [5, 1],
+        "why": "Setze n + 1 in 2n − 1 ein: 2(n + 1) − 1 = 2n + 1. Damit passt es auch: n² + 2n + 1 = (n + 1)².",
+        "source": "Übung 06: Logik IV, Aufgabe 06_3"
+      },
+      {
+        "id": "mathe-03/beweis-ohne-anfang",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Jemand „beweist“ etwas Verdächtiges. Prüfe den Beweis Punkt für Punkt.",
+        "case": "Behauptung: n² + n ist für alle n ∈ ℕ ungerade. Beweis: Sei n² + n für ein festes n ungerade. Dann ist (n + 1)² + (n + 1) = (n² + n) + 2(n + 1), also ungerade plus gerade, also ungerade. Fertig!",
+        "criteria": ["Der Induktionsanfang ist geprüft", "Die Annahme gilt nur für ein festes n", "Die Rechnung im Schritt stimmt"],
+        "answer": [false, true, true],
+        "stamps": ["BEWIESEN", "NICHT BEWIESEN"],
+        "why": "Der Schritt ist einwandfrei, aber der Anfang fehlt, und er klappt auch nicht: 0² + 0 = 0 ist gerade. Eine Leiter ohne erste Sprosse führt nirgendwohin.",
+        "source": "Übung 06: Logik IV, Aufgabe 06_3"
+      }
+    ],
+    "mathe-04": [
+      {
+        "id": "mathe-04/ganze-zahlen-dazwischen",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "Fang alle Elemente von { x ∈ ℤ | −2,5 < x < 3 }.",
+        "items": ["−4", "−3", "−2,5", "−2", "−1", "0", "0,5", "1", "2", "3"],
+        "targets": ["−2", "−1", "0", "1", "2"],
+        "why": "Nur ganze Zahlen, und die Grenzen zählen bei < nicht mit. Deshalb fällt die 3 raus, und −3 liegt schon links von −2,5.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_1"
+      },
+      {
+        "id": "mathe-04/differenz-ausmalen",
+        "type": "venn",
+        "level": 1,
+        "prompt": "Male A \\ B aus.",
+        "sets": 2,
+        "formula": "A \\ B",
+        "why": "A \\ B heißt: in A, aber nicht in B. Die Linse in der Mitte gehört auch zu B und bleibt deshalb weiß.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgaben 07_3 und 07_4"
+      },
+      {
+        "id": "mathe-04/operationen-paare",
+        "type": "match",
+        "level": 1,
+        "prompt": "A = {1, 2, 3, 4} und B = {3, 4, 5}. Was kommt heraus?",
+        "pairs": [["A ∪ B", "{1, 2, 3, 4, 5}"], ["A ∩ B", "{3, 4}"], ["A \\ B", "{1, 2}"], ["B \\ A", "{5}"]],
+        "why": "∪ sammelt alles ein, ∩ behält nur das Gemeinsame. Bei \\ startest du mit der linken Menge und streichst, was in der rechten liegt.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_3"
+      },
+      {
+        "id": "mathe-04/doppelte-elemente",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "{5, 2, 2} und {2, 5} sind dieselbe Menge.",
+        "truth": true,
+        "why": "In einer Menge zählt nur, was drin ist. Reihenfolge und Wiederholungen sind ihr egal.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_1"
+      },
+      {
+        "id": "mathe-04/natuerlich-oder-nicht",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Gehört die Zahl zu ℕ? Auf unseren Blättern ist die 0 dabei.",
+        "bins": ["in ℕ", "nicht in ℕ"],
+        "items": [["7", 0], ["−3", 1], ["0", 0], ["2,5", 1], ["10 : 2", 0], ["3 − 8", 1]],
+        "why": "ℕ = {0, 1, 2, …}. Es zählt der Wert, nicht die Schreibweise: 10 : 2 ist 5, also drin, und 3 − 8 ist −5, also draußen.",
+        "source": "Übung 07: Mengen und Relationen I, Vereinbarung und Aufgabe 07_1"
+      },
+      {
+        "id": "mathe-04/quadrate-zaehlen",
+        "type": "input",
+        "level": 2,
+        "prompt": "Wie viele Elemente hat { (n − 2)² | n ∈ ℕ, n ≤ 4 }? Die 0 gehört zu ℕ.",
+        "answer": "3",
+        "accept": ["drei", "3 Elemente"],
+        "why": "Für n = 0, 1, 2, 3, 4 kommt 4, 1, 0, 1, 4 heraus. Doppelte zählen nur einmal, also bleibt {0, 1, 4}.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_1"
+      },
+      {
+        "id": "mathe-04/schnitt-ohne-c",
+        "type": "venn",
+        "level": 2,
+        "prompt": "Male (A ∩ B) \\ C aus.",
+        "sets": 3,
+        "formula": "(A ∩ B) \\ C",
+        "why": "Erst die Klammer: die Linse von A und B. Davon nimmst du die Mitte weg, denn die gehört auch zu C.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_2"
+      },
+      {
+        "id": "mathe-04/prim-und-ungerade",
+        "type": "matrix",
+        "level": 2,
+        "prompt": "Sortiere die Zahlen in die vier Felder.",
+        "columns": ["prim", "nicht prim"],
+        "rows": ["ungerade", "gerade"],
+        "names": ["prim und ungerade", "ungerade, nicht prim", "prim und gerade", "gerade, nicht prim"],
+        "items": [["7", 0], ["9", 1], ["2", 2], ["8", 3], ["1", 1], ["13", 0], ["15", 1]],
+        "why": "Eine Primzahl hat genau zwei Teiler, deshalb ist 1 nicht prim. Die 2 sitzt ganz allein in ihrem Feld: Sie ist die einzige gerade Primzahl.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_2"
+      },
+      {
+        "id": "mathe-04/a-oder-c-nicht-b",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Baue die Menge aller Elemente, die in A oder C liegen, aber auf keinen Fall in B. Setze Klammern.",
+        "tiles": ["A", "B", "C", "∪", "∩", "\\", "(", ")"],
+        "answers": [["(", "A", "∪", "C", ")", "\\", "B"], ["(", "C", "∪", "A", ")", "\\", "B"]],
+        "why": "Erst einsammeln, dann B wegnehmen: (A ∪ C) \\ B. Ohne die Klammer um A ∪ C würdest du B vielleicht nur bei C abziehen.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_3"
+      },
+      {
+        "id": "mathe-04/vereinigung-dann-schnitt",
+        "type": "choice",
+        "level": 2,
+        "prompt": "A = {1, 4, 9}, B = {2, 4, 6, 8} und C = {6, 7, 9}. Welche Menge ist (A ∪ C) ∩ B?",
+        "options": ["{4}", "{2, 8}", "{1, 7, 9}", "{4, 6}"],
+        "correct": 3,
+        "notes": ["Das ist nur A ∩ B. Die 6 kommt über C dazu.", "Das ist B ohne A ∪ C.", "Das ist (A ∪ C) \\ B.", "4 kommt aus A, 6 aus C, und beide liegen in B."],
+        "why": "Erst die Klammer: A ∪ C = {1, 4, 6, 7, 9}. Davon liegen nur 4 und 6 auch in B.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_3; Übungsklausur, Aufgabe 4"
+      },
+      {
+        "id": "mathe-04/zwei-teile-ausmalen",
+        "type": "venn",
+        "level": 3,
+        "prompt": "Male (A \\ B) ∪ (B ∩ C) aus.",
+        "sets": 3,
+        "formula": "(A \\ B) ∪ (B ∩ C)",
+        "why": "Zerlege in zwei Bilder: A ohne B und dazu die Linse von B und C. Die Mitte gehört dazu, denn sie liegt in B ∩ C.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgaben 07_2 und 07_3"
+      },
+      {
+        "id": "mathe-04/passende-menge-d",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Gesucht ist eine Menge D mit D ⊆ C und D ∩ A = ∅. Prüfe den Vorschlag.",
+        "case": "A = {2, 4, 6, 8}, C = {1, 2, 3, 4, 5}. Vorschlag: D = {1, 4, 5}.",
+        "criteria": ["Jedes Element von D liegt in C", "Kein Element von D liegt in A"],
+        "answer": [true, false],
+        "stamps": ["PASST", "PASST NICHT"],
+        "why": "1, 4 und 5 liegen alle in C, aber die 4 liegt auch in A. Erlaubt sind nur Teilmengen von C \\ A = {1, 3, 5}.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_3; Übungsklausur, Aufgabe 9"
+      },
+      {
+        "id": "mathe-04/drei-mengen-zaehlen",
+        "type": "input",
+        "level": 3,
+        "prompt": "A ist die Menge der positiven Teiler von 12, B = {3, 6, 9, 12}, und C ist die Menge der Primzahlen bis 12. Wie viele Elemente hat (A ∩ B) \\ C?",
+        "answer": "2",
+        "accept": ["zwei", "2 Elemente"],
+        "why": "A = {1, 2, 3, 4, 6, 12}, also A ∩ B = {3, 6, 12}. Die 3 ist prim und fliegt raus, es bleibt {6, 12}.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgaben 07_1 und 07_2"
+      },
+      {
+        "id": "mathe-04/echte-teilmenge",
+        "type": "choice",
+        "level": 3,
+        "prompt": "A ist eine echte Teilmenge von B. Was gilt dann immer?",
+        "options": ["A ∩ B = B", "A \\ B = ∅ und B \\ A ≠ ∅", "A ∪ B = A", "A \\ B ≠ ∅ und B \\ A = ∅"],
+        "correct": 1,
+        "notes": ["Der Schnitt ist die kleinere Menge A.", "Ganz A liegt in B, und B hat noch etwas übrig.", "Die Vereinigung ist die größere Menge B.", "Das wäre der umgekehrte Fall: B echte Teilmenge von A."],
+        "why": "Jedes Element von A liegt in B, also bleibt bei A \\ B nichts übrig. „Echt“ heißt, dass B mindestens ein Element mehr hat, also B \\ A ≠ ∅.",
+        "source": "Übung 07: Mengen und Relationen I, Aufgabe 07_4"
+      }
+    ]
+  }
+}

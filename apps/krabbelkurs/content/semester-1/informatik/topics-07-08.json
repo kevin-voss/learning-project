@@ -1,0 +1,652 @@
+{
+  "topics": {
+    "informatik-07": [
+      {
+        "id": "informatik-07/stack-oder-queue",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Stapel oder Warteschlange?",
+        "bins": [
+          "Stack",
+          "Queue"
+        ],
+        "items": [
+          [
+            "Last In, First Out",
+            0
+          ],
+          [
+            "First In, First Out",
+            1
+          ],
+          [
+            "Tellerstapel",
+            0
+          ],
+          [
+            "Schlange beim Bäcker",
+            1
+          ],
+          [
+            "push und pop",
+            0
+          ],
+          [
+            "Das älteste Element geht zuerst",
+            1
+          ]
+        ],
+        "why": "Beim Stack arbeitest du nur oben: Was zuletzt kam, geht zuerst. Bei der Queue gilt Anstellen, Vordrängeln ist nicht vorgesehen.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/listen-woerter",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verkettete Liste: Was bedeutet welches Wort?",
+        "pairs": [
+          [
+            "first",
+            "Anfang der Liste"
+          ],
+          [
+            "next",
+            "Verweis auf den Nachfolger"
+          ],
+          [
+            "value",
+            "gespeicherter Wert"
+          ],
+          [
+            "null",
+            "hier endet die Liste"
+          ]
+        ],
+        "why": "Jeder Knoten hat einen Wert (value) und zeigt mit next auf den nächsten. first ist der Einstieg, null heißt: Danach kommt nichts mehr.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/vier-operationen",
+        "type": "matrix",
+        "level": 1,
+        "prompt": "Ordne jede Beschreibung der passenden Operation zu.",
+        "columns": [
+          "Stack",
+          "Queue"
+        ],
+        "rows": [
+          "einfügen",
+          "entnehmen"
+        ],
+        "names": [
+          "push",
+          "put",
+          "pop",
+          "get"
+        ],
+        "items": [
+          [
+            "legt oben auf den Stapel",
+            0
+          ],
+          [
+            "stellt hinten an",
+            1
+          ],
+          [
+            "nimmt das neueste Element",
+            2
+          ],
+          [
+            "nimmt das älteste Element",
+            3
+          ]
+        ],
+        "why": "push und pop arbeiten beide oben am Stack. put stellt hinten an die Queue an, get bedient vorne.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/erstes-pop",
+        "type": "input",
+        "level": 1,
+        "prompt": "Der Stack ist am Anfang leer. Welche Zahl liefert pop()?",
+        "answer": "2",
+        "code": "push(4)\npush(9)\npush(2)\npop()",
+        "why": "Von unten nach oben liegen 4, 9, 2 auf dem Stack. pop() nimmt immer die oberste Zahl, also die zuletzt abgelegte 2.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/queue-erstes-get",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "Eine leere Queue bekommt put(5), put(1), put(8). Das erste get() liefert 8.",
+        "why": "Eine Queue bedient die Zahl zuerst, die am längsten wartet. Das ist die 5. Die 8 käme nur bei einem Stack zuerst dran.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/wohin-mit-push",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Ein Stack ist als verkettete Liste gebaut, first zeigt auf das oberste Element. Wo hängt push(v) den neuen Knoten ein?",
+        "correct": 0,
+        "options": [
+          "Am Anfang: first zeigt danach auf ihn.",
+          "Am Ende, hinter dem letzten Knoten.",
+          "So, dass die Werte sortiert bleiben.",
+          "In der Mitte der Liste."
+        ],
+        "notes": [
+          "Richtig: Oben im Stack ist vorne in der Liste.",
+          "Dann müsste pop() jedes Mal die ganze Liste ablaufen.",
+          "Ein Stack sortiert nichts.",
+          "push und pop arbeiten immer nur oben, also bei first."
+        ],
+        "why": "Oben im Stack ist der Anfang der Liste. Der neue Knoten zeigt mit next auf den alten ersten Knoten, und first zeigt auf den neuen.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/liste-nach-push-und-pop",
+        "type": "order",
+        "level": 2,
+        "prompt": "Leerer Stack als verkettete Liste: push(6), push(2), push(8), pop(), push(5), push(1). Ordne die Knoten ab first.",
+        "items": [
+          "1",
+          "5",
+          "2",
+          "6"
+        ],
+        "extra": [
+          "8"
+        ],
+        "why": "push hängt vorne an, pop nimmt vorne weg. Die 8 ist mit pop() wieder verschwunden. Übrig bleibt first → 1 → 5 → 2 → 6 → null.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/pop-folge",
+        "type": "input",
+        "level": 2,
+        "prompt": "Der Stack ist am Anfang leer. Welche drei Zahlen liefern die pop()-Aufrufe der Reihe nach?",
+        "answer": "7 1 5",
+        "accept": [
+          "7, 1, 5",
+          "7,1,5",
+          "7 → 1 → 5",
+          "7→1→5",
+          "7 -> 1 -> 5",
+          "7->1->5",
+          "7 - 1 - 5",
+          "7; 1; 5",
+          "7 und 1 und 5",
+          "[7, 1, 5]",
+          "[7,1,5]",
+          "[7 1 5]",
+          "715"
+        ],
+        "code": "push(3)\npush(7)\npop()\npush(5)\npush(1)\npop()\npop()",
+        "why": "Das erste pop() holt die 7. Dann liegen 3, 5, 1 da, also kommen 1 und danach 5. Die 3 bleibt ganz unten liegen.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/liste-aufsummieren",
+        "type": "trace",
+        "level": 2,
+        "prompt": "Die Liste ist first → 5 → 8 → 3 → 9 → null. Welchen Wert hat s nach jedem Durchlauf?",
+        "listing": [
+          "var x = L.first;",
+          "var s = 0;",
+          "while (x !== null) {",
+          "  s = s + x.value;",
+          "  x = x.next;",
+          "}"
+        ],
+        "line": 3,
+        "variable": "s",
+        "first": "0",
+        "steps": [
+          "1. Knoten",
+          "2. Knoten",
+          "3. Knoten",
+          "4. Knoten"
+        ],
+        "answer": [
+          "5",
+          "13",
+          "16",
+          "25"
+        ],
+        "why": "x wandert mit x = x.next von Knoten zu Knoten, s sammelt die Werte: 5, 5 + 8 = 13, 13 + 3 = 16, 16 + 9 = 25. Bei null ist Schluss.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/queue-was-bleibt",
+        "type": "input",
+        "level": 2,
+        "prompt": "Die Queue ist am Anfang leer. Welche Zahlen bleiben übrig, von vorne nach hinten?",
+        "answer": "4 9",
+        "accept": [
+          "4, 9",
+          "4,9",
+          "4 → 9",
+          "4→9",
+          "4 -> 9",
+          "4->9",
+          "4 - 9",
+          "4; 9",
+          "4 und 9",
+          "[4, 9]",
+          "[4,9]",
+          "[4 9]",
+          "49"
+        ],
+        "code": "put(2)\nput(6)\nput(4)\nget()\nput(9)\nget()",
+        "why": "Die beiden get() holen die ältesten Zahlen, zuerst 2, dann 6. Übrig sind 4 und dahinter die später angestellte 9.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/push-code-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "push soll einen neuen Knoten k vorne in die Liste L einhängen. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          "function push(L, v) {",
+          [
+            "  var k = { value: v, next: null };",
+            "  var k = { value: null, next: v };",
+            "  var k = L.first;"
+          ],
+          [
+            "  k.next = L.first;",
+            "  k.next = k;",
+            "  k.next = L.first.next;"
+          ],
+          [
+            "  L.first = k.next;",
+            "  L.first = k;",
+            "  L.first = v;"
+          ],
+          "}"
+        ],
+        "answer": [
+          3,
+          1
+        ],
+        "why": "k.next ist der alte erste Knoten. L.first = k.next ändert also gar nichts, und der neue Knoten geht verloren. Richtig ist L.first = k.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/remove-anwenden",
+        "type": "input",
+        "level": 3,
+        "prompt": "Du rufst remove(L, 6) auf. Welche Werte hat die Liste danach, ab first?",
+        "answer": "6 3 8 6",
+        "accept": [
+          "6, 3, 8, 6",
+          "6,3,8,6",
+          "6 → 3 → 8 → 6",
+          "6→3→8→6",
+          "6 -> 3 -> 8 -> 6",
+          "6->3->8->6",
+          "6 - 3 - 8 - 6",
+          "6; 3; 8; 6",
+          "6 und 3 und 8 und 6",
+          "[6, 3, 8, 6]",
+          "[6,3,8,6]",
+          "[6 3 8 6]",
+          "6386",
+          "first → 6 → 3 → 8 → 6 → null",
+          "6 → 3 → 8 → 6 → null"
+        ],
+        "code": "function remove(L, v) {\n  var x = L.first;\n  while (x.next !== null && x.next.value !== v) {\n    x = x.next;\n  }\n  if (x.next !== null) {\n    x.next = x.next.next;\n  }\n}\n\nL: first → 6 → 3 → 6 → 8 → 6 → null",
+        "why": "Verglichen wird immer x.next, der allererste Knoten also nie. Der erste Treffer ist die 6 hinter der 3. Nur sie wird übersprungen, denn danach ist die Funktion fertig.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/remove-am-anfang",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Was passiert bei remove(L, 5)?",
+        "correct": 3,
+        "code": "function remove(L, v) {\n  var x = L.first;\n  while (x.next !== null && x.next.value !== v) {\n    x = x.next;\n  }\n  if (x.next !== null) {\n    x.next = x.next.next;\n  }\n}\n\nL: first → 5 → 1 → 9 → null",
+        "options": [
+          "Die 5 wird entfernt, first zeigt auf die 1.",
+          "Die 1 wird entfernt.",
+          "Alle Knoten werden entfernt.",
+          "Die Liste bleibt unverändert."
+        ],
+        "notes": [
+          "Dafür müsste die Funktion L.first ändern. Das tut sie nirgends.",
+          "Entfernt wird nur ein Knoten mit dem gesuchten Wert.",
+          "Es wird höchstens ein Knoten entfernt.",
+          "Richtig: Die 5 steht nur im ersten Knoten, und der wird nie geprüft."
+        ],
+        "why": "x startet auf der 5, geprüft wird aber nur x.next.value, also 1 und 9. Kein Treffer, x.next wird null, und das if macht nichts.",
+        "source": "Übung 07: Listen"
+      },
+      {
+        "id": "informatik-07/remove-code-ordnen",
+        "type": "order",
+        "level": 3,
+        "prompt": "Setz den Rumpf von remove(L, v) zusammen: Der erste Knoten mit Wert v hinter dem Listenanfang soll übersprungen werden.",
+        "mono": true,
+        "indent": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "items": [
+          "var x = L.first;",
+          "while (x.next !== null && x.next.value !== v)",
+          "x = x.next;",
+          "if (x.next !== null)",
+          "x.next = x.next.next;"
+        ],
+        "extra": [
+          "x.next = null;"
+        ],
+        "why": "Vorne starten, dann laufen, solange der Nachfolger nicht passt. Gibt es danach noch einen Nachfolger, ist es der gesuchte. Dann zeigt x.next einfach an ihm vorbei.",
+        "source": "Übung 07: Listen"
+      }
+    ],
+    "informatik-08": [
+      {
+        "id": "informatik-08/zwei-einfuegen",
+        "type": "tree",
+        "level": 1,
+        "prompt": "Füge 6 und dann 10 in den Suchbaum ein.",
+        "start": [
+          8,
+          4,
+          12
+        ],
+        "insert": [
+          6,
+          10
+        ],
+        "why": "6 ist kleiner als 8, also links, und größer als 4, also rechts darunter. 10 ist größer als 8, also rechts, und kleiner als 12, also links.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/binaere-suche-unsortiert",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "Die binäre Suche funktioniert zuverlässig auch in einer unsortierten Liste.",
+        "why": "Nach jedem Vergleich wirfst du eine Hälfte weg. Das darfst du nur, wenn links alles kleiner und rechts alles größer ist. Sonst liegt die Zahl vielleicht genau im Papierkorb.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/sequentiell-zaehlen",
+        "type": "input",
+        "level": 1,
+        "prompt": "Du suchst 14 sequentiell von links. Wie viele Vergleiche brauchst du, den Treffer mitgezählt?",
+        "answer": "5",
+        "accept": [
+          "fünf",
+          "5 Vergleiche"
+        ],
+        "code": "2, 5, 6, 11, 14, 17, 20",
+        "why": "Sequentiell heißt: eine Zahl nach der anderen. Du vergleichst 2, 5, 6, 11 und 14 mit der gesuchten Zahl, das sind fünf Vergleiche.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/drei-traversierungen",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "In welcher Reihenfolge wird besucht?",
+        "pairs": [
+          [
+            "Preorder",
+            "Wurzel, links, rechts"
+          ],
+          [
+            "Inorder",
+            "links, Wurzel, rechts"
+          ],
+          [
+            "Postorder",
+            "links, rechts, Wurzel"
+          ]
+        ],
+        "why": "Der Name sagt, wann die Wurzel dran ist: pre heißt vorher, in heißt dazwischen, post heißt danach. Links kommt immer vor rechts.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/inorder-ergebnis",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Du gibst einen binären Suchbaum in Inorder-Reihenfolge aus. Was bekommst du immer?",
+        "correct": 2,
+        "options": [
+          "Die Wurzel zuerst",
+          "Die Zahlen in der Reihenfolge, in der sie eingefügt wurden",
+          "Die Zahlen aufsteigend sortiert",
+          "Zuerst alle Blätter"
+        ],
+        "notes": [
+          "Das ist Preorder.",
+          "Die Einfügereihenfolge kann man dem Baum nicht immer ansehen.",
+          "Richtig: erst alles Kleinere, dann die Wurzel, dann alles Größere.",
+          "So arbeitet keine der drei Traversierungen."
+        ],
+        "why": "Links stehen die kleineren, rechts die größeren Zahlen. Links, Wurzel, rechts ergibt deshalb aufsteigende Reihenfolge. Das ist auch eine gute Probe für deinen Baum.",
+        "source": "Übung 08: Suchen; Übungsklausur WiSe 2026/27, Aufgabe 11"
+      },
+      {
+        "id": "informatik-08/zeiger-im-array",
+        "type": "match",
+        "level": 1,
+        "prompt": "Stack und Queue als Array: Worauf zeigt welcher Zeiger?",
+        "pairs": [
+          [
+            "pos",
+            "nächstes freies Feld im Stack"
+          ],
+          [
+            "pos − 1",
+            "oberstes Element im Stack"
+          ],
+          [
+            "s",
+            "vorderstes Element der Queue"
+          ],
+          [
+            "e",
+            "nächstes freies Feld der Queue"
+          ]
+        ],
+        "why": "pos und e zeigen auf den Platz, an den das nächste Element kommt. Darum liegt das oberste Stack-Element bei pos − 1. s zeigt auf das Element, das als Nächstes dran ist.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/baum-ab-neun",
+        "type": "tree",
+        "level": 2,
+        "prompt": "Füge 5, 14, 7, 2 und 11 der Reihe nach in den Suchbaum ein.",
+        "start": [
+          9
+        ],
+        "insert": [
+          5,
+          14,
+          7,
+          2,
+          11
+        ],
+        "why": "Starte jedes Mal bei der Wurzel: kleiner nach links, größer nach rechts, bis ein Platz frei ist. 7 landet rechts unter 5, 2 links unter 5 und 11 links unter 14.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/preorder-ordnen",
+        "type": "order",
+        "level": 2,
+        "prompt": "In welcher Reihenfolge gibt Preorder diesen Baum aus?",
+        "code": "        14\n       /  \\\n      8    21\n     / \\   /\n    5  10 17",
+        "items": [
+          "14",
+          "8",
+          "5",
+          "10",
+          "21",
+          "17"
+        ],
+        "why": "Preorder: erst die Wurzel, dann der ganze linke Teilbaum, dann der rechte. Also 14, dann 8 mit 5 und 10, zuletzt 21 mit 17.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/binaere-suche-mitte",
+        "type": "trace",
+        "level": 2,
+        "prompt": "Du suchst x = 37. Welchen Index hat m in jedem Durchlauf?",
+        "code": "Index: 0 1 2  3  4  5  6  7  8  9 10 11 12 13 14\nA:     2 5 7 11 13 18 21 24 30 33 37 41 46 50 58",
+        "listing": [
+          "u = 0, o = 14",
+          "solange u <= o:",
+          "    m = (u + o) / 2, abgerundet",
+          "    wenn A[m] = x: fertig",
+          "    wenn A[m] < x: u = m + 1",
+          "    wenn A[m] > x: o = m − 1"
+        ],
+        "line": 2,
+        "variable": "m",
+        "first": "–",
+        "steps": [
+          "1. Durchlauf",
+          "2. Durchlauf",
+          "3. Durchlauf",
+          "4. Durchlauf"
+        ],
+        "answer": [
+          "7",
+          "11",
+          "9",
+          "10"
+        ],
+        "why": "A[7] = 24 ist zu klein, also u = 8. A[11] = 41 ist zu groß, also o = 10. A[9] = 33 ist zu klein, also u = 10. A[10] = 37 passt.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/zwischen-zwoelf-und-zwanzig",
+        "type": "hunt",
+        "level": 2,
+        "prompt": "Die Wurzel ist 20, ihr linkes Kind ist 12. Fang alle Zahlen, die im rechten Teilbaum von 12 landen.",
+        "items": [
+          "14",
+          "8",
+          "17",
+          "21",
+          "13",
+          "3",
+          "19",
+          "25",
+          "11",
+          "30"
+        ],
+        "targets": [
+          "14",
+          "17",
+          "13",
+          "19"
+        ],
+        "why": "Die Zahl muss an der 20 nach links (kleiner als 20) und an der 12 nach rechts (größer als 12). Das schaffen nur die Zahlen dazwischen.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/baum-klausur",
+        "type": "tree",
+        "level": 3,
+        "prompt": "Füge 17, 25, 3 und 13 der Reihe nach in den Suchbaum ein.",
+        "start": [
+          20,
+          12,
+          30,
+          7,
+          15
+        ],
+        "insert": [
+          17,
+          25,
+          3,
+          13
+        ],
+        "why": "17 geht 20, 12, 15 und dann rechts. 25 geht 20, 30 und links. 3 landet links unter 7, 13 links unter 15. Probe: Inorder muss aufsteigend sein.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/preorder-aus-folge",
+        "type": "input",
+        "level": 3,
+        "prompt": "Du fügst 10, 4, 15, 6, 2, 12, 5 in einen leeren Suchbaum ein. Wie lautet die Preorder-Ausgabe?",
+        "answer": "10 4 2 6 5 15 12",
+        "accept": [
+          "10, 4, 2, 6, 5, 15, 12",
+          "10,4,2,6,5,15,12",
+          "10 → 4 → 2 → 6 → 5 → 15 → 12",
+          "10→4→2→6→5→15→12",
+          "10 -> 4 -> 2 -> 6 -> 5 -> 15 -> 12",
+          "10->4->2->6->5->15->12",
+          "10 - 4 - 2 - 6 - 5 - 15 - 12",
+          "10; 4; 2; 6; 5; 15; 12",
+          "10 und 4 und 2 und 6 und 5 und 15 und 12",
+          "[10, 4, 2, 6, 5, 15, 12]",
+          "[10,4,2,6,5,15,12]",
+          "[10 4 2 6 5 15 12]"
+        ],
+        "hint": "Zeichne den Baum zuerst auf Papier. Trenne die Zahlen mit Leerzeichen.",
+        "why": "Links von 10 hängt 4 mit den Kindern 2 und 6, und 5 hängt links unter 6. Rechts hängt 15 mit linkem Kind 12. Wurzel zuerst: 10, 4, 2, 6, 5, 15, 12.",
+        "source": "Übung 08: Suchen"
+      },
+      {
+        "id": "informatik-08/array-stack-zustand",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Ein Array-Stack der Länge 5 ist leer, pos = 0 zeigt auf das nächste freie Feld. Wie sieht er danach aus?",
+        "correct": 0,
+        "mono": true,
+        "code": "push(34)\npush(12)\npush(56)\npop()\npop()\npush(9)\npush(71)",
+        "options": [
+          "[34, 9, 71, –, –], pos = 3",
+          "[34, 9, 71, –, –], pos = 2",
+          "[34, 12, 9, 71, –], pos = 4",
+          "[71, 9, 34, –, –], pos = 0"
+        ],
+        "notes": [
+          "Richtig: drei Elemente, also ist Feld 3 das nächste freie.",
+          "pos zeigt nicht auf das oberste Element, sondern auf das Feld danach.",
+          "Zwei pop() nehmen zwei Elemente weg: erst 56, dann 12.",
+          "Der Stack wächst von Index 0 an, und pos wandert mit."
+        ],
+        "why": "Nach drei push ist pos = 3, nach zwei pop ist pos = 1. push(9) überschreibt Feld 1, push(71) überschreibt Feld 2. Danach ist pos = 3.",
+        "source": "Übung 08: Suchen; Übungsklausur WiSe 2026/27, Aufgabe 8"
+      },
+      {
+        "id": "informatik-08/ring-queue-zeiger",
+        "type": "input",
+        "level": 3,
+        "prompt": "Eine Ring-Queue im Array der Länge 4 startet leer mit s = 0 und e = 0. Welche Werte haben s und e am Ende?",
+        "answer": "3 1",
+        "accept": [
+          "3, 1",
+          "3,1",
+          "3 und 1",
+          "s = 3, e = 1",
+          "s = 3 e = 1",
+          "s=3, e=1",
+          "s=3 e=1",
+          "s=3,e=1",
+          "s = 3 und e = 1",
+          "3; 1"
+        ],
+        "code": "put(6)\nput(3)\nput(9)\nget()\nget()\nput(1)\nput(7)\nget()",
+        "hint": "put schreibt bei e, get liest bei s. Danach rückt der Zeiger um 1 weiter, nach 3 kommt wieder 0.",
+        "why": "Fünfmal put: e läuft 1, 2, 3, 0, 1. Dreimal get: s läuft 1, 2, 3. In der Queue stehen noch 1 (Feld 3) und 7 (Feld 0).",
+        "source": "Übung 08: Suchen"
+      }
+    ]
+  }
+}

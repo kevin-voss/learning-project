@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krabbelkurs Mock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lilita+One&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Krabbelkurs, Klick-Mock. Beispieldaten, nichts wird gespeichert.
+   Layoutidee: ein Schreibtisch von oben. Jedes Fach ist ein Gegenstand,
+   jeder Lernweg liegt auf dem Material dieses Gegenstands. */
+:root {
+  color-scheme: light;
+  --desk: #0f6d73;
+  --desk-deep: #084850;
+  --lamp: #ffd25a;
+  --paper: #f8faf6;
+  --ink: #14272c;
+  --ink-soft: #4b6066;
+  --semi: #ea4530;
+  --pink: #ffa9bf;
+  --good: #14794f;
+  --good-bg: #d3f3e2;
+  --bad: #97265c;
+  --bad-bg: #ffdce9;
+  --display: 'Lilita One', 'Arial Rounded MT Bold', system-ui, sans-serif;
+  --body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --spring: cubic-bezier(.3, 1.5, .5, 1);
+  --out: cubic-bezier(.2, .8, .2, 1);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+pre, code, .code, .fixcode button, .varbox, .tile { font-variant-ligatures: none !important; }
+.nb { white-space: nowrap; }
+svg [tabindex]:focus { outline: none; } svg [tabindex]:focus-visible { outline: 3px solid var(--semi); }
+html, body { height: 100%; margin: 0; overflow: hidden; }
+body { font: 400 17px/1.45 var(--body); color: var(--ink); background: var(--desk-deep); -webkit-tap-highlight-color: transparent; }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.1; text-wrap: balance; }
+ol, ul { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { border: 0; background: none; padding: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; border-radius: 8px; }
+svg { display: block; }
+.screen { position: fixed; inset: 0; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 10px 24px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; transition: transform .25s var(--spring), background .2s, opacity .2s; }
+.btn:hover { transform: scale(1.03) rotate(-.6deg); }
+.btn:active { transform: scale(.95); }
+.btn:disabled { opacity: .35; cursor: default; transform: none; }
+.btn.light { background: var(--lamp); color: var(--ink); }
+.btn.quiet { background: transparent; box-shadow: inset 0 0 0 2px currentColor; color: var(--ink); }
+
+/* Dymo-Beschriftung für Gegenstände */
+.tape { display: inline-block; padding: 3px 10px 4px; background: #1b2023; color: #fff; font-weight: 700; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; border-radius: 2px; white-space: nowrap; }
+
+/* ---------- Kopfzeile ---------- */
+.hud { position: fixed; z-index: 30; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 10px; padding: 12px 20px; pointer-events: none; }
+.hud > * { pointer-events: auto; }
+.hud .grow { flex: 1; pointer-events: none; }
+.brand { font: 400 25px/1 var(--display); color: #fff; }
+.chip { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 14px; border-radius: 999px; background: var(--paper); color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; transition: transform .25s var(--spring); }
+button.chip:hover { transform: translateY(-2px); }
+.chip svg { width: 22px; height: 22px; }
+.bulb { fill: #b9c4c4; transition: fill .4s; }
+.lit .bulb { fill: #f5b301; }
+#sound[aria-pressed=false] .waves, #sound[aria-pressed=true] .mute { display: none; }
+
+/* ---------- Schreibtisch ---------- */
+#desk { overflow: auto; background: var(--desk); }
+#desk::before { content: ''; position: fixed; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at 12% 22%, rgba(120, 226, 214, .5), rgba(80, 200, 196, .2) 26%, transparent 48%), radial-gradient(circle at 34% 40%, transparent 30%, rgba(4, 40, 48, .55));
+  transition: opacity .8s; }
+#desk::after { content: ''; position: fixed; inset: 0; pointer-events: none; opacity: 0; transition: opacity 1s;
+  background: radial-gradient(circle at 12% 20%, #ffeeb0, rgba(150, 236, 214, .62) 26%, rgba(40, 150, 150, .4) 58%, rgba(20, 120, 124, .3)); }
+.lit #desk::after { opacity: 1; }
+.top { position: relative; z-index: 1; min-height: 100%; display: grid; gap: 12px 22px; padding: 74px 32px 0;
+  grid-template-columns: minmax(280px, 1.2fr) repeat(3, 1fr) minmax(150px, .72fr);
+  grid-template-rows: minmax(210px, 1fr) minmax(210px, 1fr) auto;
+  grid-template-areas: 'note staat informatik mathe jar' 'note java verwaltung polizei phone' 'drawer drawer drawer drawer drawer'; }
+.thing { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 0; min-height: 0; transform: rotate(var(--r, 0deg)); transition: transform .45s var(--spring); }
+.thing > svg { flex: 0 1 auto; width: min(100%, 290px); aspect-ratio: 200 / 160; min-height: 0; filter: drop-shadow(0 10px 7px rgba(3, 35, 42, .42)); overflow: visible; }
+.thing:hover, .thing:focus-visible { transform: rotate(calc(var(--r, 0deg) * -.6)) translateY(-8px) scale(1.04); }
+.thing .meta { color: #fff; font-size: 15px; font-weight: 700; text-align: center; }
+.thing .flag { white-space: nowrap; position: absolute; top: 2px; right: 2%; padding: 5px 11px; background: var(--lamp); color: var(--ink); font-weight: 700; font-size: 14px; border-radius: 4px 14px 14px 4px; transform: rotate(5deg); z-index: 1; }
+
+.notecol { grid-area: note; display: flex; flex-direction: column; min-width: 0; justify-content: center; padding-bottom: 12px; }
+.lamp { position: relative; display: flex; align-items: center; gap: 12px; margin-bottom: -10px; z-index: 0; color: #fff; text-align: left; align-self: flex-start; }
+.lamp svg { width: 124px; flex: none; }
+.lamp > span { padding-bottom: 14px; line-height: 1.25; }
+.lamp b { display: block; font: 400 30px/1 var(--display); }
+.lamp .glow { opacity: .2; transition: opacity .6s; }
+.lit .lamp .glow { opacity: 1; }
+.lit .lamp, .lit .brand { color: var(--ink); }
+.note { position: relative; background: var(--pink); padding: 34px 24px 24px; transform: rotate(-1.6deg); box-shadow: 0 16px 18px -8px rgba(3, 35, 42, .5); border-bottom-right-radius: 44px 14px; }
+.note h1 { font-size: clamp(28px, 2.6vw, 38px); margin: 2px 0 12px; }
+.note li button { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 10px; width: 100%; padding: 10px 0; text-align: left; border-bottom: 2px dotted rgba(20, 39, 44, .35); line-height: 1.25; }
+.note li button:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.note li small { display: block; font-size: 15px; }
+.tick { width: 28px; height: 28px; border: 2.5px solid var(--ink); border-radius: 46% 54% 50% 50%; display: grid; place-items: center; }
+.tick path { stroke-dasharray: 30; stroke-dashoffset: 30; transition: stroke-dashoffset .5s .2s; }
+.done > button .tick path { stroke-dashoffset: 0; }
+.done > button b { text-decoration: line-through; }
+.note .btn { width: 100%; margin-top: 18px; }
+
+.drawer { grid-area: drawer; position: relative; display: flex; align-items: center; justify-content: center; gap: 18px; height: 70px; margin: 0 -32px; background: #0a565d; border-top: 5px solid #07424a; color: #fff; font-weight: 700; transition: height .35s var(--spring); }
+.drawer:hover { height: 78px; }
+.drawer i { width: 96px; height: 15px; border-radius: 0 0 12px 12px; background: var(--lamp); box-shadow: 0 5px 0 rgba(3, 35, 42, .45); }
+
+#walker, #crawler { position: absolute; left: 0; top: 0; width: 46px; height: 56px; margin: -28px 0 0 -23px; z-index: 6; pointer-events: none; filter: drop-shadow(0 5px 3px rgba(3, 30, 36, .4)); }
+#walker { pointer-events: auto; cursor: pointer; }
+.legs line { transform-box: fill-box; transform-origin: center; }
+.walking .legs line { animation: leg .16s infinite alternate linear; }
+.walking .legs line:nth-child(even) { animation-direction: alternate-reverse; }
+@keyframes leg { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+.speech { position: absolute; z-index: 7; max-width: 220px; padding: 8px 13px; border-radius: 16px 16px 16px 3px; background: #fff; font-weight: 700; font-size: 15px; line-height: 1.25; box-shadow: 0 6px 14px rgba(3, 35, 42, .3); animation: pop .35s var(--spring); pointer-events: none; }
+@keyframes pop { from { transform: scale(.4); } }
+
+.steam path { animation: steam 3.4s infinite ease-in-out; }
+.steam path:nth-child(2) { animation-delay: -1.4s; }
+@keyframes steam { 0%, 100% { transform: translateY(3px); opacity: .25; } 50% { transform: translateY(-5px) skewX(6deg); opacity: .85; } }
+.led { animation: led 1.6s infinite steps(2, jump-none); }
+.led:nth-of-type(even) { animation-delay: -.8s; }
+@keyframes led { from { opacity: .25; } to { opacity: 1; } }
+.jarbug { animation: jarbug 5s infinite ease-in-out; transform-box: fill-box; transform-origin: center; }
+.jarbug:nth-of-type(2) { animation-duration: 6.4s; animation-delay: -3s; }
+.jarbug:nth-of-type(3) { animation-duration: 7.5s; animation-delay: -1s; }
+@keyframes jarbug { 0%, 100% { translate: 0 0; rotate: 0deg; } 25% { translate: 13px -9px; rotate: 50deg; } 50% { translate: -4px -16px; rotate: -30deg; } 75% { translate: -13px -4px; rotate: -100deg; } }
+
+/* ---------- Lernweg ---------- */
+#world { overflow: auto; background: var(--bg); color: var(--fg); --pad: 32px; }
+.k-staat { --bg: #f3f2e8; --fg: #14272c; --way: #ffe04a; --dim: #e2dfcd; --node: #14272c; --nodefg: #fff; --acc: #14272c;
+  background-image: repeating-linear-gradient(transparent 0 26px, rgba(20, 39, 44, .075) 26px 31px) !important; }
+.k-informatik { --bg: #123a78; --fg: #fff; --way: #ffc04d; --dim: #2a599f; --node: #11181d; --nodefg: #fff; --acc: #123a78;
+  background-image: radial-gradient(circle, #2a599f 2.5px, transparent 3px) !important; background-size: 44px 44px !important; }
+.k-mathe { --bg: #f5f9fd; --fg: #1b2c4a; --way: #3a4657; --dim: #b4c4d8; --node: #2459c4; --nodefg: #fff; --acc: #2459c4;
+  background-image: linear-gradient(#cfdfee 1.5px, transparent 1.5px), linear-gradient(90deg, #cfdfee 1.5px, transparent 1.5px) !important; background-size: 26px 26px !important; }
+.k-java { --bg: #e9ede6; --fg: #35190c; --way: #6d3c1f; --dim: #d3cfbf; --node: #fff; --nodefg: #35190c; --acc: #6d3c1f;
+  background-image: radial-gradient(circle at 12% 18%, transparent 74px, rgba(109, 60, 31, .2) 76px 84px, transparent 86px), radial-gradient(circle at 88% 74%, transparent 96px, rgba(109, 60, 31, .17) 98px 105px, transparent 107px) !important; background-attachment: fixed !important; }
+.k-verwaltung { --bg: #ffd3c4; --fg: #471326; --way: #b3214b; --dim: #efb09d; --node: #b3214b; --nodefg: #fff; --acc: #b3214b;
+  background-image: linear-gradient(90deg, transparent 47px, #e99b85 47px 49px, transparent 49px), repeating-linear-gradient(transparent 0 62px, rgba(179, 33, 75, .13) 62px 64px) !important; }
+.k-polizei { --bg: #cf9d68; --fg: #2d1a0a; --way: #cc1f2d; --dim: #a97843; --node: #fff; --nodefg: #14272c; --acc: #2b3f73;
+  background-image: radial-gradient(circle at 30% 40%, #b98452 2px, transparent 3px), radial-gradient(circle at 70% 80%, #dfb380 2px, transparent 3px) !important; background-size: 23px 19px, 31px 27px !important; }
+.worldgrid { display: grid; grid-template-columns: minmax(270px, 340px) minmax(0, 760px); justify-content: center; gap: 40px; padding: 84px var(--pad) 60px; }
+.side { position: sticky; top: 84px; align-self: start; background: var(--paper); color: var(--ink); padding: 24px; border-radius: 6px 26px 6px 6px; box-shadow: 0 14px 22px -10px rgba(10, 25, 30, .45); }
+.side h1 { font-size: 36px; margin: 8px 0 4px; }
+.side dl { margin: 18px 0 0; display: grid; gap: 14px; }
+.side dt { font-size: 15px; color: var(--ink-soft); }
+.side dd { margin: 0; font-weight: 700; }
+.ready { display: flex; align-items: baseline; gap: 8px; }
+.ready b { font: 400 44px/1 var(--display); }
+.ruler { position: relative; height: 26px; margin-top: 8px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 10%) bottom / 100% 9px no-repeat, #e3e9e4; border-radius: 3px; overflow: hidden; }
+.ruler i { position: absolute; inset: 0 auto 0 0; background: var(--lamp); mix-blend-mode: multiply; transition: width 1.1s var(--out); }
+.switcher { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; padding-top: 16px; border-top: 2px dotted #a5b3b1; }
+.switcher button { min-height: 36px; padding: 4px 11px; border-radius: 5px; background: #e3e9e4; font-weight: 700; font-size: 14px; transition: transform .25s var(--spring); }
+.switcher button:hover { transform: rotate(-2deg) scale(1.05); }
+.switcher [aria-current] { background: var(--ink); color: #fff; }
+#road { position: relative; }
+#road > svg { position: absolute; inset: 0; overflow: visible; }
+.way { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.k-staat .way { stroke-width: 34; stroke-linecap: butt; }
+.k-informatik .way { stroke-width: 11; }
+.k-mathe .way { stroke-width: 5; }
+.k-mathe .way.dim { stroke-dasharray: 3 14; }
+.k-java .way { stroke-width: 30; }
+.k-verwaltung .way { stroke-width: 26; stroke-linecap: butt; }
+.k-polizei .way { stroke-width: 5; }
+.k-verwaltung .way.dim { stroke-dasharray: 20 4; }
+.way.dim { stroke: var(--dim); }
+.way.full { stroke: var(--way); }
+.stop { position: absolute; width: 74px; height: 74px; margin: -37px 0 0 -37px; }
+.node { position: relative; z-index: 1; width: 100%; height: 100%; display: grid; place-items: center; background: var(--node); color: var(--nodefg); font: 400 27px/1 var(--display); transition: transform .35s var(--spring), filter .3s; box-shadow: 0 8px 10px -4px rgba(8, 22, 28, .5); }
+.node:hover { transform: scale(1.1) rotate(4deg); }
+.todo .node { background-color: color-mix(in srgb, var(--node) 42%, var(--bg)) !important; filter: saturate(.45); box-shadow: none; }
+.now .node { animation: breathe 1.9s infinite ease-in-out; }
+@keyframes breathe { 50% { transform: scale(1.09); } }
+.k-staat .node { border-radius: 6px 22px 22px 6px; }
+.k-staat .stop:nth-of-type(3n+1) .node { background: #c2323f; } .k-staat .stop:nth-of-type(3n+2) .node { background: #2459c4; }
+.k-informatik .node { border-radius: 8px; box-shadow: inset 0 0 0 3px #4a5860, -8px 0 0 -14px transparent; background-image: radial-gradient(circle at 12px 12px, #7f929b 4px, transparent 5px); }
+.k-informatik .stop::before { content: ''; position: absolute; inset: 9px -9px; background: repeating-linear-gradient(#d9e0e3 0 8px, transparent 8px 16px); }
+.k-informatik .node { position: relative; }
+.k-informatik .now .node { box-shadow: inset 0 0 0 4px var(--way), 0 0 26px 4px rgba(255, 192, 77, .75); }
+.k-mathe .node { border-radius: 52% 48% 47% 53% / 48% 53% 47% 52%; box-shadow: 0 0 0 4px #f5f9fd, 0 0 0 7px var(--node); }
+.k-java .todo .node { filter: grayscale(.7) brightness(1.25); } .k-polizei .todo .node { filter: grayscale(.9); }
+.k-java .node { border-radius: 50%; box-shadow: inset 0 0 0 8px #fff, inset 0 0 0 40px #6d3c1f, 0 8px 10px -3px rgba(53, 25, 12, .5); color: #fff; }
+.k-java .stop::before { content: ''; position: absolute; width: 24px; height: 26px; right: -15px; top: 24px; border: 7px solid #fff; border-radius: 50%; }
+.k-verwaltung .node { border-radius: 50%; box-shadow: 0 0 0 4px #ffd3c4, 0 0 0 8px var(--node); }
+.k-polizei .node { border-radius: 2px; border: 6px solid #fff; border-bottom-width: 17px; background: #2b3f73; color: #fff; transform: rotate(-5deg); }
+.k-polizei .stop:nth-of-type(even) .node { transform: rotate(6deg); }
+.k-polizei .stop::after { content: ''; z-index: 2; position: absolute; left: 30px; top: -7px; width: 15px; height: 15px; border-radius: 50%; background: #cc1f2d; box-shadow: inset -3px -3px 0 rgba(0, 0, 0, .25), 0 4px 4px rgba(0, 0, 0, .35); }
+.boss { width: 128px; height: 128px; margin: -64px 0 0 -64px; }
+.boss .node { font-size: 17px; text-align: center; line-height: 1.15; padding: 10px; }
+.label { position: absolute; top: 50%; width: var(--lw, 170px); transform: translateY(-50%); font-weight: 700; line-height: 1.2; }
+.label span { background: var(--bg); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 2px 6px; border-radius: 3px; }
+.label.right { left: calc(100% + 18px); } .label.left { right: calc(100% + 18px); text-align: right; }
+.pips { display: flex; gap: 4px; margin: 6px 6px 0; } .left .pips { justify-content: flex-end; }
+.pips i { width: 18px; height: 7px; border-radius: 4px; box-shadow: inset 0 0 0 2px var(--fg); } .pips i.on { background: var(--fg); }
+.pop { position: absolute; z-index: 12; width: min(310px, 86vw); padding: 20px; background: var(--paper); color: var(--ink); border-radius: 18px; box-shadow: 0 18px 34px -8px rgba(5, 20, 26, .55); animation: pop .3s var(--spring); }
+.pop h2 { font-size: 23px; margin-bottom: 6px; } .pop p { font-size: 16px; } .pop .btn { width: 100%; margin-top: 14px; }
+.pop .btn + .btn { margin-top: 8px; }
+
+/* ---------- Runde ---------- */
+#lesson { display: flex; flex-direction: column; background: var(--bg); color: var(--fg); overflow: hidden; }
+.trail { display: flex; align-items: center; gap: 16px; width: min(860px, 100%); margin: 0 auto; padding: 16px 20px 6px; }
+.close { width: 44px; height: 44px; font: 400 24px/1 var(--display); border-radius: 50%; }
+.close:hover { background: rgba(120, 140, 140, .28); }
+.crumbs { position: relative; flex: 1; height: 48px; margin-right: 20px; }
+.crumbs i { position: absolute; left: 0; right: 0; top: 21px; height: 8px; background: radial-gradient(circle, var(--fg) 2.8px, transparent 3.3px) 100% 0 / 17px 8px; transition: left .8s var(--out); }
+.crumbs .mini { position: absolute; top: 1px; width: 38px; height: 46px; margin-left: -19px; transform: rotate(90deg); transition: left .8s var(--out); }
+.crumbs .cookie { position: absolute; right: -24px; top: 2px; width: 44px; }
+.stagebox { flex: 1; overflow: hidden auto; padding: 12px 20px 40px; }
+.card { width: min(740px, 100%); margin: 0 auto; padding: 24px 28px 30px; background: var(--paper); color: var(--ink); border-radius: 6px 26px 6px 6px; box-shadow: 0 16px 26px -12px rgba(8, 22, 28, .5); }
+.card.in { animation: slide .45s var(--out); }
+@keyframes slide { from { transform: translateX(70px) rotate(1.5deg); opacity: 0; } }
+.card .tape { margin-bottom: 14px; }
+.card h2 { font-size: clamp(25px, 3.6vw, 35px); margin-bottom: 14px; }
+.card .hint { color: var(--ink-soft); margin: -6px 0 18px; }
+.opts { display: grid; gap: 10px; }
+.opt { display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 12px 18px; text-align: left; background: #fff; border: 2.5px solid #c8d3d0; border-radius: 14px; font-size: 18px; transition: transform .25s var(--spring), border-color .15s, background .15s; }
+.opt:hover:not(:disabled) { transform: translateX(6px); border-color: var(--ink); }
+.opt.sel { border-color: var(--ink); background: #fff3c9; }
+.opt.right { border-color: var(--good); background: var(--good-bg); }
+.opt.wrong { border-color: var(--bad); background: var(--bad-bg); animation: shake .4s; }
+.opt.code { font-family: var(--mono); }
+@keyframes shake { 25% { transform: translateX(-9px); } 50% { transform: translateX(8px); } 75% { transform: translateX(-5px); } }
+pre { margin: 0 0 20px; padding: 18px 20px; overflow-x: auto; background: #1a2c33; color: #e9f3ef; border-radius: 12px; font: 500 16px/1.6 var(--mono); }
+pre em { font-style: normal; color: #ffb3c7; } pre b { font-weight: 700; color: #ffd25a; }
+.claim { position: relative; padding: 26px 28px 78px; background: #fff; border: 2px solid #c8d3d0; font-size: 21px; line-height: 1.4; min-height: 170px; display: grid; align-items: center; }
+.imprint { position: absolute; right: 8%; bottom: 14px; padding: 4px 16px; font: 400 34px/1.1 var(--display); border: 5px solid; border-radius: 10px; transform: rotate(-9deg); animation: stamp .28s cubic-bezier(.6, 0, .9, .5); background: rgba(255, 255, 255, .8); }
+.imprint.yes { color: var(--good); } .imprint.no { color: var(--bad); }
+@keyframes stamp { from { transform: rotate(-24deg) scale(3); opacity: 0; } }
+.stamps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+.stamps .btn { min-height: 64px; font: 400 22px/1 var(--display); border-radius: 14px; }
+.stamps .yes { background: var(--good); } .stamps .no { background: var(--bad); }
+.slots { counter-reset: s; display: grid; gap: 8px; margin-bottom: 18px; }
+.slots li { counter-increment: s; display: flex; align-items: center; gap: 12px; }
+.slots li::before { content: counter(s); font: 400 22px/1 var(--display); width: 22px; }
+.slots .hole { flex: 1; min-height: 50px; border: 2.5px dashed #a5b3b1; border-radius: 12px; }
+.slots .opt { flex: 1; min-height: 50px; padding: 8px 16px; animation: pop .25s var(--spring); }
+.pool { display: flex; flex-wrap: wrap; gap: 10px; min-height: 56px; } .pool .opt { min-height: 48px; padding: 8px 16px; }
+.pairs { display: grid; grid-template-columns: 2fr 3fr; gap: 10px 14px; }
+.pairs .opt { justify-content: space-between; font-size: 17px; line-height: 1.25; padding: 10px 14px; }
+.pairs .p1 { background: #ffe08a; } .pairs .p2 { background: #ffc2d2; } .pairs .p3 { background: #bfe3ff; }
+.circuit { width: 100%; max-width: 580px; margin: 0 auto; background: #123a78; border-radius: 18px; }
+.circuit text { font: 700 17px var(--mono); fill: #fff; text-anchor: middle; }
+.circuit .wire { fill: none; stroke: #4f7abb; stroke-width: 5; stroke-linejoin: round; transition: stroke .2s; } .circuit .wire.on { stroke: #ffc04d; }
+.circuit .dot { fill: #4f7abb; transition: fill .2s; } .circuit .dot.on { fill: #ffc04d; }
+.circuit .sw { cursor: pointer; } .circuit .sw rect { fill: #0b2552; stroke: #fff; stroke-width: 3; } .circuit .sw circle { fill: #90a9cf; transition: cy .25s var(--spring), fill .2s; } .circuit .sw.on circle { fill: #ffc04d; }
+.circuit .lampe { fill: #0b2552; stroke: #fff; stroke-width: 3; transition: fill .2s; } .circuit .lampe.on { fill: #ffd25a; filter: drop-shadow(0 0 12px #ffd25a); }
+.truth { border-collapse: collapse; margin: 0 auto; font: 700 21px var(--mono); background: #fff; }
+.truth th, .truth td { border: 2px solid #9db4cf; min-width: 74px; height: 56px; text-align: center; padding: 0 14px; }
+.truth th { background: #dce9f7; } .truth td button { width: 100%; height: 100%; min-height: 50px; min-width: 60px; background: #fff3c9; font-weight: 700; } .truth td button:active { transform: scale(.85); }
+.truth .right { background: var(--good-bg); } .truth .wrong { background: var(--bad-bg); }
+.num { width: 100%; max-width: 260px; padding: 12px 18px; font: 700 30px var(--mono); border: 2.5px solid #7d9091; border-radius: 14px; background: #fff; }
+.talk { display: grid; justify-items: center; gap: 16px; padding: 12px 0; } .talk .clock { font: 400 76px/1 var(--display); font-variant-numeric: tabular-nums; }
+.checks { display: grid; gap: 10px; width: 100%; } .checks label { display: flex; gap: 12px; align-items: center; padding: 12px 16px; background: #fff; border: 2.5px solid #c8d3d0; border-radius: 14px; cursor: pointer; } .checks input { width: 22px; height: 22px; accent-color: var(--good); flex: none; }
+.foot { color: var(--ink); box-shadow: 0 -8px 20px -10px rgba(8, 22, 28, .4); padding: 14px 20px max(14px, env(safe-area-inset-bottom)); background: var(--paper); transition: background .25s; }
+.foot > div { width: min(860px, 100%); margin: 0 auto; display: flex; align-items: center; gap: 18px; justify-content: flex-end; }
+.foot .face { width: 88px; flex: none; margin: -46px 0 -8px; }
+.foot .msg { flex: 1; min-width: 0; font-size: 16px; } .foot .msg b { display: block; font: 400 23px/1.15 var(--display); margin-bottom: 3px; } .foot .msg small { display: block; font-size: 14px; margin-top: 3px; }
+.foot.ok { background: var(--good-bg); } .foot.ok .msg b { color: var(--good); } .foot.no { background: var(--bad-bg); } .foot.no .msg b { color: var(--bad); }
+.foot.ok .face { animation: hop .6s var(--spring); } .foot.no .face { animation: tilt .6s; }
+@keyframes hop { 0% { transform: translateY(80px); } 60% { transform: translateY(-14px); } } @keyframes tilt { 30% { transform: rotate(-16deg); } 70% { transform: rotate(10deg); } }
+
+/* ---------- Aufgaben mit eigenem Material ---------- */
+.locked { pointer-events: none; }
+.board { width: min(100%, max(250px, (100dvh - 410px) * var(--ar, 1.3))); max-width: 620px; margin: 0 auto; touch-action: none; user-select: none; -webkit-user-select: none; }
+.board text { font: 700 17px var(--body); fill: var(--ink); text-anchor: middle; pointer-events: none; }
+.tool { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: 16px; }
+.tool .btn { min-height: 48px; }
+.small { min-height: 40px; padding: 4px 14px; border-radius: 10px; background: #e3e9e4; font-weight: 700; }
+.small:hover { background: #d3ddd6; } .small:disabled { opacity: .4; }
+
+.reg { fill: transparent; cursor: pointer; transition: fill .15s; } .reg:hover { fill: rgba(255, 210, 90, .28); }
+.reg.on { fill: url(#hatch); } .reg.right { fill: #7fd9a8; } .reg.wrong { fill: #f29bbd; } .reg.miss { fill: url(#missing); }
+.rim { fill: none; stroke: var(--ink); stroke-width: 3.5; pointer-events: none; }
+
+.knot { cursor: grab; } .knot .face0 { fill: #fff; stroke: #2459c4; stroke-width: 3.5; transition: fill .15s; } .knot.sel .face0 { fill: var(--lamp); } .knot:hover .face0 { fill: #fff3c9; }
+.edge { stroke: #3a4657; stroke-width: 5; stroke-linecap: round; cursor: pointer; } .edge.temp { stroke-dasharray: 4 10; pointer-events: none; }
+.edge.right { stroke: var(--good); } .edge.wrong { stroke: var(--bad); stroke-dasharray: 3 11; } .edge.miss { stroke: var(--good); stroke-dasharray: 12 9; }
+.cork { background: #cf9d68 radial-gradient(circle, #b98452 1.5px, transparent 2px) 0 0 / 17px 15px; border-radius: 12px; border: 8px solid #8a5a2c; }
+.cork .edge { stroke: #cc1f2d; stroke-width: 4; } .cork .edge.right { stroke: #0b5e3b; } .cork .edge.wrong { stroke: #5c1035; } .cork .knot .face0 { stroke: none; filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .3)); } .cork .pin { fill: #cc1f2d; }
+
+.tiles { display: flex; flex-wrap: wrap; gap: 8px; } .line { min-height: 76px; padding: 10px; margin-bottom: 16px; background: #dfe8f3; border-bottom: 8px solid #b87333; border-radius: 6px; align-items: end; }
+.tile { min-width: 56px; min-height: 54px; padding: 6px 14px; background: #ffedc2; border-radius: 8px; box-shadow: inset 0 -4px 0 #e2bf78; font: 700 22px var(--mono); transition: transform .2s var(--spring); animation: pop .22s var(--spring); } .tile:hover { transform: translateY(-4px); }
+.tile.right { background: var(--good-bg); box-shadow: inset 0 -4px 0 var(--good); } .tile.wrong { background: var(--bad-bg); box-shadow: inset 0 -4px 0 var(--bad); }
+
+.field0 { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 12px 6px; background: #dfeafa; border-radius: 14px; }
+.cookie0 { position: relative; justify-self: center; width: 78px; height: 78px; border-radius: 50%; background: radial-gradient(circle at 24% 26%, #5a2f14 5px, transparent 6px), radial-gradient(circle at 76% 24%, #5a2f14 4px, transparent 5px), radial-gradient(circle at 78% 76%, #5a2f14 5px, transparent 6px), radial-gradient(circle at 22% 78%, #5a2f14 4px, transparent 5px), #dda45f; font: 400 27px/1 var(--display); animation: drift 3.4s infinite ease-in-out; animation-delay: var(--d); transition: scale .25s var(--spring), opacity .2s; }
+@keyframes drift { 0%, 100% { transform: translate(0, -5px) rotate(-5deg); } 50% { transform: translate(5px, 7px) rotate(6deg); } }
+.cookie0.got { scale: .78; box-shadow: 0 0 0 7px var(--ink); } .cookie0.right { box-shadow: 0 0 0 7px var(--good); } .cookie0.wrong { box-shadow: 0 0 0 7px var(--bad); } .cookie0.miss { box-shadow: 0 0 0 5px var(--paper), 0 0 0 9px var(--good); }
+.fuse { height: 10px; margin-top: 14px; background: #d5deda; border-radius: 6px; overflow: hidden; } .fuse i { display: block; height: 100%; background: var(--semi); transform-origin: 0 50%; } .fuse.run i { animation: burn 25s linear forwards; } @keyframes burn { to { transform: scaleX(0); } }
+
+.leaf { fill: #123a78; } .leafn { fill: #fff !important; } .leaf.new { fill: #ffc04d; } .leafn.new { fill: var(--ink) !important; } .leaf.right { fill: var(--good); } .leaf.wrong { fill: var(--bad); } .leafn.right, .leafn.wrong { fill: #fff !important; } .twig { stroke: #7f93b5; stroke-width: 5; }
+.carry { transition: transform .45s var(--out); }
+.sig { fill: none; stroke: #123a78; stroke-width: 4.5; stroke-linejoin: round; stroke-linecap: round; } .sig.q { stroke: var(--semi); stroke-width: 6; } .sig.none { stroke: #a5b3b1; stroke-dasharray: 3 9; stroke-width: 4; }
+.col { fill: transparent; cursor: pointer; } .col:hover { fill: rgba(255, 192, 77, .22); } .col.right { fill: rgba(20, 121, 79, .17); } .col.wrong { fill: rgba(151, 38, 92, .2); } .gridl { stroke: #c5d1cf; stroke-width: 1.5; }
+.bits { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; padding: 18px 14px; background: #123a78; border-radius: 16px; } .bit { display: grid; justify-items: center; gap: 8px; color: #fff; font: 700 clamp(13px, 2.4vw, 17px) var(--mono); padding: 6px 0; border-radius: 10px; }
+.bit u { display: block; width: 78%; max-width: 38px; height: 66px; border-radius: 20px; background: #0b2552; box-shadow: inset 0 0 0 3px #fff; position: relative; } .bit u::after { content: ''; position: absolute; left: 50%; bottom: 7px; width: 56%; aspect-ratio: 1; border-radius: 50%; background: #90a9cf; transform: translateX(-50%); transition: bottom .25s var(--spring), background .2s; } .bit.on u::after { bottom: 36px; background: #ffc04d; } .bit b { font-size: 21px; } .bit.right { background: var(--good); } .bit.wrong { background: var(--bad); }
+.goal { font: 400 78px/1 var(--display); text-align: center; margin: 0 0 16px; }
+.parity { display: grid; grid-template-columns: repeat(5, minmax(44px, 62px)); gap: 6px; justify-content: center; } .parity button { aspect-ratio: 1; border-radius: 10px; background: #123a78; color: #fff; font: 700 24px var(--mono); transition: transform .2s var(--spring); } .parity button:hover { transform: scale(1.08); } .parity .par { background: #dfe8f3; color: #123a78; } .parity .sel { background: var(--lamp); color: var(--ink); transform: rotate(-6deg) scale(1.08); } .parity .ray { box-shadow: 0 0 0 4px #ffc04d; } .parity .right { background: var(--good); color: #fff; } .parity .wrong { background: var(--bad); color: #fff; }
+
+.desktest { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; align-items: start; } .desktest pre { margin: 0; padding: 16px 0; } .desktest pre span { display: block; padding: 0 18px; } .desktest pre .cur { background: #35505a; box-shadow: inset 5px 0 0 var(--lamp); }
+.varbox { padding: 12px 16px; background: #fff; border: 2.5px solid #c8d3d0; border-radius: 12px; margin-bottom: 10px; font: 700 21px var(--mono); } .varbox small { display: block; font: 700 15px var(--body); color: var(--ink-soft); } .varbox s { color: #7d8e90; margin-right: 10px; text-decoration-color: var(--semi); text-decoration-thickness: 3px; } .varbox .right { color: var(--good); } .varbox .wrong { color: var(--bad); }
+.enter { display: flex; gap: 8px; } .enter input { width: 100%; min-width: 0; min-height: 50px; padding: 6px 12px; font: 700 22px var(--mono); border: 2.5px solid #7d9091; border-radius: 12px; background: #fff; }
+.fixcode { padding: 12px 0; background: #1a2c33; border-radius: 12px; overflow-x: auto; margin-bottom: 14px; } .fixcode button { display: block; min-width: 100%; padding: 5px 18px; text-align: left; white-space: pre; color: #e9f3ef; font: 500 16px/1.6 var(--mono); } .fixcode button:hover { background: #29434c; } .fixcode .sel { background: #35505a; box-shadow: inset 5px 0 0 var(--lamp); } .fixcode .right { background: #0f6844; } .fixcode .wrong { background: #7d1f4c; }
+.fixtext { padding: 26px 24px; background: #fff; border: 2px solid #c8d3d0; font-size: 22px; line-height: 2; margin-bottom: 14px; } .fixtext button { padding: 0 3px; border-bottom: 3px dotted #7d9091; line-height: 1.3; } .fixtext button:hover { background: #ffe3dd; } .fixtext .sel { color: var(--semi); border-bottom: 3px solid var(--semi); font-weight: 700; } .fixtext .right { background: var(--good-bg); color: var(--good); } .fixtext .wrong { background: var(--bad-bg); color: var(--bad); }
+.fixes { min-height: 106px; } .fixes p { font-weight: 700; margin-bottom: 8px; } .fixes .opt { min-height: 46px; padding: 6px 14px; font-size: 16px; }
+.barbox { position: relative; height: 250px; max-width: 460px; margin: 0 auto; border-bottom: 5px solid var(--ink); } .bar { position: absolute; bottom: 0; width: 17%; background: #6d3c1f; color: #fff; border-radius: 10px 10px 0 0; font: 400 26px/1 var(--display); padding-top: 12px; display: flex; justify-content: center; transition: left .4s var(--spring), background .2s; } .bar:hover { background: #8d5330; } .bar.sel { background: var(--semi); } .bar.right { background: var(--good); } .bar.wrong { background: var(--bad); }
+
+.law { padding: 22px 24px 26px; background: #fff; border-left: 9px solid #c2323f; font-size: clamp(20px, 3vw, 25px); line-height: 2.3; } .law small { display: block; font: 700 16px/1.3 var(--body); margin-bottom: 4px; } .law button { position: relative; padding: 0 5px; line-height: 1.3; border-radius: 3px; background: linear-gradient(100deg, #ffe04a, #ffe97a) no-repeat 0 60% / 0 78%; transition: background-size .3s var(--out); } .law button.on { background-size: 100% 78%; } .law button.wrong { background: var(--bad-bg); text-decoration: line-through; } .law button.miss { box-shadow: 0 0 0 3px var(--good); } .law em { position: absolute; left: 0; top: -17px; font: 700 13px/1 var(--body); color: var(--good); white-space: nowrap; animation: pop .3s var(--spring); }
+.seat { fill: #cbd6d4; } .seat.on { fill: var(--ink); } .seat.gold { fill: #e0a100; } .board .count { font: 400 54px var(--display); }
+.slide { display: flex; align-items: center; gap: 10px; max-width: 560px; margin: 8px auto 0; } .slide input { flex: 1; min-width: 0; height: 44px; accent-color: var(--semi); } .slide .small { min-width: 48px; min-height: 48px; font-size: 22px; }
+.codex { display: grid; grid-template-columns: minmax(150px, 1fr) 1.5fr; min-height: 330px; background: #c2323f; border-radius: 10px 16px 16px 10px; padding: 10px; } .codex .toc { background: #f0f2ea; padding: 10px 6px; border-radius: 6px 0 0 6px; } .toc button { display: block; width: 100%; padding: 7px 9px; text-align: left; font-size: 15px; line-height: 1.2; font-weight: 700; border-radius: 6px; } .toc button:hover { background: #ffe97a; } .toc .open { background: var(--ink); color: #fff; }
+.leafpage { background: #fff; padding: 16px 18px; border-radius: 0 10px 10px 0; box-shadow: inset 16px 0 18px -16px rgba(0, 0, 0, .35); transform-origin: 0 50%; animation: flip .45s var(--out); } @keyframes flip { from { transform: perspective(900px) rotateY(-75deg); } } .leafpage h3 { font-size: 19px; margin-bottom: 8px; } .leafpage button { display: block; width: 100%; text-align: left; padding: 8px; border-top: 1.5px solid #d5deda; font-size: 16px; line-height: 1.25; } .leafpage button:hover { background: #fff3c9; } .leafpage .sel { background: #ffe04a; } .leafpage .right { background: var(--good-bg); } .leafpage .wrong { background: var(--bad-bg); }
+
+.inbox { position: relative; height: 158px; display: grid; place-items: center; margin-bottom: 12px; touch-action: none; } .letter { grid-area: 1 / 1; width: min(330px, 88%); min-height: 118px; padding: 20px; display: grid; place-items: center; text-align: center; font-size: 19px; font-weight: 700; line-height: 1.25; background: #fff; box-shadow: 0 6px 14px rgba(71, 19, 38, .28); border-top: 12px solid #b3214b; cursor: grab; } .letter.under { transform: rotate(3deg) translateY(7px); z-index: 0; color: transparent; } .letter.top0 { z-index: 1; animation: pop .25s var(--spring); } .emptybox { font-weight: 700; }
+.bins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .bin { display: flex; flex-direction: column; gap: 6px; min-height: 154px; padding: 10px; background: #ffd3c4; border-radius: 6px 6px 16px 16px; border-top: 9px solid #b3214b; text-align: left; font-size: 14px; line-height: 1.2; transition: transform .25s var(--spring); } .bin:hover { transform: translateY(-3px); } .bin b { font: 400 20px/1.1 var(--display); } .slip { padding: 6px 8px; background: #fff; border-radius: 4px; } .slip.right { background: var(--good-bg); box-shadow: inset 4px 0 0 var(--good); } .slip.wrong { background: var(--bad-bg); box-shadow: inset 4px 0 0 var(--bad); }
+.matrix { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1fr); gap: 8px; margin-bottom: 14px; } .matrix > span { font-weight: 700; font-size: 15px; line-height: 1.2; display: grid; place-items: center; text-align: center; } .cell { min-height: 104px; padding: 10px; background: #ffd3c4; border: 2.5px dashed #b3214b; border-radius: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-content: center; justify-content: center; } .cell:hover { background: #ffc3b0; } .cell em { flex-basis: 100%; text-align: center; font: 400 17px/1 var(--display); color: #b3214b; }
+.gut { padding: 9px 13px; background: #fff; border-radius: 10px; font-weight: 700; line-height: 1.2; box-shadow: 0 3px 6px rgba(71, 19, 38, .25); cursor: grab; touch-action: none; } .gut.sel { background: var(--lamp); } .gut.right { background: var(--good-bg); } .gut.wrong { background: var(--bad-bg); }
+.desk0 { position: relative; padding: 18px 20px; background: #fff; border-left: 9px solid #b3214b; font-size: 19px; margin-bottom: 14px; min-height: 92px; padding-right: 180px; } .desk0 .imprint { font-size: 21px; border-width: 4px; bottom: auto; top: 20px; right: 14px; padding: 3px 10px; }
+.crit { display: grid; gap: 7px; } .crit li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 8px 7px 16px; background: #fff; border-radius: 12px; line-height: 1.2; } .crit li.right { background: var(--good-bg); } .crit li.wrong { background: var(--bad-bg); } .crit .seg { flex-wrap: nowrap; }
+
+.box h3 { font-size: 20px; margin: 18px 0 8px; } .box ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; } .box li button { width: 100%; height: 100%; min-height: 62px; padding: 10px 14px; text-align: left; background: #fff; border-radius: 12px; line-height: 1.25; transition: transform .2s var(--spring); } .box li button:hover { transform: rotate(-1deg) scale(1.03); background: #fff3c9; } .box small { display: block; color: var(--ink-soft); font-size: 14px; }
+
+/* ---------- Runde fertig: Lampe anziehen ---------- */
+#finish { background: #06343b; color: #fff; overflow: auto; transition: background .3s; }
+#finish.on { background: var(--desk); }
+.cone { position: absolute; left: 50%; top: 150px; width: 1500px; height: 1300px; margin-left: -750px; clip-path: polygon(46% 0, 54% 0, 100% 100%, 0 100%); background: linear-gradient(rgba(255, 222, 120, .85), rgba(255, 210, 90, .22) 60%, transparent); opacity: 0; transition: opacity .15s; pointer-events: none; }
+.on .cone { opacity: 1; }
+.fin { position: relative; min-height: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 20px 32px; }
+.pend { width: 230px; height: 236px; flex: none; transform-origin: 50% 0; }
+.on .pend { animation: swing 1.6s ease-out; } @keyframes swing { 15% { transform: rotate(5deg); } 40% { transform: rotate(-3.5deg); } 65% { transform: rotate(2deg); } }
+.pend .cord { cursor: pointer; transition: transform .25s var(--spring); } .pend .cord:hover { transform: translateY(6px); } .pulled .cord { transform: translateY(20px); }
+.pend .glass { fill: #5d7478; transition: fill .1s; } .on .glass { fill: #fff3c4; }
+.fin .days { font: 400 clamp(84px, 15vw, 140px)/.95 var(--display); } #finish.on .days, #finish.on h2 { color: var(--ink); }
+.fin h2 { font-size: 28px; margin: 4px 0 18px; }
+.receipt { width: min(400px, 100%); padding: 20px 22px 28px; background: #fff; color: var(--ink); text-align: left; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 9px), 95% 100%, 90% calc(100% - 9px), 85% 100%, 80% calc(100% - 9px), 75% 100%, 70% calc(100% - 9px), 65% 100%, 60% calc(100% - 9px), 55% 100%, 50% calc(100% - 9px), 45% 100%, 40% calc(100% - 9px), 35% 100%, 30% calc(100% - 9px), 25% 100%, 20% calc(100% - 9px), 15% 100%, 10% calc(100% - 9px), 5% 100%, 0 calc(100% - 9px)); }
+.receipt li { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 2px dotted #a5b3b1; } .receipt li b { font-variant-numeric: tabular-nums; text-align: right; } .receipt p { margin-top: 12px; font-size: 15px; }
+.fin .btn { margin-top: 20px; min-width: 220px; }
+
+/* ---------- Dialoge ---------- */
+dialog { width: min(720px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); padding: 0; border: 0; border-radius: 22px; background: var(--paper); color: var(--ink); overflow: auto; }
+dialog[open] { animation: rise .45s var(--spring); } @keyframes rise { from { transform: translateY(80px) rotate(1.5deg); } }
+dialog::backdrop { background: rgba(4, 33, 39, .66); }
+.dlg { padding: 26px 28px 30px; } .dlg header { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-bottom: 8px; } .dlg h2 { font-size: 32px; } .dlg > p { max-width: 58ch; margin-bottom: 18px; }
+.buglist { display: grid; gap: 10px; margin-bottom: 20px; } .buglist li { display: grid; grid-template-columns: 46px 1fr auto; gap: 12px; align-items: center; padding: 10px 14px; background: #fff; border-radius: 14px; } .buglist small { display: block; color: var(--ink-soft); font-size: 15px; } .buglist .due { font-weight: 700; font-size: 15px; text-align: right; } .buglist .hot { color: var(--bad); }
+.rounds { display: flex; gap: 4px; justify-content: flex-end; margin-top: 4px; } .rounds i { width: 10px; height: 10px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--ink); } .rounds i.on { background: var(--ink); }
+.cabinet { display: grid; gap: 10px; padding: 14px; background: #0a565d; border-radius: 14px; } .drw { width: 100%; padding: 16px 20px; background: #138088; color: #fff; text-align: left; border-radius: 6px; } .drw b { font: 400 22px/1.1 var(--display); } .drw .in { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; } .drw.shut { background: #0d666d; } .drw.jam { animation: shake .4s; } .drw small { display: block; font-size: 15px; }
+.remind { display: grid; grid-template-columns: 250px 1fr; gap: 28px; align-items: start; }
+.phone { padding: 40px 12px 30px; min-height: 380px; border-radius: 34px; border: 9px solid #14272c; background: linear-gradient(#2459c4, #123a78); color: #fff; text-align: center; } .phone time { font: 400 54px/1 var(--display); } .push { margin-top: 24px; padding: 13px; background: #fff; color: var(--ink); border-radius: 16px; text-align: left; font-size: 15px; line-height: 1.35; animation: pop .4s var(--spring); } .push b { display: block; }
+.field { margin-bottom: 18px; } .field > span, .field > label { display: block; font-weight: 700; margin-bottom: 6px; } .seg { display: flex; flex-wrap: wrap; gap: 6px; } .seg button { min-height: 44px; padding: 6px 15px; border-radius: 10px; background: #e3e9e4; font-weight: 700; } .seg [aria-pressed=true] { background: var(--ink); color: #fff; } .field input { min-height: 46px; padding: 6px 12px; border: 2px solid #7d9091; border-radius: 10px; background: #fff; } .rules li { padding: 7px 0; border-top: 2px dotted #a5b3b1; font-size: 16px; }
+.toast { position: fixed; z-index: 60; left: 50%; bottom: 90px; transform: translateX(-50%); width: max-content; max-width: min(440px, calc(100vw - 32px)); padding: 12px 20px; background: #fff; color: var(--ink); font-weight: 700; border-radius: 14px; box-shadow: 0 10px 26px rgba(3, 30, 36, .4); }
+.mock { position: fixed; z-index: 20; right: 12px; bottom: 14px; padding: 3px 12px; font-size: 13px; font-weight: 700; background: var(--ink); color: #fff; border-radius: 8px; min-height: 34px; } .mock:hover { background: #2b464e; }
+
+@media (max-width: 960px) {
+  .top { grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 26px 16px; padding: 70px 18px 0;
+    grid-template-areas: 'note note' 'staat informatik' 'mathe java' 'verwaltung polizei' 'jar phone' 'drawer drawer'; }
+  .thing > svg { flex: none; height: 128px; width: auto; }
+  .drawer { margin: 0 -18px; }
+  .worldgrid { grid-template-columns: minmax(0, 1fr); --pad: 16px; gap: 26px; padding-top: 74px; }
+  .side { position: static; } .remind { grid-template-columns: 1fr; } .phone { min-height: 0; }
+}
+@media (max-width: 560px) {
+  .hud { padding: 10px 12px; gap: 6px; } .brand { font-size: 21px; } .chip { padding: 0 11px; min-height: 40px; }
+  body:has(#world[hidden]) .hud { background: var(--desk); } .lit .brand { color: #fff; } .thing .flag { top: -20px; right: 0; }
+  .hide-s { display: none; } .tape { font-size: 12px; letter-spacing: .03em; padding: 3px 7px; } .thing .meta { font-size: 14px; }
+  .stagebox { padding: 6px 12px 30px; } .card { padding: 18px 16px 22px; } .desktest { grid-template-columns: 1fr; } .codex { grid-template-columns: 1fr 1.15fr; padding: 7px; } .toc button { font-size: 14px; padding: 6px; } .leafpage { padding: 12px 10px 12px 14px; } .cookie0 { width: 64px; height: 64px; font-size: 23px; } .bits { gap: 3px; padding: 14px 6px; } .bins { gap: 6px; } .bin { padding: 8px 6px; font-size: 13px; } .bin b { font-size: 17px; } .matrix { grid-template-columns: 66px minmax(0, 1fr) minmax(0, 1fr); gap: 6px; } .gut { padding: 8px 9px; font-size: 15px; } .fixcode button { white-space: pre-wrap; font-size: 14px; } #back { padding: 0 15px; font-size: 20px; } .matrix > span { font-size: 13px; hyphens: auto; } .desk0 { padding: 14px 16px 70px; font-size: 17px; } .desk0 .imprint { top: auto; bottom: 12px; } .crit li { padding-left: 12px; font-size: 16px; } .crit .seg button { padding: 4px 11px; }
+  .foot > div { flex-wrap: wrap; } .foot .btn { width: 100%; } .foot .face { width: 68px; margin-top: -36px; }
+  .pairs { grid-template-columns: 1fr 1.35fr; gap: 8px; } .pairs .opt { font-size: 15px; padding: 8px 10px; } .dlg { padding: 20px 18px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="hud" id="hud">
+  <span class="brand" id="brand">Krabbelkurs</span>
+  <button class="chip" id="back" aria-label="Zurück zum Schreibtisch" hidden>← <span class="hide-s">Schreibtisch</span></button>
+  <span class="grow"></span>
+  <button class="chip" id="streakchip" aria-label="Lampenserie"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bulb" d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/><path fill="#14272c" d="M8.5 18.5h7v2h-7zM10 21.500h4V23h-4z"/></svg><span class="streak">12</span><span class="hide-s">Tage</span></button>
+  <span class="chip" id="crumbchip" title="Krümel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#c98b4b" d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-4 4 4 0 0 1-5-6Z"/><g fill="#5a2f14"><circle cx="8" cy="10" r="1.700"/><circle cx="13" cy="14" r="1.700"/><circle cx="8.500" cy="16" r="1.400"/></g></svg><span id="crumbs">340</span><span class="hide-s">Krümel</span></span>
+  <button class="chip" id="sound" aria-pressed="false" aria-label="Ton"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#14272c" d="M3 9h5l6-5v16l-6-5H3z"/><path class="waves" d="M17 8q3 4 0 8M20 5q5 7 0 14" fill="none" stroke="#14272c" stroke-width="2.200" stroke-linecap="round"/><path class="mute" d="m17 9 5 6m0-6-5 6" stroke="#14272c" stroke-width="2.200" stroke-linecap="round"/></svg><span class="hide-s" id="soundtxt">Ton aus</span></button>
+</div>
+
+<main class="screen" id="desk"><div class="top" id="top">
+  <section class="notecol">
+    <button class="lamp" id="lamp" aria-label="Lampenserie erklären">
+      <svg viewBox="0 0 150 120" aria-hidden="true"><ellipse class="glow" cx="84" cy="98" rx="56" ry="20" fill="#ffe58f"/><path d="M0 14h38l24 22" fill="none" stroke="#14272c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="14" r="9" fill="#ea4530"/><path d="M60 26q26-14 48 10l24 46q-48 26-94 4Z" fill="#ffd25a"/><path d="M38 86q46 22 94-4-10 18-48 18T38 86Z" fill="#fff3c4"/></svg>
+      <span><b><span class="streak">12</span> Tage</b><span id="lampstate">Heute brennt sie noch nicht.</span></span>
+    </button>
+    <div class="note">
+      <p>Sonntag, 27. Dezember</p>
+      <h1>Heute reichen 6 Minuten</h1>
+      <ul id="tasks"></ul>
+      <button class="btn" id="go">Loskrabbeln</button>
+    </div>
+  </section>
+  <div id="things" style="display:contents"></div>
+  <button class="drawer" id="drawer"><i></i>1. Semester <span class="hide-s">und was noch kommt</span></button>
+  <div id="walker" role="button" tabindex="0" aria-label="Semi antippen"></div>
+</div></main>
+
+<main class="screen" id="world" hidden><div class="worldgrid"><aside class="side" id="side"></aside><div id="road"></div></div></main>
+
+<main class="screen" id="lesson" hidden>
+  <div class="trail"><button class="close" id="quit" aria-label="Runde beenden">×</button><div class="crumbs"><i id="eaten"></i><div class="mini" id="mini"></div><svg class="cookie" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#c98b4b"/><g fill="#5a2f14"><circle cx="14" cy="15" r="3.500"/><circle cx="28" cy="13" r="3"/><circle cx="30" cy="27" r="3.500"/><circle cx="17" cy="29" r="3"/></g></svg></div></div>
+  <div class="stagebox"><div class="card" id="card"></div></div>
+  <div class="foot" id="foot" aria-live="polite"><div id="footin"></div></div>
+</main>
+
+<main class="screen" id="finish" hidden></main>
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<button class="mock" id="boxbtn">Mock: alle Aufgabentypen</button>
+
+<script>
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)]
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+const pick = a => a[Math.floor(Math.random() * a.length)]
+const wait = ms => new Promise(r => setTimeout(r, calm ? 0 : ms))
+
+/* ---------- Semi, der Marienkäfer ---------- */
+const semiTop = `<svg viewBox="0 0 80 96" aria-hidden="true"><g class="legs" stroke="#14272c" stroke-width="5" stroke-linecap="round"><line x1="20" y1="38" x2="4" y2="28"/><line x1="60" y1="38" x2="76" y2="28"/><line x1="14" y1="56" x2="0" y2="57"/><line x1="66" y1="56" x2="80" y2="57"/><line x1="20" y1="72" x2="6" y2="86"/><line x1="60" y1="72" x2="74" y2="86"/></g><path d="M31 11Q26 2 19 3M49 11Q54 2 61 3" fill="none" stroke="#14272c" stroke-width="3.500" stroke-linecap="round"/><ellipse cx="40" cy="21" rx="18" ry="14" fill="#14272c"/><circle cx="32" cy="15" r="5.500" fill="#fff"/><circle cx="48" cy="15" r="5.500" fill="#fff"/><circle cx="32.500" cy="13" r="2.500"/><circle cx="47.500" cy="13" r="2.500"/><ellipse cx="40" cy="57" rx="30" ry="33" fill="#ea4530"/><path d="M40 25v64" stroke="#b52c1c" stroke-width="2.500"/><circle cx="40" cy="46" r="7.500" fill="#14272c"/><path d="M33 62a7.500 7.500 0 1 1 13 5q-2 8-10 12 3-6 3-10a7 7 0 0 1-6-7Z" fill="#14272c"/><g fill="#14272c"><circle cx="20" cy="48" r="4"/><circle cx="60" cy="48" r="4"/><circle cx="21" cy="69" r="4"/><circle cx="59" cy="69" r="4"/></g><path d="M20 40q5-9 12-11" fill="none" stroke="#ff9a86" stroke-width="4" stroke-linecap="round"/></svg>`
+const semiFace = mood => `<svg class="face" viewBox="0 0 120 112" aria-hidden="true"><path d="M44 30Q36 8 22 12M76 30Q84 8 98 12" fill="none" stroke="#14272c" stroke-width="5" stroke-linecap="round"/><circle cx="21" cy="12" r="6" fill="#ea4530"/><circle cx="99" cy="12" r="6" fill="#ea4530"/><ellipse cx="60" cy="76" rx="54" ry="42" fill="#ea4530"/><circle cx="17" cy="72" r="8" fill="#14272c"/><circle cx="103" cy="72" r="8" fill="#14272c"/><ellipse cx="60" cy="66" rx="38" ry="38" fill="#14272c"/><circle cx="45" cy="57" r="14" fill="#fff"/><circle cx="75" cy="57" r="14" fill="#fff"/>${mood === 'sad' ? '<circle cx="47" cy="62" r="6"/><circle cx="73" cy="62" r="6"/><path d="M50 88q10-9 20 0" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round"/><path d="M31 41l16-5M89 41l-16-5" stroke="#fff" stroke-width="4" stroke-linecap="round"/>' : '<circle cx="48" cy="55" r="6.500"/><circle cx="72" cy="55" r="6.500"/><path d="M44 80q16 18 32 0Z" fill="#ffa9bf"/>'}</svg>`
+const bugSvg = c => `<svg viewBox="0 0 46 40" aria-hidden="true"><g stroke="#14272c" stroke-width="3" stroke-linecap="round"><path d="M10 12 3 7M36 12l7-5M8 21H1M38 21h7M10 29l-6 6M36 29l6 6"/></g><ellipse cx="23" cy="22" rx="15" ry="14" fill="${c}"/><circle cx="17" cy="18" r="4.500" fill="#fff"/><circle cx="29" cy="18" r="4.500" fill="#fff"/><circle cx="18" cy="19" r="2"/><circle cx="28" cy="19" r="2"/><path d="M18 28q5-4 10 0" fill="none" stroke="#14272c" stroke-width="2.500" stroke-linecap="round"/></svg>`
+
+/* ---------- Fächer und Wege (Themen aus Beckys Ordnern) ---------- */
+const art = {
+  staat: `<path d="M28 20h132a8 8 0 0 1 8 8v112H36a10 10 0 0 1-10-10Z" fill="#c2323f"/><path d="M36 26h126v104H36z" fill="#fff"/><path d="M26 14h132v114H36a10 10 0 0 0-10 10Z" fill="#f8faf6"/><path d="M26 14h16v114h-6a10 10 0 0 0-10 10Z" fill="#dfe5df"/><path d="M42 98h116v6H42z" fill="#14272c"/><path d="M42 104h116v6H42z" fill="#c2323f"/><path d="M42 110h116v6H42z" fill="#f0b429"/><text x="100" y="78" text-anchor="middle" font-family="Lilita One, Arial Rounded MT Bold, sans-serif" font-size="58" fill="#14272c">GG</text><g><path d="M158 26h22v14h-22z" fill="#ffa9bf"/><path d="M158 48h28v14h-28z" fill="#ffd25a"/><path d="M158 70h18v14h-18z" fill="#86c5ff"/></g>`,
+  informatik: `<rect x="22" y="16" width="156" height="126" rx="9" fill="#2459c4"/><g fill="none" stroke="#ffc04d" stroke-width="4"><path d="M22 42h26l18 18h14M22 62h20l20 20h18M178 50h-22l-16 16h-18M178 100h-30l-10-10h-16M92 142v-24l6-8M118 142v-20l-6-10M80 16v20l10 12"/></g><rect x="74" y="50" width="54" height="54" rx="5" fill="#11181d"/><g fill="#d9e0e3"><path d="M68 56h6v6h-6zM68 70h6v6h-6zM68 84h6v6h-6zM128 56h6v6h-6zM128 70h6v6h-6zM128 84h6v6h-6z"/></g><text x="101" y="85" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-weight="700" font-size="22" fill="#fff">&amp;</text><circle class="led" cx="42" cy="122" r="6" fill="#ff6d5a"/><circle class="led" cx="60" cy="122" r="6" fill="#ffd25a"/><circle cx="160" cy="28" r="5" fill="#0f3a86"/><circle cx="160" cy="130" r="5" fill="#0f3a86"/>`,
+  mathe: `<path d="M34 14h118v130H34z" fill="#fff"/><path d="M34 30h118M34 46h118M34 62h118M34 78h118M34 94h118M34 110h118M34 126h118M50 14v130M66 14v130M82 14v130M98 14v130M114 14v130M130 14v130M146 14v130" stroke="#c3d8ec" stroke-width="1.500"/><circle cx="78" cy="58" r="28" fill="#ffa9bf" fill-opacity=".75" stroke="#14272c" stroke-width="3"/><circle cx="108" cy="58" r="28" fill="#ffd25a" fill-opacity=".75" stroke="#14272c" stroke-width="3"/><path d="M58 146 184 146 121 83Z" fill="#8fe0cf" fill-opacity=".88" stroke="#0a6f62" stroke-width="3" stroke-linejoin="round"/><path d="M98 134h46l-23-24Z" fill="#fff" fill-opacity=".75" stroke="#0a6f62" stroke-width="2"/><path d="M72 146v-7M84 146v-7M158 146v-7M170 146v-7" stroke="#0a6f62" stroke-width="2"/>`,
+  java: `<circle cx="94" cy="84" r="64" fill="#fff"/><circle cx="94" cy="84" r="53" fill="#dfe8e6"/><path d="M132 62h20a17 17 0 0 1 0 38h-18" fill="none" stroke="#fff" stroke-width="13"/><circle cx="94" cy="84" r="45" fill="#fff"/><circle cx="94" cy="84" r="36" fill="#6d3c1f"/><text x="94" y="95" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-weight="700" font-size="31" fill="#f2d3ac">{;}</text><g class="steam" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M78 36q-9-11 0-20t0-18"/><path d="M106 34q-9-11 0-20t0-18"/></g>`,
+  verwaltung: `<path d="M40 12h106v132H40z" fill="#ffd3c4"/><path d="M52 30h50M52 46h82M52 60h82M52 74h60" stroke="#b3214b" stroke-width="4"/><g transform="rotate(-12 92 112)"><rect x="46" y="96" width="94" height="28" rx="5" fill="none" stroke="#b3214b" stroke-width="4"/><text x="93" y="116" text-anchor="middle" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-weight="700" font-size="14" fill="#b3214b">GENEHMIGT</text></g><g transform="rotate(16 158 80)"><rect x="132" y="92" width="54" height="16" rx="3" fill="#14272c"/><path d="M146 92q2-20-3-34h32q-5 14-3 34Z" fill="#b87333"/><circle cx="159" cy="48" r="19" fill="#d08a45"/></g>`,
+  polizei: `<rect x="18" y="16" width="164" height="124" rx="4" fill="#8a5a2c"/><rect x="26" y="24" width="148" height="108" fill="#cf9d68"/><g transform="rotate(-7 62 66)"><rect x="40" y="40" width="46" height="50" fill="#fff"/><rect x="44" y="44" width="38" height="32" fill="#2b3f73"/><circle cx="63" cy="60" r="9" fill="#ffd25a"/></g><g transform="rotate(8 134 54)"><rect x="112" y="34" width="44" height="42" fill="#fff"/><path d="M118 46h32M118 55h32M118 64h20" stroke="#14272c" stroke-width="3"/></g><g transform="rotate(-3 122 106)"><rect x="94" y="88" width="60" height="34" fill="#ffd25a"/><text x="124" y="111" text-anchor="middle" font-family="Lilita One, Arial Rounded MT Bold, sans-serif" font-size="17" fill="#14272c">IT?</text></g><path d="M64 42 134 36 122 90Z" fill="none" stroke="#cc1f2d" stroke-width="3"/><g fill="#cc1f2d"><circle cx="64" cy="42" r="6"/><circle cx="134" cy="36" r="6"/><circle cx="122" cy="90" r="6"/></g>`,
+  jar: `<rect x="62" y="6" width="76" height="20" rx="5" fill="#ffd25a"/><path d="M66 28h68q18 10 18 30v72q0 16-16 16H64q-16 0-16-16V58q0-20 18-30Z" fill="#d5f3f0" fill-opacity=".42" stroke="#fff" stroke-width="5"/><g class="jarbug"><svg x="66" y="92" width="38" height="34">${bugSvg('#ffa9bf')}</svg></g><g class="jarbug"><svg x="98" y="72" width="38" height="34">${bugSvg('#ffd25a')}</svg></g><g class="jarbug"><svg x="84" y="106" width="34" height="30">${bugSvg('#9fd0ff')}</svg></g><path d="M62 62v50" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>`,
+  phone: `<g transform="rotate(8 100 80)"><rect x="60" y="4" width="82" height="152" rx="14" fill="#14272c"/><rect x="67" y="15" width="68" height="128" rx="6" fill="#2459c4"/><rect x="72" y="58" width="58" height="34" rx="7" fill="#fff"/><path d="M90 68h33M90 76h26" stroke="#14272c" stroke-width="3.500" stroke-linecap="round"/><circle cx="81" cy="74" r="6" fill="#ea4530"/><text x="101" y="45" text-anchor="middle" font-family="Lilita One, Arial Rounded MT Bold, sans-serif" font-size="21" fill="#fff">18:30</text></g>`,
+}
+const W = {
+  staat: { name: 'Staatsrecht', r: -3, way: 'curve', now: 9, exam: 'Do, 21. Januar, 13 Uhr (laut Kalender)', short: 'in 25 Tagen', boss: 'Übungs&shy;klausur 90 Min', bossText: '90 Minuten, nur du und dein Gesetzbuch.', qs: ['s4', 's5', 's6', 's7', 's2'],
+    hello: 'Hier riecht es nach Paragrafen.', pips: [3, 2, 3, 2, 2, 1, 2, 1, 1],
+    nodes: ['Begriff des Staates', 'Gesetzgebungs&shy;kompetenzen', 'Grundgesetz und Geschichte', 'Bundestag und Abgeordnete', 'Bundesrat', 'Bundesregierung', 'Bundespräsident', 'Bundesverfassungs&shy;gericht', 'Weitere Organe', 'Gesetzgebungs&shy;verfahren', 'Verwaltung und Finanzen', 'Grundrechte anwenden', 'Ausgewählte Grundrechte', 'Staatsziele', 'Staatsprinzipien'] },
+  informatik: { name: 'Informatik', r: 2, way: 'pcb', now: 2, boss: 'Übungs&shy;klausur 45 Min', bossText: '45 Minuten Schaltungen, Assembler, Bäume und Codes.', qs: ['i1', 'i3', 'i4', 'i5', 'i6'], hello: 'Vorsicht, hier fließt Strom.', pips: [2, 2],
+    nodes: ['Information speichern', 'Schaltnetze', 'CMOS und Halbaddierer', 'Schaltwerke und Flipflops', 'Assembler', 'Programmier-Grundlagen', 'Listen', 'Suchen und Bäume', 'Sortieren', 'Codes und Kompression'] },
+  mathe: { name: 'Mathe', r: -2, way: 'curve', now: 2, boss: 'Übungs&shy;klausur 90 Min', bossText: '90 Minuten Logik, Mengen, Relationen, Zahlentheorie.', qs: ['m3', 'm5', 'm1', 'm4', 'm6'], hello: 'Kariert. Wie mein Kopf.', pips: [3, 1],
+    nodes: ['Aussagenlogik', 'Prädikate verneinen', 'Beweise', 'Mengen I', 'Mengen II', 'Relationen', 'Hasse-Diagramme', 'Teiler und ggT', 'Zahlentheorie II'] },
+  java: { name: 'Programmieren', r: 3, way: 'curve', now: 8, boss: 'Übungs&shy;klausur 90 Min', bossText: '90 Minuten Methoden, Arrays, Schleifen, Rekursion.', qs: ['j3', 'j4', 'j2', 'j5', 'j6'], hello: 'Kaffee! Also, Java.', pips: [3, 3, 2, 3, 2, 1, 2, 1],
+    nodes: ['Erste Programme', 'Datentypen', 'Ausdrücke', 'Verzweigungen', 'Schleifen', 'Arrays', 'Methoden I', 'Methoden II', 'Rekursion', 'Suchen und Sortieren I', 'Suchen und Sortieren II'] },
+  verwaltung: { name: 'Verwaltung', r: -2, way: 'curve', now: 1, boss: 'Trainings&shy;klausur 90 Min', bossText: '90 Minuten. Bitte eine Nummer ziehen.', qs: ['v3', 'v4', 'v5', 'v1'], hello: 'Haben Sie einen Termin?', pips: [2],
+    nodes: ['Staat und Verwaltung', 'Output und Outcome', 'Güterarten', 'Verwaltungsakt', 'Ermessen', 'Steuer, Gebühr, Beitrag'] },
+  polizei: { name: 'Polizei-IT', r: 2, way: 'straight', now: 1, boss: 'Vortrag 15 Min', bossText: 'Der ganze Vortrag, laut, mit Stoppuhr.', qs: ['p3', 'p1', 'p2'], hello: 'Der Fall ist heiß.', pips: [2],
+    nodes: ['Einstieg und Zahlen', 'Grundrechte und Bilder', 'Rechtsgrundlagen', 'Auskunft und Daten Dritter', 'Aus dem Vorpraktikum', 'Fazit und Rückfragen'] },
+}
+for (const w of Object.values(W)) w.pips = w.nodes.map((_, i) => w.pips[i] || 0)
+const ready = w => Math.round(100 * w.pips.reduce((a, b) => a + b, 0) / (3 * w.nodes.length))
+
+/* ---------- Aufgaben ---------- */
+const Q = {
+  s4: { w: 'staat', type: 'mark', n: 'Textmarker', d: 'Im Gesetz anstreichen', q: 'Streich die vier Wörter an, in denen ein Staatsprinzip steckt.', law: 'Art. 20 Abs. 1 GG', text: 'Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.', a: { 1: 'Republik', 5: 'Demokratie', 7: 'Sozialstaat', 8: 'Bundesstaat' }, why: 'Ein Satz, vier Prinzipien. Der Rechtsstaat fehlt hier, der ergibt sich vor allem aus Absatz 3.', src: 'Art. 20 GG', bug: 'Prinzipien-Paul' },
+  s5: { w: 'staat', type: 'seats', n: 'Plenarsaal', d: 'Mehrheit einstellen', q: 'Kanzlerwahl, erster Wahlgang, 630 Abgeordnete. Wie viele <span class="nb">Ja-Stimmen</span> reichen gerade so?', total: 630, a: 316, why: 'Es zählt die Mehrheit der Mitglieder, nicht der Anwesenden: 630 : 2 = 315, plus eine Stimme.', src: 'Art. 63 Abs. 2 und Art. 121 GG', bug: 'Mehrheits-Manni' },
+  s6: { w: 'staat', type: 'fix', n: 'Rotstift', d: 'Semis Spickzettel korrigieren', q: 'Semis Spickzettel hat genau einen Fehler. Korrigier ihn.', parts: ['Der Bundeskanzler wird auf', ['Vorschlag', 'Weisung', 'Kosten'], 'des', ['Bundespräsidenten', 'Bundesrates', 'Bundestagspräsidenten'], 'vom', ['Bundesrat', 'Bundestag', 'Bundesverfassungsgericht'], ['ohne', 'nach langer', 'trotz'], 'Aussprache gewählt.'], a: [5, 1], why: 'Der Bundestag wählt. Der Bundesrat schaut zu.', src: 'Art. 63 Abs. 1 GG', bug: 'Kanzler-Karin' },
+  s7: { w: 'staat', type: 'book', n: 'Gesetzbuch aufschlagen', d: 'Die Norm selbst finden', q: 'Eine Ministerin leitet ihr Haus selbstständig, ohne den Kanzler zu fragen. Wo steht, dass sie das darf?', a: 65, why: 'Das ist das Ressortprinzip: Art. 65 Satz 2 GG, im Abschnitt über die Bundesregierung.', src: 'Art. 65 GG', bug: 'Ressort-Renate',
+    ch: [['I', 'Grundrechte', '1–19', [[1, 'Menschenwürde'], [5, 'Meinungsfreiheit'], [8, 'Versammlungsfreiheit'], [19, 'Einschränkung von Grundrechten']]], ['II', 'Bund und Länder', '20–37', [[20, 'Staatsprinzipien'], [21, 'Parteien'], [28, 'Homogenität, Gemeinden'], [31, 'Bundesrecht bricht Landesrecht']]], ['III', 'Bundestag', '38–49', [[38, 'Wahl, freies Mandat'], [44, 'Untersuchungsausschüsse'], [46, 'Indemnität, Immunität']]], ['IV', 'Bundesrat', '50–53', [[50, 'Aufgaben'], [51, 'Zusammensetzung, Stimmen'], [52, 'Präsident, Beschlüsse']]], ['V', 'Bundespräsident', '54–61', [[54, 'Wahl'], [57, 'Vertretung'], [58, 'Gegenzeichnung'], [61, 'Anklage']]], ['VI', 'Bundesregierung', '62–69', [[62, 'Zusammensetzung'], [63, 'Wahl des Bundeskanzlers'], [64, 'Ernennung der Minister'], [65, 'Richtlinien, Ressorts, Kollegium'], [67, 'Misstrauensvotum'], [68, 'Vertrauensfrage']]], ['VII', 'Gesetzgebung', '70–82', [[70, 'Vorrang der Länder'], [73, 'Ausschließliche Kompetenz'], [76, 'Gesetzesvorlagen'], [79, 'Änderung des Grundgesetzes'], [82, 'Ausfertigung, Verkündung']]], ['VIII', 'Ausführung der Gesetze', '83–91', [[83, 'Vollzug durch die Länder'], [85, 'Auftragsverwaltung'], [86, 'Bundeseigene Verwaltung']]], ['IX', 'Rechtsprechung', '92–104', [[93, 'Bundesverfassungsgericht'], [97, 'Unabhängigkeit der Richter'], [100, 'Konkrete Normenkontrolle']]]] },
+  i3: { w: 'informatik', type: 'tree', n: 'Suchbaum klettern', d: 'Zahlen richtig einhängen', q: 'Bring 4, 2, 13 und 8 an ihren Platz im Suchbaum.', start: [5, 3, 11], ins: [4, 2, 13, 8], why: 'An jedem Knoten nur eine Frage: kleiner nach links, größer nach rechts, bis ein Platz frei ist.', src: 'Übung 08: Suchbäume', bug: 'Baum-Birgit' },
+  i4: { w: 'informatik', type: 'wave', n: 'Taktdiagramm', d: 'Das Signal selbst zeichnen', q: 'Zeichne Q für ein taktzustands&shy;gesteuertes <span class="nb">D-Flipflop</span>. Am Anfang ist Q = 0.', clk: [0, 1, 1, 0, 1, 0], dat: [1, 0, 1, 1, 0, 1], a: [0, 0, 1, 1, 0, 0], why: 'Takt 1: Q macht D nach. Takt 0: Q hält fest, was es hatte.', src: 'Übung 04, Aufgabe 5', bug: 'Flipflop-Fiete' },
+  i5: { w: 'informatik', type: 'bits', n: 'Kippschalter', d: 'Eine Zahl binär einstellen', q: 'Stell diese Zahl binär ein.', a: 45, why: '45 = 32 + 8 + 4 + 1, also 0010 1101.', src: 'Übung 01: Zahlendarstellung', bug: 'Bit-Bettina' },
+  i6: { w: 'informatik', type: 'parity', n: 'Bit-Detektiv', d: 'Den Übertragungsfehler finden', q: 'Bei der Übertragung ist ein Bit gekippt. Welches?', grid: ['10111', '01100', '10011', '00101', '00101'], a: 11, why: 'Zeile 3 und Spalte 2 haben eine ungerade Zahl Einsen. Wo sie sich kreuzen, sitzt der Fehler.', src: 'Übung 10: Paritätsmatrix, gerade Parität', bug: 'Paritäts-Petra' },
+  m3: { w: 'mathe', type: 'venn', n: 'Mengen ausmalen', d: 'Flächen schraffieren', q: 'Schraffier (A ∪ B) \\ C.', a: [1, 2, 3], why: 'Alles aus A oder B, aber ohne den Teil, der auch in C liegt.', src: 'Übung 07: Mengendiagramme', bug: 'Schnittmengen-Schorsch' },
+  m4: { w: 'mathe', type: 'link', n: 'Hasse-Diagramm', d: 'Teiler verbinden', q: 'Zeichne das Teilerbild von 12.', hint: 'Zieh von Zahl zu Zahl, oder tippe beide an. Eine Linie antippen löscht sie.', h: 335, nodes: [['1', 200, 300], ['2', 130, 215], ['3', 270, 215], ['4', 90, 125], ['6', 230, 125], ['12', 160, 38]], a: ['0-1', '0-2', '1-3', '1-4', '2-4', '3-5', '4-5'], why: 'Nur direkte Nachbarn bekommen eine Linie. 1 und 4 nicht, denn dazwischen liegt die 2.', src: 'Übung 12: Hasse-Diagramme', bug: 'Hasse-Harald' },
+  m5: { w: 'mathe', type: 'tokens', n: 'Formel legen', d: 'Aus Steinen bauen', q: 'Verneine ∀s ∃k: B(s,k). Das ¬ soll ganz innen stehen.', hint: 'B(s,k) heißt: Person s hat Klausur k bestanden.', tiles: ['∀s', '¬', '∃k', 'B(s,k)', '∃s', '∀k'], a: ['∃s', '∀k', '¬', 'B(s,k)'], why: 'Beim Verneinen dreht sich jeder Quantor um: Es gibt jemanden, der keine einzige Klausur bestanden hat.', src: 'Übung 05: Formeln verneinen', bug: 'Quantoren-Quentin' },
+  m6: { w: 'mathe', type: 'cookies', n: 'Primzahl-Jagd', d: 'Gegen die Zeit fangen', q: 'Fang alle Primzahl-Kekse!', nums: [9, 2, 21, 17, 1, 13, 27, 4, 7, 15, 11, 33], a: [2, 17, 13, 7, 11], why: 'Die 1 ist keine Primzahl, sie hat nur einen Teiler. Und 27 und 33 sind durch 3 teilbar.', src: 'Übung 12: Primfaktoren', bug: 'Primzahl-Priska' },
+  j3: { w: 'java', type: 'trace', n: 'Schreibtischtest', d: 'Den Code im Kopf ausführen', q: 'Spiel den Computer: Welchen Wert hat s nach jedem Durchlauf?', code: ['<em>int</em> s = <b>0</b>;', '<em>for</em> (<em>int</em> i = <b>1</b>; i &lt;= <b>3</b>; i++) {', '  s = s + i * i;', '}'], line: 2, v: 's', first: 0, loop: ['i = 1', 'i = 2', 'i = 3'], a: [1, 5, 14], why: '0 + 1 = 1, dann 1 + 4 = 5, dann 5 + 9 = 14.', src: 'Übung 05: Schleifen', bug: 'Schleifen-Stefan' },
+  j4: { w: 'java', type: 'fix', code: 1, n: 'Fehler-Lupe', d: 'Die kaputte Zeile reparieren', q: 'Das Programm stürzt ab. Finde die Zeile und reparier sie.', parts: [['int[] punkte = {12, 9, 15};', 'int[] punkte = {12, 9};', 'int punkte = 36;'], ['int summe = 0;', 'int summe = 1;', 'double summe = 0;'], ['for (int i = 0; i <= punkte.length; i++) {', 'for (int i = 0; i < punkte.length; i++) {', 'for (int i = 1; i <= punkte.length; i++) {'], ['  summe = summe + punkte[i];', '  summe = summe + i;', '  summe = punkte[i];'], '}'], a: [2, 1], why: 'Bei drei Einträgen gibt es die Plätze 0, 1 und 2. Mit <= greift die Schleife auf Platz 3 zu.', src: 'Übung 06: Arrays', bug: 'Index-Ingo' },
+  j5: { w: 'java', type: 'order', mono: 1, n: 'Zeilen-Puzzle', d: 'Eine Methode zusammensetzen', q: 'Setz die Methode zusammen, die das größte Element findet.', hint: 'Eine Zeile ist ein Kuckucksei und bleibt übrig.', ind: [0, 1, 1, 2, 1], items: ['static int max(int[] a) {', 'int m = a[0];', 'for (int x : a)', 'if (x > m) m = x;', 'return m; }'], extra: ['int m = 0;'], why: 'Mit m = 0 käme bei lauter negativen Zahlen 0 heraus. Deshalb startet m beim ersten Element.', src: 'Übung 06 und 07', bug: 'Maximum-Maxi' },
+  j6: { w: 'java', type: 'bars', n: 'Bubble Sort von Hand', d: 'Balken tauschen', q: 'Spiel den ersten Durchlauf von Bubble Sort.', hint: 'Von links nach rechts. Tippe zwei Nachbarn an, um sie zu tauschen.', nums: [5, 2, 8, 1, 4], a: [2, 5, 1, 4, 8], why: 'Nach einem Durchlauf steht nur sicher fest, dass die größte Zahl hinten liegt. Fertig sortiert ist es noch nicht.', src: 'Übung 11: Sortieren', bug: 'Blubber-Bernd' },
+  v3: { w: 'verwaltung', type: 'swipe', n: 'Posteingang', d: 'Briefe ins Fach wischen', q: 'Steuer, Gebühr oder Beitrag? Sortier die Post.', bins: ['Steuer', 'Gebühr', 'Beitrag'], items: [['Geld pro Hund, jedes Jahr, ohne Gegenleistung', 0], ['Ein neuer Reisepass', 1], ['Anlieger zahlen für den Ausbau ihrer Straße', 2], ['Ein Aufschlag auf jeden Liter Benzin', 0], ['Eine neue Geburtsurkunde', 1]], why: 'Steuer: keine Gegenleistung. Gebühr: du bekommst etwas. Beitrag: du könntest etwas davon haben.', src: 'Lernübersicht Finanzen, § 3 AO', bug: 'Gebühren-Gabi' },
+  v4: { w: 'verwaltung', type: 'matrix', n: 'Vier Felder', d: 'Güter einordnen', q: 'Welches Gut gehört in welches Feld?', items: [['Butterbrot', 0], ['Streaming-Abo', 1], ['Fische im offenen Meer', 2], ['Deich', 3]], names: ['Privates Gut', 'Klubgut', 'Allmendegut', 'Öffentliches Gut'], why: 'Zwei Fragen reichen: Kann man jemanden ausschließen? Und nimmt einer dem anderen etwas weg?', src: 'Lernübersicht Güter', bug: 'Allmende-Almut' },
+  v5: { w: 'verwaltung', type: 'va', n: 'Am Schalter', d: 'Einen Fall Punkt für Punkt prüfen', q: 'Ist das ein Verwaltungsakt?', text: 'Die Amtsleiterin ordnet an: Frau Kaya bearbeitet ab Montag die Akten M bis Z.', crit: ['Eine Behörde handelt', 'Auf dem Gebiet des öffentlichen Rechts', 'Sie regelt etwas verbindlich', 'Es geht um einen Einzelfall', 'Es wirkt nach außen'], a: [1, 1, 1, 1, 0], why: 'Die Weisung bleibt im Amt. Ohne Außenwirkung ist es kein Verwaltungsakt.', src: '§ 35 Satz 1 VwVfG', bug: 'Außenwirkungs-Anke' },
+  p3: { w: 'polizei', type: 'link', yarn: 1, n: 'Pinnwand', d: 'Norm und Maßnahme verbinden', q: 'Welche Norm erlaubt was? Spann die Fäden.', hint: 'Zieh von Zettel zu Zettel, oder tippe beide an.', h: 330, nodes: [['§ 99 StPO', 78, 42], ['§ 100a StPO', 78, 124], ['§ 100c StPO', 78, 206], ['§ 100i StPO', 78, 288], ['Wohnung|abhören', 318, 42], ['Handy orten|(IMSI-Catcher)', 318, 124], ['Post|beschlagnahmen', 318, 206], ['Telefon|überwachen', 318, 288]], a: ['0-6', '1-7', '2-4', '3-5'], why: '99 Post, 100a Telekommunikation, 100c Wohnraum, 100i Mobilfunkgeräte.', src: 'Präsentation, Folien 11 bis 15', bug: 'Paragrafen-Pia' },
+  s1: { w: 'staat', type: 'mc', n: 'Auswahl', d: 'Klassisch, wie in der Klausur', q: 'Niedersachsen hat mehr als sieben Millionen Einwohner. Wie viele Stimmen hat es im Bundesrat?', opts: ['Vier', 'Fünf', 'Sechs', 'Sieben'], a: 2, why: 'Ab mehr als sieben Millionen gibt es sechs Stimmen. Mehr geht nicht.', src: 'Art. 51 Abs. 2 GG, Folie 84', bug: 'Bundesrats-Bernd' },
+  s2: { w: 'staat', type: 'order', n: 'Reihenfolge', d: 'Schritte ordnen', q: 'Ein Bundesgesetz wird geboren. In welcher Reihenfolge?', items: ['Gesetzesvorlage einbringen', 'Bundestag beschließt', 'Bundesrat wird beteiligt', 'Gegenzeichnen und ausfertigen', 'Im Bundesgesetzblatt verkünden'], why: 'Initiative, Beschluss, Bundesrat, Ausfertigung, Verkündung.', src: 'Art. 76, 77, 82 GG', bug: 'Reihenfolgen-Rolf' },
+  s3: { w: 'staat', type: 'stamp', n: 'Stempel', d: 'Stimmt oder Quatsch', q: 'Ist der Bundespräsident verhindert, vertritt ihn der Präsident des Bundestages.', a: false, why: 'Es ist der Präsident des Bundesrates. Ein „-tag“ zu viel.', src: 'Art. 57 GG, Folie 110', bug: 'Vertretungs-Vera' },
+  i1: { w: 'informatik', type: 'circuit', n: 'Schaltung', d: 'Schalter umlegen', q: 'Stell A und B so ein, dass s aus ist und ü leuchtet.', why: 'XOR macht bei 1 und 1 eine 0, AND macht eine 1. Binär: 1 + 1 = 10.', src: 'Übung 03, Aufgabe 4: Halbaddierer', bug: 'Übertrags-Uwe' },
+  i2: { w: 'informatik', type: 'mc', q: 'Du baust nur aus NAND-Gattern. Was liefert NAND, wenn beide Eingänge 1 sind?', opts: ['0', '1', 'Kommt auf den Takt an'], a: 0, why: 'NAND ist das verneinte UND. Nur bei 1 und 1 kommt 0 heraus.', src: 'Übung 02: Schaltnetze', bug: 'NAND-Nadine' },
+  m1: { w: 'mathe', type: 'truth', n: 'Wahrheitstafel', d: 'Felder kippen', q: 'Fülle die Spalte für ¬(A ∧ B) aus.', a: [1, 1, 1, 0], why: 'Nur wenn A und B beide wahr sind, ist die Verneinung falsch. Das ist dasselbe wie ¬A ∨ ¬B.', src: 'De Morgan, Übung 04', bug: 'De-Morgan-Moritz' },
+  m2: { w: 'mathe', type: 'num', n: 'Zahl eintippen', d: 'Ohne Auswahl rechnen', q: 'Was ist der ggT von 84 und 36?', a: '12', why: '84 = 2 · 36 + 12 und 36 = 3 · 12 + 0. Der letzte Rest vor der 0 gewinnt.', src: 'Euklidischer Algorithmus, Übung 11', bug: 'Teiler-Tina' },
+  j1: { w: 'java', type: 'mc', code: '<em>int</em> kekse = <b>7</b>;\n<em>int</em> leute = <b>2</b>;\nSystem.out.println(kekse / leute);', q: 'Was steht auf der Konsole?', opts: ['3.5', '3', '4', 'Fehler beim Kompilieren'], a: 1, mono: 1, why: 'int durch int bleibt int. Der halbe Keks fällt unter den Tisch, Semi freut sich.', src: 'Ausdrücke, Übung 03', bug: 'Ganzzahl-Günther' },
+  j2: { w: 'java', type: 'mc', n: 'Was kommt raus?', d: 'Code lesen', code: '<em>static</em> String q(String s) {\n  <em>if</em> (s.isEmpty()) <em>return</em> "";\n  <em>return</em> q(s.substring(<b>1</b>)) + s.charAt(<b>0</b>);\n}', q: 'Was liefert q("Klausur")?', opts: ['Klausur', 'rusualK', 'lausurK', 'StackOverflowError'], a: 1, mono: 1, why: 'Der erste Buchstabe wandert jedes Mal ganz nach hinten. So dreht sich das Wort um.', src: 'Rekursion, Übung 10', bug: 'Rekursions-Rekursions-Rita' },
+  v1: { w: 'verwaltung', type: 'match', n: 'Paare', d: 'Begriff und Beispiel', q: 'Eine Beratungsstelle hilft bei Mietproblemen. Was gehört zusammen?', pairs: [['Output', '40 Beratungen pro Woche'], ['Outcome', 'Weniger Menschen verlieren ihre Wohnung'], ['Effizienz', 'Gleiches Ergebnis mit weniger Aufwand']], why: 'Output ist die Leistung, Outcome ihre Wirkung, Effizienz das Verhältnis zum Aufwand.', src: 'Lernübersicht Verwaltung', bug: 'Outcome-Otto' },
+  v2: { w: 'verwaltung', type: 'stamp', q: 'Wer Steuern zahlt, bekommt dafür eine konkrete Gegenleistung.', a: false, why: 'Genau das unterscheidet Steuern von Gebühren: Steuern gibt es ohne besondere Gegenleistung.', src: '§ 3 Abs. 1 AO', bug: 'Steuer-Steffi' },
+  p1: { w: 'polizei', type: 'talk', n: 'Laut antworten', d: 'Mit Stoppuhr reden', q: 'Rückfrage aus dem Publikum: Was schützt die informationelle Selbstbestimmung?', points: ['Art. 2 Abs. 1 mit Art. 1 Abs. 1 GG genannt', 'Schutz personenbezogener Informationen erklärt', 'Eine Grenze des Rechts genannt'], why: 'Zwei von drei Punkten reichen heute. Beim nächsten Mal alle drei.', src: 'Präsentation, Folie 4', bug: 'Rückfragen-Ruth' },
+  p2: { w: 'polizei', type: 'stamp', q: '§ 22 KunstUrhG regelt schon das bloße Anfertigen eines Fotos.', a: false, why: 'Er regelt das Verbreiten und öffentliche Zurschaustellen von Bildnissen.', src: '§ 22 KunstUrhG, Folie 4', bug: 'Knipser-Kai' },
+}
+const S = { streak: 12, crumbs: 340, lit: false, world: null, sound: false, tone: 'Frech', time: '18:30',
+  tasks: [{ t: '2 Bugs fangen', d: 'Fehler von gestern', m: '2 Min', run: () => startBugs() }, { t: 'Halbaddierer', d: 'Informatik, nächster Halt', m: '5 Min', run: () => startNode('informatik') }, { t: 'Gemischte Runde', d: 'Alle Fächer durcheinander', m: '6 Min', run: () => startMix() }],
+  bugs: [{ q: 'j1', due: 0, n: 0, c: '#ffa9bf' }, { q: 's3', due: 0, n: 1, c: '#ffd25a' }, { q: 'm1', due: 2, n: 1, c: '#9fd0ff' }] }
+
+/* ---------- Ton ---------- */
+let ac
+function beep(list, type = 'triangle') {
+  if (!S.sound) return
+  ac ||= new AudioContext()
+  list.forEach(([f, at, len]) => { const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + at; o.type = type; o.frequency.value = f; g.gain.setValueAtTime(.16, t); g.gain.exponentialRampToValueAtTime(.001, t + len); o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len) })
+}
+const snd = { ok: () => beep([[523, 0, .15], [784, .09, .25]]), no: () => beep([[220, 0, .2], [175, .13, .3]]), tap: () => beep([[420, 0, .05]]), click: () => beep([[1800, 0, .03], [900, .04, .05]], 'square') }
+$('#sound').onclick = () => { S.sound = !S.sound; $('#soundtxt').textContent = S.sound ? 'Ton an' : 'Ton aus'; $('#sound').setAttribute('aria-pressed', S.sound); snd.ok() }
+let toastT
+function toast(text) { const t = $('#toast'); t.textContent = text; t.hidden = false; if (!calm) t.animate([{ transform: 'translate(-50%,40px)' }, { transform: 'translate(-50%,0)' }], { duration: 300, easing: 'cubic-bezier(.3,1.5,.5,1)' }); clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 3600) }
+
+/* ---------- Schreibtisch ---------- */
+function thing(id, label, meta, flag, r) { return `<button class="thing" style="grid-area:${id};--r:${r}deg" data-thing="${id}">${flag ? `<span class="flag">${flag}</span>` : ''}<svg viewBox="0 0 200 160" aria-hidden="true">${art[id]}</svg><span class="tape">${label}</span><span class="meta">${meta}</span></button>` }
+function renderDesk() {
+  $('#things').innerHTML = Object.entries(W).map(([id, w]) => thing(id, w.name, `${ready(w)} % klausurreif`, w.short && `Klausur ${w.short}`, w.r)).join('')
+    + thing('jar', 'Bug-Glas', `${S.bugs.filter(b => !b.due).length} heute fällig`, '', 2) + thing('phone', 'Erinnern', S.time + ' Uhr', '', 0)
+  $('#tasks').innerHTML = S.tasks.map((t, i) => `<li class="${t.done ? 'done' : ''}"><button data-task="${i}"><span class="tick"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 10l5 6 9-13" fill="none" stroke="#14272c" stroke-width="3.500" stroke-linecap="round"/></svg></span><span><b>${t.t}</b><small>${t.d}</small></span><span>${t.m}</span></button></li>`).join('')
+  const open = S.tasks.find(t => !t.done)
+  $('#go').textContent = !open ? 'Alles weg. Noch eine Runde?' : S.lit ? 'Weiterkrabbeln' : 'Loskrabbeln'
+  $('.note h1').textContent = S.lit ? 'Lampe an. Der Rest ist Bonus.' : 'Heute reicht eine Runde'
+  $('#lampstate').textContent = S.lit ? 'Brennt. Bis morgen!' : 'Heute brennt sie noch nicht.'
+  $$('.streak').forEach(e => e.textContent = S.streak); $('#crumbs').textContent = S.crumbs
+  document.body.classList.toggle('lit', S.lit)
+}
+$('#things').addEventListener('click', e => { const b = e.target.closest('[data-thing]'); if (!b) return; snd.tap(); const id = b.dataset.thing; id === 'jar' ? openJar() : id === 'phone' ? openPhone() : openWorld(id, b) })
+$('#tasks').addEventListener('click', e => { const b = e.target.closest('[data-task]'); if (b) S.tasks[b.dataset.task].run() })
+$('#go').onclick = () => (S.tasks.find(t => !t.done) || S.tasks[2]).run()
+$('#lamp').onclick = $('#streakchip').onclick = () => toast(S.lit ? 'Tag ' + S.streak + '. Die Lampe brennt, du darfst gehen.' : 'Eine Runde am Tag, dann brennt die Lampe. Zwei Ersatzbirnen liegen bereit, falls das Leben dazwischenkommt.')
+$('#drawer').onclick = openDrawers
+
+/* Semi läuft auf dem Tisch dorthin, wo du hinschaust */
+const walker = $('#walker'); walker.innerHTML = semiTop
+const pos = { x: 0, y: 0, a: 0, tx: 0, ty: 0, run: false }
+const place = () => walker.style.transform = `translate(${pos.x}px,${pos.y}px) rotate(${pos.a}deg)`
+function homeSpot() { const n = $('.note').getBoundingClientRect(), t = $('#top').getBoundingClientRect(); return [n.right - t.left - 26, n.top - t.top + 8] }
+function walkTo(x, y) { pos.tx = x; pos.ty = y; if (calm || document.hidden) { pos.x = x; pos.y = y; return place() } if (!pos.run) { pos.run = true; walker.classList.add('walking'); requestAnimationFrame(step) } }
+function step() {
+  const dx = pos.tx - pos.x, dy = pos.ty - pos.y, d = Math.hypot(dx, dy)
+  if (d < 4 || $('#desk').hidden) { pos.run = false; walker.classList.remove('walking'); return }
+  const want = Math.atan2(dy, dx) * 180 / Math.PI + 90; let da = ((want - pos.a + 540) % 360) - 180
+  pos.a += da * .18; const v = Math.min(7, d * .12 + 1.2); pos.x += dx / d * v; pos.y += dy / d * v; place(); requestAnimationFrame(step)
+}
+$('#things').addEventListener('pointerover', e => { const b = e.target.closest('.thing'); if (!b || e.pointerType === 'touch') return; const r = b.getBoundingClientRect(), t = $('#top').getBoundingClientRect(); walkTo(r.left - t.left + 14, r.top - t.top + r.height * .56) })
+walker.onclick = () => { say(pick(['Hey! Das kitzelt.', 'Ich bin kein Fehler. Ich bin ein Feature.', 'Mir fehlt nie ein Semikolon.', 'Sechs Beine, null Ausreden.'])); if (!calm) walker.firstElementChild.animate([{ transform: 'rotate(0) scale(1)' }, { transform: 'rotate(200deg) scale(1.4)' }, { transform: 'rotate(360deg) scale(1)' }], { duration: 600 }) }
+walker.onkeydown = e => { if (e.key === 'Enter') walker.onclick() }
+function say(text) { $('.speech')?.remove(); const s = document.createElement('div'); s.className = 'speech'; s.textContent = text; s.style.left = Math.max(8, Math.min(pos.x + 18, $('#top').clientWidth - 230)) + 'px'; s.style.top = Math.max(66, pos.y - 70) + 'px'; $('#top').append(s); setTimeout(() => s.remove(), 2800) }
+
+/* ---------- Bildschirme ---------- */
+function show(id) { for (const s of ['desk', 'world', 'lesson', 'finish']) $('#' + s).hidden = s !== id; $('#hud').hidden = id === 'lesson' || id === 'finish'; $('#back').hidden = id !== 'world'; $('#brand').hidden = id === 'world'; $('.mock').hidden = id === 'lesson' || id === 'finish' }
+async function openWorld(id, from) {
+  S.world = id; const world = $('#world'); world.className = 'screen k-' + id; world.hidden = false; $('#hud').hidden = false; renderWorld()
+  if (from && !calm) {
+    const r = from.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
+    world.style.zIndex = 5; $('#desk').style.transformOrigin = `${x}px ${y}px`
+    world.animate([{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(150vmax at ${x}px ${y}px)` }], { duration: 800, easing: 'cubic-bezier(.6,0,.2,1)' })
+    $('#desk').animate([{ transform: 'scale(1)' }, { transform: 'scale(2.200)' }], { duration: 800, easing: 'cubic-bezier(.6,0,.2,1)' }); await wait(780); world.style.zIndex = ''
+  }
+  show('world')
+}
+function toDesk() { renderDesk(); show('desk'); if (!calm) $('#desk').animate([{ transform: 'scale(1.250)', opacity: .3 }, { transform: 'none', opacity: 1 }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }) }
+$('#back').onclick = toDesk
+
+/* ---------- Lernweg zeichnen ---------- */
+let R = null
+function renderWorld() {
+  const w = W[S.world], road = $('#road'), stepY = 138, n = w.nodes.length
+  $('#side').innerHTML = `<span class="tape">1. Semester</span><h1>${w.name}</h1><p>${w.hello}</p><dl><div><dt>${S.world === 'polizei' ? 'Vortragsreife' : 'Klausurreife'}</dt><dd><div class="ready"><b>${ready(w)} %</b></div><div class="ruler"><i style="width:${ready(w)}%"></i></div></dd></div><div><dt>${S.world === 'polizei' ? 'Vortrag' : 'Klausur'}</dt><dd>${w.exam || 'Termin noch nicht eingetragen'}</dd></div><div><dt>Drei Striche pro Thema</dt><dd>Verstehen, üben, Klausurniveau</dd></div></dl><div class="switcher">${Object.entries(W).map(([id, x]) => `<button data-w="${id}" ${id === S.world ? 'aria-current="page"' : ''}>${x.name}</button>`).join('')}</div>`
+  const width = road.clientWidth || Math.min(innerWidth - 32, 760), A = Math.min(width * .29, 200), cx = width / 2
+  const pts = [[cx, 10], ...w.nodes.map((_, i) => [cx + A * Math.sin(i * 1.05 + .5), 96 + i * stepY])]; pts.push([cx, 96 + n * stepY + 50])
+  const seg = (a, b) => { const [x0, y0] = a, [x1, y1] = b, m = (y0 + y1) / 2; if (w.way === 'straight') return `L${x1} ${y1}`; if (w.way === 'pcb') { const d = Math.min(Math.abs(x1 - x0), y1 - y0), s = Math.sign(x1 - x0), rest = (y1 - y0 - d) / 2; return `L${x0} ${y0 + rest} L${x0 + s * d} ${y0 + rest + d} L${x1} ${y0 + rest + d} L${x1} ${y1}` } return `C${x0} ${m} ${x1} ${m} ${x1} ${y1}` }
+  const lens = [], NS = 'http://www.w3.org/2000/svg'; let d = `M${pts[0]}`; const probe = document.createElementNS(NS, 'path')
+  for (let i = 1; i < pts.length; i++) { d += seg(pts[i - 1], pts[i]); probe.setAttribute('d', d); lens.push(probe.getTotalLength()) }
+  const H = pts.at(-1)[1] + 100; road.style.height = H + 'px'
+  const side = x => x > cx ? 'left' : 'right'
+  road.innerHTML = `<svg width="${width}" height="${H}" aria-hidden="true"><path class="way dim" d="${d}"/><path class="way full" d="${d}"/></svg>` + w.nodes.map((name, i) => { const [x, y] = pts[i + 1], sd = side(x), lw = Math.min(200, (sd === 'left' ? x : width - x) - 60); return `<div class="stop ${i < w.now ? 'past' : i === w.now ? 'now' : 'todo'}" style="left:${x}px;top:${y}px"><button class="node" data-n="${i}" aria-label="${name.replaceAll('&shy;', '')}">${i + 1}</button><div class="label ${sd}" style="--lw:${lw}px"><span>${name}</span><div class="pips" title="${w.pips[i]} von 3">${[1, 2, 3].map(k => `<i class="${w.pips[i] >= k ? 'on' : ''}"></i>`).join('')}</div></div></div>` }).join('')
+    + `<div class="stop boss" style="left:${pts.at(-1)[0]}px;top:${pts.at(-1)[1]}px"><button class="node" data-n="boss">${w.boss}</button></div><div id="crawler">${semiTop}</div>`
+  R = { path: road.querySelector('.full'), lens, total: lens.at(-1), pts, width }
+  setCrawl(stopAt(w.now)); setTimeout(() => { const y = pts[Math.min(w.now + 1, n)][1]; const off = road.getBoundingClientRect().top + $('#world').scrollTop; $('#world').scrollTop = w.now ? off + y - innerHeight * .52 : 0 }, 0)
+}
+const stopAt = i => Math.max(0, R.lens[Math.min(i, R.lens.length - 1)] - 66)
+function setCrawl(l) { const p = R.path.getPointAtLength(l), q = R.path.getPointAtLength(l + 3), a = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI + 90; $('#crawler').style.transform = `translate(${p.x}px,${p.y}px) rotate(${a}deg)`; R.path.style.strokeDasharray = `${l} ${R.total + 50}` }
+function crawl(from, to) {
+  const c = $('#crawler'), t0 = performance.now(), dur = 2100; if (calm || document.hidden) return setCrawl(to); setCrawl(from); c.classList.add('walking')
+  const f = t => { if (!c.isConnected) return; const k = Math.min(1, Math.max(0, (t - t0 - 500) / dur)), e = k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2; setCrawl(from + (to - from) * e); k < 1 ? requestAnimationFrame(f) : c.classList.remove('walking') }; requestAnimationFrame(f)
+}
+$('#side').addEventListener('click', e => { const b = e.target.closest('[data-w]'); if (b && b.dataset.w !== S.world) openWorld(b.dataset.w, b) })
+$('#world').addEventListener('click', e => {
+  if (e.target.closest('.pop')) return; $('.pop')?.remove(); const b = e.target.closest('[data-n]'); if (!b) return; snd.tap()
+  const w = W[S.world], i = b.dataset.n, stop = b.parentElement, pop = document.createElement('div'); pop.className = 'pop'
+  if (i === 'boss') pop.innerHTML = `<h2>Endgegner</h2><p>${w.bossText} Offen ab 70 % Klausurreife. Du bist bei ${ready(w)} %.</p><button class="btn quiet" data-a="boss">Trotzdem antreten</button>`
+  else { const k = +i, st = w.pips[k]; pop.innerHTML = `<h2>${w.nodes[k]}</h2><p>${k > w.now ? 'Noch nicht dran. Kannst du das schon? Dann nimm die Abkürzung.' : 'Nächste Stufe: ' + ['Verstehen', 'Üben', 'Klausurniveau', 'Auffrischen'][st] + '. Etwa 4 Minuten.'}</p><button class="btn" data-a="${k > w.now ? 'skip' : 'go'}">${k > w.now ? 'Abkürzung testen' : 'Los geht’s'}</button>` }
+  pop.onclick = ev => { const a = ev.target.closest('[data-a]')?.dataset.a; if (a === 'go') startNode(S.world, +i); else if (a) { toast(a === 'boss' ? 'Später startet hier der vorhandene Übungsbogen mit Timer.' : 'Später: fünf Fragen ohne Hilfe. Bestanden heißt übersprungen.'); pop.remove() } }
+  const x = parseFloat(stop.style.left), y = parseFloat(stop.style.top), wid = Math.min(310, innerWidth * .86); pop.style.left = Math.max(0, Math.min(R.width - wid, x - wid / 2)) + 'px'
+  $('#road').append(pop); pop.style.top = (i === 'boss' ? y - 78 - pop.offsetHeight : y + 52) + 'px'; pop.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); pop.querySelector('.btn').focus({ preventScroll: true })
+})
+let rs; addEventListener('resize', () => { clearTimeout(rs); rs = setTimeout(() => { if (!$('#world').hidden) renderWorld(); if (!$('#desk').hidden) walkTo(...homeSpot()) }, 150) })
+
+/* ---------- Runde ---------- */
+let L = null
+const startNode = (id, node = W[id].now) => start(W[id].qs, { world: id, node })
+const startMix = () => start(['s5', 'i3', 'v3', 'j4', 'm3', 'p3'], { task: 2 })
+const startBugs = () => { const due = S.bugs.filter(b => !b.due).map(b => b.q); due.length ? start(due, { task: 0, bugs: true }) : toast('Heute ist kein Bug fällig. Genieß die Ruhe.') }
+function start(ids, ctx) { L = { queue: ids.map(id => ({ id })), ctx, total: ids.length, done: 0, first: 0, earned: 0, caught: 0, fixed: 0 }; $('#mini').innerHTML = semiTop; if ($('#dlg').open) $('#dlg').close(); show('lesson'); next() }
+function trail() { const p = L.done / L.total * 100; $('#eaten').style.left = p + '%'; $('#mini').style.left = p + '%' }
+function next() {
+  trail(); if (!L.queue.length) return finish()
+  const it = L.queue[0], q = Q[it.id], card = $('#card'); L.cur = null; $('#lesson').className = 'screen k-' + q.w
+  card.className = 'card'; void card.offsetWidth; card.className = 'card in'
+  card.innerHTML = `<span class="tape">${W[q.w].name}${it.again ? ': zweiter Versuch' : q.n ? ': ' + q.n : ''}</span>${typeof q.code === 'string' ? `<pre>${q.code}</pre>` : ''}<h2>${q.type === 'stamp' ? 'Stimmt das?' : q.q}</h2><div id="body"></div>`
+  $('#foot').className = 'foot'; $('#footin').innerHTML = '<button class="btn" id="check" disabled>Prüfen</button>'
+  L.cur = types[q.type](q, $('#body'), on => $('#check').disabled = !on); const bd = $('#body .board'); if (bd) bd.style.setProperty('--ar', bd.viewBox.baseVal.width / bd.viewBox.baseVal.height); $('#check').onclick = check; $('.stagebox').scrollTop = 0
+}
+function check() {
+  const it = L.queue[0], q = Q[it.id], ok = L.cur.check(); ok ? snd.ok() : snd.no()
+  $('#body').classList.add('locked'); $$('#body button, #body input').forEach(b => b.disabled = true); L.run = ok ? (L.run || 0) + 1 : 0
+  const bug = S.bugs.find(b => b.q === it.id); let note = ''
+  if (ok) { L.done++; L.earned += it.again ? 5 : 10; if (!it.again) { L.first++; if (bug && !bug.due) { bug.n++; if (bug.n > 2) { S.bugs = S.bugs.filter(b => b !== bug); note = `${q.bug} ist frei und fliegt davon.` } else { bug.due = [1, 3, 7][bug.n]; note = `${q.bug} meldet sich in ${bug.due} Tagen wieder.` } L.fixed++ } } }
+  else { if (!it.again) { L.caught++; if (bug) { bug.n = 0; bug.due = 1 } else S.bugs.push({ q: it.id, due: 1, n: 0, c: pick(['#ffa9bf', '#ffd25a', '#9fd0ff', '#a8e6b8']) }) } note = `${q.bug} sitzt jetzt im Bug-Glas. Wiedersehen morgen.`; L.queue.push({ id: it.id, again: true }) }
+  L.queue.shift(); trail()
+  $('#foot').className = 'foot ' + (ok ? 'ok' : 'no')
+  $('#footin').innerHTML = `${semiFace(ok ? 'happy' : 'sad')}<div class="msg"><b>${ok ? L.run === 3 ? 'Drei am Stück!' : pick(['Sitzt wie ein Semikolon.', 'Kompiliert beim ersten Mal.', 'Das war klausurreif.', 'Krabbelstark!']) : pick(['Knapp daneben.', 'Bug gefunden!', 'Passiert den besten Käfern.'])}</b>${q.why}<small>${q.src}${note ? '. ' + note : ''}</small></div><button class="btn" id="next">Weiter</button>`
+  $('#next').onclick = next; $('#next').focus()
+}
+$('#quit').onclick = () => { L?.ctx.world ? openWorld(L.ctx.world) : toDesk(); if (L?.ctx.box) openBox() }
+const mix = a => { const b = a.map((v, i) => [v, i]); do b.sort(() => Math.random() - .5); while (b.length > 1 && b.every((x, i) => x[1] === i)); return b }
+const types = {
+  mc(q, el, rdy) { let sel = -1; el.innerHTML = `<div class="opts">${q.opts.map((o, i) => `<button class="opt ${q.mono ? 'code' : ''}" data-i="${i}">${o}</button>`).join('')}</div>`; const b = [...el.querySelectorAll('.opt')]; b.forEach((x, i) => x.onclick = () => { sel = i; snd.tap(); b.forEach((y, j) => y.classList.toggle('sel', j === i)); rdy(true) }); return { check() { b[q.a].classList.add('right'); if (sel !== q.a) b[sel].classList.add('wrong'); return sel === q.a } } },
+  stamp(q, el, rdy) { let v; el.innerHTML = `<div class="claim"><span>${q.q}</span></div><div class="stamps"><button class="btn yes">Stimmt</button><button class="btn no">Quatsch</button></div>`; const put = x => { v = x; snd.click(); el.querySelector('.imprint')?.remove(); el.querySelector('.claim').insertAdjacentHTML('beforeend', `<span class="imprint ${x ? 'yes' : 'no'}">${x ? 'STIMMT' : 'QUATSCH'}</span>`); rdy(true) }; el.querySelector('.yes').onclick = () => put(true); el.querySelector('.no').onclick = () => put(false); return { check: () => v === q.a } },
+  order(q, el, rdy) {
+    const pool = mix([...q.items, ...(q.extra || [])]), k = q.mono ? ' code' : ''; let out = []; el.innerHTML = `<p class="hint">${q.hint || 'Tippe die Schritte der Reihe nach an.'}</p><ol class="slots"></ol><div class="pool"></div>`
+    const draw = () => { el.querySelector('.slots').innerHTML = q.items.map((_, i) => `<li style="padding-left:${(q.ind?.[i] || 0) * 22}px">${out[i] ? `<button class="opt${k}" data-o="${i}">${out[i][0]}</button>` : '<span class="hole"></span>'}</li>`).join(''); el.querySelector('.pool').innerHTML = pool.map((p, i) => out.includes(p) ? '' : `<button class="opt${k}" data-p="${i}">${p[0]}</button>`).join(''); rdy(out.length === q.items.length) }
+    el.onclick = e => { const b = e.target.closest('.opt'); if (!b || b.disabled) return; snd.tap(); b.dataset.p ? out.length < q.items.length && out.push(pool[b.dataset.p]) : out.splice(b.dataset.o, 1); draw() }; draw()
+    return { check() { el.querySelectorAll('.slots .opt').forEach((b, i) => b.classList.add(out[i][1] === i ? 'right' : 'wrong')); return out.every((o, i) => o[1] === i) } }
+  },
+  match(q, el, rdy) {
+    const right = mix(q.pairs.map(p => p[1])); let cur = null; const link = {}
+    el.innerHTML = `<p class="hint">Erst links tippen, dann rechts.</p><div class="pairs">${q.pairs.map((p, i) => `<button class="opt" data-l="${i}">${p[0]}</button><button class="opt" data-r="${i}">${right[i][0]}</button>`).join('')}</div>`
+    const draw = () => { el.querySelectorAll('.opt').forEach(b => { b.classList.remove('sel', 'p1', 'p2', 'p3'); const l = b.dataset.l ?? Object.keys(link).find(k => link[k] === +b.dataset.r); if (l !== undefined && link[l] !== undefined) b.classList.add('p' + (+l + 1)); if (b.dataset.l !== undefined && +b.dataset.l === cur) b.classList.add('sel') }); rdy(Object.keys(link).length === q.pairs.length) }
+    el.onclick = e => { const b = e.target.closest('.opt'); if (!b || b.disabled) return; snd.tap(); if (b.dataset.l !== undefined) { cur = +b.dataset.l; delete link[cur] } else if (cur !== null) { for (const k in link) if (link[k] === +b.dataset.r) delete link[k]; link[cur] = +b.dataset.r; cur = null } draw() }
+    return { check() { let ok = true; for (const l in link) { const hit = right[link[l]][1] === +l; ok &&= hit; el.querySelectorAll(`[data-l="${l}"],[data-r="${link[l]}"]`).forEach(b => { b.classList.remove('p1', 'p2', 'p3'); b.classList.add(hit ? 'right' : 'wrong') }) } return ok } }
+  },
+  circuit(q, el, rdy) {
+    const v = { A: 0, B: 1 }; let locked = false
+    el.innerHTML = `<p class="hint">Tippe auf die Schalter.</p><svg class="circuit" viewBox="0 0 400 230"><path class="wire" data-k="A" d="M66 55H200M116 55V145H200"/><path class="wire" data-k="B" d="M66 175H200M148 175V85H200"/><circle class="dot" data-k="A" cx="116" cy="55" r="6"/><circle class="dot" data-k="B" cx="148" cy="175" r="6"/><path class="wire" data-k="s" d="M262 70H334"/><path class="wire" data-k="u" d="M262 160H334"/><g fill="#f8faf6"><rect x="200" y="35" width="62" height="70" rx="3"/><rect x="200" y="125" width="62" height="70" rx="3"/></g><text x="231" y="77" style="fill:#14272c;font-size:21px">=1</text><text x="231" y="167" style="fill:#14272c;font-size:21px">&amp;</text><circle class="lampe" data-k="s" cx="350" cy="70" r="19"/><circle class="lampe" data-k="u" cx="350" cy="160" r="19"/><text x="384" y="76">s</text><text x="384" y="166">ü</text>${[['A', 55], ['B', 175]].map(([k, y]) => `<g class="sw" data-s="${k}" role="switch" tabindex="0" aria-label="Schalter ${k}"><rect x="38" y="${y - 27}" width="30" height="54" rx="15"/><circle cx="53" cy="${y}" r="10"/><text x="20" y="${y + 6}">${k}</text></g>`).join('')}</svg>`
+    const draw = () => { const o = { A: v.A, B: v.B, s: v.A ^ v.B, u: v.A & v.B }; el.querySelectorAll('[data-k]').forEach(n => n.classList.toggle('on', !!o[n.dataset.k])); el.querySelectorAll('.sw').forEach(n => { const on = v[n.dataset.s], y = n.dataset.s === 'A' ? 55 : 175; n.classList.toggle('on', !!on); n.setAttribute('aria-checked', !!on); n.querySelector('circle').setAttribute('cy', y + (on ? -11 : 11)) }) }
+    const flip = e => { const g = e.target.closest('.sw'); if (!g || locked || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); v[g.dataset.s] ^= 1; snd.click(); draw(); rdy(true) }; el.onclick = flip; el.onkeydown = flip; draw()
+    return { check() { locked = true; return v.A === 1 && v.B === 1 } }
+  },
+  truth(q, el, rdy) { const v = [null, null, null, null]; el.innerHTML = `<p class="hint">Tippe in die Felder, um zwischen 0 und 1 zu wechseln.</p><table class="truth"><tr><th>A</th><th>B</th><th>¬(A ∧ B)</th></tr>${[[0, 0], [0, 1], [1, 0], [1, 1]].map(([a, b], i) => `<tr><td>${a}</td><td>${b}</td><td><button data-i="${i}" aria-label="Ergebnis für A ${a}, B ${b}">?</button></td></tr>`).join('')}</table>`; const bs = [...el.querySelectorAll('button')]; bs.forEach((b, i) => b.onclick = () => { v[i] = v[i] ? 0 : v[i] === 0 ? 1 : 1; b.textContent = v[i]; snd.tap(); rdy(!v.includes(null)) }); return { check() { bs.forEach((b, i) => b.classList.add(v[i] === q.a[i] ? 'right' : 'wrong')); return v.every((x, i) => x === q.a[i]) } } },
+  num(q, el, rdy) { el.innerHTML = '<input class="num" id="num" inputmode="numeric" autocomplete="off" aria-label="Deine Antwort" placeholder="?">'; const n = el.querySelector('input'); n.oninput = () => rdy(n.value.trim() !== ''); n.onkeydown = e => { if (e.key === 'Enter' && n.value.trim()) check() }; return { check: () => n.value.trim() === q.a } },
+  talk(q, el, rdy) {
+    el.innerHTML = '<div class="talk"><p class="hint">Antworte laut, ohne Notizen. Das ist weniger peinlich als am Prüfungstag.</p><div class="clock">30</div><button class="btn">Stoppuhr starten</button></div>'; const btn = el.querySelector('.btn'); let t, left = 30
+    const points = () => { clearInterval(t); el.innerHTML = `<p class="hint">Ehrlich abhaken: Was hast du gesagt?</p><div class="checks">${q.points.map((p, i) => `<label for="c${i}"><input type="checkbox" id="c${i}">${p}</label>`).join('')}</div>`; rdy(true) }
+    btn.onclick = () => { if (t) return points(); btn.textContent = 'Fertig geredet'; t = setInterval(() => { if (!el.isConnected) return clearInterval(t); el.querySelector('.clock').textContent = --left; if (!left) points() }, 1000) }
+    return { check: () => el.querySelectorAll(':checked').length >= 2 }
+  },
+}
+
+/* ---------- Aufgaben mit eigenem Material ---------- */
+const onKey = f => e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.tagName !== 'BUTTON' && !e.currentTarget.classList.contains('locked')) { e.preventDefault(); f(e) } }
+const point = (svg, e) => new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse())
+const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i])
+Object.assign(types, {
+  venn(q, el, rdy) {
+    const C = [[165, 112, 'A'], [255, 112, 'B'], [210, 190, 'C']], on = new Set()
+    const name = k => k ? C.map(([, , n], j) => (k >> j & 1 ? 'in ' : 'nicht in ') + n).join(', ') : 'außerhalb'
+    el.innerHTML = `<p class="hint">Tippe auf die Flächen.</p><svg class="board" viewBox="20 0 380 300"><defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff3c9"/><path d="M3 0V10" stroke="#e39b00" stroke-width="4"/></pattern><pattern id="missing" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3 0V10" stroke="#14794f" stroke-width="3"/></pattern>${C.map(([x, y, n]) => `<clipPath id="in${n}"><circle cx="${x}" cy="${y}" r="92"/></clipPath><mask id="out${n}"><rect width="420" height="320" fill="#fff"/><circle cx="${x}" cy="${y}" r="92" fill="#000"/></mask>`).join('')}</defs>${[0, 1, 2, 3, 4, 5, 6, 7].map(k => C.reduce((g, [, , n], j) => `<g ${k >> j & 1 ? `clip-path="url(#in${n})"` : `mask="url(#out${n})"`}>${g}</g>`, `<rect class="reg" data-k="${k}" width="420" height="320" tabindex="0" role="checkbox" aria-label="${name(k)}"/>`)).join('')}${C.map(([x, y]) => `<circle class="rim" cx="${x}" cy="${y}" r="92"/>`).join('')}<text x="88" y="42" style="font-size:25px">A</text><text x="332" y="42" style="font-size:25px">B</text><text x="306" y="264" style="font-size:25px">C</text></svg>`
+    const svg = el.querySelector('svg'), flip = k => { on.has(k) ? on.delete(k) : on.add(k); snd.tap(); const n = el.querySelector(`[data-k="${k}"]`); n.classList.toggle('on', on.has(k)); n.setAttribute('aria-checked', on.has(k)); rdy(on.size) }
+    svg.onclick = e => { const p = point(svg, e); flip(C.reduce((k, [x, y], j) => k | (Math.hypot(p.x - x, p.y - y) < 92) << j, 0)) }; el.onkeydown = onKey(e => e.target.dataset.k && flip(+e.target.dataset.k))
+    return { check() { for (let k = 0; k < 8; k++) { const n = el.querySelector(`[data-k="${k}"]`), w = q.a.includes(k); n.classList.remove('on'); if (on.has(k)) n.classList.add(w ? 'right' : 'wrong'); else if (w) n.classList.add('miss') } return same([...on].sort(), q.a) } }
+  },
+  link(q, el, rdy) {
+    const E = new Set(), N = q.nodes; let from = null, sel = null
+    const at = i => q.yarn ? [N[i][1] + (i < N.length / 2 ? 62 : -66), N[i][2]] : [N[i][1], N[i][2]], id = (a, b) => a < b ? a + '-' + b : b + '-' + a
+    const face = ([t, x, y], i) => q.yarn ? `<rect class="face0" x="${x - 74}" y="${y - 30}" width="148" height="60" rx="2" transform="rotate(${[-2, 1.5, -1, 2][i % 4]} ${x} ${y})" style="${i < 4 ? 'fill:#ffd25a' : ''}"/>${t.split('|').map((l, k, a) => `<text x="${x + (i < 4 ? -6 : 9)}" y="${y + 6 + (k - (a.length - 1) / 2) * 20}" style="font-size:16px">${l}</text>`).join('')}<circle class="pin" cx="${at(i)[0]}" cy="${y}" r="7"/>` : `<circle class="face0" cx="${x}" cy="${y}" r="26"/><text x="${x}" y="${y + 8}" style="font-size:23px">${t}</text>`
+    el.innerHTML = `<p class="hint">${q.hint}</p><svg class="board ${q.yarn ? 'cork' : ''}" viewBox="0 0 396 ${q.h}"><g class="edges"></g>${q.yarn ? '' : '<g></g>'}${N.map((n, i) => `<g class="knot" data-n="${i}" tabindex="0" role="button" aria-label="${n[0].replace('|', ' ')}">${face(n, i)}</g>`).join('')}<g class="over" style="pointer-events:none"></g></svg>`
+    const svg = el.querySelector('svg'), line = (a, b, c = '') => { const [x, y] = at(a), [u, v] = at(b); return `<line class="edge ${c}" data-e="${id(a, b)}" x1="${x}" y1="${y}" x2="${u}" y2="${v}"/>` }
+    const draw = (cls = () => '') => { el.querySelector(q.yarn ? '.over' : '.edges').innerHTML = [...E].map(e => line(...e.split('-').map(Number), cls(e))).join(''); el.querySelectorAll('.knot').forEach((n, i) => n.classList.toggle('sel', i === sel)); rdy(E.size) }
+    const join = (a, b) => { const h = N.length / 2; if (a === b || (q.yarn && a < h === b < h)) return; const e = id(a, b); if (E.has(e)) E.delete(e); else { if (q.yarn) for (const x of [...E]) if (x.split('-').some(n => +n === a || +n === b)) E.delete(x); E.add(e) } snd.click() }
+    const tap = i => { if (sel === null) sel = i; else { join(sel, i); sel = null } draw() }
+    svg.onpointerdown = e => { const g = e.target.closest('.knot'); if (g) { from = +g.dataset.n; e.preventDefault() } else if (e.target.dataset.e) { E.delete(e.target.dataset.e); draw() } }
+    svg.onpointermove = e => { if (from === null) return; const p = point(svg, e), [x, y] = at(from); el.querySelector('.temp')?.remove(); el.querySelector('.over').insertAdjacentHTML('beforeend', `<line class="edge temp" x1="${x}" y1="${y}" x2="${p.x}" y2="${p.y}"/>`) }
+    svg.onpointerup = e => { if (from === null) return; const g = document.elementFromPoint(e.clientX, e.clientY)?.closest('.knot'), a = from; from = null; el.querySelector('.temp')?.remove(); if (g && +g.dataset.n === a) tap(a); else { if (g) join(a, +g.dataset.n); sel = null; draw() } }
+    svg.onpointerleave = () => { from = null; el.querySelector('.temp')?.remove() }; el.onkeydown = onKey(e => { const g = e.target.closest('.knot'); g && tap(+g.dataset.n) })
+    return { check() { const ok = same([...E].sort(), [...q.a].sort()); sel = null; const had = new Set(E); q.a.forEach(e => E.add(e)); draw(e => !had.has(e) ? 'miss' : q.a.includes(e) ? 'right' : 'wrong'); return ok } }
+  },
+  tokens(q, el, rdy) {
+    let out = []; el.innerHTML = `<p class="hint">${q.hint}</p><div class="tiles line"></div><div class="tiles pool0"></div>`
+    const draw = () => { el.querySelector('.line').innerHTML = out.map((t, i) => `<button class="tile" data-o="${i}">${q.tiles[t]}</button>`).join(''); el.querySelector('.pool0').innerHTML = q.tiles.map((t, i) => out.includes(i) ? '' : `<button class="tile" data-p="${i}">${t}</button>`).join(''); rdy(out.length > 1) }
+    el.onclick = e => { const b = e.target.closest('.tile'); if (!b) return; snd.click(); b.dataset.p ? out.push(+b.dataset.p) : out.splice(b.dataset.o, 1); draw() }; draw()
+    return { check() { const t = out.map(i => q.tiles[i]); el.querySelectorAll('.line .tile').forEach((b, i) => b.classList.add(t[i] === q.a[i] ? 'right' : 'wrong')); const ok = same(t, q.a); if (!ok) el.querySelector('.pool0').innerHTML = q.a.map(x => `<span class="tile right">${x}</span>`).join(''); return ok } }
+  },
+  cookies(q, el, rdy) {
+    const got = new Set(); let t; el.innerHTML = `<p class="hint">Ab dem ersten Keks laufen 25 Sekunden.</p><div class="field0">${q.nums.map((n, i) => `<button class="cookie0" data-n="${n}" aria-pressed="false" style="--d:-${i * .7}s">${n}</button>`).join('')}</div><div class="fuse"><i></i></div>`
+    el.onclick = e => { const b = e.target.closest('.cookie0'); if (!b) return; if (!t) { el.querySelector('.fuse').classList.add('run'); t = setTimeout(() => { if (el.isConnected && !el.classList.contains('locked')) { el.classList.add('locked'); el.querySelector('.hint').textContent = 'Zeit um! Mal sehen, was im Beutel ist.' } }, 25000) } const n = +b.dataset.n; got.has(n) ? got.delete(n) : got.add(n); b.classList.toggle('got', got.has(n)); b.setAttribute('aria-pressed', got.has(n)); snd.tap(); rdy(got.size) }
+    return { check() { clearTimeout(t); el.querySelector('.fuse').classList.remove('run'); el.querySelectorAll('.cookie0').forEach(b => { const n = +b.dataset.n, w = q.a.includes(n); if (got.has(n)) b.classList.add(w ? 'right' : 'wrong'); else if (w) b.classList.add('miss') }); return same([...got].sort((a, b) => a - b), [...q.a].sort((a, b) => a - b)) } }
+  },
+  tree(q, el, rdy) {
+    const goal = {}, put = (T, v) => { let p = 1; while (T[p] !== undefined) p = p * 2 + (v > T[p] ? 1 : 0); T[p] = v }; [...q.start, ...q.ins].forEach(v => put(goal, v))
+    let T, cur, i; const xy = p => { const d = Math.floor(Math.log2(p)); return [440 * (p - 2 ** d + .5) / 2 ** d, 52 + d * 66] }
+    el.innerHTML = '<p class="hint">Semi trägt die Zahl. Sag an jedem Knoten, wohin es geht.</p><svg class="board" viewBox="0 0 440 290"><g class="wood"></g><g class="carry"></g></svg><div class="tool"><button class="btn" data-d="0">← kleiner</button><button class="btn" data-d="1">größer →</button><button class="small" data-reset>Von vorn</button></div>'
+    const draw = mark => { el.querySelector('.wood').innerHTML = Object.keys(T).filter(p => p > 1).map(p => { const [x, y] = xy(+p), [u, v] = xy(p >> 1); return `<line class="twig" x1="${x}" y1="${y}" x2="${u}" y2="${v}"/>` }).join('') + Object.entries(T).map(([p, v]) => { const [x, y] = xy(+p), c = q.ins.includes(v) ? mark ? goal[p] === v ? 'right' : 'wrong' : 'new' : ''; return `<circle class="leaf ${c}" cx="${x}" cy="${y}" r="23"/><text class="leafn ${c}" x="${x}" y="${y + 7}" style="font-size:20px">${v}</text>` }).join('')
+      const c = el.querySelector('.carry'), v = q.ins[i]; if (v === undefined) c.innerHTML = ''; else { const [x, y] = xy(cur); c.style.transform = `translate(${x + 22}px,${y - 46}px)`; c.innerHTML = `<svg x="22" y="-6" width="34" height="41">${semiTop}</svg><rect width="36" height="30" rx="5" fill="#ffc04d"/><text x="18" y="22" style="font-size:20px">${v}</text>` } el.querySelectorAll('[data-d]').forEach(b => b.disabled = v === undefined); el.querySelector('.board').setAttribute('viewBox', `0 0 440 ${Object.keys(T).some(p => p > 7) ? 290 : 222}`); rdy(v === undefined) }
+    const reset = () => { T = {}; q.start.forEach(v => put(T, v)); cur = 1; i = 0; draw() }
+    el.onclick = e => { const b = e.target.closest('button'); if (!b) return; if ('reset' in b.dataset) return reset(); const p = cur * 2 + +b.dataset.d; if (p > 15) return toast('So tief wächst der Baum nicht. Fang von vorn an.'); snd.tap(); if (T[p] === undefined) { T[p] = q.ins[i++]; cur = 1; snd.click() } else cur = p; draw() }; reset()
+    return { check() { draw(true); return q.ins.every(v => Object.entries(T).some(([p, x]) => x === v && goal[p] === v)) } }
+  },
+  wave(q, el, rdy) {
+    const v = q.a.map(() => null), X = i => 62 + i * 62, sig = (a, y) => 'M' + a.map((b, i) => `${X(i)} ${y - b * 36}H${X(i + 1)}`).join('L')
+    el.innerHTML = `<p class="hint">Tippe in die unterste Zeile: hoch, tief, hoch …</p><svg class="board" viewBox="0 0 446 262">${[0, 1, 2, 3, 4, 5, 6].map(i => `<path class="gridl" d="M${X(i)} 16V240"/>`).join('')}<text x="30" y="52">Takt</text><text x="30" y="128">D</text><text x="30" y="210" style="fill:#c5301d">Q</text>${v.map((_, i) => `<text x="${X(i) + 31}" y="258" style="font-size:14px">t = ${i}</text>`).join('')}<path class="sig" d="${sig(q.clk, 64)}"/><path class="sig" d="${sig(q.dat, 140)}"/><g class="qs"></g>${v.map((_, i) => `<rect class="col" data-i="${i}" x="${X(i)}" y="160" width="62" height="80" tabindex="0" role="button" aria-label="Q bei t = ${i}"/>`).join('')}</svg>`
+    const draw = () => { let d = ''; v.forEach((b, i) => { if (b !== null) d += (i && v[i - 1] !== null ? 'L' : 'M') + `${X(i)} ${222 - b * 40}H${X(i + 1)}` }); el.querySelector('.qs').innerHTML = `<path class="sig q" d="${d || 'M0 0'}"/>` + v.map((b, i) => b === null ? `<path class="sig none" d="M${X(i) + 6} 202H${X(i + 1) - 6}"/>` : '').join(''); rdy(!v.includes(null)) }
+    const flip = e => { const c = e.target.closest('.col'); if (!c) return; const i = c.dataset.i; v[i] = v[i] === null ? 1 : 1 - v[i]; snd.click(); draw() }; el.onclick = flip; el.onkeydown = onKey(flip); draw()
+    return { check() { el.querySelectorAll('.col').forEach((c, i) => c.classList.add(v[i] === q.a[i] ? 'right' : 'wrong')); return same(v, q.a) } }
+  },
+  bits(q, el, rdy) {
+    const v = Array(8).fill(0); el.innerHTML = `<p class="goal">${q.a}</p><div class="bits">${v.map((_, i) => `<button class="bit" role="switch" aria-checked="false" data-i="${i}"><span>${2 ** (7 - i)}</span><u></u><b>0</b></button>`).join('')}</div>`
+    el.onclick = e => { const b = e.target.closest('.bit'); if (!b) return; const i = b.dataset.i; v[i] ^= 1; snd.click(); b.classList.toggle('on', !!v[i]); b.setAttribute('aria-checked', !!v[i]); b.querySelector('b').textContent = v[i]; rdy(true) }
+    return { check() { const a = q.a.toString(2).padStart(8, '0'); el.querySelectorAll('.bit').forEach((b, i) => v[i] === +a[i] ? v[i] && b.classList.add('right') : b.classList.add('wrong')); return parseInt(v.join(''), 2) === q.a } }
+  },
+  parity(q, el, rdy) {
+    let sel = -1; el.innerHTML = `<p class="hint">Hell sind die Prüfbits. In jeder Zeile und Spalte soll die Zahl der Einsen gerade sein.</p><div class="parity">${q.grid.join('').split('').map((b, i) => `<button data-i="${i}" class="${i % 5 === 4 || i > 19 ? 'par' : ''}" aria-label="Zeile ${Math.floor(i / 5) + 1}, Spalte ${i % 5 + 1}: ${b}">${b}</button>`).join('')}</div>`
+    const bs = [...el.querySelectorAll('.parity button')]; el.onclick = e => { const b = e.target.closest('.parity button'); if (!b) return; sel = +b.dataset.i; snd.tap(); bs.forEach((x, i) => x.classList.toggle('sel', i === sel)); rdy(true) }
+    return { check() { bs.forEach((b, i) => { if (Math.floor(i / 5) === Math.floor(q.a / 5) || i % 5 === q.a % 5) b.classList.add('ray') }); bs[sel].classList.replace('sel', sel === q.a ? 'right' : 'wrong'); bs[q.a].classList.add('right'); return sel === q.a } }
+  },
+  trace(q, el, rdy) {
+    const v = []; el.innerHTML = `<div class="desktest"><pre>${q.code.map((l, i) => `<span class="${i === q.line ? 'cur' : ''}">${l}</span>`).join('')}</pre><div><div class="varbox"><small>Durchlauf</small><span class="lp"></span></div><div class="varbox"><small>${q.v}</small><span class="hist"></span></div><form class="enter"><input id="tr" inputmode="numeric" autocomplete="off" aria-label="Neuer Wert von ${q.v}" placeholder="neuer Wert"><button class="btn">Weiter</button></form><button class="small" data-undo style="margin-top:8px">Letzten Wert löschen</button></div></div>`
+    const draw = mark => { const all = [q.first, ...v]; el.querySelector('.hist').innerHTML = all.map((x, i) => { const c = mark && i ? x === q.a[i - 1] ? 'right' : 'wrong' : ''; return mark || i === all.length - 1 ? `<span class="${c}" style="margin-right:10px">${x}</span>` : `<s>${x}</s>` }).join(''); el.querySelector('.lp').textContent = q.loop[v.length] || 'fertig'; el.querySelector('.enter').hidden = v.length === q.a.length; el.querySelector('[data-undo]').disabled = !v.length; rdy(v.length === q.a.length) }
+    el.querySelector('form').onsubmit = e => { e.preventDefault(); const n = el.querySelector('input'), x = n.value.trim(); if (!/^-?\d+$/.test(x)) return n.focus(); v.push(+x); n.value = ''; snd.click(); draw(); n.focus() }; el.querySelector('[data-undo]').onclick = () => { v.pop(); draw() }; draw()
+    return { check() { draw(true); return same(v, q.a) } }
+  },
+  fix(q, el, rdy) {
+    let at = -1, ch = 0; const esc = t => t.replaceAll('<', '&lt;')
+    el.innerHTML = `<div class="${q.code ? 'fixcode' : 'fixtext'}"></div><div class="fixes"></div>`
+    const draw = mark => { el.firstChild.innerHTML = q.parts.map((p, i) => { const c = i === at ? mark ? i === q.a[0] && ch === q.a[1] ? 'right' : 'wrong' : 'sel' : mark && i === q.a[0] ? 'right' : ''; const t = Array.isArray(p) ? p[i === at ? ch : mark && i === q.a[0] ? q.a[1] : 0] : p; return Array.isArray(p) || q.code ? `<button class="${c}" data-i="${i}" ${Array.isArray(p) ? '' : 'tabindex="-1"'}>${esc(t)}</button>` : esc(t) }).join(q.code ? '' : ' ')
+      el.lastChild.innerHTML = at < 0 ? `<p>${q.code ? 'Tippe auf die verdächtige Zeile.' : 'Tippe auf das falsche Wort.'}</p>` : mark ? '' : `<p>Ersetzen durch:</p><div class="pool">${q.parts[at].slice(1).map((o, i) => `<button class="opt ${q.code ? 'code' : ''} ${ch === i + 1 ? 'sel' : ''}" data-c="${i + 1}">${esc(o)}</button>`).join('')}</div>`; rdy(at >= 0 && ch) }
+    el.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.c) ch = +b.dataset.c; else if (Array.isArray(q.parts[b.dataset.i])) { at = +b.dataset.i; ch = 0 } else return; snd.tap(); draw() }; draw()
+    return { check() { draw(true); return at === q.a[0] && ch === q.a[1] } }
+  },
+  bars(q, el, rdy) {
+    let v = q.nums.map((n, i) => i), sel = null, swaps = 0; el.innerHTML = `<p class="hint">${q.hint}</p><div class="barbox">${q.nums.map((n, i) => `<button class="bar" data-i="${i}" style="height:${28 + n * 25}px">${n}</button>`).join('')}</div><div class="tool"><button class="small" data-reset>Von vorn</button></div>`
+    const bs = [...el.querySelectorAll('.bar')], draw = () => { bs.forEach((b, i) => { b.style.left = v.indexOf(i) * 20 + 1.5 + '%'; b.classList.toggle('sel', i === sel) }); rdy(swaps) }
+    el.onclick = e => { const b = e.target.closest('button'); if (!b) return; if ('reset' in b.dataset) { v = v.map((_, i) => i); sel = null; swaps = 0; return draw() } const i = +b.dataset.i; if (sel === null) sel = i; else { const a = v.indexOf(sel), c = v.indexOf(i); if (Math.abs(a - c) === 1) { [v[a], v[c]] = [v[c], v[a]]; swaps++; snd.click(); sel = null } else sel = a === c ? null : i } draw() }; draw()
+    return { check() { const r = v.map(i => q.nums[i]); v.forEach((i, p) => bs[i].classList.add(r[p] === q.a[p] ? 'right' : 'wrong')); return same(r, q.a) } }
+  },
+  mark(q, el, rdy) {
+    const on = new Set(), w = q.text.split(' '); el.innerHTML = `<p class="hint">Tippe ein Wort an, dann kommt der Textmarker.</p><div class="law"><small>${q.law}</small>${w.map((t, i) => `<button data-i="${i}" aria-pressed="false">${t}</button>`).join(' ')}</div>`
+    const bs = [...el.querySelectorAll('.law button')]; el.onclick = e => { const b = e.target.closest('.law button'); if (!b) return; const i = +b.dataset.i; on.has(i) ? on.delete(i) : on.add(i); b.classList.toggle('on', on.has(i)); b.setAttribute('aria-pressed', on.has(i)); snd.tap(); rdy(on.size) }
+    return { check() { bs.forEach((b, i) => { const l = q.a[i]; if (l) { b.insertAdjacentHTML('beforeend', `<em>${l}</em>`); if (!on.has(i)) b.classList.add('miss') } else if (on.has(i)) b.classList.add('wrong') }); return same([...on].sort((a, b) => a - b), Object.keys(q.a).map(Number)) } }
+  },
+  seats(q, el, rdy) {
+    const rows = 12, R = Array.from({ length: rows }, (_, i) => 86 + i * 10), sum = R.reduce((a, b) => a + b), cnt = R.map(x => Math.round(q.total * x / sum)); cnt[rows - 1] += q.total - cnt.reduce((a, b) => a + b)
+    const S0 = R.flatMap((x, i) => Array.from({ length: cnt[i] }, (_, j) => [Math.PI * (1 - (j + .5) / cnt[i]), x])).sort((a, b) => b[0] - a[0] || a[1] - b[1]); let n = 240
+    el.innerHTML = `<svg class="board" viewBox="0 0 420 226">${S0.map(([a, x]) => `<circle class="seat" cx="${(210 + x * Math.cos(a)).toFixed(1)}" cy="${(212 - x * Math.sin(a)).toFixed(1)}" r="3.7"/>`).join('')}<text class="count" x="210" y="206"></text></svg><div class="slide"><button class="small" data-s="-1" aria-label="Eine Stimme weniger">−</button><input type="range" id="votes" min="0" max="${q.total}" value="${n}" aria-label="Ja-Stimmen"><button class="small" data-s="1" aria-label="Eine Stimme mehr">+</button></div>`
+    const cs = [...el.querySelectorAll('.seat')], inp = el.querySelector('input'), draw = () => { cs.forEach((c, i) => c.classList.toggle('on', i < n)); el.querySelector('.count').textContent = n; inp.value = n }
+    inp.oninput = () => { n = +inp.value; draw(); rdy(true) }; el.onclick = e => { const b = e.target.closest('[data-s]'); if (b) { n = Math.max(0, Math.min(q.total, n + +b.dataset.s)); snd.tap(); draw(); rdy(true) } }; draw()
+    return { check() { const ok = n === q.a; cs.forEach((c, i) => { c.classList.toggle('on', i < q.a - 1); c.classList.toggle('gold', i === q.a - 1) }); el.querySelector('.count').textContent = q.a; if (!ok) el.querySelector('.board').insertAdjacentHTML('beforeend', `<text x="210" y="160" style="font-size:15px;fill:#97265c">du: ${n}</text>`); return ok } }
+  },
+  book(q, el, rdy) {
+    let c = -1, a = 0; el.innerHTML = '<p class="hint">Erst den Abschnitt aufschlagen, dann den Artikel antippen.</p><div class="codex"><div class="toc"></div><div class="pg" style="display:grid"></div></div>'
+    const toc = () => el.querySelector('.toc').innerHTML = q.ch.map((x, i) => `<button class="${i === c ? 'open' : ''}" data-c="${i}">${x[0]}. ${x[1]}</button>`).join('')
+    const page = (mark) => el.querySelector('.pg').innerHTML = `<div class="leafpage">${c < 0 ? '<h3>Grundgesetz</h3><p>Links steht das Inhaltsverzeichnis, wie in deinem Buch.</p>' : `<h3>${q.ch[c][1]}<br>Art. ${q.ch[c][2]}</h3>${q.ch[c][3].map(([n, t]) => `<button class="${mark ? n === q.a ? 'right' : n === a ? 'wrong' : '' : n === a ? 'sel' : ''}" data-a="${n}"><b>Art. ${n}</b> ${t}</button>`).join('')}`}</div>`
+    el.onclick = e => { const b = e.target.closest('button'); if (!b) return; snd.tap(); if (b.dataset.c) { c = +b.dataset.c; a = 0; toc(); page() } else { a = +b.dataset.a; el.querySelectorAll('.leafpage button').forEach(x => x.classList.toggle('sel', x === b)) } rdy(a) }; toc(); page()
+    return { check() { const ok = a === q.a; if (!ok) c = q.ch.findIndex(x => x[3].some(y => y[0] === q.a)); toc(); page(true); return ok } }
+  },
+  swipe(q, el, rdy) {
+    let out = []; el.innerHTML = '<p class="hint">Zieh den Brief nach links, unten oder rechts, oder tippe auf das Fach.</p><div class="inbox"></div><div class="bins"></div><div class="tool"><button class="small" data-undo>Letzten Brief zurückholen</button></div>'
+    const draw = mark => { const i = out.length; el.querySelector('.inbox').innerHTML = i < q.items.length ? `${i + 1 < q.items.length ? '<div class="letter under"></div>' : ''}<div class="letter top0">${q.items[i][0]}</div>` : '<p class="emptybox">Posteingang leer. Feierabend!</p>'; el.querySelector('.bins').innerHTML = q.bins.map((b, k) => `<button class="bin" data-b="${k}"><b>${b}</b>${out.map((x, j) => x === k ? `<span class="slip ${mark ? q.items[j][1] === k ? 'right' : 'wrong' : ''}">${q.items[j][0]}</span>` : '').join('')}</button>`).join(''); el.querySelector('[data-undo]').disabled = !i; rdy(i === q.items.length); const c = el.querySelector('.top0'); if (c) hold(c) }
+    const drop = k => { if (out.length < q.items.length) { out.push(k); snd.click(); draw() } }
+    const hold = c => { let s; c.onpointerdown = e => { s = [e.clientX, e.clientY]; c.setPointerCapture(e.pointerId) }; c.onpointermove = e => { if (s) c.style.transform = `translate(${e.clientX - s[0]}px,${e.clientY - s[1]}px) rotate(${(e.clientX - s[0]) / 14}deg)` }; c.onpointerup = c.onpointercancel = e => { if (!s) return; const x = e.clientX - s[0], y = e.clientY - s[1]; s = null; if (y > 60 && y > Math.abs(x) * .8) drop(1); else if (Math.abs(x) > 70) drop(x < 0 ? 0 : 2); else c.style.transform = '' } }
+    el.onclick = e => { const b = e.target.closest('button'); if (!b) return; if ('undo' in b.dataset) { out.pop(); draw() } else drop(+b.dataset.b) }; draw()
+    return { check() { draw(true); return out.every((k, i) => k === q.items[i][1]) } }
+  },
+  matrix(q, el, rdy) {
+    const at = {}; let sel = null; const order = mix(q.items); el.innerHTML = '<p class="hint">Zieh die Güter in ein Feld, oder tippe Gut und Feld an.</p><div class="mx"></div>'
+    const chip = (i, mark) => `<button class="gut ${sel === i ? 'sel' : ''} ${mark ? q.items[i][1] === at[i] ? 'right' : 'wrong' : ''}" data-g="${i}">${q.items[i][0]}</button>`
+    const draw = mark => { const cell = k => `<div class="cell" data-cell="${k}" role="button" tabindex="0" aria-label="Feld ${k + 1}">${mark ? `<em>${q.names[k]}</em>` : ''}${q.items.map((_, i) => at[i] === k ? chip(i, mark) : '').join('')}</div>`; el.querySelector('.mx').innerHTML = `<div class="matrix"><span></span><span>Einer nimmt dem anderen etwas weg</span><span>Alle können es zugleich nutzen</span><span>Man kann Leute aus&shy;schließen</span>${cell(0)}${cell(1)}<span>Niemand lässt sich aus&shy;schließen</span>${cell(2)}${cell(3)}</div><div class="pool">${order.map(o => at[o[1]] === undefined ? chip(o[1]) : '').join('')}</div>`; rdy(Object.keys(at).length === q.items.length) }
+    const lay = k => { if (sel === null) return; at[sel] = k; sel = null; snd.click(); draw() }; let g0
+    el.onpointerdown = e => { const g = e.target.closest('.gut'); if (g) { g0 = { g, x: e.clientX, y: e.clientY }; g.setPointerCapture(e.pointerId) } }
+    el.onpointermove = e => { if (g0) g0.g.style.transform = `translate(${e.clientX - g0.x}px,${e.clientY - g0.y}px) rotate(3deg)` }
+    el.onpointerup = e => { if (!g0) return; const { g, x, y } = g0, i = +g.dataset.g; g0 = null; if (Math.hypot(e.clientX - x, e.clientY - y) < 7) { g.style.transform = ''; return } g.style.pointerEvents = 'none'; const c = document.elementFromPoint(e.clientX, e.clientY)?.closest('[data-cell]'); if (c) { sel = i; lay(+c.dataset.cell) } else { delete at[i]; draw() } el.skip = true; setTimeout(() => el.skip = false, 0) }
+    el.onclick = e => { if (el.skip) return; const g = e.target.closest('.gut'), c = e.target.closest('[data-cell]'); if (g && !(c && sel !== null)) { sel = sel === +g.dataset.g ? null : +g.dataset.g; draw() } else if (c) lay(+c.dataset.cell) }; el.onkeydown = onKey(e => e.target.dataset.cell && lay(+e.target.dataset.cell)); draw()
+    return { check() { sel = null; draw(true); return q.items.every((x, i) => at[i] === x[1]) } }
+  },
+  va(q, el, rdy) {
+    const v = q.a.map(() => null); el.innerHTML = `<div class="desk0">${q.text}</div><ul class="crit">${q.crit.map((c, i) => `<li>${c}<span class="seg"><button data-i="${i}" data-v="1" aria-pressed="false">Ja</button><button data-i="${i}" data-v="0" aria-pressed="false">Nein</button></span></li>`).join('')}</ul>`
+    el.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; v[b.dataset.i] = +b.dataset.v; snd.tap(); b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); const full = !v.includes(null); el.querySelector('.imprint')?.remove(); if (full) { snd.click(); const all = v.every(Boolean); el.querySelector('.desk0').insertAdjacentHTML('beforeend', `<span class="imprint ${all ? 'yes' : 'no'}">${all ? 'IST EINER' : 'IST KEINER'}</span>`) } rdy(full) }
+    return { check() { el.querySelectorAll('.crit li').forEach((l, i) => l.classList.add(v[i] === q.a[i] ? 'right' : 'wrong')); return same(v, q.a) } }
+  },
+})
+
+/* ---------- Runde fertig ---------- */
+function finish() {
+  if (L.ctx.box) { toDesk(); return openBox() }
+  const f = $('#finish'), fresh = !S.lit; f.className = 'screen' + (fresh ? '' : ' on')
+  if (L.ctx.task !== undefined) S.tasks[L.ctx.task].done = true; if (L.ctx.world === 'informatik') S.tasks[1].done = true
+  S.crumbs += L.earned
+  f.innerHTML = `<div class="cone"></div><div class="fin"><svg class="pend" viewBox="0 0 230 236" role="button" tabindex="0" aria-label="Lampe anziehen"><path d="M115 0v62" stroke="#0b1b1f" stroke-width="7"/><path d="M92 62h46l58 82H34Z" fill="#ffd25a"/><path class="glass" d="M78 144h74a37 32 0 0 1-74 0Z"/><path d="M34 144h162v10H34z" fill="#d9a92c"/><g class="cord"><path d="M172 152v52" stroke="#fff" stroke-width="4"/><circle cx="172" cy="212" r="12" fill="#ea4530"/><rect x="140" y="140" width="64" height="90" fill="transparent"/></g></svg><div class="days">${S.streak}</div><h2 id="fh">${fresh ? 'Runde geschafft. Zieh an der Schnur!' : 'Die Lampe brennt schon. Fleißig!'}</h2><ul class="receipt"><li>Ohne Hilfe richtig <b>${L.first} von ${L.total}</b></li><li>Krümel <b>+${L.earned}</b></li>${L.fixed ? `<li>Bugs erledigt <b>${L.fixed}</b></li>` : ''}<li>Neue Bugs im Glas <b>${L.caught}</b></li><p>${L.caught ? 'Was heute danebenging, kommt morgen, nach 3 und nach 7 Tagen wieder.' : 'Fehlerfrei. Semi verlangt einen Keks.'}</p></ul><button class="btn light" id="fgo">${fresh ? 'Lampe anmachen' : 'Weiter'}</button></div>`
+  show('finish'); f.scrollTop = 0
+  const pull = async () => { if (S.lit) return; S.lit = true; f.classList.add('pulled'); await wait(170); snd.click(); f.classList.add('on'); f.classList.remove('pulled'); S.streak++; const d = f.querySelector('.days'); d.textContent = S.streak; if (!calm) d.animate([{ transform: 'scale(.6)' }, { transform: 'scale(1.150)' }, { transform: 'none' }], { duration: 550, easing: 'ease-out' }); $('#fh').textContent = 'Tage Licht am Stück'; $('#fgo').textContent = 'Weiter'; rain() }
+  f.querySelector('.pend').onclick = pull; f.querySelector('.pend').onkeydown = e => { if (e.key === 'Enter') pull() }
+  $('#fgo').onclick = () => S.lit && f.classList.contains('on') ? leave() : pull()
+}
+function rain() { if (calm) return; for (let i = 0; i < 46; i++) { const c = document.createElement('i'), s = 6 + Math.random() * 12; c.style.cssText = `position:fixed;z-index:9;left:50%;top:170px;width:${s}px;height:${s * .8}px;border-radius:40% 60% 55% 45%;background:${pick(['#c98b4b', '#e2ad6e', '#5a2f14', '#ffd25a'])};pointer-events:none`; document.body.append(c); const x = (Math.random() - .5) * innerWidth * .9; c.animate([{ transform: 'none' }, { transform: `translate(${x * .6}px,${-60 - Math.random() * 90}px) rotate(200deg)`, offset: .25, easing: 'ease-in' }, { transform: `translate(${x}px,${innerHeight}px) rotate(700deg)` }], { duration: 1500 + Math.random() * 1200, easing: 'ease-out' }); setTimeout(() => c.remove(), 2700) } }
+function leave() {
+  const { world, node } = L.ctx; renderDesk(); if (!world) return toDesk()
+  const w = W[world], old = w.now, adv = node === old && old < w.nodes.length; w.pips[node] = Math.min(3, w.pips[node] + 1); if (adv) w.now++
+  openWorld(world); if (adv) crawl(stopAt(old), stopAt(w.now))
+}
+
+/* ---------- Dialoge ---------- */
+const dlg = $('#dlg')
+function open(html) { dlg.innerHTML = `<div class="dlg">${html}</div>`; dlg.showModal(); dlg.querySelector('.close').onclick = () => dlg.close() }
+dlg.onclick = e => { if (e.target === dlg) dlg.close() }
+const head = t => `<header><h2>${t}</h2><button class="close" aria-label="Schließen">×</button></header>`
+function openJar() {
+  const due = S.bugs.filter(b => !b.due).length
+  open(`${head('Bug-Glas')}<p>Jeder Fehler wird ein Bug. Beantworte ihn nach 1, 3 und 7 Tagen richtig, dann fliegt er davon.</p><ul class="buglist">${[...S.bugs].sort((a, b) => a.due - b.due).map(b => `<li>${bugSvg(b.c)}<span><b>${Q[b.q].bug}</b><small>${W[Q[b.q].w].name}: ${Q[b.q].src}</small></span><span class="due ${b.due ? '' : 'hot'}">${b.due ? b.due === 1 ? 'morgen' : `in ${b.due} Tagen` : 'heute'}<span class="rounds" title="${b.n} von 3">${[0, 1, 2].map(i => `<i class="${i < b.n ? 'on' : ''}"></i>`).join('')}</span></span></li>`).join('')}</ul><button class="btn" id="catch" ${due ? '' : 'disabled'}>${due ? `${due} ${due === 1 ? 'Bug' : 'Bugs'} fangen` : 'Heute nichts fällig'}</button>`)
+  $('#catch').onclick = startBugs
+}
+function openDrawers() {
+  open(`${head('Semester-Schubladen')}<p>Jedes Semester bekommt eine Schublade mit eigenen Gegenständen. Alte Fächer bleiben offen, damit nichts verstaubt.</p><div class="cabinet"><div class="drw"><b>1. Semester</b><small>Winter 2026/27, 6 Fächer</small><div class="in">${Object.values(W).map(w => `<span class="tape">${w.name}</span>`).join('')}</div></div><button class="drw shut" data-t="Klemmt noch. Erst die Klausuren, dann der Sommer."><b>2. Semester</b><small>Fächer kommen dazu, sobald sie feststehen</small></button><button class="drw shut" data-t="Leer. Bis auf einen Keks, und der gehört Semi."><b>3. Semester und weiter</b><small>Leer, aber Platz ist da</small></button></div>`)
+  dlg.querySelectorAll('.shut').forEach(b => b.onclick = () => { b.classList.remove('jam'); void b.offsetWidth; b.classList.add('jam'); b.querySelector('small').textContent = b.dataset.t })
+}
+function openBox() {
+  open(`${head('Alle Aufgabentypen')}<p>Nur im Mock: Spring direkt in eine Aufgabe und probier sie aus.</p><div class="box">${Object.entries(W).map(([w, x]) => `<h3>${x.name}</h3><ul>${Object.entries(Q).filter(([, q]) => q.w === w && q.n).map(([id, q]) => `<li><button data-q="${id}"><b>${q.n}</b><small>${q.d}</small></button></li>`).join('')}</ul>`).join('')}</div>`)
+  dlg.querySelectorAll('[data-q]').forEach(b => b.onclick = () => start([b.dataset.q], { box: true }))
+}
+$('#boxbtn').onclick = openBox
+const tones = { Nett: ['Semi', 'Eine kleine Runde, und deine Lampe brennt weiter. Ich freu mich auf dich!'], Frech: ['Semi', 'Ich sitze seit 14 Uhr im Dunkeln. Mit den Bugs. Sie reden über dich.'], Behördendeutsch: ['Amt für Licht und Lernen', 'Betreff: Ausstehende Lerneinheit. Die fristgerechte Inbetriebnahme Ihrer Lampe wurde bislang nicht nachgewiesen. Hochachtungsvoll, Semi'] }
+function openPhone() {
+  open(`${head('Erinnerungen')}<p>Höchstens eine am Tag. Du bestimmst, wann Semi nervt und in welchem Ton.</p><div class="remind"><div class="phone"><time>${S.time}</time><div id="push"></div></div><div><div class="field"><label for="time">Uhrzeit</label><input type="time" id="time" value="${S.time}"></div><div class="field"><span>Semis Ton</span><div class="seg">${Object.keys(tones).map(t => `<button data-t="${t}">${t}</button>`).join('')}</div></div><ul class="rules"><li>Lampe brennt schon? Dann bleibt das Handy still.</li><li>Vor 9 und nach 21 Uhr ist Ruhe.</li><li>Am Tag vor einer Klausur: „Leg dein Gesetzbuch raus“ statt neuer Aufgaben.</li></ul></div></div>`)
+  const draw = () => { dlg.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === S.tone)); $('#push').innerHTML = `<div class="push"><b>${tones[S.tone][0]}</b>${tones[S.tone][1]}</div>` }
+  dlg.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { S.tone = b.dataset.t; draw() }); $('#time').onchange = e => { if (!e.target.value) return; S.time = e.target.value; dlg.querySelector('time').textContent = S.time; renderDesk() }; draw()
+}
+
+renderDesk()
+const settle = () => { const [x, y] = homeSpot(); pos.x = x - 90; pos.y = y; pos.a = 90; place(); walkTo(x, y) }
+settle(); document.fonts?.ready.then(() => { if (!$('#desk').hidden) settle() })
+</script>
+</body>
+</html>

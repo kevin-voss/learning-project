@@ -1,0 +1,716 @@
+{
+ "topics": {
+  "staatsrecht-09": [
+   {
+    "id": "staatsrecht-09/drei-gremien-sortieren",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Drei Gremien, die gern verwechselt werden. Sortiere.",
+    "bins": [
+     "Gemeinsamer Ausschuss",
+     "Vermittlungsausschuss",
+     "Bundesversammlung"
+    ],
+    "items": [
+     [
+      "Wählt den Bundespräsidenten",
+      2
+     ],
+     [
+      "Sucht Kompromisse bei Gesetzen",
+      1
+     ],
+     [
+      "Kann im Verteidigungsfall Bundestag und Bundesrat ersetzen",
+      0
+     ],
+     [
+      "Zwei Drittel Bundestag, ein Drittel Bundesrat",
+      0
+     ],
+     [
+      "Bundestag plus ebenso viele Gewählte der Landesparlamente",
+      2
+     ],
+     [
+      "Art. 77 Abs. 2 GG",
+      1
+     ]
+    ],
+    "why": "Die Bundesversammlung wählt, der Vermittlungsausschuss vermittelt, der Gemeinsame Ausschuss springt im Verteidigungsfall ein.",
+    "source": "Art. 53a, Art. 54, Art. 77 Abs. 2, Art. 115e GG; Vorlesungsquiz 9"
+   },
+   {
+    "id": "staatsrecht-09/drei-gewalten-pinnwand",
+    "type": "yarn",
+    "level": 1,
+    "prompt": "Horizontale Gewaltenteilung: Verbinde jede Gewalt mit einem passenden Organ.",
+    "pairs": [
+     [
+      "Legislative",
+      "Bundestag"
+     ],
+     [
+      "Exekutive",
+      "Bundesregierung"
+     ],
+     [
+      "Judikative",
+      "Bundesverfassungsgericht"
+     ]
+    ],
+    "why": "Horizontal werden die Staatsfunktionen auf verschiedene Organe verteilt. Vertikal ist die Verteilung zwischen Bund und Ländern.",
+    "source": "Art. 20 Abs. 2 Satz 2 GG; Vorlesungsquiz 9, Folie 55"
+   },
+   {
+    "id": "staatsrecht-09/gemeinsamer-ausschuss-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "In dieser Notiz zum Gemeinsamen Ausschuss ist genau ein Wort falsch.",
+    "parts": [
+     "Der Gemeinsame Ausschuss besteht zu",
+     [
+      "zwei Dritteln",
+      "einem Zehntel",
+      "drei Vierteln"
+     ],
+     "aus Abgeordneten des Bundestages und zu einem",
+     [
+      "Viertel",
+      "Drittel",
+      "Fünftel"
+     ],
+     "aus Mitgliedern des",
+     [
+      "Bundesrates",
+      "Bundeskabinetts",
+      "Bundesverfassungsgerichts"
+     ],
+     "nach Art. 53a GG."
+    ],
+    "answer": [
+     3,
+     1
+    ],
+    "why": "Zwei Drittel kommen aus dem Bundestag, ein Drittel aus dem Bundesrat. Zusammen muss es ein Ganzes ergeben, das hilft beim Merken.",
+    "source": "Art. 53a Abs. 1 GG; Vorlesungsquiz 9, Folie 133"
+   },
+   {
+    "id": "staatsrecht-09/vermittlungsausschuss-beschliesst-nicht",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Der Vermittlungsausschuss kann ein Bundesgesetz selbst beschließen.",
+    "truth": false,
+    "why": "Falsch. Er macht nur einen Vorschlag. Will er den Gesetzesbeschluss ändern, muss der Bundestag erneut beschließen.",
+    "source": "Art. 77 Abs. 2 Satz 5 GG; Vorlesungsquiz 9 und 10"
+   },
+   {
+    "id": "staatsrecht-09/ein-mitglied-je-land",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Im Gemeinsamen Ausschuss ist jedes Land durch genau ein Mitglied des Bundesrates vertreten.",
+    "truth": true,
+    "why": "Richtig. Jedes Land wird durch ein von ihm bestelltes Mitglied des Bundesrates vertreten. Diese Mitglieder sind hier ausnahmsweise nicht an Weisungen gebunden.",
+    "source": "Art. 53a Abs. 1 Satz 3 GG"
+   },
+   {
+    "id": "staatsrecht-09/groesse-gemeinsamer-ausschuss",
+    "type": "input",
+    "level": 2,
+    "prompt": "16 Länder entsenden je ein Mitglied, und das ist genau ein Drittel. Wie viele Mitglieder hat der Gemeinsame Ausschuss?",
+    "answer": "48",
+    "accept": [
+     "48 Mitglieder",
+     "achtundvierzig"
+    ],
+    "why": "16 Mitglieder aus dem Bundesrat sind ein Drittel. Dazu kommen doppelt so viele aus dem Bundestag, also 32. Zusammen sind es 48.",
+    "source": "Art. 53a Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-09/spannungsfall-verteidigungsfall",
+    "type": "matrix",
+    "level": 2,
+    "prompt": "Spannungsfall oder Verteidigungsfall? Es geht um die Feststellung durch den Bundestag.",
+    "columns": [
+     "Spannungsfall",
+     "Verteidigungsfall"
+    ],
+    "rows": [
+     "Wo geregelt?",
+     "Welche Mehrheit?"
+    ],
+    "names": [
+     "Norm zum Spannungsfall",
+     "Norm zum Verteidigungsfall",
+     "Mehrheit beim Spannungsfall",
+     "Mehrheit beim Verteidigungsfall"
+    ],
+    "items": [
+     [
+      "Art. 80a GG",
+      0
+     ],
+     [
+      "Art. 115a GG",
+      1
+     ],
+     [
+      "Zwei Drittel der abgegebenen Stimmen genügen",
+      2
+     ],
+     [
+      "Zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder",
+      3
+     ]
+    ],
+    "why": "Der Spannungsfall ist die Vorstufe. Für den Verteidigungsfall sind die Hürden höher: Zu den zwei Dritteln der abgegebenen Stimmen kommt mindestens die Mehrheit der Mitglieder, und der Bundesrat muss zustimmen.",
+    "source": "Art. 80a Abs. 1, Art. 115a Abs. 1 GG; Vorlesungsquiz 9, Folie 134 und 135"
+   },
+   {
+    "id": "staatsrecht-09/notbeschluss-pruefen",
+    "type": "criteria",
+    "level": 3,
+    "prompt": "Hat der Gemeinsame Ausschuss den Verteidigungsfall wirksam festgestellt? Prüfe genau und rechne nach.",
+    "case": "Das Bundesgebiet wird mit Waffengewalt angegriffen, die Bundesregierung beantragt die Feststellung. Die Lage erfordert unabweisbar sofortiges Handeln. Der Bundestag kann wegen unüberwindlicher Hindernisse nicht rechtzeitig zusammentreten. Im Gemeinsamen Ausschuss mit 48 Mitgliedern werden 40 Stimmen abgegeben: 27 Ja und 13 Nein.",
+    "criteria": [
+     "Sofortiges Handeln ist unabweisbar",
+     "Der Bundestag kann nicht rechtzeitig zusammentreten",
+     "Zwei Drittel der abgegebenen Stimmen sind erreicht",
+     "Die Mehrheit der Mitglieder ist erreicht"
+    ],
+    "answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "stamps": [
+     "WIRKSAM",
+     "NICHT WIRKSAM"
+    ],
+    "why": "Zwei Drittel von 40 abgegebenen Stimmen sind rund 26,7, nötig sind also 27. Zusätzlich braucht es die Mehrheit der 48 Mitglieder, das sind 25. Beides ist erreicht, bei den zwei Dritteln allerdings ohne eine Stimme Reserve.",
+    "source": "Art. 115a Abs. 2 GG; Übungsklausur WiSe 2026, Frage 15"
+   },
+   {
+    "id": "staatsrecht-09/spannungsfall-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Was ist der Spannungsfall, wer stellt ihn fest, und welche Folgen hat das?",
+    "points": [
+     "Er ist die Vorstufe zum Verteidigungsfall, Art. 80a GG",
+     "Der Bundestag stellt ihn mit zwei Dritteln der abgegebenen Stimmen fest",
+     "Folge: Bestimmte Rechtsvorschriften, die auf Vorrat erlassen wurden, dürfen angewandt werden",
+     "Der Bundestag kann verlangen, dass die Maßnahmen aufgehoben werden, Absatz 2"
+    ],
+    "why": "Der häufigste Fehler: Man lässt schon hier den Gemeinsamen Ausschuss übernehmen. Das geht erst im Verteidigungsfall.",
+    "source": "Art. 80a, Art. 115e GG; Übungsklausur WiSe 2026, Frage 16"
+   }
+  ],
+  "staatsrecht-10": [
+   {
+    "id": "staatsrecht-10/weg-eines-gesetzes",
+    "type": "order",
+    "level": 1,
+    "prompt": "Ein Entwurf kommt aus der Mitte des Bundestages. Bring den Weg zum fertigen Gesetz in die richtige Reihenfolge. Ein Teil bleibt übrig.",
+    "items": [
+     "Gesetzesvorlage beim Bundestag einbringen",
+     "Beratung im Bundestag",
+     "Gesetzesbeschluss des Bundestages",
+     "Beteiligung des Bundesrates",
+     "Ausfertigung durch den Bundespräsidenten",
+     "Verkündung im Bundesgesetzblatt"
+    ],
+    "extra": [
+     "Volksabstimmung über das Gesetz"
+    ],
+    "why": "Der Bundestag beschließt, dann ist der Bundesrat dran, und am Ende kommt der Bundespräsident. Eine Volksabstimmung ist in diesem Verfahren nicht vorgesehen.",
+    "source": "Art. 76 bis 78, Art. 82 Abs. 1 GG; Vorlesungsquiz 10"
+   },
+   {
+    "id": "staatsrecht-10/initiativrecht-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Wer darf Gesetze vorschlagen? Markiere die drei Wörter, die dafür stehen.",
+    "law": "Art. 76 Abs. 1 GG",
+    "text": "Gesetzesvorlagen werden beim Bundestage durch die {Bundesregierung|Initiative 1}, aus der {Mitte|Initiative 2} des Bundestages oder durch den {Bundesrat|Initiative 3} eingebracht.",
+    "why": "Bundesregierung, Mitte des Bundestages und Bundesrat, mehr gibt es nicht. Der Bundespräsident hat kein Initiativrecht, ein einzelnes Land muss den Weg über den Bundesrat gehen.",
+    "source": "Art. 76 Abs. 1 GG; Vorlesungsquiz 10, Folie 169"
+   },
+   {
+    "id": "staatsrecht-10/einspruch-ist-kein-veto",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Mit einem Einspruch kann der Bundesrat jedes Bundesgesetz endgültig verhindern.",
+    "truth": false,
+    "why": "Falsch. Einen Einspruch kann der Bundestag mit der nötigen Mehrheit zurückweisen. Ein echtes Veto hat der Bundesrat nur bei Zustimmungsgesetzen.",
+    "source": "Art. 77 Abs. 4, Art. 78 GG; Vorlesungsquiz 10, Folie 181"
+   },
+   {
+    "id": "staatsrecht-10/zustimmung-nur-bei-anordnung",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Ein Bundesgesetz braucht die Zustimmung des Bundesrates nur, wenn das Grundgesetz sie verlangt.",
+    "truth": true,
+    "why": "Richtig. Die Zustimmungspflicht muss sich aus dem Grundgesetz ergeben. Sonst bleibt es beim Einspruchsgesetz, auch wenn die Länder das Gesetz ausführen.",
+    "source": "Art. 77 Abs. 3, Art. 78 GG; Vorlesungsquiz 10, Folie 179"
+   },
+   {
+    "id": "staatsrecht-10/ausfertigung-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Das Gesetz ist durch, jetzt fehlt die Unterschrift. Welcher Artikel regelt Ausfertigung und Verkündung?",
+    "book": "gg",
+    "answer": 82,
+    "why": "Nach Art. 82 Abs. 1 GG fertigt der Bundespräsident das Gesetz nach Gegenzeichnung aus. Danach wird es im Bundesgesetzblatt verkündet.",
+    "source": "Art. 82 Abs. 1 GG; Vorlesungsquiz 10, Folie 188"
+   },
+   {
+    "id": "staatsrecht-10/fristen-zuordnen",
+    "type": "match",
+    "level": 2,
+    "prompt": "Fristen im Gesetzgebungsverfahren: Was gehört zusammen?",
+    "pairs": [
+     [
+      "zwei Wochen",
+      "Einspruch des Bundesrates nach dem Vermittlungsverfahren"
+     ],
+     [
+      "drei Wochen",
+      "Bundesrat ruft den Vermittlungsausschuss an"
+     ],
+     [
+      "sechs Wochen",
+      "Bundesrat nimmt zu einer normalen Regierungsvorlage Stellung"
+     ],
+     [
+      "neun Wochen",
+      "Bundesrat nimmt zu einer Grundgesetzänderung Stellung"
+     ]
+    ],
+    "why": "Bei der Regierungsvorlage sind es normal sechs, bei Grundgesetzänderungen neun Wochen. Nach dem Beschluss des Bundestages geht es schneller: drei Wochen für die Anrufung, zwei für den Einspruch.",
+    "source": "Art. 76 Abs. 2 Satz 2 und 5, Art. 77 Abs. 2 Satz 1 und Abs. 3 GG"
+   },
+   {
+    "id": "staatsrecht-10/starker-einspruch",
+    "type": "seats",
+    "level": 2,
+    "prompt": "Der Bundesrat will Einspruch mit zwei Dritteln seiner Stimmen einlegen, um es dem Bundestag schwer zu machen. Wie viele der 69 Stimmen braucht er?",
+    "total": 69,
+    "rule": "two-thirds",
+    "label": "Bundesrat",
+    "why": "Zwei Drittel von 69 sind genau 46. Dann muss auch der Bundestag eine Zweidrittelmehrheit aufbringen, mindestens die Mehrheit seiner Mitglieder.",
+    "source": "Art. 77 Abs. 4 Satz 2, Art. 51 Abs. 2 GG"
+   },
+   {
+    "id": "staatsrecht-10/einspruch-zurueckweisen",
+    "type": "criteria",
+    "level": 3,
+    "prompt": "Hat der Bundestag den Einspruch wirksam zurückgewiesen? Rechne nach.",
+    "case": "Gegen ein Einspruchsgesetz legt der Bundesrat mit 48 von 69 Stimmen Einspruch ein. Im Bundestag mit 630 Mitgliedern werden darauf 580 Stimmen abgegeben: 390 für die Zurückweisung, 190 dagegen.",
+    "criteria": [
+     "Es geht um ein Einspruchsgesetz",
+     "Die Mehrheit der Mitglieder des Bundestages ist erreicht",
+     "Zwei Drittel der abgegebenen Stimmen sind erreicht"
+    ],
+    "answer": [
+     true,
+     true,
+     true
+    ],
+    "stamps": [
+     "ZURÜCKGEWIESEN",
+     "GESCHEITERT"
+    ],
+    "why": "Der Bundesrat hatte mit mehr als zwei Dritteln Einspruch eingelegt. Deshalb braucht auch der Bundestag zwei Drittel der abgegebenen Stimmen, bei 580 also 387. Zusätzlich muss es die Mehrheit der Mitglieder sein, also 316. Mit 390 Stimmen klappt beides.",
+    "source": "Art. 77 Abs. 4 Satz 2 GG; Vorlesungsquiz 10, Folie 184"
+   },
+   {
+    "id": "staatsrecht-10/verfahren-beschleunigen",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Die Bundesregierung hat es mit ihrem Gesetzentwurf eilig. Wie kann sie die Phase bis zur Beratung im Bundestag verkürzen?",
+    "points": [
+     "Normalfall: Der Bundesrat hat zu Regierungsvorlagen zuerst sechs Wochen Zeit zur Stellungnahme",
+     "Die Regierung kann die Vorlage als besonders eilbedürftig bezeichnen und nach drei Wochen an den Bundestag leiten, Art. 76 Abs. 2 Satz 4 GG",
+     "Alternative: Die Regierungsfraktionen bringen den Entwurf aus der Mitte des Bundestages ein, dann entfällt die erste Runde im Bundesrat",
+     "Bei Grundgesetzänderungen gilt die Eilregel nicht"
+    ],
+    "why": "Es gibt zwei Wege: die Eilbedürftigkeit und den Umweg über die eigenen Fraktionen. Beide zu nennen macht die Antwort rund.",
+    "source": "Art. 76 Abs. 1 und Abs. 2 Satz 4 und 5 GG; Übungsklausur WiSe 2026, Frage 22"
+   }
+  ],
+  "staatsrecht-11": [
+   {
+    "id": "staatsrecht-11/drei-vollzugsarten",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Wie werden Bundesgesetze ausgeführt? Sortiere die Merkmale nach Vollzugsart.",
+    "bins": [
+     "Eigene Angelegenheit",
+     "Im Auftrag des Bundes",
+     "Bundeseigen"
+    ],
+    "items": [
+     [
+      "Regelfall nach Art. 83 GG",
+      0
+     ],
+     [
+      "Bundesaufsicht auch über die Zweckmäßigkeit",
+      1
+     ],
+     [
+      "Der Bund nutzt eigene Behörden",
+      2
+     ],
+     [
+      "Grundsätzlich nur Rechtsaufsicht des Bundes",
+      0
+     ],
+     [
+      "Landesbehörden unterstehen den Weisungen oberster Bundesbehörden",
+      1
+     ],
+     [
+      "Beispiel: Auswärtiger Dienst",
+      2
+     ]
+    ],
+    "why": "Der Einfluss des Bundes wächst in drei Stufen: Rechtsaufsicht bei der eigenen Angelegenheit, Fachaufsicht und Weisungen beim Auftrag, eigene Behörden bei der Bundesverwaltung.",
+    "source": "Art. 83 bis 87 GG; Vorlesungsquiz 11"
+   },
+   {
+    "id": "staatsrecht-11/regelfall-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Markiere die zwei Wörter, die sagen, wer Bundesgesetze ausführt und als welche Angelegenheit.",
+    "law": "Art. 83 GG",
+    "text": "Die {Länder|wer} führen die Bundesgesetze als {eigene|nicht im Auftrag} Angelegenheit aus, soweit dieses Grundgesetz nichts anderes bestimmt oder zuläßt.",
+    "why": "Regelfall ist die Ausführung durch die Länder als eigene Angelegenheit. Alles andere braucht eine Grundlage im Grundgesetz.",
+    "source": "Art. 83 GG"
+   },
+   {
+    "id": "staatsrecht-11/bund-fuehrt-nicht-selbst-aus",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Der Bund führt seine Gesetze in der Regel durch eigene Behörden aus.",
+    "truth": false,
+    "why": "Falsch. Meistens führen die Länder die Bundesgesetze aus. Der Bund schreibt also oft das Rezept, und die Länder stehen in der Küche.",
+    "source": "Art. 83 GG; Vorlesungsquiz 11, Folie 199"
+   },
+   {
+    "id": "staatsrecht-11/gemeinschaftsteuer-einkommen",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Die Einkommensteuer ist eine Gemeinschaftsteuer von Bund und Ländern.",
+    "truth": true,
+    "why": "Richtig. Einkommensteuer, Körperschaftsteuer und Umsatzsteuer sind Gemeinschaftsteuern. Auch die Gemeinden bekommen einen Anteil an der Einkommensteuer.",
+    "source": "Art. 106 Abs. 3 und 5 GG"
+   },
+   {
+    "id": "staatsrecht-11/finanzartikel-paare",
+    "type": "match",
+    "level": 1,
+    "prompt": "Rund ums Geld: Welcher Artikel beantwortet welche Frage?",
+    "pairs": [
+     [
+      "Art. 104a GG",
+      "Wer trägt die Ausgaben?"
+     ],
+     [
+      "Art. 105 GG",
+      "Wer darf Steuergesetze erlassen?"
+     ],
+     [
+      "Art. 106 GG",
+      "Wer bekommt das Steuergeld?"
+     ],
+     [
+      "Art. 108 GG",
+      "Wer verwaltet die Steuern?"
+     ],
+     [
+      "Art. 110 GG",
+      "Was steht im Haushaltsplan des Bundes?"
+     ]
+    ],
+    "why": "Gesetzgebung, Ertrag und Verwaltung sind drei verschiedene Fragen mit drei verschiedenen Artikeln. Wer eine Steuer regelt, bekommt sie deshalb noch lange nicht.",
+    "source": "Art. 104a, 105, 106, 108, 110 GG; Vorlesungsquiz 11, Folie 218"
+   },
+   {
+    "id": "staatsrecht-11/auftragsverwaltung-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "In dieser Notiz zur Auftragsverwaltung ist genau ein Wort falsch.",
+    "parts": [
+     "Die Bundesaufsicht erstreckt sich auf Gesetzmäßigkeit und",
+     [
+      "Zweckmäßigkeit",
+      "Beliebtheit",
+      "Pünktlichkeit"
+     ],
+     "der Ausführung. Weisungen gehen grundsätzlich an die obersten",
+     [
+      "Landesgerichte",
+      "Landesbehörden",
+      "Landkreise"
+     ],
+     "und kommen von den obersten",
+     [
+      "Bundesbehörden",
+      "Bundesgerichten",
+      "Bundesrichtern"
+     ],
+     "im jeweiligen Bereich."
+    ],
+    "answer": [
+     3,
+     1
+    ],
+    "why": "Weisungen richten sich an die Verwaltung, also an die obersten Landesbehörden. Gerichte sind unabhängig und nehmen vom Bund keine Weisungen an.",
+    "source": "Art. 85 Abs. 3 und 4, Art. 97 Abs. 1 GG; Vorlesungsquiz 11, Folie 203"
+   },
+   {
+    "id": "staatsrecht-11/bund-oder-land-behoerden",
+    "type": "swipe",
+    "level": 2,
+    "prompt": "Bundesbehörde oder Landesbehörde? Sortiere.",
+    "bins": [
+     "Bund",
+     "Land"
+    ],
+    "items": [
+     [
+      "Bundeskriminalamt",
+      0
+     ],
+     [
+      "Polizeipräsidium Frankfurt",
+      1
+     ],
+     [
+      "Zoll",
+      0
+     ],
+     [
+      "Finanzamt Kassel",
+      1
+     ],
+     [
+      "Bundespolizei",
+      0
+     ],
+     [
+      "Schulaufsicht",
+      1
+     ]
+    ],
+    "why": "Zoll, Bundespolizei, BKA und Auswärtiger Dienst gehören zur Bundesverwaltung. Allgemeine Polizei und Schule sind Ländersache. Das Finanzamt ist eine Landesbehörde, auch wenn ein Teil des Geldes beim Bund landet.",
+    "source": "Art. 87 Abs. 1, Art. 108 Abs. 1 und 2, Art. 30 GG"
+   },
+   {
+    "id": "staatsrecht-11/mischverwaltung-einig-reicht-nicht",
+    "type": "stamp",
+    "level": 3,
+    "prompt": "Stimmt das?",
+    "statement": "Bund und Länder dürfen eine Aufgabe immer dann gemeinsam verwalten, wenn alle Länder zustimmen und der Bund die Kosten trägt.",
+    "truth": false,
+    "why": "Falsch. Einigkeit und Geld ersetzen keine Verfassungsnorm. Mischverwaltung ist grundsätzlich verboten und nur zulässig, wenn das Grundgesetz sie vorsieht, etwa in Art. 91e GG.",
+    "source": "Art. 91a bis 91e GG; Übungsklausur WiSe 2026, Frage 5; Vorlesungsquiz 11, Folie 207"
+   },
+   {
+    "id": "staatsrecht-11/inkongruenz-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Zwischen Gesetzgebungs- und Verwaltungskompetenz besteht eine Inkongruenz. Erkläre, was damit gemeint ist.",
+    "points": [
+     "Gesetzgebung und Ausführung sind im Grundgesetz getrennt geregelt, Art. 70 ff. und Art. 83 ff. GG",
+     "Der Bund darf viele Gesetze erlassen, etwa nach Art. 73 und 74 GG",
+     "Die Länder führen Bundesgesetze in der Regel als eigene Angelegenheit aus, Art. 83 GG",
+     "Folge: Wer ein Gesetz erlassen darf, führt es oft nicht selbst aus"
+    ],
+    "why": "Der Kern in einem Satz: Wer das Gesetz macht, führt es nicht automatisch auch aus. Mit Art. 70 ff. und Art. 83 GG ist die Antwort belegt.",
+    "source": "Art. 70 ff., Art. 83 ff. GG; Übungsklausur WiSe 2026, Frage 24"
+   }
+  ],
+  "staatsrecht-12": [
+   {
+    "id": "staatsrecht-12/pruefungsschema-freiheitsrecht",
+    "type": "order",
+    "level": 1,
+    "prompt": "Wie prüfst du, ob ein Freiheitsgrundrecht verletzt ist? Ein Punkt gehört nicht dazu.",
+    "items": [
+     "Schutzbereich",
+     "Eingriff",
+     "Verfassungsrechtliche Rechtfertigung"
+    ],
+    "extra": [
+     "Zustimmung des Bundesrates"
+    ],
+    "why": "Erst fragen, ob das Grundrecht überhaupt passt, dann ob der Staat eingreift, dann ob er das darf. Dieses Schema brauchst du in jedem Grundrechtsfall.",
+    "source": "Vorlesungsquiz 12, Folie 229 und 241; Klausurleitfaden"
+   },
+   {
+    "id": "staatsrecht-12/verhaeltnismaessigkeit-pinnwand",
+    "type": "yarn",
+    "level": 1,
+    "prompt": "Verbinde jede Stufe der Verhältnismäßigkeit mit ihrer Frage.",
+    "pairs": [
+     [
+      "Legitimer Zweck",
+      "Ist das Ziel erlaubt?"
+     ],
+     [
+      "Geeignetheit",
+      "Hilft das Mittel überhaupt?"
+     ],
+     [
+      "Erforderlichkeit",
+      "Geht es genauso gut milder?"
+     ],
+     [
+      "Angemessenheit",
+      "Steht es im Verhältnis?"
+     ]
+    ],
+    "why": "Geeignet heißt nur förderlich, nicht perfekt. Erforderlich fragt nach milderen Mitteln, angemessen wägt am Ende ab.",
+    "source": "Vorlesungsquiz 12, Folie 240"
+   },
+   {
+    "id": "staatsrecht-12/grundrechtsarten-sortieren",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Freiheitsrecht, Gleichheitsrecht oder Justizrecht?",
+    "bins": [
+     "Freiheit",
+     "Gleichheit",
+     "Justiz"
+    ],
+    "items": [
+     [
+      "Meinungsfreiheit, Art. 5 Abs. 1 GG",
+      0
+     ],
+     [
+      "Rechtliches Gehör, Art. 103 Abs. 1 GG",
+      2
+     ],
+     [
+      "Gleichheit vor dem Gesetz, Art. 3 Abs. 1 GG",
+      1
+     ],
+     [
+      "Versammlungsfreiheit, Art. 8 GG",
+      0
+     ],
+     [
+      "Gesetzlicher Richter, Art. 101 Abs. 1 GG",
+      2
+     ],
+     [
+      "Gleicher Zugang zu Ämtern, Art. 33 Abs. 2 GG",
+      1
+     ]
+    ],
+    "why": "Freiheitsrechte schützen, was du tust. Gleichheitsrechte vergleichen dich mit anderen. Justizrechte sichern ein faires Verfahren und stehen vor allem in Art. 101 bis 104 GG.",
+    "source": "Art. 3, 5, 8, 33, 101, 103 GG; Übungsklausur WiSe 2026, Frage 12"
+   },
+   {
+    "id": "staatsrecht-12/private-nicht-unmittelbar-gebunden",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Dein Vermieter ist an die Grundrechte grundsätzlich genauso unmittelbar gebunden wie eine Behörde.",
+    "truth": false,
+    "why": "Falsch. Art. 1 Abs. 3 GG bindet die drei Staatsgewalten. Zwischen Privaten wirken Grundrechte in der Regel nur mittelbar, über die Auslegung des Zivilrechts.",
+    "source": "Art. 1 Abs. 3 GG; Vorlesungsquiz 12, Folie 225"
+   },
+   {
+    "id": "staatsrecht-12/gmbh-hat-grundrechte",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Auch eine inländische GmbH kann sich auf manche Grundrechte berufen.",
+    "truth": true,
+    "why": "Richtig. Das gilt, soweit das Grundrecht seinem Wesen nach passt. Eigentum ja, Menschenwürde nein.",
+    "source": "Art. 19 Abs. 3 GG; Vorlesungsquiz 12, Folie 232"
+   },
+   {
+    "id": "staatsrecht-12/stufen-der-verhaeltnismaessigkeit",
+    "type": "order",
+    "level": 2,
+    "prompt": "In welcher Reihenfolge prüfst du die Verhältnismäßigkeit?",
+    "items": [
+     "Legitimer Zweck",
+     "Geeignetheit",
+     "Erforderlichkeit",
+     "Angemessenheit"
+    ],
+    "why": "Die Reihenfolge hat Sinn: Was nicht geeignet ist, kann auch nicht erforderlich sein. Die Abwägung kommt immer zuletzt.",
+    "source": "Vorlesungsquiz 12, Folie 240; Klausurleitfaden"
+   },
+   {
+    "id": "staatsrecht-12/park-gesperrt",
+    "type": "criteria",
+    "level": 2,
+    "prompt": "Ist die Sperrung verhältnismäßig? Prüfe die ersten drei Stufen.",
+    "case": "Nachts stört laute Musik aus dem Stadtpark die Anwohner. Die Stadt sperrt den Park daraufhin für alle, rund um die Uhr. Ein Verbot lauter Musik ab 22 Uhr würde die Nachtruhe genauso gut sichern.",
+    "criteria": [
+     "Der Zweck ist legitim: Schutz der Nachtruhe",
+     "Die Sperrung ist geeignet, den Lärm zu verringern",
+     "Die Sperrung ist erforderlich: kein milderes, gleich wirksames Mittel"
+    ],
+    "answer": [
+     true,
+     true,
+     false
+    ],
+    "stamps": [
+     "VERHÄLTNISMÄSSIG",
+     "UNVERHÄLTNISMÄSSIG"
+    ],
+    "why": "Es gibt ein gleich wirksames, milderes Mittel. Damit ist die Sperrung nicht erforderlich und schon deshalb unverhältnismäßig. Auf die Angemessenheit kommt es nicht mehr an.",
+    "source": "Vorlesungsquiz 12, Folie 240"
+   },
+   {
+    "id": "staatsrecht-12/schranke-ohne-vorbehalt",
+    "type": "input",
+    "level": 3,
+    "prompt": "Die Kunstfreiheit steht ohne Gesetzesvorbehalt im Grundgesetz. Begrenzt werden kann sie nur durch kollidierendes Verfassungsrecht. Wie heißt diese Art von Schranke?",
+    "answer": "verfassungsimmanente Schranke",
+    "accept": [
+     "verfassungsimmanente Schranken",
+     "verfassungsimmanente",
+     "verfassungsimmanent",
+     "verfassungsimmanenter Schranke",
+     "immanente Schranke",
+     "immanente Schranken",
+     "verfassungsimanente Schranke",
+     "verfassungsimmanente Grundrechtsschranke"
+    ],
+    "why": "Sie heißt verfassungsimmanente Schranke, weil sie aus der Verfassung selbst kommt: aus Grundrechten anderer oder aus Gütern von Verfassungsrang.",
+    "source": "Art. 5 Abs. 3 GG; Übungsklausur WiSe 2026, Frage 13; Vorlesungsquiz 12, Folie 239"
+   },
+   {
+    "id": "staatsrecht-12/funktionen-der-grundrechte",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Grundrechte sind mehr als Abwehrrechte. Nenne ihre anerkannten Funktionen und erkläre sie kurz.",
+    "points": [
+     "Abwehrrecht: Der Staat muss Eingriffe in die Freiheit unterlassen",
+     "Schutzpflicht: Der Staat muss geschützte Güter auch vor Gefahren durch Private schützen",
+     "Mittelbare Drittwirkung: Grundrechte prägen die Auslegung des Zivilrechts",
+     "Weitere: Leistungs- oder Teilhaberecht und Einrichtungsgarantien, zum Beispiel Ehe und Familie"
+    ],
+    "why": "In der Übungsklausur steht der Begriff Schutzrecht als Falle, richtig heißt es Schutzpflicht. Bleib bei den Bezeichnungen aus der Vorlesung.",
+    "source": "Übungsklausur WiSe 2026, Frage 3; Vorlesungsquiz 12, Folie 224 und 225"
+   }
+  ]
+ }
+}

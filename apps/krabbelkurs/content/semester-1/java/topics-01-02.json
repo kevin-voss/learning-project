@@ -1,0 +1,400 @@
+{
+  "topics": {
+    "java-01": [
+      {
+        "id": "java-01/print-stays-on-line",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Nach System.out.print(\"Hallo\"); geht die nächste Ausgabe in derselben Zeile weiter.",
+        "truth": true,
+        "why": "print schreibt nur den Text. Erst println macht danach einen Zeilenumbruch, das ln steht für line.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/tools-and-files",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Übersetzer oder Schauspieler? Verbinde, was zusammengehört.",
+        "pairs": [
+          ["javac Moin.java","übersetzt den Quelltext"],
+          ["java Moin","startet das Programm"],
+          ["Moin.java","enthält deinen Quelltext"],
+          ["Moin.class","enthält das Übersetzte"]
+        ],
+        "why": "Erst übersetzt javac die Datei Moin.java in Moin.class. Dann führt java die Klasse Moin aus, ohne Endung.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/escape-signs",
+        "type": "match",
+        "level": 1,
+        "prompt": "Was macht das Zeichen, wenn es in einem Text zwischen Anführungszeichen steht?",
+        "pairs": [
+          ["\\n","neue Zeile"],
+          ["\\t","Sprung zum nächsten Tabstopp"],
+          ["\\\"","ein Anführungszeichen"],
+          ["\\\\","ein einzelner Backslash"]
+        ],
+        "why": "Der Backslash kündigt an: Das nächste Zeichen ist ein Befehl und kein normaler Text. Für einen echten Backslash brauchst du deshalb zwei.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/file-name",
+        "type": "choice",
+        "level": 1,
+        "mono": true,
+        "prompt": "Wie muss die Datei mit diesem Quelltext heißen?",
+        "code": "public class Kaffee {\n  public static void main(String[] args) {\n    System.out.println(\"Erst mal Kaffee\");\n  }\n}",
+        "options": ["Kaffee.java","kaffee.java","main.java","Kaffee.class"],
+        "correct": 0,
+        "notes": [
+          "Name der public-Klasse plus .java, Großbuchstabe inklusive.",
+          "Groß und klein sind für Java verschiedene Namen.",
+          "main ist die Methode, nicht die Klasse.",
+          "Die .class-Datei erzeugt erst javac."
+        ],
+        "why": "Eine public-Klasse muss in einer Datei mit genau ihrem Namen stehen. Aus class Kaffee wird Kaffee.java, mit großem K.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/compiles-or-not",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Jede Zeile steht einzeln in main. Lässt javac sie durch?",
+        "bins": ["kompiliert","Fehler"],
+        "items": [
+          ["System.out.println(\"Moin\");",0],
+          ["system.out.println(\"Moin\");",1],
+          ["System.out.println(\"Moin\")",1],
+          ["System.out.println();",0],
+          ["System.out.println('Moin');",1],
+          ["System.out.print(\"\");",0],
+          ["System.out.printline(\"Moin\");",1]
+        ],
+        "why": "System hat ein großes S, die Methode heißt println, Text braucht doppelte Anführungszeichen und am Ende steht ein Semikolon. Leere Klammern und leerer Text sind erlaubt.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/assemble-moin",
+        "type": "order",
+        "level": 1,
+        "mono": true,
+        "prompt": "Bau das Programm. Es soll erst Moin und dann Welt ausgeben. Die schließenden Klammern stehen schon da.",
+        "items": [
+          "public class Moin {",
+          "public static void main(String[] args) {",
+          "System.out.println(\"Moin\");",
+          "System.out.println(\"Welt\");"
+        ],
+        "extra": ["system.out.println(\"Welt\");"],
+        "indent": [0,1,2,2],
+        "why": "Außen steht die Klasse, darin main, darin die Anweisungen von oben nach unten. Das kleine system kennt Java nicht.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/print-println-mix",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 2,
+        "prompt": "Was steht am Ende auf der Konsole? Achte auf print und println.",
+        "code": "System.out.print(\"Ka\");\nSystem.out.println(\"ffee\");\nSystem.out.print(\"Te\");\nSystem.out.print(\"e\");",
+        "answer": "Kaffee\nTee",
+        "why": "Ka und ffee landen in einer Zeile, dann bricht println um. Te und e kleben ebenfalls zusammen, weil print keine neue Zeile anfängt.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/fix-main",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Das Programm Pause soll \"Tee fertig\" ausgeben, aber java findet keinen Startpunkt. Finde die falsche Zeile.",
+        "parts": [
+          "public class Pause {",
+          ["  public static void Main(String[] args) {","  public static void main(String[] args) {","  public static main(String[] args) {"],
+          ["    System.out.print(\"Tee \");","    System.out.printn(\"Tee \");","    system.out.print(\"Tee \");"],
+          ["    System.out.println(\"fertig\");","    System.out.println(\"fertig\")","    System.out.println(fertig);"],
+          "  }",
+          "}"
+        ],
+        "answer": [1,1],
+        "why": "Java startet immer bei main, und zwar kleingeschrieben. Main mit großem M wird zwar übersetzt, ist aber nur irgendeine Methode.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/backslash-lines",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 3,
+        "prompt": "Eine Anweisung, mehrere Zeilen. Was erscheint auf der Konsole?",
+        "code": "System.out.println(\"A\\nB\\\\C\\n\\\"D\\\"\");",
+        "answer": "A\nB\\C\n\"D\"",
+        "why": "\\n beginnt jeweils eine neue Zeile. Aus \\\\ wird ein einzelner Backslash, aus \\\" ein Anführungszeichen.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/old-class-file",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Gestern lief Tee.java. Heute änderst du den Text, vergisst ein Semikolon, und javac meldet einen Fehler. Du tippst trotzdem java Tee. Was passiert?",
+        "options": [
+          "Nichts, javac hat Tee.class gelöscht",
+          "Die neue Version läuft, java ergänzt das Semikolon",
+          "Die alte Version von gestern läuft",
+          "java meldet denselben Fehler noch einmal"
+        ],
+        "correct": 2,
+        "notes": [
+          "Bei einem Fehler lässt javac die alte Datei liegen.",
+          "java repariert nichts, es führt nur aus.",
+          "Tee.class ist noch die von gestern.",
+          "java schaut gar nicht in Tee.java."
+        ],
+        "why": "Bei einem Fehler schreibt javac keine neue Tee.class. Die alte liegt noch da, und genau die führt java aus. Deshalb: erst fehlerfrei übersetzen, dann starten.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/comment-and-newlines",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 4,
+        "prompt": "Welche Konsolenausgabe entsteht? Eine leere Zeile lässt du auch im Feld leer.",
+        "code": "System.out.print(\"A\\nB\");\nSystem.out.println(\"C\\n\");\n// System.out.println(\"D\");\nSystem.out.print(\"E\");",
+        "answer": "A\nBC\n\nE",
+        "why": "B und C stehen in einer Zeile, weil print nicht umbricht. Nach C kommen zwei Umbrüche: einer durch \\n, einer durch println. D ist auskommentiert.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/quoted-moin",
+        "type": "tokens",
+        "level": 3,
+        "mono": true,
+        "prompt": "Bau die Anweisung, die \"Moin\" samt Anführungszeichen ausgibt.",
+        "tiles": ["System.out.println(","\"\\\"Moin\\\"\"",");","\"Moin\"","\"\"Moin\"\"","'\"Moin\"'","\"/\"Moin/\"\""],
+        "answers": [["System.out.println(","\"\\\"Moin\\\"\"",");"]],
+        "why": "Die äußeren Anführungszeichen begrenzen den Text. Die beiden, die gedruckt werden sollen, brauchen je einen Backslash davor. \"Moin\" allein druckt nur das nackte Wort.",
+        "source": "Übung 01: Erste Programme"
+      },
+      {
+        "id": "java-01/compiler-check",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Spiel Compiler: Prüf den Quelltext Punkt für Punkt.",
+        "case": "Die Datei heißt Keks.java. Du rufst javac Keks.java auf.",
+        "code": "public class Keks {\n  public static void main(String[] args) {\n    System.out.println(\"Keks\");\n    {\n      System.out.println(\"Krümel\");\n    }\n    System.out.println(\"alle\";\n  }\n}",
+        "criteria": [
+          "Klasse und Datei heißen gleich",
+          "Der Kopf von main stimmt",
+          "Zu jeder { gibt es eine }",
+          "Zu jeder ( gibt es eine )",
+          "Jede Anweisung endet mit ;"
+        ],
+        "answer": [true,true,true,false,true],
+        "stamps": ["kompiliert","kompiliert nicht"],
+        "why": "In der letzten Ausgabe fehlt die runde Klammer nach \"alle\". Der Extrablock in der Mitte ist überflüssig, aber erlaubt.",
+        "source": "Übung 01: Erste Programme"
+      }
+    ],
+    "java-02": [
+      {
+        "id": "java-02/valid-names",
+        "type": "hunt",
+        "level": 1,
+        "seconds": 30,
+        "prompt": "Fang alle Namen, die als Variablenname erlaubt sind.",
+        "items": [
+          "kekse",
+          "_tasse",
+          "tasse2",
+          "anzahlKekse",
+          "summe_alt",
+          "Preis",
+          "2tassen",
+          "keks-dose",
+          "class",
+          "mein keks",
+          "public"
+        ],
+        "targets": ["kekse","_tasse","tasse2","anzahlKekse","summe_alt","Preis"],
+        "why": "Erlaubt sind Buchstaben, Ziffern, _ und $, aber keine Ziffer am Anfang, kein Minus, kein Leerzeichen und kein Schlüsselwort wie class. Preis ist gültig, nach der Konvention schreibt man Variablen aber klein.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/pick-the-type",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Welcher Typ passt am besten zu diesen Daten?",
+        "bins": ["int","double","String"],
+        "items": [
+          ["Anzahl der Kekse in der Dose",0],
+          ["Preis in Euro mit Cent",1],
+          ["Name der Katze",2],
+          ["Semesterzahl",0],
+          ["Körpergröße in Metern",1],
+          ["Straße mit Hausnummer",2]
+        ],
+        "why": "Was du zählst, ist int. Was ein Komma haben kann, ist double. Text ist String, auch wenn eine Hausnummer drinsteckt.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/literal-types",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welchen Typ hat das Literal?",
+        "pairs": [["42","int"],["42L","long"],["4.2","double"],["'4'","char"],["\"42\"","String"]],
+        "why": "Eine nackte ganze Zahl ist int, mit L am Ende long. Ein Punkt macht double, einfache Anführungszeichen char, doppelte String.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/char-quotes",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Die Zeile char note = \"A\"; kompiliert.",
+        "truth": false,
+        "why": "Doppelte Anführungszeichen machen einen String, auch bei nur einem Buchstaben. Ein char braucht einfache: 'A'.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/declare-assign",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Was macht welche Zeile?",
+        "pairs": [
+          ["int kekse;","deklarieren"],
+          ["kekse = 3;","Wert zuweisen"],
+          ["int kekse = 3;","deklarieren + initialisieren"],
+          ["System.out.println(kekse);","Wert ausgeben"]
+        ],
+        "why": "Steht der Typ davor, wird die Variable angelegt. Steht = dahinter, bekommt sie einen Wert. Beides zusammen geht in einer Zeile.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/glue-or-add",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 3,
+        "prompt": "Kleben oder rechnen? Gib die Konsolenausgabe an.",
+        "code": "int kekse = 4;\nSystem.out.println(\"Kekse: \" + kekse + 1);\nSystem.out.println(\"Kekse: \" + (kekse + 1));\nSystem.out.println(kekse + 1 + \" Kekse\");",
+        "answer": "Kekse: 41\nKekse: 5\n5 Kekse",
+        "why": "Java liest von links nach rechts. Sobald links ein Text steht, klebt + nur noch an. Klammern oder Zahlen ganz vorn werden zuerst gerechnet.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/e-notation",
+        "type": "match",
+        "level": 2,
+        "prompt": "Verschieb das Komma: Was gibt println für dieses Literal aus?",
+        "pairs": [["3.2e3","3200.0"],["0.32e2","32.0"],["32e-2","0.32"],["3.2e-3","0.0032"]],
+        "why": "Die Zahl nach e sagt, um wie viele Stellen der Punkt wandert: plus nach rechts, minus nach links. Das Ergebnis ist immer ein double, deshalb das .0.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/fix-cat-profile",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "Der Steckbrief der Katze kompiliert nicht. Finde die falsche Zeile.",
+        "parts": [
+          ["String name = \"Mokka\";","String name = Mokka;","String name = 'Mokka';"],
+          ["int alter = 4;","int alter = 4.0;","int alter = \"4\";"],
+          ["double gewicht = 3,8;","double gewicht = 3.8;","int gewicht = 3.8;"],
+          ["boolean satt = false;","boolean satt = \"false\";","boolean satt = 0;"]
+        ],
+        "answer": [2,1],
+        "why": "Java schreibt Kommazahlen mit Punkt: 3.8. Das Komma liest der Compiler als Trennung zwischen zwei Variablen. In ein int passt 3.8 auch nicht.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/two-variables",
+        "type": "choice",
+        "level": 2,
+        "mono": true,
+        "prompt": "Welche Zeile legt zwei Variablen an und setzt a auf 5 und b auf 8?",
+        "options": ["int a = 5, int b = 8;","int a, b = 8;","int a = 5, b = 8;","int a, b = 5, 8;"],
+        "correct": 2,
+        "notes": [
+          "Der Typ darf nach dem Komma nicht noch einmal stehen.",
+          "Gültig, aber a bekommt keinen Wert.",
+          "Ein Typ, zwei Namen, zwei Werte.",
+          "Nach dem zweiten Komma fehlt ein Name."
+        ],
+        "why": "Der Typ steht einmal vorn und gilt für alle Namen nach dem Komma. Jede Variable braucht aber ihr eigenes Gleichheitszeichen.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 4"
+      },
+      {
+        "id": "java-02/long-literal",
+        "type": "tokens",
+        "level": 2,
+        "mono": true,
+        "prompt": "Leg die Variable sterne an und speicher darin 5 Milliarden als ganze Zahl.",
+        "tiles": ["long","sterne","=","5_000_000_000L",";","int","5_000_000_000","5.000.000.000"],
+        "answers": [["long","sterne","=","5_000_000_000L",";"]],
+        "why": "Ein int endet bei rund 2,1 Milliarden, also brauchst du long. Ohne L am Ende liest Java die Zahl als int und meckert. Die Unterstriche sind nur für deine Augen.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/int-overflow",
+        "type": "choice",
+        "level": 3,
+        "mono": true,
+        "prompt": "Der größte int-Wert ist 2147483647. Was gibt das Programm aus?",
+        "code": "int zaehler = Integer.MAX_VALUE;\nzaehler = zaehler + 1;\nSystem.out.println(zaehler);",
+        "options": ["2147483648","-2147483648","0","Laufzeitfehler"],
+        "correct": 1,
+        "notes": [
+          "Diese Zahl passt nicht mehr in ein int.",
+          "Der Zähler springt auf den kleinsten Wert.",
+          "Der kleinste int-Wert ist nicht 0.",
+          "Überlauf passiert ohne jede Meldung."
+        ],
+        "why": "Wie beim Kilometerzähler: Nach dem größten Wert geht es beim kleinsten weiter. Java meldet diesen Überlauf nicht.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/declaration-matrix",
+        "type": "matrix",
+        "level": 3,
+        "prompt": "Sortier jede Zeile: Steht vorn ein Typ für ganze Zahlen oder für Kommazahlen, und kompiliert sie?",
+        "columns": ["ganze Zahl","Kommazahl"],
+        "rows": ["kompiliert","Fehler"],
+        "names": ["ganz und gut","Komma und gut","ganz daneben","Komma daneben"],
+        "items": [
+          ["int a = 1_000;",0],
+          ["double b = .5;",1],
+          ["long c = 3_000_000_000;",2],
+          ["double d = 1.5e;",3],
+          ["double e = 971e-2;",1],
+          ["int f = 7.0;",2]
+        ],
+        "why": "Der Zahl bei long c fehlt das L, und 7.0 ist ein double und passt nicht in int. Nach e muss ein Exponent stehen. Die 0 vor dem Punkt darf dagegen fehlen.",
+        "source": "Übung 02: Datentypen und Variablen"
+      },
+      {
+        "id": "java-02/seven-quarters",
+        "type": "hunt",
+        "level": 3,
+        "seconds": 45,
+        "prompt": "Fang alle Literale, bei denen println genau 7.25 ausgibt.",
+        "items": ["725e-2","7.25e0",".0725E+2","72.5e-1","0.725e1","725e2","7.25e1","0.725e-1","72.5e1"],
+        "targets": ["725e-2","7.25e0",".0725E+2","72.5e-1","0.725e1"],
+        "why": "Schieb den Punkt um so viele Stellen, wie der Exponent sagt: minus nach links, plus nach rechts. e0 lässt ihn stehen, und e oder E ist egal.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 3"
+      },
+      {
+        "id": "java-02/double-forgets",
+        "type": "stamp",
+        "level": 3,
+        "prompt": "Stimmt das?",
+        "statement": "System.out.println(1e16 + 1); gibt 1.0E16 aus, die 1 geht verloren.",
+        "truth": true,
+        "why": "Ein double merkt sich nur etwa 16 Ziffern. Die 1 stünde an der 17. Stelle und fällt beim Runden weg.",
+        "source": "Übung 02: Datentypen und Variablen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "topics": {
+    "java-07": [
+      {
+        "id": "java-07/header-parts",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Zerleg den Methodenkopf static int summe(int[] a).",
+        "pairs": [
+          ["static","gehört zur Klasse"],
+          ["int vor summe","Typ der Rückgabe"],
+          ["summe","Name der Methode"],
+          ["int[] a","Parameter"]
+        ],
+        "why": "Vor dem Namen steht, was herauskommt. In den Klammern steht, was hineinmuss.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/returns-something",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Gibt die Methode einen Wert zurück?",
+        "bins": ["mit Rückgabe","ohne Rückgabe"],
+        "items": [
+          ["static void gruss()",1],
+          ["static int alter()",0],
+          ["static boolean istGerade(int n)",0],
+          ["static void info(int x)",1],
+          ["static String morgen(int tag)",0],
+          ["static int[] bereich(int a, int b)",0]
+        ],
+        "why": "Nur void heißt: Es kommt nichts zurück. Alles andere, auch boolean oder int[], ist ein Rückgabetyp.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/void-in-variable",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt die Aussage zu dieser Methode?",
+        "code": "static void gruss() {\n  System.out.println(\"Moin\");\n}",
+        "statement": "Der Aufruf String s = gruss(); speichert \"Moin\" in s.",
+        "truth": false,
+        "why": "gruss druckt nur und gibt nichts zurück, das sagt void. Die Zuweisung lehnt der Compiler ab. Ausgeben ist nicht dasselbe wie zurückgeben.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/silent-call",
+        "type": "choice",
+        "level": 1,
+        "prompt": "In main steht nur der Aufruf verdopple(5); Was erscheint auf der Konsole?",
+        "code": "static int verdopple(int n) {\n  return n * 2;\n}",
+        "options": ["10","5","Gar nichts","Ein Compilerfehler"],
+        "correct": 2,
+        "notes": [
+          "Die 10 wird berechnet, aber nicht gedruckt.",
+          "Auch die 5 druckt niemand.",
+          "Es gibt kein println.",
+          "Eine Rückgabe darf man ignorieren."
+        ],
+        "why": "return reicht die 10 an die Aufrufstelle zurück, dort fängt sie aber keiner auf. Gedruckt wird nur, was in println steht.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/call-in-call",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "prompt": "Was gibt println(plusDrei(plusDrei(1))) aus?",
+        "code": "static int plusDrei(int x) {\n  return x + 3;\n}",
+        "answer": "7",
+        "why": "Der innere Aufruf läuft zuerst: 1 + 3 = 4. Mit dieser 4 startet der äußere: 4 + 3 = 7.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/build-header",
+        "type": "tokens",
+        "level": 2,
+        "mono": true,
+        "prompt": "Bau den Kopf einer Methode istGerade: Sie bekommt eine ganze Zahl n und antwortet mit ja oder nein.",
+        "tiles": ["static","boolean","istGerade","(int n)","{","void","(n)","int"],
+        "answers": [["static","boolean","istGerade","(int n)","{"],["static","boolean","istGerade","(int n)"]],
+        "why": "Ja oder nein ist boolean. Der Parameter braucht einen Typ und einen Namen, nur (n) reicht nicht.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/trace-padding",
+        "type": "trace",
+        "level": 2,
+        "prompt": "padNumber füllt vorn mit Nullen auf. Welchen Wert hat text nach jedem Durchlauf?",
+        "listing": ["String text = \"7\";","while (text.length() < 4) {","  text = \"0\" + text;","}","return text;"],
+        "line": 2,
+        "variable": "text",
+        "first": "7",
+        "steps": ["Runde 1","Runde 2","Runde 3"],
+        "answer": ["07","007","0007"],
+        "why": "Jede Runde klebt eine Null vor den alten Text. Bei vier Zeichen ist die Bedingung false, James Bond muss leider früher aussteigen.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/fix-frequency",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "anzahl soll zählen, wie oft ziel im Array vorkommt. Welche Zeile ist falsch?",
+        "parts": [
+          ["static int anzahl(int[] a, int ziel) {","static void anzahl(int[] a, int ziel) {","static int anzahl(int a, int ziel) {"],
+          "  int n = 0;",
+          "  for (int i = 0; i < a.length; i++) {",
+          ["    if (a[i] == ziel) { n = n + 1; }","    if (i == ziel) { n = n + 1; }","    if (a[i] != ziel) { n = n + 1; }"],
+          "  }",
+          ["  return ziel;","  return n;","  return a.length;"],
+          "}"
+        ],
+        "answer": [5,1],
+        "why": "Gezählt wird richtig, aber zurückgegeben wird die gesuchte Zahl statt des Zählers. Der Zähler heißt n, also return n.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/maximum-method",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Bau die Methode, die den größten Wert im Array zurückgibt. Die letzte Klammer steht schon da.",
+        "items": [
+          "static int maximum(int[] a) {",
+          "int max = a[0];",
+          "for (int i = 1; i < a.length; i++) {",
+          "if (a[i] > max) { max = a[i]; }",
+          "}",
+          "return max;"
+        ],
+        "extra": ["static void maximum(int[] a) {"],
+        "indent": [0,1,1,2,1,1],
+        "why": "Erst einen Startwert merken, dann alle anderen vergleichen, dann zurückgeben. return muss hinter der Schleife stehen, und void dürfte gar nichts zurückgeben.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/copy-of-value",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "prompt": "Darf k mitwachsen? Was gibt main aus?",
+        "code": "static void erhoehe(int x) {\n  x = x + 1;\n}\npublic static void main(String[] args) {\n  int k = 5;\n  erhoehe(k);\n  System.out.println(k);\n}",
+        "answer": "5",
+        "why": "x bekommt nur eine Kopie der 5. Die Kopie wird zu 6 und verschwindet am Ende der Methode, k merkt davon nichts.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/matching-calls",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Passt der Aufruf zur Methode, oder meckert javac?",
+        "code": "static double preis(int menge, double rabatt)",
+        "bins": ["kompiliert","Fehler"],
+        "items": [
+          ["double p = preis(3, 0.5);",0],
+          ["int p = preis(3, 0.5);",1],
+          ["double p = preis(3);",1],
+          ["double p = preis(3, 1);",0],
+          ["double p = preis(2.5, 1);",1],
+          ["preis(3, 0.5);",0]
+        ],
+        "why": "Anzahl und Reihenfolge müssen stimmen. Aus int wird von selbst double, umgekehrt geht nichts von allein. Das Ergebnis darf man auch liegen lassen.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/call-order",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 3,
+        "prompt": "Die Methoden drucken und rechnen. Welche Ausgabe entsteht?",
+        "code": "static int f(int x) {\n  System.out.print(\"f\");\n  return x + 1;\n}\nstatic int g(int x) {\n  System.out.print(\"g\");\n  return x * 2;\n}\npublic static void main(String[] args) {\n  System.out.println(f(g(3)));\n  System.out.println(g(1) + f(1));\n}",
+        "answer": "gf7\ngf4",
+        "why": "Bei f(g(3)) muss zuerst g fertig sein, es liefert 6, dann macht f daraus 7. Bei g(1) + f(1) läuft die linke Seite zuerst: 2 + 2.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/missing-return",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Was passiert mit dieser Methode bei n = 0?",
+        "code": "static int vorzeichen(int n) {\n  if (n > 0) {\n    return 1;\n  }\n  if (n < 0) {\n    return -1;\n  }\n}",
+        "options": [
+          "Sie gibt 0 zurück",
+          "Sie stürzt beim Aufruf ab",
+          "Sie gibt -1 zurück",
+          "So weit kommt es nicht, sie kompiliert nicht"
+        ],
+        "correct": 3,
+        "notes": [
+          "Java denkt sich keinen Wert aus.",
+          "Der Fehler fällt schon vorher auf.",
+          "0 < 0 ist false.",
+          "Es gibt einen Weg ohne return."
+        ],
+        "why": "Ist n gleich 0, erreicht Java das Ende ohne return. Bei einer Methode mit Rückgabetyp verbietet das schon der Compiler: missing return statement.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/interval-array",
+        "type": "order",
+        "level": 3,
+        "mono": true,
+        "prompt": "bereich(3, 6) soll das Array 3, 4, 5, 6 liefern. Ordne den Rumpf der Methode mit den Parametern von und bis.",
+        "items": ["int[] r = new int[bis - von + 1];","for (int i = 0; i < r.length; i++) {","r[i] = von + i;","}","return r;"],
+        "extra": ["int[] r = new int[bis - von];","r[von] = i;"],
+        "indent": [0,0,1,0,0],
+        "why": "Von 3 bis 6 sind es vier Zahlen, also bis - von + 1 Fächer. Fach 0 bekommt von, jedes weitere eins mehr.",
+        "source": "Übung 07: Methoden I"
+      },
+      {
+        "id": "java-07/fix-equal-arrays",
+        "type": "fix",
+        "level": 3,
+        "lines": true,
+        "prompt": "gleich soll nur bei gleicher Länge und lauter gleichen Werten true liefern. Welche Zeile ist zu voreilig?",
+        "parts": [
+          "static boolean gleich(int[] a, int[] b) {",
+          ["  if (a.length != b.length) return false;","  if (a.length == b.length) return false;","  if (a.length != b.length) return true;"],
+          "  for (int i = 0; i < a.length; i++) {",
+          ["    if (a[i] == b[i]) return true;","    if (a[i] != b[i]) return false;","    if (a[i] != b[i]) return true;"],
+          "  }",
+          ["  return true;","  return false;","  return a == b;"],
+          "}"
+        ],
+        "answer": [3,1],
+        "why": "Ein gleiches Paar beweist noch nichts, ein ungleiches aber schon. In der Schleife darf man deshalb nur mit false abbrechen. true gibt es erst, wenn alle Paare geprüft sind.",
+        "source": "Übung 07: Methoden I"
+      }
+    ],
+    "java-08": [
+      {
+        "id": "java-08/overload-allowed",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "In der Klasse steht schon static int f(int x). Welche Methode darf daneben stehen?",
+        "bins": ["erlaubt","Fehler"],
+        "items": [
+          ["static int f(int y)",1],
+          ["static int f(int x, int y)",0],
+          ["static double f(int x)",1],
+          ["static int f(double x)",0],
+          ["static void f(String s)",0],
+          ["static void f(int zahl)",1]
+        ],
+        "why": "Beim Überladen zählt nur die Liste der Parametertypen. Ein anderer Parametername oder Rückgabetyp reicht nicht.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/random-ranges",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welche ganzen Zahlen kann der Ausdruck liefern?",
+        "pairs": [
+          ["(int) (Math.random() * 6)","0 bis 5"],
+          ["(int) (Math.random() * 6) + 1","1 bis 6"],
+          ["(int) (Math.random() * 3) + 4","4 bis 6"],
+          ["(int) Math.random() * 6","immer 0"]
+        ],
+        "why": "Mal 6 ergibt 0 bis knapp unter 6, der Cast schneidet ab, + 1 verschiebt. Ohne die äußeren Klammern trifft der Cast nur Math.random(), und das wird immer 0.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/random-never-one",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Math.random() kann genau 1.0 liefern.",
+        "truth": false,
+        "why": "Die 0.0 ist möglich, die 1.0 nicht. Genau deshalb wird (int) (Math.random() * 6) nie 6.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/which-version",
+        "type": "input",
+        "level": 1,
+        "mono": true,
+        "lines": 3,
+        "prompt": "main ruft f(3); und danach f(3.0); auf. Was wird ausgegeben?",
+        "code": "static void f(int x) {\n  System.out.println(\"ganz\");\n}\nstatic void f(double x) {\n  System.out.println(\"komma\");\n}",
+        "answer": "ganz\nkomma",
+        "why": "Java wählt die Version nach dem Typ des Arguments. 3 ist int, 3.0 ist double, auch wenn beide gleich groß sind.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/words",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde Begriff und Bedeutung.",
+        "pairs": [
+          ["überladen","ein Name, andere Parameter"],
+          ["in place","ändert das Original"],
+          ["Kopie","lässt das Original in Ruhe"],
+          ["Math.round","rundet auf eine ganze Zahl"]
+        ],
+        "why": "In place arbeitet direkt in dem Array, das du übergibst. Wer das Original noch braucht, füllt lieber ein neues Array.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/round-to-cents",
+        "type": "tokens",
+        "level": 2,
+        "mono": true,
+        "prompt": "Runde double x kaufmännisch auf zwei Nachkommastellen. Bau den Ausdruck.",
+        "tiles": ["Math.round(","x * 100",")","/ 100.0","/ 100","x"],
+        "answers": [["Math.round(","x * 100",")","/ 100.0"]],
+        "why": "Erst das Komma zwei Stellen nach rechts, dann runden, dann zurück. Mit / 100 teilt Java zwei ganze Zahlen, und die Cent sind weg.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/round-two-ways",
+        "type": "input",
+        "level": 2,
+        "mono": true,
+        "lines": 3,
+        "prompt": "Ein Punkt und eine Null machen den Unterschied. Was wird ausgegeben?",
+        "code": "double x = 12.34;\nlong z = Math.round(x * 10);\nSystem.out.println(z / 10.0);\nSystem.out.println(z / 10);",
+        "answer": "12.3\n12",
+        "why": "Math.round macht aus 123.4 die ganze Zahl 123. Durch 10.0 geteilt bleibt das Komma, durch 10 geteilt fällt es weg.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/two-names-one-array",
+        "type": "choice",
+        "level": 2,
+        "mono": true,
+        "prompt": "Was gibt das Programm aus?",
+        "code": "int[] a = {1, 2, 3};\nint[] b = a;\nb[0] = 9;\nSystem.out.println(a[0]);",
+        "options": ["1","9","0","Compilerfehler"],
+        "correct": 1,
+        "notes": [
+          "Das wäre so, wenn b eine Kopie wäre.",
+          "a und b zeigen auf dasselbe Array.",
+          "Niemand setzt etwas auf 0.",
+          "int[] an int[] zuweisen ist erlaubt."
+        ],
+        "why": "b = a kopiert nicht die Fächer, sondern gibt demselben Array einen zweiten Namen. Für eine echte Kopie brauchst du new und eine Schleife.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/swap-ends",
+        "type": "order",
+        "level": 2,
+        "mono": true,
+        "prompt": "Beim Spiegeln in place tauschen a[i] und a[j] die Plätze. Welche drei Zeilen braucht der Tausch?",
+        "items": ["int tmp = a[i];","a[i] = a[j];","a[j] = tmp;"],
+        "extra": ["a[j] = a[i];","int tmp = i;"],
+        "why": "Ohne Zwischenablage wäre der alte Wert von a[i] überschrieben. tmp hebt ihn auf, bis a[j] ihn bekommt.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/fix-dice",
+        "type": "fix",
+        "level": 2,
+        "lines": true,
+        "prompt": "zufall(5, 10) soll jede Zahl von 5 bis 10 liefern, aber die 10 kommt nie. Welche Zeile ist falsch?",
+        "parts": [
+          "static int zufall(int von, int bis) {",
+          ["  int anzahl = bis - von;","  int anzahl = bis - von + 1;","  int anzahl = bis;"],
+          ["  int z = (int) (Math.random() * anzahl);","  int z = (int) Math.random() * anzahl;","  int z = Math.random() * anzahl;"],
+          ["  return z + von;","  return z;","  return z + bis;"],
+          "}"
+        ],
+        "answer": [1,1],
+        "why": "Von 5 bis 10 sind es sechs Zahlen, nicht fünf. Darum bis - von + 1. Der Cast schneidet ab, die obere Grenze selbst wird sonst nie erreicht.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/overload-chain",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "lines": 3,
+        "prompt": "Drei Methoden, ein Name. Welche Ausgabe erzeugt main?",
+        "code": "static int r(int a) {\n  System.out.print(\"A\");\n  return a + 2;\n}\nstatic double r(double a) {\n  System.out.print(\"B\");\n  return a * 2;\n}\nstatic int r(int a, int b) {\n  System.out.print(\"C\");\n  return a * b;\n}\npublic static void main(String[] args) {\n  System.out.println(r(r(1), 4));\n  System.out.println(r(r(0.5)));\n}",
+        "answer": "AC12\nBB2.0",
+        "why": "Innen zuerst: r(1) druckt A und liefert 3, dann r(3, 4) mit C und 12. Unten bleibt alles double: 0.5 wird 1.0, dann 2.0, und zweimal erscheint B.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 11"
+      },
+      {
+        "id": "java-08/array-and-int",
+        "type": "input",
+        "level": 3,
+        "mono": true,
+        "prompt": "Ein Array und eine Zahl gehen in dieselbe Methode. Was gibt main aus?",
+        "code": "static void leere(int[] a, int n) {\n  a[0] = 0;\n  n = 0;\n}\npublic static void main(String[] args) {\n  int[] dose = {5, 6};\n  int n = 7;\n  leere(dose, n);\n  System.out.println(dose[0] + \" \" + n);\n}",
+        "answer": "0 7",
+        "why": "Beim Array wird nur der Verweis kopiert, a und dose meinen dieselben Fächer. Bei int wird der Wert kopiert, das n in main bleibt 7.",
+        "source": "Übung 08: Methoden II"
+      },
+      {
+        "id": "java-08/roll-a-six",
+        "type": "order",
+        "level": 3,
+        "mono": true,
+        "prompt": "Würfle, bis eine 6 fällt, und gib jeden Wurf aus, auch die 6. Ordne die Zeilen.",
+        "hint": "do-while prüft erst nach dem Durchlauf.",
+        "items": [
+          "int wurf;",
+          "do {",
+          "wurf = (int) (Math.random() * 6) + 1;",
+          "System.out.println(wurf);",
+          "} while (wurf != 6);"
+        ],
+        "extra": ["} while (wurf == 6);","wurf = (int) (Math.random() * 6);"],
+        "indent": [0,0,1,1,0],
+        "why": "do-while würfelt mindestens einmal und fragt danach, ob es weitergeht. wurf muss vor dem do stehen, sonst kennt die Bedingung am Ende die Variable nicht.",
+        "source": "Übungsklausur Programmieren 1, Aufgabe 13"
+      },
+      {
+        "id": "java-08/explain-mirror",
+        "type": "talk",
+        "level": 3,
+        "seconds": 60,
+        "prompt": "Erklär laut: Was ist der Unterschied zwischen mirrorCopy und mirrorInPlace?",
+        "points": [
+          "mirrorCopy legt ein neues Array an und gibt es zurück",
+          "Bei mirrorCopy bleibt das Original unverändert",
+          "mirrorInPlace tauscht im übergebenen Array und ist void",
+          "Beim Tauschen reicht eine Schleife bis zur Mitte"
+        ],
+        "why": "Läuft die Tausch-Schleife bis zum Ende, wird jedes Paar zweimal getauscht. Dann steht alles wieder wie am Anfang, viel Arbeit für nichts.",
+        "source": "Übung 08: Methoden II"
+      }
+    ]
+  }
+}

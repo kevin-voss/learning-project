@@ -1,0 +1,670 @@
+{
+  "topics": {
+    "informatik-01": [
+      {
+        "id": "informatik-01/binaer-77",
+        "type": "bits",
+        "level": 1,
+        "prompt": "Stelle die Zahl 77 als 8-Bit-Binärzahl ein.",
+        "value": 77,
+        "why": "77 = 64 + 8 + 4 + 1. Genau diese vier Lampen gehen an: 01001101.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/hex-3c-als-bits",
+        "type": "bits",
+        "level": 1,
+        "prompt": "Übersetze die Hexadezimalzahl in Bits. Jede Hex-Ziffer steht für genau 4 Bits.",
+        "value": 60,
+        "show": "3C₁₆",
+        "why": "3 wird zu 0011, C ist 12 und wird zu 1100. Zusammen: 00111100, also 60 dezimal.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/byte-35h-ist-zeichen",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": true,
+        "statement": "Das Byte 35h steht in ASCII für das Zeichen '5'.",
+        "why": "Die Ziffernzeichen '0' bis '9' liegen bei 30h bis 39h. 3Xh ist deshalb das Zeichen X, hier also '5' und nicht die Zahl 35.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/groessen-zweierpotenzen",
+        "type": "match",
+        "level": 1,
+        "prompt": "Verbinde jede Größe mit ihrem Wert, so wie im Übungsblatt.",
+        "pairs": [
+          [
+            "1 Byte",
+            "8 Bit"
+          ],
+          [
+            "1 KByte",
+            "2¹⁰ Byte"
+          ],
+          [
+            "1 MByte",
+            "2²⁰ Byte"
+          ],
+          [
+            "1 GByte",
+            "2³⁰ Byte"
+          ]
+        ],
+        "why": "Jede Stufe ist 1024-mal so groß wie die vorige. 1024 ist 2¹⁰, also wächst der Exponent immer um 10.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/bcd-gueltig-oder-nicht",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Welche 4-Bit-Gruppen sind gültige BCD-Ziffern?",
+        "bins": [
+          "gültige BCD-Ziffer",
+          "keine BCD-Ziffer"
+        ],
+        "items": [
+          [
+            "1001",
+            0
+          ],
+          [
+            "1010",
+            1
+          ],
+          [
+            "0111",
+            0
+          ],
+          [
+            "1100",
+            1
+          ],
+          [
+            "0000",
+            0
+          ],
+          [
+            "1111",
+            1
+          ]
+        ],
+        "why": "Eine BCD-Gruppe steht für eine Dezimalziffer von 0 bis 9. 1010 wäre 10, 1100 wäre 12 und 1111 wäre 15: Das sind keine einzelnen Ziffern mehr.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/ascii-anker",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welches Byte gehört zu welchem Zeichen?",
+        "pairs": [
+          [
+            "30h",
+            "Zeichen '0'"
+          ],
+          [
+            "41h",
+            "Zeichen 'A'"
+          ],
+          [
+            "61h",
+            "Zeichen 'a'"
+          ],
+          [
+            "00h",
+            "Ende der Zeichenkette"
+          ]
+        ],
+        "why": "Mit diesen vier Ankern findest du fast alles: Ziffern ab 30h, Großbuchstaben ab 41h, Kleinbuchstaben ab 61h. 00h ist kein sichtbares Zeichen, sondern das Schlusslicht.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/bcd-lesen",
+        "type": "input",
+        "level": 2,
+        "prompt": "Diese Bits sind BCD-codiert. Welche Dezimalzahl ist das?",
+        "answer": "7038",
+        "mono": true,
+        "code": "0111 0000 0011 1000",
+        "accept": [
+          "7.038"
+        ],
+        "why": "Lies jede Vierergruppe einzeln: 0111 = 7, 0000 = 0, 0011 = 3, 1000 = 8. Alle 16 Bits als eine große Binärzahl zu lesen, wäre hier falsch.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/komplement-minus-20",
+        "type": "bits",
+        "level": 2,
+        "prompt": "Stelle −20 im 8-Bit-Zweierkomplement ein. In der Klausur heißt es auch Binärkomplement.",
+        "value": 236,
+        "show": "−20 (Zweierkomplement)",
+        "why": "+20 ist 00010100. Alle Bits umdrehen gibt 11101011, dann 1 addieren: 11101100.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/cafe-in-ascii",
+        "type": "input",
+        "level": 2,
+        "prompt": "Schreibe \"Cafe\" nullterminiert als ASCII-Bytes in Hex. Es gilt 'A' = 41h und 'a' = 61h.",
+        "mono": true,
+        "answer": "43 61 66 65 00",
+        "accept": [
+          "43 61 66 65 00h",
+          "43h 61h 66h 65h 00h",
+          "43, 61, 66, 65, 00",
+          "43h, 61h, 66h, 65h, 00h",
+          "43,61,66,65,00",
+          "43h,61h,66h,65h,00h",
+          "4361666500"
+        ],
+        "hint": "Trenne die Bytes mit Leerzeichen. Das h darfst du weglassen.",
+        "why": "C ist der dritte Großbuchstabe: 43h. a = 61h, f = 66h, e = 65h. Nullterminiert heißt: Am Ende kommt noch das Byte 00h.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/komplement-schritte-38",
+        "type": "order",
+        "level": 2,
+        "prompt": "Bilde −38 im 8-Bit-Zweierkomplement. Bring die Schritte in die richtige Reihenfolge.",
+        "mono": true,
+        "items": [
+          "+38 als Bits: 00100110",
+          "Bits umdrehen: 11011001",
+          "1 addieren: 11011010"
+        ],
+        "extra": [
+          "Bits spiegeln: 01100100",
+          "1 abziehen: 11011000"
+        ],
+        "why": "Erst den Betrag binär schreiben, dann jedes Bit an seinem Platz umdrehen, dann 1 addieren. Gespiegelt wird nie, das ist nur etwas für Badezimmer.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/zahl-oder-text-70000",
+        "type": "choice",
+        "level": 2,
+        "prompt": "Du speicherst 70000 einmal als vorzeichenlose Ganzzahl im kleinsten passenden Typ (8, 16, 32 oder 64 Bit) und einmal als nullterminierten ASCII-Text. Wie viele Byte sind das?",
+        "correct": 1,
+        "options": [
+          "Zahl: 2 Byte, Text: 5 Byte",
+          "Zahl: 4 Byte, Text: 6 Byte",
+          "Zahl: 4 Byte, Text: 5 Byte",
+          "Zahl: 5 Byte, Text: 5 Byte"
+        ],
+        "notes": [
+          "16 Bit reichen nur bis 65535, und beim Text fehlt das Byte 00h.",
+          "Richtig: 32 Bit für die Zahl, fünf Ziffern plus 00h für den Text.",
+          "Die Zahl stimmt, aber der Text ist nullterminiert und braucht ein Byte mehr.",
+          "Als Ganzzahl zählt der Wertebereich, nicht die Zahl der Ziffern."
+        ],
+        "why": "70000 ist größer als 65535, also reichen 16 Bit nicht und du nimmst 32 Bit = 4 Byte. Der Text hat 5 Zeichen zu je 1 Byte plus das Schlussbyte 00h.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/komplement-zurueck",
+        "type": "input",
+        "level": 3,
+        "prompt": "Welche Dezimalzahl steht hier im 8-Bit-Zweierkomplement?",
+        "answer": "-50",
+        "accept": [
+          "−50",
+          "–50",
+          "- 50",
+          "− 50"
+        ],
+        "mono": true,
+        "code": "11001110",
+        "why": "Das erste Bit ist 1, die Zahl ist also negativ. Umdrehen gibt 00110001, plus 1 ist 00110010 = 50. Also −50. Probe: −128 + 64 + 8 + 4 + 2 = −50.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/ascii-entziffern",
+        "type": "input",
+        "level": 3,
+        "prompt": "Welche Zeichenkette steckt in diesen ASCII-Bytes?",
+        "answer": "Becky!",
+        "accept": [
+          "\"Becky!\"",
+          "„Becky!“"
+        ],
+        "mono": true,
+        "code": "42 65 63 6B 79 21 00h\n\nAnker: '!' = 21h, 'A' = 41h, 'a' = 61h",
+        "why": "42h = B, 65h = e, 63h = c, 6Bh = k, 79h = y, 21h = !. Bei 00h ist Schluss, dieses Byte wird nicht mitgelesen.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      },
+      {
+        "id": "informatik-01/ascii-tabelle-fehler",
+        "type": "fix",
+        "level": 3,
+        "prompt": "Jemand hat \"Quiz?\" in ASCII übersetzt. Es gilt 'A' = 41h, 'a' = 61h und '0' = 30h. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          [
+            "Q = 51h",
+            "Q = 71h",
+            "Q = 50h"
+          ],
+          [
+            "u = 74h",
+            "u = 75h",
+            "u = 55h"
+          ],
+          [
+            "i = 69h",
+            "i = 49h",
+            "i = 68h"
+          ],
+          [
+            "z = 7Ah",
+            "z = 80h",
+            "z = 5Ah"
+          ],
+          "? = 3Fh"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "u ist der 21. Buchstabe, liegt also 20 Plätze hinter a. 20 ist 14h, und 61h + 14h = 75h. 74h wäre das t.",
+        "source": "Übung 01: Speicherung und Interpretation von Information"
+      }
+    ],
+    "informatik-02": [
+      {
+        "id": "informatik-02/nand-tabelle",
+        "type": "truth",
+        "level": 1,
+        "prompt": "Fülle die Wahrheitstabelle für das NAND-Gatter aus.",
+        "vars": [
+          "A",
+          "B"
+        ],
+        "formula": "¬(A ∧ B)",
+        "why": "NAND ist UND mit anschließendem NICHT. Nur bei 1 und 1 kommt 0 heraus, sonst immer 1.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/gatter-steckbriefe",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde jedes Gatter mit seinem Verhalten.",
+        "pairs": [
+          [
+            "UND",
+            "1 nur, wenn beide 1 sind"
+          ],
+          [
+            "ODER",
+            "0 nur, wenn beide 0 sind"
+          ],
+          [
+            "NAND",
+            "0 nur, wenn beide 1 sind"
+          ],
+          [
+            "NOR",
+            "1 nur, wenn beide 0 sind"
+          ]
+        ],
+        "why": "NAND ist das umgedrehte UND, NOR ist das umgedrehte ODER. Merk dir für jedes Gatter nur den einen Sonderfall.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/nand-auf-null",
+        "type": "circuit",
+        "level": 1,
+        "prompt": "Stelle die Schalter so ein, dass das NAND-Gatter eine 0 ausgibt.",
+        "inputs": [
+          "x",
+          "y"
+        ],
+        "gates": [
+          {
+            "id": "n1",
+            "op": "nand",
+            "in": [
+              "x",
+              "y"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "z",
+            "from": "n1"
+          }
+        ],
+        "goal": {
+          "z": 0
+        },
+        "why": "NAND gibt nur dann 0 aus, wenn beide Eingänge 1 sind. In allen anderen Fällen leuchtet z stur weiter.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/nand-als-nicht",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": true,
+        "statement": "Legst du x an beide Eingänge eines NAND-Gatters, kommt ¬x heraus.",
+        "why": "x ∧ x ist einfach x. NAND dreht das um, also bleibt ¬x. So wird aus einem NAND ein NICHT-Gatter.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/was-ist-ein-schaltnetz",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Woran erkennst du ein Schaltnetz?",
+        "correct": 2,
+        "options": [
+          "Es merkt sich den letzten Ausgang.",
+          "Es braucht immer einen Takt.",
+          "Die Ausgänge hängen nur von den aktuellen Eingängen ab.",
+          "Es besteht nur aus NAND-Gattern."
+        ],
+        "notes": [
+          "Das ist ein Schaltwerk, denn es hat ein Gedächtnis.",
+          "Ein Takt gehört zu getakteten Schaltwerken.",
+          "Richtig: kein Speicher, kein Gestern.",
+          "NAND-Gatter reichen zwar für jedes Schaltnetz aus, sind aber keine Pflicht."
+        ],
+        "why": "Ein Schaltnetz hat kein Gedächtnis. Gleiche Eingänge geben immer sofort die gleichen Ausgänge.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/dnf-oder-knf",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Welche Normalform ist das?",
+        "bins": [
+          "DNF",
+          "KNF"
+        ],
+        "items": [
+          [
+            "(a ∧ b) ∨ (¬a ∧ ¬b)",
+            0
+          ],
+          [
+            "(a ∨ b) ∧ (¬a ∨ ¬b)",
+            1
+          ],
+          [
+            "(a ∧ ¬b ∧ c) ∨ (¬a ∧ b ∧ c)",
+            0
+          ],
+          [
+            "(¬a ∨ b ∨ c) ∧ (a ∨ ¬b ∨ c)",
+            1
+          ],
+          [
+            "Baue aus den Zeilen mit Ausgang 1",
+            0
+          ],
+          [
+            "Baue aus den Zeilen mit Ausgang 0",
+            1
+          ]
+        ],
+        "why": "DNF: innen UND, außen ODER, gebaut aus den 1-Zeilen. KNF: innen ODER, außen UND, gebaut aus den 0-Zeilen.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/oder-aus-nicht-und-und",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Schreibe x ∨ y nur mit NICHT und UND. Das ist der Trick für ODER aus NAND-Gattern.",
+        "tiles": [
+          "¬(",
+          "¬x",
+          "¬y",
+          "x",
+          "y",
+          "∧",
+          "∨",
+          ")"
+        ],
+        "answers": [
+          [
+            "¬(",
+            "¬x",
+            "∧",
+            "¬y",
+            ")"
+          ],
+          [
+            "¬(",
+            "¬y",
+            "∧",
+            "¬x",
+            ")"
+          ]
+        ],
+        "why": "Regel von De Morgan: x ∨ y = ¬(¬x ∧ ¬y). Als Schaltung sind das drei NAND-Gatter: zwei als NICHT, eines für den Rest.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/minterm-101",
+        "type": "tokens",
+        "level": 2,
+        "prompt": "Baue den DNF-Term für die Zeile a b c = 1 0 1 mit Ausgang 1.",
+        "tiles": [
+          "a",
+          "¬a",
+          "b",
+          "¬b",
+          "c",
+          "¬c",
+          "∧",
+          "∧",
+          "∨"
+        ],
+        "answers": [
+          [
+            "a",
+            "∧",
+            "¬b",
+            "∧",
+            "c"
+          ],
+          [
+            "a",
+            "∧",
+            "c",
+            "∧",
+            "¬b"
+          ],
+          [
+            "¬b",
+            "∧",
+            "a",
+            "∧",
+            "c"
+          ],
+          [
+            "¬b",
+            "∧",
+            "c",
+            "∧",
+            "a"
+          ],
+          [
+            "c",
+            "∧",
+            "a",
+            "∧",
+            "¬b"
+          ],
+          [
+            "c",
+            "∧",
+            "¬b",
+            "∧",
+            "a"
+          ]
+        ],
+        "why": "In der DNF schreibst du 1 als Variable und 0 als negierte Variable, alles mit UND verbunden. Der Term a ∧ ¬b ∧ c ist nur in dieser einen Zeile 1.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/und-oder-tabelle",
+        "type": "truth",
+        "level": 2,
+        "prompt": "Fülle die Wahrheitstabelle aus. Klammern zuerst.",
+        "vars": [
+          "A",
+          "B",
+          "C"
+        ],
+        "formula": "(A ∧ ¬B) ∨ C",
+        "why": "Ist C = 1, ist alles 1. Ist C = 0, bleibt nur noch die Zeile A = 1, B = 0 übrig.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/nullzeile-zu-klausel",
+        "type": "match",
+        "level": 2,
+        "prompt": "Jede Zeile a b c hat den Ausgang 0. Welche KNF-Klammer gehört dazu?",
+        "pairs": [
+          [
+            "0 0 1",
+            "(a ∨ b ∨ ¬c)"
+          ],
+          [
+            "1 0 0",
+            "(¬a ∨ b ∨ c)"
+          ],
+          [
+            "1 1 0",
+            "(¬a ∨ ¬b ∨ c)"
+          ],
+          [
+            "0 1 0",
+            "(a ∨ ¬b ∨ c)"
+          ]
+        ],
+        "why": "Bei der KNF ist es andersherum als bei der DNF: 0 wird zur Variable, 1 zur negierten Variable. So wird die Klammer genau in dieser Zeile 0.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/kleinere-normalform",
+        "type": "input",
+        "level": 2,
+        "prompt": "Du nimmst die Normalform mit weniger Klammern (DNF oder KNF). Wie viele Klammern hat sie?",
+        "answer": "3",
+        "accept": [
+          "drei",
+          "3 Klammern"
+        ],
+        "code": "a b c | x\n0 0 0 | 0\n0 0 1 | 1\n0 1 0 | 1\n0 1 1 | 0\n1 0 0 | 1\n1 0 1 | 1\n1 1 0 | 0\n1 1 1 | 1",
+        "why": "x ist dreimal 0 und fünfmal 1. Die KNF braucht eine Klammer pro 0-Zeile, also 3. Die DNF bräuchte 5.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/dnf-aus-tabelle",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Welcher Ausdruck ist die disjunktive Normalform (DNF) von x?",
+        "correct": 1,
+        "mono": true,
+        "code": "a b c | x\n0 0 0 | 0\n0 0 1 | 1\n0 1 0 | 0\n0 1 1 | 1\n1 0 0 | 0\n1 0 1 | 0\n1 1 0 | 1\n1 1 1 | 0",
+        "options": [
+          "(a ∧ b ∧ ¬c) ∨ (a ∧ ¬b ∧ ¬c) ∨ (¬a ∧ ¬b ∧ c)",
+          "(¬a ∧ ¬b ∧ c) ∨ (¬a ∧ b ∧ c) ∨ (a ∧ b ∧ ¬c)",
+          "(a ∨ b ∨ ¬c) ∧ (a ∨ ¬b ∨ ¬c) ∧ (¬a ∨ ¬b ∨ c)",
+          "(¬a ∨ ¬b ∨ c) ∧ (¬a ∨ b ∨ c) ∧ (a ∨ b ∨ ¬c)"
+        ],
+        "notes": [
+          "Hier sind alle Variablen verdreht: 0 muss negiert werden, nicht 1.",
+          "Richtig: ein UND-Term pro 1-Zeile, mit ODER verbunden.",
+          "Das hat die Form einer KNF, und sie ist gerade in den 1-Zeilen 0.",
+          "Innen ODER, außen UND: Das ist die Form einer KNF."
+        ],
+        "why": "x ist 1 in den Zeilen 001, 011 und 110. Jede wird ein UND-Term (0 negiert, 1 nicht), dann alles mit ODER verbinden.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/dnf-fehler-finden",
+        "type": "fix",
+        "level": 3,
+        "prompt": "x ist genau für a b c = 0 1 0, 0 1 1 und 1 0 0 gleich 1. Welche Zeile dieser DNF ist falsch?",
+        "lines": true,
+        "parts": [
+          "x =",
+          [
+            "(¬a ∧ b ∧ ¬c)",
+            "(a ∧ ¬b ∧ c)",
+            "(¬a ∧ ¬b ∧ ¬c)"
+          ],
+          [
+            "∨ (a ∧ b ∧ c)",
+            "∨ (a ∧ ¬b ∧ ¬c)",
+            "∨ (¬a ∧ b ∧ c)"
+          ],
+          [
+            "∨ (a ∧ ¬b ∧ ¬c)",
+            "∨ (¬a ∧ b ∧ c)",
+            "∨ (a ∧ b ∧ ¬c)"
+          ]
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Zur Zeile 0 1 1 gehört ¬a ∧ b ∧ c, denn die 0 bei a wird negiert. Der Term a ∧ b ∧ c gehört zur Zeile 1 1 1, und die ist gar nicht dabei.",
+        "source": "Übung 02: Schaltnetze"
+      },
+      {
+        "id": "informatik-02/nand-nor-kette",
+        "type": "circuit",
+        "level": 3,
+        "prompt": "Nur eine einzige Schalterstellung bringt x auf 1. Finde sie, am besten vom Ausgang rückwärts.",
+        "inputs": [
+          "a",
+          "b",
+          "c"
+        ],
+        "gates": [
+          {
+            "id": "g1",
+            "op": "nand",
+            "in": [
+              "a",
+              "a"
+            ]
+          },
+          {
+            "id": "g2",
+            "op": "nand",
+            "in": [
+              "g1",
+              "b"
+            ]
+          },
+          {
+            "id": "g3",
+            "op": "nor",
+            "in": [
+              "g2",
+              "c"
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "label": "x",
+            "from": "g3"
+          }
+        ],
+        "goal": {
+          "x": 1
+        },
+        "why": "Das NOR gibt nur bei 0 und 0 eine 1, also c = 0 und das mittlere NAND = 0. Dafür müssen b = 1 und das erste NAND = 1 sein, also a = 0.",
+        "source": "Übung 02: Schaltnetze"
+      }
+    ]
+  }
+}

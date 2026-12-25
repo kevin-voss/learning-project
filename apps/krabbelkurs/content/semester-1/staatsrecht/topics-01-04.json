@@ -1,0 +1,663 @@
+{
+ "topics": {
+  "staatsrecht-01": [
+   {
+    "id": "staatsrecht-01/drei-elemente-pinnwand",
+    "type": "yarn",
+    "level": 1,
+    "prompt": "Verbinde jedes Staatselement mit seiner Beschreibung.",
+    "pairs": [
+     [
+      "Staatsgebiet",
+      "abgegrenztes Land"
+     ],
+     [
+      "Staatsvolk",
+      "Menschen, die dazugehören"
+     ],
+     [
+      "Staatsgewalt",
+      "originäre, wirksame Macht"
+     ]
+    ],
+    "why": "Nach Jellinek braucht ein Staat genau diese drei Elemente. Fehlt eines, ist es kein Staat, auch wenn schon jemand eine Hymne komponiert hat.",
+    "source": "Drei-Elemente-Lehre nach Jellinek; Vorlesungsquiz 1, Folie 34 und 35"
+   },
+   {
+    "id": "staatsrecht-01/verfassungsrecht-oder-staatsrecht",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Alles hier gehört zum Staatsrecht. Was davon ist sogar Verfassungsrecht?",
+    "bins": [
+     "Verfassungsrecht",
+     "Einfaches Gesetz"
+    ],
+    "items": [
+     [
+      "Grundgesetz",
+      0
+     ],
+     [
+      "Bundeswahlgesetz",
+      1
+     ],
+     [
+      "Hessische Verfassung",
+      0
+     ],
+     [
+      "Staatsangehörigkeitsgesetz",
+      1
+     ],
+     [
+      "Bundesverfassungsgerichtsgesetz",
+      1
+     ]
+    ],
+    "why": "Verfassungsrecht steht im Grundgesetz und in den Landesverfassungen. Das Bundeswahlgesetz und die anderen Gesetze gehören zum Staatsrecht, sind aber einfache Bundesgesetze.",
+    "source": "Vorlesungsquiz 1, Folie 29; Übungsklausur WiSe 2026, Frage 9"
+   },
+   {
+    "id": "staatsrecht-01/jellinek-spickzettel",
+    "type": "fix",
+    "level": 1,
+    "prompt": "Auf diesem Spickzettel zu Jellinek ist genau ein Begriff falsch. Korrigiere ihn.",
+    "parts": [
+     "Zu einem Staat gehören ein",
+     [
+      "Staatsgebiet",
+      "Staatsvertrag",
+      "Staatshaushalt"
+     ],
+     "und ein",
+     [
+      "Staatsvolk",
+      "Staatspräsident",
+      "Staatswappen"
+     ],
+     "sowie eine",
+     [
+      "Staatsverfassung",
+      "Staatsgewalt",
+      "Staatsregierung"
+     ],
+     "nach der Lehre von Jellinek."
+    ],
+    "answer": [
+     5,
+     1
+    ],
+    "why": "Die drei Elemente sind Staatsgebiet, Staatsvolk und Staatsgewalt. Eine Verfassung ist nützlich, aber kein Element der Lehre.",
+    "source": "Drei-Elemente-Lehre nach Jellinek; Vorlesungsquiz 1, Folie 34 und 35"
+   },
+   {
+    "id": "staatsrecht-01/geschaeftsordnung-kein-gesetz",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Die Geschäftsordnung des Bundestages ist ein förmliches Bundesgesetz.",
+    "truth": false,
+    "why": "Falsch. Die Geschäftsordnung ist Innenrecht des Parlaments. Der Bundestag gibt sie sich selbst, ohne Gesetzgebungsverfahren.",
+    "source": "Art. 40 Abs. 1 Satz 2 GG; Vorlesungsquiz 1, Folie 29"
+   },
+   {
+    "id": "staatsrecht-01/originaere-staatsgewalt",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Originäre Staatsgewalt ist ursprünglich, sie ist also nicht von einer anderen Gewalt abgeleitet.",
+    "truth": true,
+    "why": "Richtig. Genau das heißt originär. Eine Gemeinde hat dagegen nur abgeleitete Befugnisse und ist deshalb kein Staat.",
+    "source": "Drei-Elemente-Lehre nach Jellinek; Vorlesungsquiz 1, Folie 35"
+   },
+   {
+    "id": "staatsrecht-01/rechtsverordnung-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Ein Ministerium will eine Rechtsverordnung erlassen. Welcher Artikel sagt, was das Gesetz dafür bestimmen muss?",
+    "book": "gg",
+    "answer": 80,
+    "why": "Art. 80 Abs. 1 GG verlangt eine Ermächtigung durch Gesetz. Das Gesetz muss Inhalt, Zweck und Ausmaß der Ermächtigung bestimmen.",
+    "source": "Art. 80 Abs. 1 GG; Vorlesungsquiz 1"
+   },
+   {
+    "id": "staatsrecht-01/rangfolge-der-normen",
+    "type": "order",
+    "level": 2,
+    "prompt": "Ordne die Normen nach ihrem Rang. Die höchste kommt zuerst.",
+    "items": [
+     "Grundgesetz",
+     "Förmliches Bundesgesetz",
+     "Rechtsverordnung des Bundes",
+     "Landesverfassung",
+     "Einfaches Landesgesetz"
+    ],
+    "why": "Bundesrecht bricht Landesrecht, Art. 31 GG. Deshalb steht selbst eine wirksame Rechtsverordnung des Bundes über der Landesverfassung. Das ist die Stelle, an der die meisten stolpern.",
+    "source": "Art. 31, Art. 80 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-01/ist-die-stadt-ein-staat",
+    "type": "criteria",
+    "level": 2,
+    "prompt": "Ist die Stadt ein Staat? Prüfe Punkt für Punkt.",
+    "case": "Eine hessische Stadt hat klare Grenzen und 200.000 dauerhafte Einwohner. Sie erlässt Satzungen und setzt sie auch durch. Ihre Befugnisse folgen aus dem Grundgesetz und den Landesgesetzen.",
+    "criteria": [
+     "Es gibt ein abgegrenztes Gebiet",
+     "Es gibt eine dauerhafte Bevölkerung",
+     "Entscheidungen werden wirksam durchgesetzt",
+     "Die Gewalt ist originär, also nicht abgeleitet"
+    ],
+    "answer": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "stamps": [
+     "STAAT",
+     "KEIN STAAT"
+    ],
+    "why": "Die Stadt übt nur Befugnisse aus, die ihr das Recht des Staates gibt. Es fehlt die originäre Staatsgewalt, da hilft auch ein sehr schönes Rathaus nicht.",
+    "source": "Drei-Elemente-Lehre nach Jellinek; Art. 28 Abs. 2 GG; Vorlesungsquiz 1, Folie 35"
+   },
+   {
+    "id": "staatsrecht-01/staatsrecht-und-verfassungsrecht-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Erkläre den Unterschied zwischen Staatsrecht und Verfassungsrecht. Nenne auch ein Gesetz, das nur zum Staatsrecht gehört.",
+    "points": [
+     "Staatsrecht ist der weitere Begriff: das Recht über Aufbau und Organe des Staates und sein Verhältnis zu den Bürgern",
+     "Verfassungsrecht steht in der Verfassung: Grundgesetz und Landesverfassungen",
+     "Beispiel nur für Staatsrecht: Bundeswahlgesetz, auch BVerfGG oder StAG",
+     "Grund: Das Bundeswahlgesetz ist ein einfaches Bundesgesetz, das Art. 38 GG näher ausgestaltet"
+    ],
+    "why": "In der Übungsklausur wird genau so ein Gesetz verlangt. Mit dem Bundeswahlgesetz und einem Satz Begründung bist du auf der sicheren Seite.",
+    "source": "Übungsklausur WiSe 2026, Frage 9; Vorlesungsquiz 1, Folie 29"
+   }
+  ],
+  "staatsrecht-02": [
+   {
+    "id": "staatsrecht-02/wer-macht-das-gesetz",
+    "type": "swipe",
+    "level": 1,
+    "prompt": "Wer ist für die Gesetze zuständig? Sortiere die Materien.",
+    "bins": [
+     "Nur Bund",
+     "Konkurrierend",
+     "Länder"
+    ],
+    "items": [
+     [
+      "Staatsangehörigkeit im Bund",
+      0
+     ],
+     [
+      "Strafrecht",
+      1
+     ],
+     [
+      "Allgemeines Polizeirecht",
+      2
+     ],
+     [
+      "Waffenrecht",
+      0
+     ],
+     [
+      "Vereinsrecht",
+      1
+     ],
+     [
+      "Schulrecht",
+      2
+     ],
+     [
+      "Luftverkehr",
+      0
+     ]
+    ],
+    "why": "Art. 73 GG zählt die ausschließliche, Art. 74 GG die konkurrierende Gesetzgebung auf. Schule und allgemeine Gefahrenabwehr stehen in keinem Katalog, also gilt die Grundregel des Art. 70 GG: Ländersache.",
+    "source": "Art. 70 Abs. 1, Art. 73 Abs. 1 Nr. 2, 6, 12, Art. 74 Abs. 1 Nr. 1, 3 GG"
+   },
+   {
+    "id": "staatsrecht-02/grundregel-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Markiere, wer grundsätzlich Gesetze macht, wer nur ausnahmsweise darf und welches Verb die Übertragung ausdrückt.",
+    "law": "Art. 70 Abs. 1 GG",
+    "text": "Die {Länder|Regel} haben das Recht der Gesetzgebung, soweit dieses Grundgesetz nicht dem {Bunde|Ausnahme} Gesetzgebungsbefugnisse {verleiht|Kompetenztitel}.",
+    "why": "Der Satz stellt eine Regel und eine Ausnahme auf: Die Länder dürfen, soweit das Grundgesetz dem Bund nichts verleiht. Der Bund braucht also immer einen Kompetenztitel.",
+    "source": "Art. 70 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-02/kompetenzartikel-paare",
+    "type": "match",
+    "level": 1,
+    "prompt": "Welcher Artikel regelt was?",
+    "pairs": [
+     [
+      "Art. 70 GG",
+      "Grundregel: Länder zuständig"
+     ],
+     [
+      "Art. 71 GG",
+      "Regel zur ausschließlichen Gesetzgebung"
+     ],
+     [
+      "Art. 72 GG",
+      "Regeln zur konkurrierenden Gesetzgebung"
+     ],
+     [
+      "Art. 73 GG",
+      "Liste der ausschließlichen Materien"
+     ],
+     [
+      "Art. 74 GG",
+      "Liste der konkurrierenden Materien"
+     ]
+    ],
+    "why": "Merkhilfe: Art. 71 und 73 GG gehören zur ausschließlichen, Art. 72 und 74 GG zur konkurrierenden Gesetzgebung. Der kleinere Artikel enthält die Regel, der größere die Liste.",
+    "source": "Art. 70 bis 74 GG"
+   },
+   {
+    "id": "staatsrecht-02/solange-und-soweit-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "In der Regel zur konkurrierenden Gesetzgebung ist genau ein Wort falsch. Finde und ersetze es.",
+    "parts": [
+     "In der",
+     [
+      "konkurrierenden",
+      "ausschließlichen",
+      "ungeschriebenen"
+     ],
+     "Gesetzgebung dürfen die",
+     [
+      "Länder",
+      "Gemeinden",
+      "Ministerien"
+     ],
+     "Gesetze erlassen, solange und soweit der",
+     [
+      "Bundesrat",
+      "Bund",
+      "Bundespräsident"
+     ],
+     "nicht durch",
+     [
+      "Gesetz",
+      "Beschluss",
+      "Vertrag"
+     ],
+     "tätig geworden ist."
+    ],
+    "answer": [
+     5,
+     1
+    ],
+    "why": "Es kommt auf den Bund an: Solange und soweit er kein Gesetz gemacht hat, dürfen die Länder. Der Bundesrat vergibt keine Kompetenzen.",
+    "source": "Art. 72 Abs. 1 GG; Vorlesungsquiz 2, Folie 158"
+   },
+   {
+    "id": "staatsrecht-02/vorrang-ist-keine-kompetenz",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Weil Bundesrecht Landesrecht bricht, ist für die Gesetzgebung grundsätzlich der Bund zuständig.",
+    "truth": false,
+    "why": "Falsch. Art. 31 GG löst nur den Streit zwischen zwei gültigen Normen. Wer Gesetze machen darf, sagt Art. 70 GG, und dort stehen zuerst die Länder.",
+    "source": "Art. 31, Art. 70 Abs. 1 GG; Vorlesungsquiz 2"
+   },
+   {
+    "id": "staatsrecht-02/bundesrecht-bricht-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Ein Landesgesetz widerspricht einem gültigen Bundesgesetz. Welcher Artikel sagt in drei Wörtern, wer sich durchsetzt?",
+    "book": "gg",
+    "answer": 31,
+    "why": "Art. 31 GG besteht aus genau drei Wörtern: Bundesrecht bricht Landesrecht. So kurz hätte man gern auch die anderen Artikel.",
+    "source": "Art. 31 GG"
+   },
+   {
+    "id": "staatsrecht-02/abweichung-hochschulabschluesse",
+    "type": "stamp",
+    "level": 2,
+    "prompt": "Stimmt das?",
+    "statement": "Hat der Bund die Hochschulabschlüsse gesetzlich geregelt, darf ein Land durch Gesetz davon abweichen.",
+    "truth": true,
+    "why": "Richtig. Hochschulzulassung und Hochschulabschlüsse gehören zur Abweichungsgesetzgebung. Danach geht im Verhältnis der beiden Gesetze das jeweils spätere vor.",
+    "source": "Art. 72 Abs. 3 Satz 1 Nr. 6 und Satz 3 GG"
+   },
+   {
+    "id": "staatsrecht-02/landes-waffengesetz-pruefen",
+    "type": "criteria",
+    "level": 3,
+    "prompt": "Prüfe das Landesgesetz und gib ein Gesamturteil ab.",
+    "case": "Der Landtag beschließt in einem fehlerfreien Verfahren ein eigenes Waffengesetz. Ein Bundesgesetz, das die Länder dazu ermächtigt, gibt es im Fall nicht. Der Inhalt des Gesetzes verletzt keine Grundrechte.",
+    "criteria": [
+     "Das Land hat die Gesetzgebungskompetenz",
+     "Das Gesetzgebungsverfahren war in Ordnung",
+     "Der Inhalt ist mit den Grundrechten vereinbar"
+    ],
+    "answer": [
+     false,
+     true,
+     true
+    ],
+    "stamps": [
+     "VERFASSUNGSMÄSSIG",
+     "VERFASSUNGSWIDRIG"
+    ],
+    "why": "Das Waffenrecht steht in Art. 73 Abs. 1 Nr. 12 GG. Ohne ausdrückliche Ermächtigung in einem Bundesgesetz ist das Land nach Art. 71 GG nicht zuständig. Der gute Inhalt heilt den Kompetenzmangel nicht, das Gesetz ist formell verfassungswidrig.",
+    "source": "Art. 71, Art. 73 Abs. 1 Nr. 12 GG; Vorlesungsquiz 2, Folie 155"
+   },
+   {
+    "id": "staatsrecht-02/konkurrierende-gesetzgebung-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Erkläre die konkurrierende Gesetzgebung mit den passenden Absätzen des Art. 72 GG.",
+    "points": [
+     "Absatz 1: Die Länder dürfen regeln, solange und soweit der Bund kein Gesetz gemacht hat",
+     "Absatz 2: Bei bestimmten Materien darf der Bund nur, wenn eine bundesgesetzliche Regelung erforderlich ist",
+     "Absatz 3: Bei einigen Materien dürfen die Länder vom Bundesgesetz abweichen, etwa beim Jagdwesen ohne Jagdscheine",
+     "Bei der Abweichung geht das jeweils spätere Gesetz vor"
+    ],
+    "why": "Wer die drei Absätze sauber trennt, hat die Antwort schon gegliedert: Absatz 1 Grundregel, Absatz 2 Erforderlichkeit, Absatz 3 Abweichung.",
+    "source": "Art. 72 Abs. 1 bis 3, Art. 74 GG"
+   }
+  ],
+  "staatsrecht-03": [
+   {
+    "id": "staatsrecht-03/zeitstrahl-verfassung",
+    "type": "order",
+    "level": 1,
+    "prompt": "Bring die Stationen der Verfassungsgeschichte in die richtige Reihenfolge.",
+    "items": [
+     "Weimarer Reichsverfassung",
+     "Ermächtigungsgesetz",
+     "Der Parlamentarische Rat tritt zusammen",
+     "Verkündung des Grundgesetzes",
+     "Wiedervereinigung Deutschlands"
+    ],
+    "why": "Die Jahre dazu: 1919, 1933, 1948, 1949 und 1990. Der Parlamentarische Rat kam also erst zusammen und schrieb dann das Grundgesetz.",
+    "source": "Eingangsformel und Präambel des GG; Vorlesungsquiz 3, Folie 41 bis 43"
+   },
+   {
+    "id": "staatsrecht-03/jahr-der-verkuendung",
+    "type": "input",
+    "level": 1,
+    "prompt": "In welchem Jahr wurde das Grundgesetz verkündet?",
+    "answer": "1949",
+    "accept": [
+     "23. Mai 1949",
+     "23.5.1949",
+     "23.05.1949"
+    ],
+    "why": "Der Parlamentarische Rat hat das Grundgesetz am 23. Mai 1949 ausgefertigt und verkündet. Deshalb gilt der 23. Mai als sein Geburtstag.",
+    "source": "Eingangsformel des GG"
+   },
+   {
+    "id": "staatsrecht-03/bezugsgroessen-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Zwei Drittel wovon? Markiere die beiden Wörter, die sagen, was in Bundestag und Bundesrat gezählt wird.",
+    "law": "Art. 79 Abs. 2 GG",
+    "text": "Ein solches Gesetz bedarf der Zustimmung von zwei Dritteln der {Mitglieder|im Bundestag} des Bundestages und zwei Dritteln der {Stimmen|im Bundesrat} des Bundesrates.",
+    "why": "Im Bundestag zählen alle Mitglieder, auch die abwesenden. Im Bundesrat zählen Stimmen, denn die Länder haben unterschiedlich viele.",
+    "source": "Art. 79 Abs. 2 GG; Vorlesungsquiz 3, Folie 69"
+   },
+   {
+    "id": "staatsrecht-03/keine-volksabstimmung-1949",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Das Grundgesetz wurde 1949 durch eine bundesweite Volksabstimmung angenommen.",
+    "truth": false,
+    "why": "Falsch. Angenommen haben es die Volksvertretungen der Länder. Nötig waren zwei Drittel der beteiligten Länder, eine Volksabstimmung gab es nicht.",
+    "source": "Art. 144 Abs. 1 GG; Vorlesungsquiz 3, Folie 42 und 43"
+   },
+   {
+    "id": "staatsrecht-03/grundgesetz-regelt-sein-ende",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Das Grundgesetz regelt selbst, wann es seine Gültigkeit verliert.",
+    "truth": true,
+    "why": "Richtig. Nach Art. 146 GG verliert das Grundgesetz seine Gültigkeit, wenn eine vom deutschen Volk in freier Entscheidung beschlossene Verfassung in Kraft tritt.",
+    "source": "Art. 146 GG"
+   },
+   {
+    "id": "staatsrecht-03/verfassungsaenderung-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Welcher Artikel regelt, wie das Grundgesetz geändert werden kann und wo die Grenze liegt?",
+    "book": "gg",
+    "answer": 79,
+    "why": "Art. 79 GG nennt in Absatz 2 die Mehrheiten und in Absatz 3 die Ewigkeitsklausel. Ein Artikel, den du im Schlaf finden solltest.",
+    "source": "Art. 79 GG"
+   },
+   {
+    "id": "staatsrecht-03/zwei-drittel-im-bundestag",
+    "type": "seats",
+    "level": 2,
+    "prompt": "Das Grundgesetz soll geändert werden. Wie viele Ja-Stimmen sind im Bundestag mit 630 Mitgliedern mindestens nötig?",
+    "total": 630,
+    "rule": "two-thirds",
+    "label": "Bundestag",
+    "why": "Zwei Drittel der Mitglieder sind 420. Wer fehlt oder sich enthält, hilft nicht mit, denn gezählt werden alle Mitglieder.",
+    "source": "Art. 79 Abs. 2 GG; § 1 Abs. 1 BWahlG"
+   },
+   {
+    "id": "staatsrecht-03/aenderbar-oder-ewig",
+    "type": "swipe",
+    "level": 2,
+    "prompt": "Die nötigen Mehrheiten sind da. Was darf trotzdem niemand ändern?",
+    "bins": [
+     "Änderbar",
+     "Unantastbar"
+    ],
+    "items": [
+     [
+      "Amtszeit des Bundespräsidenten auf sechs Jahre verlängern",
+      0
+     ],
+     [
+      "Den Grundsatz der Menschenwürde streichen",
+      1
+     ],
+     [
+      "Eine Frist im Gesetzgebungsverfahren verlängern",
+      0
+     ],
+     [
+      "Die Gliederung des Bundes in Länder abschaffen",
+      1
+     ],
+     [
+      "Die Demokratie abschaffen",
+      1
+     ],
+     [
+      "Das Mindestalter des Bundespräsidenten senken",
+      0
+     ]
+    ],
+    "why": "Art. 79 Abs. 3 GG schützt die Grundsätze der Art. 1 und 20 GG, die Gliederung in Länder und deren grundsätzliche Mitwirkung bei der Gesetzgebung. Fristen und Amtszeiten sind nicht unantastbar.",
+    "source": "Art. 79 Abs. 2 und 3 GG; Vorlesungsquiz 3"
+   },
+   {
+    "id": "staatsrecht-03/grundgesetz-aendern-erklaeren",
+    "type": "talk",
+    "level": 3,
+    "prompt": "Unter welchen Voraussetzungen kann das Grundgesetz geändert werden? Antworte wie in der Klausur, mit Absätzen.",
+    "points": [
+     "Es braucht ein Gesetz, das den Wortlaut des Grundgesetzes ausdrücklich ändert oder ergänzt, Absatz 1",
+     "Zwei Drittel der Mitglieder des Bundestages müssen zustimmen, Absatz 2",
+     "Zwei Drittel der Stimmen des Bundesrates müssen zustimmen, Absatz 2",
+     "Die Grenzen der Ewigkeitsklausel müssen eingehalten sein, Absatz 3"
+    ],
+    "why": "Typischer Fehler: Man nennt die Mehrheiten und vergisst die Ewigkeitsklausel. Erst Absatz 1, 2 und 3 zusammen ergeben die volle Antwort.",
+    "source": "Art. 79 Abs. 1 bis 3 GG"
+   }
+  ],
+  "staatsrecht-04": [
+   {
+    "id": "staatsrecht-04/wahlgrundsaetze-markieren",
+    "type": "mark",
+    "level": 1,
+    "prompt": "Markiere alle fünf Wahlgrundsätze.",
+    "law": "Art. 38 Abs. 1 Satz 1 GG",
+    "text": "Die Abgeordneten des Deutschen Bundestages werden in {allgemeiner|grundsätzlich alle}, {unmittelbarer|keine Wahlleute}, {freier|kein Zwang}, {gleicher|jede Stimme zählt gleich} und {geheimer|niemand schaut zu} Wahl gewählt.",
+    "why": "Allgemein, unmittelbar, frei, gleich und geheim. Diese fünf gehören ins Langzeitgedächtnis, gleich neben die PIN der Bankkarte.",
+    "source": "Art. 38 Abs. 1 Satz 1 GG"
+   },
+   {
+    "id": "staatsrecht-04/fraktion-bindet-nicht",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Abgeordnete sind rechtlich verpflichtet, so abzustimmen, wie es ihre Fraktion beschlossen hat.",
+    "truth": false,
+    "why": "Falsch. Abgeordnete sind an Aufträge und Weisungen nicht gebunden. Die Fraktion darf sauer sein, rechtlich befehlen darf sie nichts.",
+    "source": "Art. 38 Abs. 1 Satz 2 GG; Vorlesungsquiz 4, Folie 71"
+   },
+   {
+    "id": "staatsrecht-04/indemnitaet-dauerhaft",
+    "type": "stamp",
+    "level": 1,
+    "prompt": "Stimmt das?",
+    "statement": "Die Indemnität wirkt auch nach dem Ende des Mandats weiter.",
+    "truth": true,
+    "why": "Richtig. Wegen einer geschützten Äußerung im Bundestag darf man zu keiner Zeit verfolgt werden, also auch nach dem Mandat nicht. Die Immunität endet dagegen mit dem Mandat.",
+    "source": "Art. 46 Abs. 1 GG; Vorlesungsquiz 4, Folie 72"
+   },
+   {
+    "id": "staatsrecht-04/untersuchungsausschuss-finden",
+    "type": "book",
+    "level": 1,
+    "prompt": "Ein Skandal soll aufgeklärt werden. Welcher Artikel regelt den Untersuchungsausschuss?",
+    "book": "gg",
+    "answer": 44,
+    "why": "Art. 44 GG gibt dem Bundestag das Recht dazu. Verlangt es ein Viertel seiner Mitglieder, muss er den Ausschuss einsetzen.",
+    "source": "Art. 44 Abs. 1 GG"
+   },
+   {
+    "id": "staatsrecht-04/wahlperiode-korrigieren",
+    "type": "fix",
+    "level": 1,
+    "prompt": "Diese Notiz zum Bundestag hat genau einen Fehler. Korrigiere ihn.",
+    "parts": [
+     "Der Bundestag wird grundsätzlich auf",
+     [
+      "fünf",
+      "vier",
+      "sechs"
+     ],
+     "Jahre gewählt. Er tritt spätestens am",
+     [
+      "dreißigsten",
+      "zehnten",
+      "neunzigsten"
+     ],
+     "Tag nach der",
+     [
+      "Wahl",
+      "Kanzlerwahl",
+      "Auflösung"
+     ],
+     "zusammen."
+    ],
+    "answer": [
+     1,
+     1
+    ],
+    "why": "Der Bundestag wird grundsätzlich auf vier Jahre gewählt. Fünf Jahre dauert die Amtszeit des Bundespräsidenten, die Verwechslung ist ein Klassiker.",
+    "source": "Art. 39 Abs. 1 und 2 GG"
+   },
+   {
+    "id": "staatsrecht-04/indemnitaet-oder-immunitaet",
+    "type": "swipe",
+    "level": 2,
+    "prompt": "Indemnität oder Immunität? Sortiere.",
+    "bins": [
+     "Indemnität",
+     "Immunität"
+    ],
+    "items": [
+     [
+      "Rede im Plenum",
+      0
+     ],
+     [
+      "Verdacht auf Trunkenheit am Steuer",
+      1
+     ],
+     [
+      "Abstimmung im Ausschuss",
+      0
+     ],
+     [
+      "Der Bundestag kann die Verfolgung genehmigen",
+      1
+     ],
+     [
+      "Gilt auch nach dem Mandat",
+      0
+     ],
+     [
+      "Art. 46 Abs. 2 GG",
+      1
+     ]
+    ],
+    "why": "Indemnität schützt Reden und Abstimmen im Bundestag, und zwar dauerhaft. Immunität schützt während des Mandats vor Strafverfolgung, solange der Bundestag sie nicht genehmigt.",
+    "source": "Art. 46 Abs. 1 und 2 GG; Vorlesungsquiz 4, Folie 72 und 73"
+   },
+   {
+    "id": "staatsrecht-04/enthaltungen-im-bundestag",
+    "type": "stamp",
+    "level": 2,
+    "prompt": "Stimmt das?",
+    "statement": "Ein gewöhnlicher Antrag bekommt im Bundestag 200 Ja, 190 Nein und 150 Enthaltungen. Er ist angenommen.",
+    "truth": true,
+    "why": "Richtig. Es genügt die Mehrheit der abgegebenen Stimmen, Enthaltungen zählen dabei nicht als Nein. 200 ist mehr als 190, fertig.",
+    "source": "Art. 42 Abs. 2 Satz 1 GG; Vorlesungsquiz 4, Folie 69"
+   },
+   {
+    "id": "staatsrecht-04/beschlussfaehiger-ausschuss",
+    "type": "input",
+    "level": 2,
+    "prompt": "Ein Bundestagsausschuss hat 38 Mitglieder. Wie viele müssen mindestens anwesend sein, damit er beschlussfähig ist?",
+    "answer": "20",
+    "accept": [
+     "20 Mitglieder",
+     "zwanzig"
+    ],
+    "why": "Nötig ist die Mehrheit der Mitglieder. Die Hälfte von 38 ist 19, das reicht noch nicht, also 20.",
+    "source": "§ 67 Abs. 1 GO-BT; Übungsklausur WiSe 2026, Frage 10"
+   },
+   {
+    "id": "staatsrecht-04/beleidigung-im-ausschuss",
+    "type": "criteria",
+    "level": 3,
+    "prompt": "Schützt die Indemnität diese Äußerung? Prüfe die Voraussetzungen.",
+    "case": "Ein Bundestagsabgeordneter sagt in einer Ausschusssitzung über einen Beamten: „Der hat Geld gestohlen.“ Er weiß genau, dass das nicht stimmt, und will ihn damit herabsetzen.",
+    "criteria": [
+     "Der Sprecher ist Abgeordneter des Bundestages",
+     "Die Äußerung fiel im Bundestag oder in einem Ausschuss",
+     "Es ist keine verleumderische Beleidigung"
+    ],
+    "answer": [
+     true,
+     true,
+     false
+    ],
+    "stamps": [
+     "GESCHÜTZT",
+     "NICHT GESCHÜTZT"
+    ],
+    "why": "Verleumderische Beleidigungen nimmt Art. 46 Abs. 1 Satz 2 GG ausdrücklich aus. Wer im Bundestag wissentlich lügt, um jemanden zu beleidigen, kann sich also nicht hinter der Indemnität verstecken.",
+    "source": "Art. 46 Abs. 1 GG; Vorlesungsquiz 4, Folie 72"
+   }
+  ]
+ }
+}

@@ -1,0 +1,579 @@
+{
+  "topics": {
+    "verwaltung-05": [
+      {
+        "id": "verwaltung-05/drei-ermessensfehler",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welcher Ermessensfehler ist was? Verbinde.",
+        "pairs": [
+          [
+            "Nichtgebrauch",
+            "gar nicht abgewogen"
+          ],
+          [
+            "Überschreitung",
+            "Folge steht nicht im Gesetz"
+          ],
+          [
+            "Fehlgebrauch",
+            "sachfremde Gründe"
+          ]
+        ],
+        "why": "Nichtgebrauch: Die Behörde wägt nicht ab. Überschreitung: Sie wählt etwas, das das Gesetz nicht erlaubt. Fehlgebrauch: Sie entscheidet aus den falschen Gründen.",
+        "source": "§ 40 VwVfG; § 114 Satz 1 VwGO"
+      },
+      {
+        "id": "verwaltung-05/kann-heisst-ermessen",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Steht im Gesetz „die Behörde kann“, räumt es ihr in der Regel Ermessen ein.",
+        "truth": true,
+        "why": "„Kann“ ist das klassische Signalwort für Ermessen. „Muss“ und „ist zu“ sprechen dagegen für eine gebundene Entscheidung.",
+        "source": "§ 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/ermessen-nach-laune",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Ermessen heißt: Die Behörde darf entscheiden, wie sie gerade möchte.",
+        "truth": false,
+        "why": "§ 40 VwVfG verlangt zwei Dinge: den Zweck der Ermächtigung beachten und die gesetzlichen Grenzen einhalten. Laune steht nicht drin.",
+        "source": "§ 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/gebunden-oder-frei",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Gebundene Entscheidung oder Ermessen? Achte auf die Formulierung.",
+        "bins": [
+          "Gebunden",
+          "Ermessen"
+        ],
+        "items": [
+          [
+            "„Die Erlaubnis ist zu erteilen, wenn …“",
+            0
+          ],
+          [
+            "„Die Behörde kann die Maßnahme anordnen.“",
+            1
+          ],
+          [
+            "„Der Antrag ist abzulehnen, wenn …“",
+            0
+          ],
+          [
+            "„Die Behörde entscheidet nach pflichtgemäßem Ermessen.“",
+            1
+          ],
+          [
+            "„Die Genehmigung muss erteilt werden, wenn …“",
+            0
+          ],
+          [
+            "„Die Behörde kann Ausnahmen zulassen.“",
+            1
+          ]
+        ],
+        "why": "„Ist zu“ und „muss“ lassen keine Wahl. „Kann“ und „nach pflichtgemäßem Ermessen“ eröffnen einen Spielraum.",
+        "source": "§§ 22, 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/ob-und-wie",
+        "type": "match",
+        "level": 1,
+        "prompt": "Ob, wie oder gar keine Wahl? Ordne zu.",
+        "pairs": [
+          [
+            "Entschließungsermessen",
+            "Die Behörde entscheidet, ob sie handelt"
+          ],
+          [
+            "Auswahlermessen",
+            "Die Behörde entscheidet, wie sie handelt"
+          ],
+          [
+            "Gebundene Entscheidung",
+            "Das Gesetz gibt genau eine Folge vor"
+          ]
+        ],
+        "why": "Entschließung ist das Ob, Auswahl ist das Wie. Bei der gebundenen Entscheidung hat das Gesetz schon entschieden.",
+        "source": "§ 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/ermessen-nachschlagen",
+        "type": "book",
+        "level": 2,
+        "prompt": "Wo steht im VwVfG, wie eine Behörde ihr Ermessen ausüben muss?",
+        "book": "vwvfg",
+        "answer": 40,
+        "why": "§ 40 VwVfG verlangt, den Zweck der Ermächtigung und die gesetzlichen Grenzen zu beachten. Ein Satz, viele Klausurpunkte.",
+        "source": "§ 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/welcher-ermessensfehler",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Welcher Ermessensfehler steckt dahinter?",
+        "bins": [
+          "Nichtgebrauch",
+          "Überschreitung",
+          "Fehlgebrauch"
+        ],
+        "items": [
+          [
+            "Im Gesetz steht „kann“. Das Amt schreibt: „Wir müssen ablehnen.“",
+            0
+          ],
+          [
+            "Erlaubt sind bis zu 500 Euro. Das Amt setzt 800 Euro fest.",
+            1
+          ],
+          [
+            "Abgelehnt, weil die Antragstellerin mal schlecht über das Amt gesprochen hat.",
+            2
+          ],
+          [
+            "Das Amt glaubt, es habe keine Wahl, und wägt nichts ab.",
+            0
+          ],
+          [
+            "Das Gesetz lässt nur Auflagen zu. Das Amt schließt den Laden.",
+            1
+          ],
+          [
+            "Genehmigt, weil der Antragsteller mit der Amtsleiterin Tennis spielt.",
+            2
+          ]
+        ],
+        "why": "Prüfe der Reihe nach: Wurde überhaupt abgewogen? Ist die Folge erlaubt? Passen die Gründe zum Zweck?",
+        "source": "§ 40 VwVfG; § 114 Satz 1 VwGO"
+      },
+      {
+        "id": "verwaltung-05/paragraf-40-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere drei Wörter: was die Behörde dafür sein muss, woran sie sich ausrichtet und was sie einhalten muss.",
+        "law": "§ 40 VwVfG",
+        "text": "Ist die Behörde {ermächtigt|Voraussetzung}, nach ihrem Ermessen zu handeln, hat sie ihr Ermessen entsprechend dem {Zweck|Ausrichtung} der Ermächtigung auszuüben und die gesetzlichen {Grenzen|Einhalten} des Ermessens einzuhalten.",
+        "why": "Aus Zweck und Grenzen ergeben sich zwei Fehler: Fehlgebrauch verfehlt den Zweck, Überschreitung sprengt die Grenzen. Ohne Ermächtigung gibt es gar kein Ermessen.",
+        "source": "§ 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/automatisch-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Im Satz über vollautomatische Bescheide ist ein Wort falsch. Finde und ersetze es.",
+        "parts": [
+          "Ein Verwaltungsakt kann vollständig durch ",
+          [
+            "automatische",
+            "bewaffnete",
+            "private"
+          ],
+          " Einrichtungen erlassen werden, sofern dies durch ",
+          [
+            "Rechtsvorschrift",
+            "Dienstplan",
+            "Aushang"
+          ],
+          " zugelassen ist und weder ein ",
+          [
+            "Aktenzeichen",
+            "Ermessen",
+            "Drucker"
+          ],
+          " noch ein ",
+          [
+            "Beurteilungsspielraum",
+            "Parkplatz",
+            "Feiertag"
+          ],
+          " besteht."
+        ],
+        "answer": [
+          5,
+          1
+        ],
+        "why": "§ 35a VwVfG schließt den vollautomatischen Erlass aus, wenn Ermessen oder ein Beurteilungsspielraum besteht. Abwägen muss dann ein Mensch.",
+        "source": "§ 35a VwVfG; Training Verwaltungshandeln, Aufgabe 12"
+      },
+      {
+        "id": "verwaltung-05/fall-cafetische",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Prüfe die Ermessensentscheidung Punkt für Punkt.",
+        "case": "Nach der Vorschrift kann die Stadt Tische auf dem Gehweg erlauben und die Erlaubnis befristen. Die Vorschrift soll den Fußverkehr schützen. Das Amt misst den Gehweg, wägt die Interessen des Cafés und der Fußgänger ab und erlaubt zwei Tische bis Oktober.",
+        "criteria": [
+          "Die Behörde hat ihr Ermessen erkannt und genutzt",
+          "Die gesetzlichen Grenzen sind eingehalten",
+          "Die Gründe passen zum Zweck der Ermächtigung"
+        ],
+        "answer": [
+          true,
+          true,
+          true
+        ],
+        "stamps": [
+          "FEHLERFREI",
+          "FEHLERHAFT"
+        ],
+        "why": "Das Amt hat abgewogen, eine erlaubte Folge gewählt und den Zweck beachtet: sicherer Fußverkehr. Mehr verlangt § 40 VwVfG nicht.",
+        "source": "§ 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/fall-acht-wochen",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Prüfe die Ermessensentscheidung Punkt für Punkt.",
+        "case": "Nach der Vorschrift kann die Behörde bei Lärm Auflagen erteilen oder den Betrieb für höchstens vier Wochen untersagen, um die Nachbarn zu schützen. Die Sachbearbeiterin wägt Nachtruhe und Einnahmen der Bar sorgfältig ab. Dann untersagt sie den Betrieb für acht Wochen.",
+        "criteria": [
+          "Die Behörde hat ihr Ermessen erkannt und genutzt",
+          "Die gesetzlichen Grenzen sind eingehalten",
+          "Die Gründe passen zum Zweck der Ermächtigung"
+        ],
+        "answer": [
+          true,
+          false,
+          true
+        ],
+        "stamps": [
+          "FEHLERFREI",
+          "FEHLERHAFT"
+        ],
+        "why": "Abgewogen hat sie, und der Schutz der Nachbarn passt zum Zweck. Acht Wochen erlaubt das Gesetz aber nicht: eine Ermessensüberschreitung.",
+        "source": "§ 40 VwVfG; § 114 Satz 1 VwGO"
+      },
+      {
+        "id": "verwaltung-05/was-das-gericht-prueft",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Eine Klage gegen eine Ermessensentscheidung landet beim Verwaltungsgericht. Was prüft es am Ermessen?",
+        "options": [
+          "Ob es selbst eine schönere Lösung gefunden hätte",
+          "Ob die Grenzen eingehalten sind und der Zweck beachtet wurde",
+          "Gar nichts, denn Ermessen ist frei",
+          "Nur, ob der Bescheid schriftlich begründet ist"
+        ],
+        "correct": 1,
+        "notes": [
+          "Das Gericht setzt sein Ermessen nicht an die Stelle der Behörde.",
+          "Genau, so begrenzt § 114 Satz 1 VwGO die Prüfung.",
+          "Ermessen ist gebunden an Zweck und Grenzen, und das ist überprüfbar.",
+          "Die Begründung hilft bei der Prüfung, ist aber nicht alles."
+        ],
+        "why": "§ 114 Satz 1 VwGO: Das Gericht prüft auf Ermessensfehler. Ob eine andere fehlerfreie Lösung zweckmäßiger wäre, entscheidet es nicht.",
+        "source": "§ 114 Satz 1 VwGO; § 40 VwVfG"
+      },
+      {
+        "id": "verwaltung-05/ermessen-digitalisieren",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Klausurfrage zum Vorsprechen: Lassen sich Ermessensentscheidungen digitalisieren? Nimm ein eigenes Beispiel.",
+        "seconds": 75,
+        "points": [
+          "Nur begrenzt, denn Ermessen verlangt eine Abwägung im Einzelfall",
+          "§ 35a VwVfG: vollautomatisch nur, wenn eine Rechtsvorschrift es zulässt",
+          "§ 35a VwVfG: kein Ermessen und kein Beurteilungsspielraum",
+          "Eigenes Beispiel, in dem ein Mensch abwägen muss"
+        ],
+        "why": "Software darf unterstützen, zum Beispiel Akten sortieren oder Fristen anzeigen. Die vollautomatische Entscheidung ist bei Ermessen nach § 35a VwVfG gesperrt.",
+        "source": "§§ 35a, 40 VwVfG; Altklausur 2025, Aufgabe 12; Training Verwaltungshandeln, Aufgabe 12"
+      }
+    ],
+    "verwaltung-06": [
+      {
+        "id": "verwaltung-06/steuer-gebuehr-beitrag",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Steuer, Gebühr oder Beitrag?",
+        "bins": [
+          "Steuer",
+          "Gebühr",
+          "Beitrag"
+        ],
+        "items": [
+          [
+            "Du zahlst jährlich für deinen Hund, ohne etwas dafür zu bekommen",
+            0
+          ],
+          [
+            "Du beantragst einen Personalausweis und zahlst dafür",
+            1
+          ],
+          [
+            "Eigentümer zahlen, weil ihr Grundstück an den neuen Kanal angeschlossen werden kann",
+            2
+          ],
+          [
+            "Beim Tanken geht ein Teil des Preises an den Staat",
+            0
+          ],
+          [
+            "Du bezahlst das Amt für eine Meldebescheinigung",
+            1
+          ],
+          [
+            "Anlieger zahlen anteilig für den Ausbau ihrer Straße",
+            2
+          ]
+        ],
+        "why": "Steuer: keine Gegenleistung. Gebühr: für eine konkrete Leistung. Beitrag: schon für die Möglichkeit, einen Vorteil zu nutzen.",
+        "source": "§ 3 Abs. 1 AO; §§ 9 bis 11 KAG Hessen; Training Verwaltungshandeln, Block 4"
+      },
+      {
+        "id": "verwaltung-06/wofuer-zahlt-man",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Wofür zahlt man? Verbinde.",
+        "pairs": [
+          [
+            "Steuer",
+            "ohne Gegenleistung"
+          ],
+          [
+            "Gebühr",
+            "für konkrete Leistung"
+          ],
+          [
+            "Beitrag",
+            "für mögliche Nutzung"
+          ]
+        ],
+        "why": "Die Frage nach der Gegenleistung trennt alle drei. Beim Beitrag reicht die Möglichkeit, bei der Gebühr geht es um eine konkrete Leistung.",
+        "source": "§ 3 Abs. 1 AO; Altklausur 2025, Aufgabe 13, Block 3"
+      },
+      {
+        "id": "verwaltung-06/vorzugslasten",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Gebühren und Beiträge sind Vorzugslasten.",
+        "truth": true,
+        "why": "Bei beiden steht der Zahlung ein Vorteil gegenüber. Steuern sind dagegen eine Gemeinlast. „Altlasten“ gibt es nur in der Altklausur als Falle.",
+        "source": "Altklausur 2025, Aufgabe 13, Blöcke 3 und 8"
+      },
+      {
+        "id": "verwaltung-06/schlagloch-anspruch",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Wer Kfz-Steuer zahlt, erwirbt damit einen Anspruch auf eine Straße ohne Schlaglöcher.",
+        "truth": false,
+        "why": "Eine Steuer ist gerade keine Gegenleistung für eine besondere Leistung. Das Schlagloch bleibt also ohne persönlichen Rabatt.",
+        "source": "§ 3 Abs. 1 AO; Training Verwaltungshandeln, Block 4"
+      },
+      {
+        "id": "verwaltung-06/gemeinlast",
+        "type": "choice",
+        "level": 1,
+        "prompt": "Welche Abgabe ist eine Gemeinlast?",
+        "options": [
+          "Die Gebühr für eine Meldebescheinigung",
+          "Der Beitrag für den Ausbau der Anliegerstraße",
+          "Die Einkommensteuer",
+          "Die Benutzungsgebühr der Stadtbücherei"
+        ],
+        "correct": 2,
+        "notes": [
+          "Vorzugslast: Du bekommst eine konkrete Leistung.",
+          "Vorzugslast: Die Anlieger haben einen möglichen Vorteil.",
+          "Genau. Steuern finanzieren öffentliche Aufgaben ohne besondere Gegenleistung.",
+          "Vorzugslast: Du nutzt eine Einrichtung."
+        ],
+        "why": "Steuern sind die Gemeinlast. Gebühren und Beiträge sind Vorzugslasten, weil ihnen ein Vorteil gegenübersteht.",
+        "source": "Altklausur 2025, Aufgabe 13, Block 3; § 3 Abs. 1 AO"
+      },
+      {
+        "id": "verwaltung-06/steuerbegriff-markieren",
+        "type": "mark",
+        "level": 2,
+        "prompt": "Markiere vier Wörter: was gezahlt wird, was es dafür nicht gibt, wer die Steuer auferlegt und was damit erzielt werden soll.",
+        "law": "§ 3 Abs. 1 AO (Auszug)",
+        "text": "Steuern sind {Geldleistungen|Was}, die nicht eine {Gegenleistung|Was es nicht gibt} für eine besondere Leistung darstellen und von einem öffentlich-rechtlichen {Gemeinwesen|Wer} zur Erzielung von {Einnahmen|Wozu} allen auferlegt werden, bei denen der Tatbestand zutrifft, an den das Gesetz die Leistungspflicht knüpft …",
+        "why": "Diese vier Wörter tragen den Steuerbegriff. Einnahmen dürfen nach dem Rest des Satzes auch nur Nebenzweck sein.",
+        "source": "§ 3 Abs. 1 AO"
+      },
+      {
+        "id": "verwaltung-06/benutzungsgebuehr-reparieren",
+        "type": "fix",
+        "level": 2,
+        "prompt": "In diesem Satz aus dem hessischen Kommunalabgabengesetz ist ein Wort falsch. Finde und ersetze es.",
+        "parts": [
+          "Die Gemeinden und Landkreise können als ",
+          [
+            "Gegenleistung",
+            "Strafe",
+            "Spende"
+          ],
+          " für die ",
+          [
+            "Inanspruchnahme",
+            "Umbenennung",
+            "Besichtigung"
+          ],
+          " ihrer öffentlichen ",
+          [
+            "Einrichtungen",
+            "Meinungen",
+            "Feiertage"
+          ],
+          [
+            "Steuern",
+            "Benutzungsgebühren",
+            "Bußgelder"
+          ],
+          " erheben."
+        ],
+        "answer": [
+          6,
+          1
+        ],
+        "why": "Gegenleistung und Inanspruchnahme sind die Signale für eine Gebühr. Eine Steuer hat gerade keine Gegenleistung.",
+        "source": "§ 10 Abs. 1 Satz 1 KAG Hessen; § 3 Abs. 1 AO"
+      },
+      {
+        "id": "verwaltung-06/fall-hundesteuer",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Ist das eine Steuer? Prüfe die Merkmale aus § 3 Abs. 1 AO.",
+        "case": "Die Stadt verlangt nach ihrer Satzung 90 Euro im Jahr von allen, die einen Hund halten. Das Geld fließt in den allgemeinen Haushalt. Eine besondere Leistung für Hund oder Halter ist damit nicht verbunden.",
+        "criteria": [
+          "Geldleistung",
+          "Keine Gegenleistung für eine besondere Leistung",
+          "Von einem öffentlich-rechtlichen Gemeinwesen auferlegt",
+          "Zur Erzielung von Einnahmen",
+          "Trifft alle, die den Tatbestand erfüllen"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "stamps": [
+          "STEUER",
+          "KEINE STEUER"
+        ],
+        "why": "Alle Merkmale liegen vor: Hundesteuer. Dass der Hund davon nichts merkt, ist gerade der Punkt.",
+        "source": "§ 3 Abs. 1 AO"
+      },
+      {
+        "id": "verwaltung-06/abgabe-genau-bestimmen",
+        "type": "match",
+        "level": 2,
+        "prompt": "Bestimme die Abgabe genau. Achte darauf, woran die Zahlung anknüpft.",
+        "pairs": [
+          [
+            "Das Amt stellt eine Bescheinigung aus",
+            "Verwaltungsgebühr"
+          ],
+          [
+            "Dein Abwasser wird nach Kubikmetern abgerechnet",
+            "Benutzungsgebühr"
+          ],
+          [
+            "Dein Grundstück kann jetzt an den Kanal",
+            "Beitrag"
+          ],
+          [
+            "Du hältst einen Hund",
+            "Steuer"
+          ]
+        ],
+        "why": "Amtshandlung führt zur Verwaltungsgebühr, tatsächliche Nutzung zur Benutzungsgebühr, mögliche Nutzung zum Beitrag. Bleibt der Hund: Steuer.",
+        "source": "§§ 9, 10, 11 KAG Hessen; § 3 Abs. 1 AO"
+      },
+      {
+        "id": "verwaltung-06/anschluss-ungenutzt",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Frau Krüger will ihr Grundstück nicht an den neuen Kanal anschließen. Die Satzung sieht einen Anschlussbeitrag vor. Hilft ihr das Argument „Ich nutze ihn ja nicht“?",
+        "options": [
+          "Ja, ein Beitrag setzt eine tatsächliche Nutzung voraus",
+          "Ja, denn Beiträge sind immer freiwillig",
+          "Nein, denn jeder Beitrag ist in Wahrheit eine Steuer",
+          "Nein, beim Beitrag genügt die vorteilhafte Möglichkeit der Nutzung"
+        ],
+        "correct": 3,
+        "notes": [
+          "Auf die tatsächliche Nutzung kommt es bei der Benutzungsgebühr an.",
+          "Beiträge sind Abgaben, keine Spenden.",
+          "Beiträge gelten einen möglichen Vorteil ab, Steuern nicht.",
+          "Genau, so knüpft § 11 KAG Hessen an."
+        ],
+        "why": "§ 11 Abs. 1 KAG Hessen stellt auf die Möglichkeit der Inanspruchnahme ab, die nicht nur vorübergehende Vorteile bietet. Ob Frau Krüger sie nutzt, ist ihre Sache.",
+        "source": "§ 11 Abs. 1 Satz 4 KAG Hessen; Altklausur 2025, Aufgabe 13, Block 3"
+      },
+      {
+        "id": "verwaltung-06/fall-buecherei",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Ist das eine Steuer? Prüfe die drei Merkmale.",
+        "case": "Die Stadtbücherei erhebt nach ihrer Satzung 20 Euro im Jahr von allen, die Bücher ausleihen. Dafür darf man so viele Bücher mitnehmen, wie man tragen kann.",
+        "criteria": [
+          "Geldleistung",
+          "Von einem öffentlich-rechtlichen Gemeinwesen auferlegt",
+          "Keine Gegenleistung für eine besondere Leistung"
+        ],
+        "answer": [
+          true,
+          true,
+          false
+        ],
+        "stamps": [
+          "STEUER",
+          "KEINE STEUER"
+        ],
+        "why": "Die 20 Euro sind die Gegenleistung für das Ausleihen, also eine Benutzungsgebühr. Dass viele Leute zahlen, macht daraus noch keine Steuer.",
+        "source": "§ 3 Abs. 1 AO; § 10 Abs. 1 KAG Hessen"
+      },
+      {
+        "id": "verwaltung-06/satzung-mit-luecke",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Enthält diese hessische Abgabensatzung alles, was § 2 KAG verlangt? Prüfe Punkt für Punkt.",
+        "case": "„Wer in der Stadt einen Hund hält, zahlt Hundesteuer. Sie richtet sich nach der Zahl der Hunde. Sie entsteht am 1. Januar und wird am 15. Februar fällig.“ Mehr steht nicht in der Satzung.",
+        "criteria": [
+          "Kreis der Abgabepflichtigen",
+          "Tatbestand, der die Abgabe begründet",
+          "Maßstab der Abgabe",
+          "Satz der Abgabe",
+          "Entstehung und Fälligkeit"
+        ],
+        "answer": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "stamps": [
+          "VOLLSTÄNDIG",
+          "LÜCKENHAFT"
+        ],
+        "why": "Der Maßstab ist da (Zahl der Hunde), aber kein Euro-Betrag je Hund. Maßstab und Satz werden gern verwechselt.",
+        "source": "§ 2 Satz 2 KAG Hessen"
+      },
+      {
+        "id": "verwaltung-06/drei-abgaben-erklaeren",
+        "type": "talk",
+        "level": 3,
+        "prompt": "Klausurfrage zum Vorsprechen: Unterscheide Steuer, Gebühr und Beitrag mit je einem Beispiel.",
+        "seconds": 75,
+        "points": [
+          "Steuer: Geldleistung ohne besondere Gegenleistung, mit Beispiel",
+          "Gebühr: für eine individuell zurechenbare Leistung, mit Beispiel",
+          "Beitrag: für die Möglichkeit der Nutzung, mit Beispiel",
+          "Steuer ist Gemeinlast, Gebühr und Beitrag sind Vorzugslasten"
+        ],
+        "why": "Der rote Faden ist die Gegenleistung: keine, konkrete, mögliche. Mit den Beispielen Hund, Personalausweis und Kanalanschluss bist du sicher.",
+        "source": "§ 3 Abs. 1 AO; §§ 9 bis 11 KAG Hessen; Training Verwaltungshandeln, Block 4"
+      }
+    ]
+  }
+}

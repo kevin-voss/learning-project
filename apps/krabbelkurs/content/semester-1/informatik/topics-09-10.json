@@ -1,0 +1,572 @@
+{
+  "topics": {
+    "informatik-09": [
+      {
+        "id": "informatik-09/bubble-erster-durchlauf",
+        "type": "bars",
+        "level": 1,
+        "prompt": "Bubble Sort vergleicht Nachbarn von links nach rechts und tauscht, wenn links größer ist. Wie steht die Reihe nach dem 1. Durchlauf?",
+        "numbers": [
+          4,
+          9,
+          2,
+          6,
+          1
+        ],
+        "sort": "bubble",
+        "pass": 1,
+        "why": "4 und 9 bleiben stehen. Danach wird die 9 als größte Zahl bei jedem Vergleich weitergeschoben, bis sie ganz rechts steht. Die anderen rücken auf: 4, 2, 6, 1, 9.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/selection-erster-durchlauf",
+        "type": "bars",
+        "level": 1,
+        "prompt": "Selection Sort sucht das Minimum und tauscht es nach vorn. Wie steht die Reihe nach dem 1. Durchlauf?",
+        "numbers": [
+          6,
+          3,
+          8,
+          1,
+          5
+        ],
+        "sort": "selection",
+        "pass": 1,
+        "why": "Das Minimum ist 1. Es tauscht mit der ersten Zahl, der 6. Alle anderen bleiben, wo sie sind: 1, 3, 8, 6, 5.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/verfahren-erkennen",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Welches Verfahren arbeitet wie?",
+        "pairs": [
+          [
+            "Bubble Sort",
+            "Nachbarn vergleichen"
+          ],
+          [
+            "Selection Sort",
+            "Minimum nach vorn tauschen"
+          ],
+          [
+            "Quick Sort",
+            "am Pivot aufteilen"
+          ]
+        ],
+        "why": "Bubble Sort schaut nur auf Nachbarn, Selection Sort durchsucht den ganzen Rest, Quick Sort teilt in kleiner und größer als das Pivot.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/selection-minimum-vorn",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": true,
+        "statement": "Nach dem ersten Durchlauf von Selection Sort steht die kleinste Zahl ganz vorn.",
+        "why": "Genau das macht der erste Durchlauf: Minimum im ganzen Array suchen und mit der ersten Stelle tauschen. Vorne ist danach fertig sortiert.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/tauschen-oder-nicht",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Bubble Sort, aufsteigend: Tauschst du diese Nachbarn?",
+        "bins": [
+          "tauschen",
+          "stehen lassen"
+        ],
+        "items": [
+          [
+            "7 | 3",
+            0
+          ],
+          [
+            "2 | 5",
+            1
+          ],
+          [
+            "9 | 8",
+            0
+          ],
+          [
+            "4 | 6",
+            1
+          ],
+          [
+            "1 | 0",
+            0
+          ],
+          [
+            "0 | 9",
+            1
+          ]
+        ],
+        "why": "Getauscht wird nur, wenn die linke Zahl größer ist als die rechte. Ist das Paar schon in Ordnung, lässt du die Finger davon.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/pivot-finden",
+        "type": "input",
+        "level": 1,
+        "prompt": "Quick Sort wie in der Übung: Das Pivot ist das letzte Element des Abschnitts. Welche Zahl ist hier das Pivot?",
+        "answer": "4",
+        "accept": [
+          "die 4",
+          "Pivot 4",
+          "Pivot = 4"
+        ],
+        "code": "[9, 2, 7, 4]",
+        "why": "Ganz rechts steht die 4. Nach dem Aufteilen steht links von ihr nur Kleineres (die 2) und rechts nur Größeres (7 und 9).",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/bubble-zweiter-durchlauf",
+        "type": "bars",
+        "level": 2,
+        "prompt": "Bubble Sort von links nach rechts, die größte Zahl wandert nach hinten. Wie steht die Reihe nach dem 2. Durchlauf?",
+        "numbers": [
+          7,
+          3,
+          8,
+          2,
+          5
+        ],
+        "sort": "bubble",
+        "pass": 2,
+        "why": "Nach dem 1. Durchlauf: 3, 7, 2, 5, 8. Im 2. Durchlauf wandert die 7 bis vor die 8, das gibt 3, 2, 5, 7, 8. Fertig ist das noch nicht.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/selection-dritter-durchlauf",
+        "type": "bars",
+        "level": 2,
+        "prompt": "Selection Sort tauscht das Minimum des Rests nach vorn. Wie steht die Reihe nach dem 3. Durchlauf?",
+        "numbers": [
+          5,
+          9,
+          4,
+          7,
+          2,
+          8
+        ],
+        "sort": "selection",
+        "pass": 3,
+        "why": "1. Durchlauf: 5 und 2 tauschen. 2. Durchlauf: 9 und 4 tauschen. 3. Durchlauf: 9 und 5 tauschen. Ergebnis: 2, 4, 5, 7, 9, 8.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/tausche-zaehlen",
+        "type": "input",
+        "level": 2,
+        "prompt": "Bubble Sort von links nach rechts: Wie oft wird im 1. Durchlauf getauscht?",
+        "answer": "3",
+        "accept": [
+          "drei",
+          "3 Tausche",
+          "3-mal",
+          "3 mal"
+        ],
+        "code": "[6, 2, 9, 4, 5]",
+        "why": "6 und 2 tauschen, 6 und 9 bleiben, 9 und 4 tauschen, 9 und 5 tauschen. Das sind drei Tauschoperationen, danach steht dort 2, 6, 4, 5, 9.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/selection-zustaende",
+        "type": "order",
+        "level": 2,
+        "prompt": "Selection Sort startet mit 5 1 4 2 3 und tauscht das Minimum nach vorn. Ordne die Zustände vom Start bis zum Ende.",
+        "mono": true,
+        "items": [
+          "5 1 4 2 3",
+          "1 5 4 2 3",
+          "1 2 4 5 3",
+          "1 2 3 5 4",
+          "1 2 3 4 5"
+        ],
+        "extra": [
+          "1 4 2 3 5"
+        ],
+        "why": "In jedem Durchlauf wird vorne eine Stelle mehr fertig: erst die 1, dann die 2, dann die 3, dann die 4. Der Zustand 1 4 2 3 5 gehört zu Bubble Sort.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/bubble-variante-zwei",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Bubble Sort (Variante 2) vergleicht Nachbarn von hinten nach vorn, die kleinste Zahl wandert nach vorn. Was steht nach dem 1. Durchlauf von [38, 12, 64, 27, 9, 51]?",
+        "correct": 2,
+        "mono": true,
+        "options": [
+          "[12, 38, 27, 9, 51, 64]",
+          "[9, 12, 64, 27, 38, 51]",
+          "[9, 38, 12, 64, 27, 51]",
+          "[9, 12, 27, 38, 51, 64]"
+        ],
+        "notes": [
+          "Das ist die andere Richtung: Hier ist die größte Zahl nach hinten gewandert.",
+          "Das wäre Selection Sort: 9 und 38 direkt getauscht.",
+          "Richtig: Die 9 ist Schritt für Schritt nach vorn gerückt.",
+          "Komplett sortiert ist nach einem Durchlauf noch nichts."
+        ],
+        "why": "9 und 51 bleiben stehen. Danach tauscht die 9 mit 27, 64, 12 und 38 und kommt vorne an. Alle anderen behalten ihre Reihenfolge. In der Klausur also erst die Richtung klären.",
+        "source": "Übungsklausur WiSe 2026/27, Aufgabe 4"
+      },
+      {
+        "id": "informatik-09/quick-erste-aufteilung",
+        "type": "input",
+        "level": 3,
+        "prompt": "Wie sieht das Array nach dieser ersten Aufteilung von Quick Sort aus?",
+        "mono": true,
+        "answer": "3 1 5 8 9 6",
+        "accept": [
+          "3, 1, 5, 8, 9, 6",
+          "3,1,5,8,9,6",
+          "3 → 1 → 5 → 8 → 9 → 6",
+          "3→1→5→8→9→6",
+          "3 -> 1 -> 5 -> 8 -> 9 -> 6",
+          "3->1->5->8->9->6",
+          "3 - 1 - 5 - 8 - 9 - 6",
+          "3; 1; 5; 8; 9; 6",
+          "3 und 1 und 5 und 8 und 9 und 6",
+          "[3, 1, 5, 8, 9, 6]",
+          "[3,1,5,8,9,6]",
+          "[3 1 5 8 9 6]",
+          "315896"
+        ],
+        "code": "A = [6, 9, 3, 8, 1, 5]\n\nPivot = letztes Element\ni = 0\nfür j = 0 bis 4:\n    wenn A[j] < Pivot:\n        tausche A[i] und A[j]\n        i = i + 1\ntausche A[i] und das Pivot",
+        "why": "Pivot ist 5. Die 3 tauscht mit der 6, die 1 tauscht mit der 9: 3, 1, 6, 8, 9, 5. Zum Schluss tauscht das Pivot 5 mit der 6 und steht damit an seinem endgültigen Platz.",
+        "source": "Übung 09: Sortieren"
+      },
+      {
+        "id": "informatik-09/variante-zwei-verfolgen",
+        "type": "trace",
+        "level": 3,
+        "prompt": "Verfolge den 1. Durchlauf von Bubble Sort (Variante 2). Wie sieht A nach jedem Schritt aus?",
+        "code": "A = 5 8 3 6 2   (Index 0 bis 4)",
+        "hint": "Schreib immer alle fünf Zahlen auf, getrennt durch Leerzeichen.",
+        "listing": [
+          "für j = 4 bis 1, rückwärts:",
+          "    wenn A[j − 1] > A[j]:",
+          "        tausche A[j − 1] und A[j]"
+        ],
+        "line": 2,
+        "variable": "A",
+        "first": "5 8 3 6 2",
+        "steps": [
+          "j = 4",
+          "j = 3",
+          "j = 2",
+          "j = 1"
+        ],
+        "answer": [
+          "5 8 3 2 6",
+          "5 8 2 3 6",
+          "5 2 8 3 6",
+          "2 5 8 3 6"
+        ],
+        "why": "Die 2 ist kleiner als jeder linke Nachbar und tauscht deshalb in jedem Schritt eine Stelle nach vorn, bis sie ganz links steht.",
+        "source": "Übungsklausur WiSe 2026/27, Aufgabe 4"
+      },
+      {
+        "id": "informatik-09/bubble-code-fehler",
+        "type": "fix",
+        "level": 3,
+        "prompt": "Der Code soll das Array A mit n Zahlen aufsteigend sortieren. Welche Zeile ist falsch?",
+        "lines": true,
+        "parts": [
+          [
+            "for (let i = 0; i < n - 1; i++) {",
+            "for (let i = 0; i < 1; i++) {",
+            "for (let i = n; i < n - 1; i++) {"
+          ],
+          [
+            "  for (let j = 0; j < n - 1 - i; j++) {",
+            "  for (let j = i; j < n - 1 - i; j++) {",
+            "  for (let j = 0; j < i; j++) {"
+          ],
+          [
+            "    if (A[j] < A[j + 1]) {",
+            "    if (A[j] > A[j + 1]) {",
+            "    if (A[j] === A[j + 1]) {"
+          ],
+          "      tausche(A, j, j + 1);",
+          "    }",
+          "  }",
+          "}"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Mit < wird getauscht, wenn die linke Zahl kleiner ist, und das Array landet absteigend. Aufsteigend heißt: tauschen, wenn links die größere Zahl steht.",
+        "source": "Übung 09: Sortieren"
+      }
+    ],
+    "informatik-10": [
+      {
+        "id": "informatik-10/kleine-paritaetsmatrix",
+        "type": "parity",
+        "level": 1,
+        "prompt": "Gerade Parität: Letzte Zeile und letzte Spalte sind Prüfbits. Finde das gekippte Bit.",
+        "grid": [
+          "1010",
+          "0100",
+          "1001",
+          "0101"
+        ],
+        "why": "Zeile 2 hat nur eine Eins, Spalte 3 auch. Beides ist ungerade. Der Fehler sitzt an der Kreuzung: Zeile 2, Spalte 3.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/rle-auspacken",
+        "type": "input",
+        "level": 1,
+        "prompt": "Dieser Text ist mit Lauflängencodierung (RLE) gepackt. Wie lautet er ausgepackt?",
+        "answer": "KKKESS",
+        "accept": [
+          "\"KKKESS\""
+        ],
+        "mono": true,
+        "code": "3K1E2S",
+        "why": "Die Zahl sagt, wie oft der Buchstabe danach kommt: 3K ist KKK, 1E ist E, 2S ist SS. Probe: 3 + 1 + 2 = 6 Buchstaben.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/rle-lohnt-sich",
+        "type": "swipe",
+        "level": 1,
+        "prompt": "Du komprimierst mit RLE (Anzahl plus Zeichen). Wird der Text kürzer oder länger?",
+        "bins": [
+          "wird kürzer",
+          "wird länger"
+        ],
+        "items": [
+          [
+            "AAAAAAAA",
+            0
+          ],
+          [
+            "ABCDE",
+            1
+          ],
+          [
+            "XXXXYYYY",
+            0
+          ],
+          [
+            "HALLO",
+            1
+          ],
+          [
+            "OOOOOOPS",
+            0
+          ],
+          [
+            "ABAB",
+            1
+          ]
+        ],
+        "why": "AAAAAAAA wird zu 8A. ABCDE wird zu 1A1B1C1D1E, also doppelt so lang. RLE lohnt sich nur bei langen Wiederholungen.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/haeufig-heisst-lang",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "truth": false,
+        "statement": "Beim Huffman-Code bekommen die häufigsten Zeichen die längsten Codes.",
+        "why": "Umgekehrt: Was oft vorkommt, bekommt einen kurzen Code, denn dort sparst du am meisten. Die seltenen Zeichen müssen mit langen Codes leben.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/begriffe-codes",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Was gehört zusammen?",
+        "pairs": [
+          [
+            "Paritätsbit",
+            "macht Einsen-Anzahl gerade"
+          ],
+          [
+            "RLE",
+            "schreibt Anzahl und Zeichen"
+          ],
+          [
+            "Huffman",
+            "häufig heißt kurzer Code"
+          ],
+          [
+            "präfixfrei",
+            "eindeutig ohne Trennzeichen"
+          ]
+        ],
+        "why": "Parität hilft gegen Übertragungsfehler, RLE und Huffman sparen Platz. Präfixfrei heißt: Kein Code ist der Anfang eines anderen, darum brauchst du keine Trennzeichen.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/paritaetsbit-setzen",
+        "type": "input",
+        "level": 1,
+        "prompt": "Welches Paritätsbit gehört ans Ende, damit gerade Parität gilt?",
+        "answer": "1",
+        "mono": true,
+        "code": "1011011 ?",
+        "why": "In 1011011 stehen fünf Einsen. Für gerade Parität fehlt noch eine, also ist das Paritätsbit 1. Dann sind es sechs.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/rle-einpacken",
+        "type": "input",
+        "level": 2,
+        "prompt": "Komprimiere mit Lauflängencodierung (RLE): erst die Anzahl, dann der Buchstabe.",
+        "answer": "5A2B6C1D",
+        "accept": ["5A 2B 6C 1D"],
+        "mono": true,
+        "code": "AAAAABBCCCCCCD",
+        "why": "Zähl jede Gruppe gleicher Buchstaben: 5 A, 2 B, 6 C, 1 D. Auch ein einzelner Buchstabe bekommt seine 1.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/gerade-paritaet-fangen",
+        "type": "hunt",
+        "level": 2,
+        "prompt": "Fang alle Bitfolgen, bei denen die gerade Parität stimmt.",
+        "items": [
+          "1100",
+          "1011",
+          "1111",
+          "0001",
+          "10101",
+          "0110",
+          "01111",
+          "1000",
+          "10010",
+          "11100"
+        ],
+        "targets": [
+          "1100",
+          "1111",
+          "0110",
+          "01111",
+          "10010"
+        ],
+        "why": "Zähl nur die Einsen: Bei 0, 2 oder 4 Einsen stimmt die gerade Parität. Die Nullen zählen nicht mit, so gern sie würden.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/huffman-reihenfolge",
+        "type": "order",
+        "level": 2,
+        "prompt": "Bau den Huffman-Baum. In welcher Reihenfolge fasst du zusammen?",
+        "code": "A 40 %   B 25 %   C 18 %   D 10 %   E 7 %",
+        "items": [
+          "E und D zu 17 %",
+          "17 % und C zu 35 %",
+          "B und 35 % zu 60 %",
+          "A und 60 % zu 100 %"
+        ],
+        "extra": [
+          "C und B zu 43 %"
+        ],
+        "why": "Nimm immer die zwei kleinsten Werte, die gerade da sind: 7 + 10 = 17, 17 + 18 = 35, 25 + 35 = 60, 40 + 60 = 100.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/huffman-dekodieren",
+        "type": "input",
+        "level": 2,
+        "prompt": "Welcher Text steckt in der Bitfolge?",
+        "answer": "CABDA",
+        "accept": [
+          "C A B D A",
+          "C, A, B, D, A"
+        ],
+        "mono": true,
+        "code": "A = 0\nB = 10\nC = 110\nD = 111\n\n1100101110",
+        "why": "Lies von links, bis ein Code passt, und fang dann neu an: 110 | 0 | 10 | 111 | 0. Weil der Code präfixfrei ist, gibt es nur eine Lesart.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/codes-aus-baum",
+        "type": "match",
+        "level": 3,
+        "prompt": "Lies die Huffman-Codes aus dem Baum ab.",
+        "code": "      100 %\n     /     \\\n    0       1\n   /         \\\nE: 44 %      56 %\n            /    \\\n           0      1\n          /        \\\n        26 %     N: 30 %\n       /    \\\n      0      1\n     /        \\\n S: 12 %    T: 14 %",
+        "pairs": [
+          [
+            "E",
+            "0"
+          ],
+          [
+            "N",
+            "11"
+          ],
+          [
+            "S",
+            "100"
+          ],
+          [
+            "T",
+            "101"
+          ]
+        ],
+        "why": "Geh von der Wurzel zum Buchstaben und schreib die Kanten mit. T liegt rechts, links, rechts: 101. Das häufige E ist schon nach einem Bit da.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/huffman-gesamtlaenge",
+        "type": "input",
+        "level": 3,
+        "prompt": "Ein Text hat 20 Zeichen mit diesen Häufigkeiten. Wie viele Bit braucht er mit dem Huffman-Code insgesamt?",
+        "answer": "37",
+        "accept": [
+          "37 Bit",
+          "37 Bits"
+        ],
+        "code": "E: 9-mal\nN: 5-mal\nR: 4-mal\nT: 2-mal",
+        "why": "Zusammenfassen: 2 + 4 = 6, 5 + 6 = 11, 9 + 11 = 20. Codelängen: E 1, N 2, R 3, T 3. Also 9 · 1 + 5 · 2 + 4 · 3 + 2 · 3 = 37 Bit.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/grosse-paritaetsmatrix",
+        "type": "parity",
+        "level": 3,
+        "prompt": "Genau ein Bit ist bei der Übertragung gekippt. Letzte Zeile und letzte Spalte sind Prüfbits für gerade Parität.",
+        "grid": [
+          "101101",
+          "011011",
+          "111001",
+          "011111",
+          "100010",
+          "100010"
+        ],
+        "why": "Zeile 4 hat fünf Einsen, Spalte 2 hat drei. Alle anderen Zeilen und Spalten sind gerade. Also ist das Bit in Zeile 4, Spalte 2 falsch.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      },
+      {
+        "id": "informatik-10/zwei-gekippte-bits",
+        "type": "choice",
+        "level": 3,
+        "prompt": "In einer Paritätsmatrix (gerade Parität) kippen zwei Datenbits in derselben Zeile. Was zeigen die Prüfungen?",
+        "correct": 2,
+        "options": [
+          "Eine Zeile und eine Spalte sind falsch.",
+          "Zwei Zeilen und zwei Spalten sind falsch.",
+          "Keine Zeile ist falsch, aber zwei Spalten sind falsch.",
+          "Alle Zeilen und Spalten stimmen."
+        ],
+        "notes": [
+          "So sieht ein einzelner Fehler aus.",
+          "Dafür müssten die Fehler in verschiedenen Zeilen und Spalten liegen.",
+          "Richtig: In der Zeile heben sich die Fehler auf, in den Spalten nicht.",
+          "Die beiden Spalten verraten den Fehler noch."
+        ],
+        "why": "Zwei gekippte Bits in einer Zeile ändern die Anzahl der Einsen um 0 oder 2, die Zeile bleibt gerade. Jede der zwei Spalten hat aber einen einzelnen Fehler. Du merkst also etwas, kennst aber die Zeile nicht.",
+        "source": "Übung 10: Fehlertolerante Codes und Kompression"
+      }
+    ]
+  }
+}

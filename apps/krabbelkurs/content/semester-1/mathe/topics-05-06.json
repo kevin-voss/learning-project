@@ -1,0 +1,290 @@
+{
+  "topics": {
+    "mathe-05": [
+      {
+        "id": "mathe-05/potenzmenge-fuenf",
+        "type": "input",
+        "level": 1,
+        "prompt": "M = {a, b, c, d, e}. Wie viele Elemente hat die Potenzmenge P(M)?",
+        "answer": "32",
+        "accept": ["32 Elemente", "2^5", "2⁵"],
+        "why": "Für jedes der 5 Elemente entscheidest du: rein oder raus. Das gibt 2 · 2 · 2 · 2 · 2 = 2⁵ = 32 Teilmengen.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_4"
+      },
+      {
+        "id": "mathe-05/mengenregeln-paare",
+        "type": "yarn",
+        "level": 1,
+        "prompt": "Verbinde, was immer gleich ist. Aᶜ ist das Komplement von A (auf dem Blatt der Strich über A), U die Grundmenge.",
+        "pairs": [["(A ∩ B)ᶜ", "Aᶜ ∪ Bᶜ"], ["(A ∪ B)ᶜ", "Aᶜ ∩ Bᶜ"], ["A ∩ (A ∪ B)", "A"], ["A ∪ Aᶜ", "U"]],
+        "why": "Bei De Morgan geht das ᶜ an jeden Buchstaben, und ∪ und ∩ tauschen. A ∩ (A ∪ B) = A ist die Absorption, und A mit seinem Komplement ergibt alles.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_1"
+      },
+      {
+        "id": "mathe-05/potenzmenge-der-leeren-menge",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Stimmt das?",
+        "statement": "Die Potenzmenge der leeren Menge ist leer: P(∅) = ∅.",
+        "truth": false,
+        "why": "Die leere Menge hat genau eine Teilmenge, nämlich sich selbst. Also ist P(∅) = {∅} mit 2⁰ = 1 Element: eine Kiste mit einer leeren Kiste darin.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_4"
+      },
+      {
+        "id": "mathe-05/genau-eine-der-beiden",
+        "type": "venn",
+        "level": 1,
+        "prompt": "Male alles aus, was in genau einer der beiden Mengen liegt.",
+        "sets": 2,
+        "formula": "(A \\ B) ∪ (B \\ A)",
+        "why": "Nur in A ist A \\ B, nur in B ist B \\ A. Zusammen sind das beide Monde, die Linse in der Mitte bleibt weiß.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_1"
+      },
+      {
+        "id": "mathe-05/teilmengen-fangen",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "Fang alle Teilmengen von M = {1, 2, 3}.",
+        "items": ["∅", "{1}", "{4}", "{2, 3}", "{1, 4}", "{0}", "{1, 2, 3}", "{3}", "{2, 5}", "{1, 3}"],
+        "targets": ["∅", "{1}", "{2, 3}", "{1, 2, 3}", "{3}", "{1, 3}"],
+        "why": "Eine Teilmenge darf nur Elemente aus M enthalten. Die leere Menge und M selbst zählen immer mit, die beiden vergisst man gern.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_4"
+      },
+      {
+        "id": "mathe-05/element-oder-teilmenge",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "M = {1, 2, {3}}. Achte genau auf ∈, ⊆ und die Klammern.",
+        "bins": ["wahr", "falsch"],
+        "items": [["1 ∈ M", 0], ["3 ∈ M", 1], ["{3} ∈ M", 0], ["{1} ⊆ M", 0], ["{3} ⊆ M", 1], ["{{3}} ⊆ M", 0]],
+        "why": "M hat drei Elemente: 1, 2 und die Menge {3}. Die Zahl 3 selbst ist keins davon. Für ⊆ packst du Elemente von M in neue Klammern, deshalb ist {{3}} ⊆ M.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_4"
+      },
+      {
+        "id": "mathe-05/teilbar-durch-drei-oder-vier",
+        "type": "input",
+        "level": 2,
+        "prompt": "Wie viele n ∈ ℕ mit n ≤ 120 sind durch 3 oder durch 4 teilbar? Die 0 zählt mit.",
+        "answer": "61",
+        "accept": ["61 Zahlen"],
+        "why": "Durch 3: 40 + 1 = 41, durch 4: 30 + 1 = 31, durch beide (also durch 12): 10 + 1 = 11. Die doppelten einmal abziehen: 41 + 31 − 11 = 61.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_2"
+      },
+      {
+        "id": "mathe-05/vereinfachen-de-morgan",
+        "type": "order",
+        "level": 2,
+        "prompt": "Vereinfache (Aᶜ ∪ B)ᶜ ∪ A. Aᶜ ist das Komplement von A. Bring die Schritte in Reihenfolge, der Ausgangsterm zuerst.",
+        "items": ["(Aᶜ ∪ B)ᶜ ∪ A", "((Aᶜ)ᶜ ∩ Bᶜ) ∪ A", "(A ∩ Bᶜ) ∪ A", "A"],
+        "extra": ["((Aᶜ)ᶜ ∪ Bᶜ) ∪ A"],
+        "why": "De Morgan macht aus ∪ ein ∩, das doppelte Komplement hebt sich auf. A ∩ Bᶜ liegt sowieso in A, also bleibt nach der Absorption nur A.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_1"
+      },
+      {
+        "id": "mathe-05/kaffee-und-tee",
+        "type": "input",
+        "level": 2,
+        "prompt": "Von 50 Leuten trinken 28 Kaffee und 19 Tee, 7 davon gehören zu beiden Gruppen. Wie viele trinken nichts davon?",
+        "answer": "10",
+        "accept": ["zehn", "10 Leute"],
+        "why": "Mindestens eins davon trinken 28 + 19 − 7 = 40, denn die 7 wären sonst doppelt gezählt. Bleiben 50 − 40 = 10, vermutlich sehr müde.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgaben 08_2 und 08_3"
+      },
+      {
+        "id": "mathe-05/potenzmenge-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "Hier stehen alle Elemente der Potenzmenge von M = {x, y}. Eins ist falsch geschrieben.",
+        "parts": ["P(M) = { ", ["∅", "0", "{0}"], " , ", ["{x}", "x", "(x)"], " , ", ["y", "{y}", "(y)"], " , ", ["{x, y}", "(x, y)", "x, y"], " }"],
+        "answer": [5, 1],
+        "why": "Die Elemente einer Potenzmenge sind selbst Mengen. Also gehört {y} hinein, nicht das nackte Element y.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_4"
+      },
+      {
+        "id": "mathe-05/distributiv-ausmalen",
+        "type": "venn",
+        "level": 3,
+        "prompt": "Male (A ∪ B) ∩ (A ∪ C) aus.",
+        "sets": 3,
+        "formula": "(A ∪ B) ∩ (A ∪ C)",
+        "why": "Ganz A liegt in beiden Klammern. Außerhalb von A musst du in B und in C sein. Das Bild ist also dasselbe wie A ∪ (B ∩ C).",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_1"
+      },
+      {
+        "id": "mathe-05/komplement-aufloesen",
+        "type": "tokens",
+        "level": 3,
+        "prompt": "Löse (Aᶜ ∩ B)ᶜ mit De Morgan auf. Xᶜ ist das Komplement von X, doppelte Komplemente kürzt du weg.",
+        "tiles": ["A", "Aᶜ", "B", "Bᶜ", "∪", "∩"],
+        "answers": [["A", "∪", "Bᶜ"], ["Bᶜ", "∪", "A"]],
+        "why": "Aus ∩ wird ∪, und jeder Teil bekommt ein ᶜ: (Aᶜ)ᶜ ∪ Bᶜ. Das doppelte Komplement ist wieder A.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_1"
+      },
+      {
+        "id": "mathe-05/vif-ausserhalb",
+        "type": "input",
+        "level": 3,
+        "prompt": "Von 90 Studierenden studieren 52 BIS, alle anderen VIF. In Hannover wohnen 47, davon 29 aus BIS. Wie viele VIF-Studierende wohnen nicht in Hannover?",
+        "answer": "20",
+        "accept": ["zwanzig", "20 Studierende"],
+        "why": "VIF hat 90 − 52 = 38 Leute. In Hannover wohnen 47 − 29 = 18 davon. Also wohnen 38 − 18 = 20 woanders.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_3"
+      },
+      {
+        "id": "mathe-05/differenzen-vereinfachen",
+        "type": "choice",
+        "level": 3,
+        "prompt": "Vereinfache (A \\ Bᶜ) ∪ (A \\ B). Bᶜ ist das Komplement von B.",
+        "options": ["A ∩ B", "A ∪ B", "A", "B"],
+        "correct": 2,
+        "notes": ["Das ist nur der linke Teil A \\ Bᶜ.", "Elemente, die nur in B liegen, kommen nirgends vor.", "Der Teil von A in B und der Teil von A außerhalb von B.", "Der rechte Teil enthält gar nichts aus B."],
+        "why": "A \\ Bᶜ heißt: in A und nicht außerhalb von B, also A ∩ B. Dazu kommt der Rest von A, nämlich A \\ B. Zusammen ist das genau A.",
+        "source": "Übung 08: Mengen und Relationen II, Aufgabe 08_1"
+      }
+    ],
+    "mathe-06": [
+      {
+        "id": "mathe-06/kreuzprodukt-zaehlen",
+        "type": "input",
+        "level": 1,
+        "prompt": "A = {1, 2, 3} und B = {a, b, c, d, e}. Wie viele Paare hat A × B?",
+        "answer": "15",
+        "accept": ["fünfzehn", "15 Paare"],
+        "why": "Jedes der 3 Elemente aus A bildet mit jedem der 5 aus B ein Paar: 3 · 5 = 15.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_1"
+      },
+      {
+        "id": "mathe-06/eigenschaften-erklaert",
+        "type": "match",
+        "level": 1,
+        "prompt": "Welche Beschreibung passt zu welcher Eigenschaft?",
+        "pairs": [["reflexiv", "Jedes x hat einen Pfeil zu sich selbst"], ["irreflexiv", "Kein x hat einen Pfeil zu sich selbst"], ["symmetrisch", "Zu jedem Pfeil gibt es den Rückpfeil"], ["antisymmetrisch", "Hin und zurück gibt es nur bei x = y"], ["transitiv", "Aus x → y und y → z folgt x → z"]],
+        "why": "Reflexiv und irreflexiv schauen nur auf die Schlingen, symmetrisch und antisymmetrisch auf Hin und Zurück. Transitiv prüft Wege mit zwei Schritten.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_4"
+      },
+      {
+        "id": "mathe-06/paare-fangen",
+        "type": "hunt",
+        "level": 1,
+        "prompt": "A = {1, 2} und B = {2, 3}. Fang alle Elemente von A × B.",
+        "items": ["(1, 1)", "(1, 2)", "(1, 3)", "(2, 1)", "(2, 2)", "(2, 3)", "(3, 1)", "(3, 2)", "(3, 3)", "{1, 2}"],
+        "targets": ["(1, 2)", "(1, 3)", "(2, 2)", "(2, 3)"],
+        "why": "Vorne steht etwas aus A, hinten etwas aus B, die Reihenfolge zählt. {1, 2} ist eine Menge und kein Paar.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_1"
+      },
+      {
+        "id": "mathe-06/schlinge-fehlt",
+        "type": "stamp",
+        "level": 1,
+        "prompt": "Die Relation lebt auf M = {1, 2, 3}. Stimmt das?",
+        "statement": "R = {(1, 1), (2, 2)} ist reflexiv.",
+        "truth": false,
+        "why": "Reflexiv heißt: Jedes Element von M steht mit sich selbst in Relation. (3, 3) fehlt, und schon ist es vorbei.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_4"
+      },
+      {
+        "id": "mathe-06/matrix-lesen",
+        "type": "choice",
+        "level": 1,
+        "prompt": "In der Binärmatrix einer Relation auf {1, 2, 3, 4, 5} steht in Zeile 2, Spalte 5 eine 1. Was weißt du sicher?",
+        "options": ["(2, 5) ∈ R", "(5, 2) ∈ R", "(2, 5) ∈ R und (5, 2) ∈ R", "(2, 2) ∈ R und (5, 5) ∈ R"],
+        "correct": 0,
+        "notes": ["Zeile ist vorne, Spalte ist hinten.", "Dafür müsste in Zeile 5, Spalte 2 eine 1 stehen.", "Das gilt nur sicher, wenn R symmetrisch ist.", "Schlingen stehen auf der Diagonale, die kennst du hier nicht."],
+        "why": "Die Zeile ist die erste Koordinate, die Spalte die zweite. Im Graphen ist das der Pfeil von 2 nach 5.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgaben 09_2 und 09_3"
+      },
+      {
+        "id": "mathe-06/aequivalenz-pruefen",
+        "type": "criteria",
+        "level": 2,
+        "prompt": "Ist R eine Äquivalenzrelation auf {1, 2, 3}? Prüfe Punkt für Punkt.",
+        "case": "R = {(1, 1), (2, 2), (3, 3), (1, 3), (3, 1)}",
+        "criteria": ["R ist reflexiv", "R ist symmetrisch", "R ist transitiv"],
+        "answer": [true, true, true],
+        "stamps": ["ÄQUIVALENZRELATION", "KEINE"],
+        "why": "Alle drei Schlingen sind da, und zu (1, 3) gibt es (3, 1). Auch Wege wie 1 → 3 → 1 führen zu Paaren in R, nämlich (1, 1). Die Klassen sind {1, 3} und {2}.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_4; Übung 10: Mengen und Relationen IV, Aufgabe 10_1"
+      },
+      {
+        "id": "mathe-06/funktion-oder-nicht",
+        "type": "swipe",
+        "level": 2,
+        "prompt": "Ist die Relation eine Funktion von {1, 2, 3} nach {x, y}?",
+        "bins": ["Funktion", "keine Funktion"],
+        "items": [["{(1,x), (2,x), (3,y)}", 0], ["{(1,x), (3,y)}", 1], ["{(1,y), (2,y), (3,y)}", 0], ["{(1,x), (2,x), (2,y), (3,y)}", 1], ["{(1,y), (2,x), (3,x)}", 0]],
+        "why": "Jedes Element links braucht genau einen Pfeil. Fehlt die 2 oder hat sie zwei Bilder, ist es keine Funktion. Dass mehrere auf y zeigen, ist erlaubt.",
+        "source": "Übung 10: Mengen und Relationen IV, Aufgabe 10_2"
+      },
+      {
+        "id": "mathe-06/quersummen-klassen",
+        "type": "input",
+        "level": 2,
+        "prompt": "Auf A = {1, 2, …, 30} gilt: x ~ y, wenn x und y dieselbe Quersumme haben. Wie viele Äquivalenzklassen gibt es?",
+        "answer": "11",
+        "accept": ["elf", "11 Klassen"],
+        "why": "Jede vorkommende Quersumme ist eine Klasse. Die kleinste ist 1, die größte 11 bei der 29. Dazwischen kommt jede vor, zum Beispiel 10 bei der 19.",
+        "source": "Übung 10: Mengen und Relationen IV, Aufgabe 10_1"
+      },
+      {
+        "id": "mathe-06/eigenschaften-fehler",
+        "type": "fix",
+        "level": 2,
+        "prompt": "R = {(1, 1), (1, 2), (2, 1), (3, 3)} auf {1, 2, 3}. Genau ein Urteil ist falsch: Welches?",
+        "parts": ["Reflexiv? ", ["Nein, (2, 2) fehlt", "Ja", "Nein, (3, 1) fehlt"], " · Symmetrisch? ", ["Ja", "Nein, (2, 2) fehlt", "Nein, (1, 3) fehlt"], " · Transitiv? ", ["Ja", "Nein, (2, 2) fehlt", "Nein, (1, 3) fehlt"]],
+        "answer": [5, 1],
+        "why": "Geh den Weg 2 → 1 → 2: (2, 1) und (1, 2) sind da, also müsste auch (2, 2) da sein. Die Rückkehr zum Start wird beim Prüfen am liebsten übersehen.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_4; Übungsklausur, Aufgabe 10"
+      },
+      {
+        "id": "mathe-06/transitiv-beweisen",
+        "type": "order",
+        "level": 2,
+        "prompt": "Auf ℤ gilt x ~ y, wenn 5 die Differenz x − y teilt. Sortiere den Beweis, dass ~ transitiv ist.",
+        "items": ["Seien x ~ y und y ~ z.", "Dann ist x − y = 5k und y − z = 5l mit k, l ∈ ℤ.", "Addieren: x − z = (x − y) + (y − z) = 5k + 5l.", "Ausklammern: x − z = 5 · (k + l).", "Also teilt 5 die Differenz x − z, das heißt x ~ z."],
+        "why": "Du startest immer mit beiden Voraussetzungen und willst beim Paar (x, z) landen. Der Trick ist, dass sich y beim Addieren weghebt.",
+        "source": "Übung 10: Mengen und Relationen IV, Aufgabe 10_1"
+      },
+      {
+        "id": "mathe-06/was-fehlt-hier",
+        "type": "swipe",
+        "level": 3,
+        "prompt": "Jede dieser Relationen auf {1, 2, 3} verfehlt genau eine der drei Eigenschaften. Welche?",
+        "bins": ["nicht reflexiv", "nicht symmetrisch", "nicht transitiv"],
+        "items": [["x ≤ y", 1], ["|x − y| ≤ 1", 2], ["∅ (leere Relation)", 0], ["{(1,1), (2,2), (3,3), (1,2)}", 1], ["x · y ist ungerade", 0], ["x = y oder x + y ≥ 4", 2]],
+        "why": "1 ≤ 2, aber nicht 2 ≤ 1. Bei |x − y| ≤ 1 geht 1 → 2 → 3, aber nicht 1 → 3, und bei x + y ≥ 4 klappt 1 → 3 → 2, aber nicht 1 → 2. Der leeren Relation und „x · y ist ungerade“ fehlt (2, 2).",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_4"
+      },
+      {
+        "id": "mathe-06/injektiv-surjektiv",
+        "type": "match",
+        "level": 3,
+        "prompt": "Welche Eigenschaft hat die Funktion? Die 0 gehört zu ℕ.",
+        "pairs": [["f: ℕ → ℕ, f(x) = 2x", "nur injektiv"], ["f: ℕ → ℕ, f(x) = Quersumme von x", "nur surjektiv"], ["f: ℤ → ℤ, f(x) = x + 3", "bijektiv"], ["f: ℤ → ℤ, f(x) = x²", "weder injektiv noch surjektiv"]],
+        "why": "2x trifft nie die 1. Die Quersumme trifft alles, aber 1 und 10 landen beide bei 1. x + 3 kannst du eindeutig umkehren, und x² hat bei 2 und −2 denselben Wert und wird nie negativ.",
+        "source": "Übung 10: Mengen und Relationen IV, Aufgabe 10_3"
+      },
+      {
+        "id": "mathe-06/relation-gegenbeispiel",
+        "type": "criteria",
+        "level": 3,
+        "prompt": "Ist R eine Äquivalenzrelation auf {1, 2, 3}? Prüfe Punkt für Punkt.",
+        "case": "R = {(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (3, 1), (3, 3)}",
+        "criteria": ["R ist reflexiv", "R ist symmetrisch", "R ist transitiv"],
+        "answer": [true, true, false],
+        "stamps": ["ÄQUIVALENZRELATION", "KEINE"],
+        "why": "Schlingen und Rückpfeile sind vollständig. Aber (2, 1) und (1, 3) sind in R, (2, 3) nicht. Ein einziges Gegenbeispiel reicht, und in der Klausur schreibst du es hin.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_4; Übungsklausur, Aufgabe 10"
+      },
+      {
+        "id": "mathe-06/relationen-zaehlen",
+        "type": "input",
+        "level": 3,
+        "prompt": "Wie viele verschiedene Relationen R ⊆ M × M gibt es auf M = {a, b, c}?",
+        "answer": "512",
+        "accept": ["2^9", "2⁹", "512 Relationen"],
+        "why": "M × M hat 3 · 3 = 9 Paare. Jedes Paar ist drin oder nicht, das sind 2⁹ = 512 Teilmengen.",
+        "source": "Übung 09: Mengen und Relationen III, Aufgabe 09_1; Übung 08: Mengen und Relationen II, Aufgabe 08_4"
+      }
+    ]
+  }
+}

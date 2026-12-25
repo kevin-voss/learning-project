@@ -10,7 +10,7 @@
           "id": "a",
           "text": "Rechtfertigung, Schutzbereich und anschließend Gesetzeszweck.",
           "correct": false,
-          "why": "Die Zuständigkeit eines Gerichts ersetzt die Grundrechtsprüfung nicht."
+          "why": "Die Reihenfolge stimmt nicht. Die Rechtfertigung wird erst nach Schutzbereich und Eingriff geprüft."
         },
         {
           "id": "b",
@@ -22,19 +22,19 @@
           "id": "c",
           "text": "Eingriff, Zuständigkeit des Gerichts und Verfassungsänderung.",
           "correct": false,
-          "why": "Die Rechtfertigung folgt auf Schutzbereich und Eingriff."
+          "why": "Der Schutzbereich fehlt. Gerichtszuständigkeit und Verfassungsänderung gehören nicht in diese Prüfung."
         },
         {
           "id": "d",
           "text": "Schutzbereich, Verfassungsänderung und anschließend Rechtsweg.",
           "correct": false,
-          "why": "Der Rechtsweg ist ein eigenständiges Zulässigkeitsthema."
+          "why": "Eingriff und Rechtfertigung fehlen. Der Rechtsweg gehört zur Zulässigkeit."
         },
         {
           "id": "e",
           "text": "Schutzbereich, Rechtsweg und anschließend demokratische Legitimation.",
           "correct": false,
-          "why": "Die Rechtfertigung wird nach dem Eingriff geprüft."
+          "why": "Eingriff und Rechtfertigung fehlen. Der Rechtsweg gehört zur Zulässigkeit, die demokratische Legitimation ist ein anderes Thema."
         }
       ],
       "explain": "Zunächst sind persönlicher und sachlicher Schutzbereich zu prüfen, dann Eingriff und Rechtfertigung.",
@@ -451,9 +451,9 @@
       "options": [
         {
           "id": "a",
-          "text": "Sie schützt den Kern bestimmter rechtlich ausgestalteter Einrichtungen wie Ehe und Familie.",
+          "text": "Sie schützt den Kern bestimmter öffentlich-rechtlicher Einrichtungen wie der kommunalen Selbstverwaltung.",
           "correct": true,
-          "why": "Institutionelle Garantien sichern etwa Ehe und Familie in ihrer verfassungsrechtlichen Bedeutung."
+          "why": "Die kommunale Selbstverwaltung nach Art. 28 Abs. 2 GG ist ein typisches Beispiel für eine institutionelle Garantie."
         },
         {
           "id": "b",
@@ -465,13 +465,13 @@
           "id": "c",
           "text": "Sie schützt staatliche Einrichtungen vor jeder organisatorischen Veränderung.",
           "correct": false,
-          "why": "Die Garantie schützt den Kern bestimmter Einrichtungen."
+          "why": "Geschützt ist nur der Kern der Einrichtung. Organisatorische Änderungen bleiben möglich."
         },
         {
           "id": "d",
           "text": "Sie schützt jede private Einrichtung vor staatlicher gesetzlicher Regelung.",
           "correct": false,
-          "why": "Nicht jede private Einrichtung ist institutionell garantiert."
+          "why": "Ehe und Eigentum fallen unter die Institutsgarantie, nicht unter die institutionelle Garantie. Auch dort darf der Gesetzgeber Regeln schaffen."
         },
         {
           "id": "e",
@@ -480,7 +480,7 @@
           "why": "Individuelle Zahlungsansprüche sind keine institutionelle Garantie."
         }
       ],
-      "explain": "Institutionelle Garantien sichern etwa Ehe und Familie in ihrer verfassungsrechtlichen Bedeutung.",
+      "explain": "Institutionelle Garantien schützen öffentlich-rechtliche Einrichtungen im Kern, zum Beispiel die kommunale Selbstverwaltung (Art. 28 Abs. 2 GG). Institutsgarantien schützen dagegen Einrichtungen des Privatrechts, zum Beispiel Ehe und Familie (Art. 6 Abs. 1 GG) sowie Eigentum und Erbrecht (Art. 14 Abs. 1 GG).",
       "slidePages": [
         225
       ]
@@ -549,9 +549,9 @@
         },
         {
           "id": "d",
-          "text": "Art. 3 Abs. 1 GG und Art. 103 Abs. 1 GG in dieser Reihenfolge.",
+          "text": "Art. 101 Abs. 1 GG und Art. 103 Abs. 1 GG.",
           "correct": false,
-          "why": "Die Reihenfolge der beiden Rechte ist vertauscht."
+          "why": "Beide sind Justizgrundrechte: gesetzlicher Richter und rechtliches Gehör. Ein Gleichheitsgrundrecht fehlt."
         },
         {
           "id": "e",

@@ -409,6 +409,13 @@
      "Erforderlich sind je zwei Drittel der Bundestagsmitglieder und Bundesratsstimmen."
     ],
     "correct": 4,
+    "notes": [
+     "Die Mehrheit der Mitglieder (absolute Mehrheit) reicht nicht. Nötig sind im Bundestag zwei Drittel der Mitglieder und im Bundesrat zwei Drittel der Stimmen.",
+     "Im Bundesrat sind zwei Drittel der Stimmen erforderlich, nicht drei Viertel.",
+     "Im Bundestag zählen zwei Drittel der Mitglieder, nicht der abgegebenen Stimmen. Außerdem muss der Bundesrat mit zwei Dritteln seiner Stimmen zustimmen.",
+     "Die Landtage stimmen über die GG-Änderung nicht unmittelbar ab.",
+     "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat."
+    ],
     "why": "Art. 79 Abs. 2 GG bestimmt unterschiedliche Bezugsgrößen für Bundestag und Bundesrat.",
     "source": "Vorlesungsquiz 3, Folie 69"
    },
@@ -519,7 +526,14 @@
      "Sie bleibt nach dem Ende des Mandats für frühere Taten bestehen."
     ],
     "correct": 3,
-    "why": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Die Genehmigung kann durch den Bundestag erteilt werden. Bei Ergreifung bei der Tat oder im Laufe des folgenden Tages gilt die Ausnahme des Abs. 2.",
+    "notes": [
+     "Über die Aufhebung entscheidet der Bundestag, nicht ein Gericht.",
+     "Das beschreibt die Indemnität nach Art. 46 Abs. 1 GG. Die Immunität erfasst grundsätzlich auch Straftaten außerhalb des Parlaments.",
+     "Der Bundestag kann die Verfolgung genehmigen. Bei einer Festnahme bei Begehung der Tat oder im Laufe des folgenden Tages ist keine Genehmigung nötig.",
+     "Nach Art. 46 Abs. 2 GG darf ein Abgeordneter mit Genehmigung des Bundestages verfolgt werden.",
+     "Die Immunität endet mit dem Mandat. Danach ist die Strafverfolgung ohne Genehmigung möglich."
+    ],
+    "why": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Der Bundestag kann die Genehmigung erteilen. Wird der Abgeordnete bei Begehung der Tat oder im Laufe des folgenden Tages festgenommen, gilt die Ausnahme des Abs. 2.",
     "source": "Vorlesungsquiz 4, Folie 72 und 73"
    },
    {
@@ -673,6 +687,13 @@
      "Er schützt auch verleumderische Beleidigungen uneingeschränkt."
     ],
     "correct": 1,
+    "notes": [
+     "Der Schutz folgt direkt aus Art. 46 Abs. 1 GG. Eine Zustimmung des Bundesrates ist nicht nötig.",
+     "Art. 46 Abs. 1 GG schützt Abstimmungen und parlamentarische Äußerungen dauerhaft. Verleumderische Beleidigungen sind ausgenommen.",
+     "Private Äußerungen sind nicht erfasst. Geschützt sind Abstimmungen und Äußerungen im Bundestag oder in seinen Ausschüssen.",
+     "Der Schutz gilt dauerhaft, also auch nach dem Ende der Wahlperiode und des Mandats.",
+     "Verleumderische Beleidigungen sind nach Art. 46 Abs. 1 Satz 2 GG ausgenommen."
+    ],
     "why": "Art. 46 Abs. 1 GG schützt Abstimmungen und parlamentarische Äußerungen dauerhaft. Verleumderische Beleidigungen sind ausgenommen.",
     "source": "Vorlesungsquiz 4, Folie 72"
    },
@@ -680,7 +701,7 @@
     "id": "staatsrecht-04/exam-q9",
     "type": "choice",
     "level": 2,
-    "prompt": "Ein Abgeordneter wird bei einer Straftat auf frischer Tat betroffen. Welche Besonderheit gilt?",
+    "prompt": "Ein Abgeordneter wird bei Begehung einer Straftat festgenommen. Welche Besonderheit gilt?",
     "options": [
      "Die Strafverfolgung ist für die gesamte Wahlperiode ausgeschlossen.",
      "Der Bundestag verliert dadurch sein Recht auf Aussetzung.",
@@ -690,13 +711,13 @@
     ],
     "correct": 2,
     "notes": [
-     "Art. 46 Abs. 2 GG enthält eine Ausnahme.",
-     "Das Aussetzungsrecht bleibt nach Abs. 4 bestehen.",
-     "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
-     "Ein Mandatsende ist nicht erforderlich.",
-     "Der Bundestag kann die Aussetzung verlangen."
+     "Im Gegenteil: In diesem Fall ist die Strafverfolgung sogar ohne Genehmigung möglich.",
+     "Der Bundestag kann nach Art. 46 Abs. 4 GG weiterhin verlangen, dass das Verfahren ausgesetzt wird.",
+     "Art. 46 Abs. 2 GG macht eine Ausnahme, wenn der Abgeordnete bei Begehung der Tat oder im Laufe des folgenden Tages festgenommen wird.",
+     "Das Mandat muss nicht enden. Die Verfolgung ist auch während des Mandats möglich.",
+     "Für Genehmigungen ist der Bundestag zuständig, nicht der Bundesrat. Hier ist aber gar keine Genehmigung nötig."
     ],
-    "why": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
+    "why": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Festnahme bei Begehung der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
     "source": "Vorlesungsquiz 4, Folie 72 und 73"
    }
   ],
@@ -842,6 +863,29 @@
   ],
   "staatsrecht-06": [
    {
+    "id": "staatsrecht-06/exam-q1",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Wie heißt das Prinzip der selbständigen und eigenverantwortlichen Ressortleitung innerhalb der Richtlinien des Kanzlers?",
+    "options": [
+     "Unterrichtungspflicht, § 5 GO BReg",
+     "Richtlinienkompetenz, Art. 65 Satz 1 GG",
+     "Ernennung der Minister, Art. 64 Abs. 1 GG",
+     "Ressortprinzip, Art. 65 Satz 2 GG",
+     "Kollegialprinzip, Art. 65 Satz 3 GG"
+    ],
+    "correct": 3,
+    "notes": [
+     "§ 5 GO BReg betrifft die Unterrichtung des Bundespräsidenten durch den Kanzler.",
+     "Satz 1 betrifft die Richtlinien des Kanzlers.",
+     "Art. 64 GG betrifft die Ministerernennung.",
+     "Art. 65 Satz 2 GG regelt die Ressortleitung.",
+     "Satz 3 betrifft Meinungsverschiedenheiten zwischen Ministern."
+    ],
+    "why": "Art. 65 Satz 2 GG regelt die Ressortleitung.",
+    "source": "Vorlesungsquiz 6, Folie 98"
+   },
+   {
     "id": "staatsrecht-06/exam-q2",
     "type": "choice",
     "level": 3,
@@ -877,6 +921,13 @@
      "Die Mehrheit der Mitglieder des Bundesrates."
     ],
     "correct": 0,
+    "notes": [
+     "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln.",
+     "Zwei Drittel sind nicht nötig. Es genügt mehr als die Hälfte der Mitglieder.",
+     "Es zählen alle Mitglieder des Bundestages, nicht nur die anwesenden.",
+     "Es zählen alle Mitglieder des Bundestages, nicht nur die abgegebenen Stimmen.",
+     "Der Bundesrat wählt den Kanzler nicht."
+    ],
     "why": "Art. 63 Abs. 3 GG verlangt innerhalb der Frist mehr als die Hälfte der Mitglieder. Die anschließende Wahl nach Abs. 4 hat eigene Regeln.",
     "source": "Vorlesungsquiz 6, Folie 93"
    },
@@ -902,6 +953,29 @@
     ],
     "why": "Art. 67 GG verbindet die Wahl eines Nachfolgers mit dem Entlassungsersuchen.",
     "source": "Vorlesungsquiz 6, Folie 96"
+   },
+   {
+    "id": "staatsrecht-06/exam-q5",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Pflicht trifft den Bundeskanzler gegenüber dem Bundespräsidenten?",
+    "options": [
+     "Er legt ihm sämtliche Kabinettsbeschlüsse zur Genehmigung vor.",
+     "Er überträgt ihm die Richtlinien der Politik zur verbindlichen Entscheidung.",
+     "Er bedarf für jede Ressortentscheidung der vorherigen Zustimmung des Präsidenten.",
+     "Er kann ihn durch eine Vertrauensfrage zur Auflösung des Bundesrates verpflichten.",
+     "Er unterrichtet ihn über die Politik und die Geschäftsführung der Bundesminister."
+    ],
+    "correct": 4,
+    "notes": [
+     "Kabinettsbeschlüsse bedürfen keiner solchen Genehmigung.",
+     "Die Richtlinien bestimmt der Kanzler.",
+     "Eine allgemeine Zustimmungspflicht folgt aus Art. 65 GG nicht.",
+     "Art. 68 GG betrifft den Bundestag.",
+     "§ 5 GO BReg verpflichtet den Bundeskanzler, den Bundespräsidenten laufend zu unterrichten."
+    ],
+    "why": "Die Pflicht steht in § 5 der Geschäftsordnung der Bundesregierung (GO BReg), nicht im Grundgesetz.",
+    "source": "Vorlesungsquiz 6, Folie 92"
    },
    {
     "id": "staatsrecht-06/exam-q6",
@@ -1196,6 +1270,13 @@
      "Die Bundesregierung wählt die Richter auf Vorschlag der Senate."
     ],
     "correct": 3,
+    "notes": [
+     "Beide Senate werden von beiden Wahlorganen besetzt.",
+     "Der Präsident ernennt, die Wahl erfolgt durch Bundestag und Bundesrat.",
+     "Die Länderparlamente wählen keine Richter. Die Länder wirken nur über den Bundesrat mit.",
+     "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG.",
+     "Die Bundesregierung ist nicht Wahlorgan."
+    ],
     "why": "Art. 93 Abs. 2 Satz 2 GG regelt die hälftige Wahl durch Bundestag und Bundesrat. Einzelheiten stehen im BVerfGG.",
     "source": "Vorlesungsquiz 8, Folie 123"
    },
@@ -1283,6 +1364,13 @@
      "Die Länder werden durch Mitglieder des Bundesrates vertreten."
     ],
     "correct": 0,
+    "notes": [
+     "Diese Aussage ist falsch und daher auszuwählen. Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Das bestimmt Art. 53a Abs. 1 Satz 2 GG.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Verteilung lautet zwei Drittel zu einem Drittel.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Diese Verteilung entspricht Art. 53a Abs. 1 GG.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Nach Art. 53a Abs. 1 GG ist jedes Land durch ein Mitglied des Bundesrates vertreten."
+    ],
     "why": "Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch.",
     "source": "Vorlesungsquiz 9, Folie 133"
    },
@@ -1299,6 +1387,13 @@
      "Er besteht aus je einem Mitglied jeder Landesregierung und dem Bundeskanzler."
     ],
     "correct": 3,
+    "notes": [
+     "Die Bundesversammlung wählt nur den Bundespräsidenten. Im Vermittlungsausschuss sitzen Mitglieder des Bundestages und des Bundesrates.",
+     "Die Bundesregierung stellt keine Mitglieder. Neben dem Bundestag ist der Bundesrat vertreten.",
+     "Der Bundespräsident gehört dem Ausschuss nicht an, und es fehlen die Mitglieder des Bundestages.",
+     "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden.",
+     "Der Bundeskanzler gehört dem Ausschuss nicht an, und es fehlen die Mitglieder des Bundestages."
+    ],
     "why": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden.",
     "source": "Vorlesungsquiz 9, Folie 137"
    },
@@ -1370,6 +1465,29 @@
     ],
     "why": "Art. 20 Abs. 2 GG erlaubt mittelbare Legitimation über verfassungsrechtlich geordnete Bestellung und rechtliche Bindung.",
     "source": "Vorlesungsquiz 9, Folie 139 und 288 und 290"
+   },
+   {
+    "id": "staatsrecht-09/exam-q7",
+    "type": "choice",
+    "level": 2,
+    "prompt": "Welche Mehrheit benötigt der Gemeinsame Ausschuss bei der Feststellung des Verteidigungsfalls nach Art. 115a Abs. 2 GG?",
+    "options": [
+     "Zwei Drittel seiner Mitglieder, mindestens die Mehrheit der Bundesratsstimmen.",
+     "Zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit seiner Mitglieder.",
+     "Die Mehrheit seiner Mitglieder, mindestens zwei Drittel der Bundestagsmitglieder.",
+     "Die Mehrheit der abgegebenen Stimmen ohne weitere Mindestzahl.",
+     "Zwei Drittel der Stimmen des Bundesrates, mindestens die Mehrheit der Landesregierungen."
+    ],
+    "correct": 1,
+    "notes": [
+     "Es zählen zwei Drittel der abgegebenen Stimmen. Die Mindestzahl richtet sich nach den Mitgliedern des Gemeinsamen Ausschusses, nicht nach dem Bundesrat.",
+     "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses.",
+     "Die Mehrheit der Mitglieder ist nur die Mindestzahl. Zusätzlich sind zwei Drittel der abgegebenen Stimmen nötig.",
+     "Die einfache Mehrheit reicht nicht. Nötig sind zwei Drittel der abgegebenen Stimmen und mindestens die Mehrheit der Mitglieder.",
+     "Hier entscheidet der Gemeinsame Ausschuss selbst, nicht der Bundesrat oder die Landesregierungen."
+    ],
+    "why": "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses.",
+    "source": "Vorlesungsquiz 9, Folie 134"
    },
    {
     "id": "staatsrecht-09/exam-q8",
@@ -1501,6 +1619,13 @@
      "Der Bundestag kann den Einspruch mit der nach Art. 77 Abs. 4 GG erforderlichen Mehrheit zurückweisen."
     ],
     "correct": 4,
+    "notes": [
+     "Hat der Bundesrat mit zwei Dritteln seiner Stimmen Einspruch erhoben, braucht auch der Bundestag zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit seiner Mitglieder.",
+     "Der Bundespräsident kann den Einspruch nicht aufheben. Nur der Bundestag kann ihn zurückweisen.",
+     "Der Bundesrat hat den Einspruch selbst erhoben. Zurückweisen kann ihn nur der Bundestag.",
+     "Eine einfache Mehrheit der abgegebenen Stimmen reicht nie. Art. 77 Abs. 4 GG verlangt immer mindestens die Mehrheit der Mitglieder des Bundestages.",
+     "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen."
+    ],
     "why": "Art. 77 Abs. 4 GG unterscheidet nach der Mehrheit des Einspruchs im Bundesrat. Art. 78 GG regelt das Zustandekommen.",
     "source": "Vorlesungsquiz 10, Folie 181 und 184"
    },
@@ -1517,6 +1642,13 @@
      "Der Bundesrat muss den Vorschlag als Gesetz ausfertigen."
     ],
     "correct": 3,
+    "notes": [
+     "Der Vorschlag wird nicht unmittelbar Gesetz. Erst muss der Bundestag darüber beschließen.",
+     "Die Bundesregierung kann den Beschluss des Bundestages nicht ersetzen.",
+     "Die Bundesregierung entscheidet nicht über den Vorschlag. Zuständig ist der Bundestag.",
+     "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages.",
+     "Der Bundesrat fertigt keine Gesetze aus. Das macht der Bundespräsident, und erst nach dem Ende des Verfahrens."
+    ],
     "why": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages.",
     "source": "Vorlesungsquiz 10, Folie 184"
    },
@@ -1533,6 +1665,13 @@
      "Nach der Verkündung durch den Bundestagspräsidenten wird das Gesetz vom Bundespräsidenten ausgefertigt."
     ],
     "correct": 1,
+    "notes": [
+     "Der Bundestagspräsident fertigt Bundesgesetze nicht aus. Das ist Aufgabe des Bundespräsidenten.",
+     "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt.",
+     "Die Bundesregierung fertigt das Gesetz nicht aus. Sie wirkt nur durch die Gegenzeichnung mit.",
+     "Die Rollen sind vertauscht: Der Bundespräsident fertigt aus. Gegengezeichnet wird durch die Bundesregierung.",
+     "Die Reihenfolge ist falsch: Erst kommt die Ausfertigung, dann die Verkündung im Bundesgesetzblatt."
+    ],
     "why": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt.",
     "source": "Vorlesungsquiz 10, Folie 188 und 189"
    },
@@ -1549,6 +1688,13 @@
      "Zwei Drittel der Bundestagsmitglieder und die Mehrheit der Stimmen des Bundesrates."
     ],
     "correct": 2,
+    "notes": [
+     "Im Bundestag reicht die Mehrheit der Mitglieder nicht. Nötig sind zwei Drittel der Mitglieder.",
+     "Im Bundestag zählen zwei Drittel der Mitglieder, nicht der abgegebenen Stimmen. Auch im Bundesrat sind zwei Drittel der Stimmen nötig.",
+     "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen.",
+     "Im Bundestag sind zwei Drittel der Mitglieder nötig. Im Bundesrat zählen die Stimmen der Länder, nicht die einzelnen Mitglieder.",
+     "Auch im Bundesrat sind zwei Drittel der Stimmen nötig, nicht nur die Mehrheit."
+    ],
     "why": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen.",
     "source": "Vorlesungsquiz 10, Folie 69"
    },
@@ -1590,6 +1736,13 @@
      "Grundsätzlich führen die Länder es im Auftrag des Bundes aus."
     ],
     "correct": 0,
+    "notes": [
+     "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt.",
+     "Bundesbehörden vollziehen ein Bundesgesetz nur, wenn das Grundgesetz bundeseigene Verwaltung vorsieht oder zulässt.",
+     "Eine Ermächtigung im Einzelgesetz ist nicht nötig. Die Länder sind schon nach Art. 83 GG zuständig.",
+     "Der Bundesrat bestimmt keine Vollzugsbehörden. Die Zuständigkeit folgt aus Art. 83 GG.",
+     "Auftragsverwaltung ist die Ausnahme. Das Grundgesetz muss sie bestimmen oder zulassen."
+    ],
     "why": "Art. 83 GG enthält die Grundregel der landeseigenen Ausführung, soweit das GG nichts anderes bestimmt.",
     "source": "Vorlesungsquiz 11, Folie 199 und 206"
    },
@@ -1606,6 +1759,13 @@
      "Er prüft regelmäßig auch die Zweckmäßigkeit jeder Entscheidung."
     ],
     "correct": 2,
+    "notes": [
+     "Eine allgemeine Weisungsbefugnis hat der Bund hier nicht. Sie gehört zur Auftragsverwaltung.",
+     "Rechtmäßige Entscheidungen darf der Bund nicht aus politischen Gründen aufheben. Er prüft nur die Rechtmäßigkeit.",
+     "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht.",
+     "Die Aufsicht betrifft die Ausführung der Bundesgesetze, nicht nur den Haushalt des Landes.",
+     "Die Zweckmäßigkeit prüft der Bund nur bei der Auftragsverwaltung, Art. 85 Abs. 4 GG."
+    ],
     "why": "Art. 84 Abs. 3 GG sieht Rechtsaufsicht vor. Eine allgemeine Fachaufsicht wie bei der Auftragsverwaltung besteht hier nicht.",
     "source": "Vorlesungsquiz 11, Folie 201"
    },
@@ -1622,6 +1782,13 @@
      "Der Bundesrat muss ihrem Erlass zustimmen."
     ],
     "correct": 3,
+    "notes": [
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 84 GG regelt den Vollzug von Bundesgesetzen durch die Länder als eigene Angelegenheit.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 84 Abs. 2 GG verlangt nur die Zustimmung des Bundesrates.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Bundesregierung kann die Vorschriften mit Zustimmung des Bundesrates erlassen.",
+     "Diese Aussage ist falsch und daher auszuwählen. Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Der Bundesrat muss zustimmen."
+    ],
     "why": "Art. 84 Abs. 2 GG verlangt die Zustimmung des Bundesrates. Die Aussage über einen zustimmungsfreien Erlass ist falsch.",
     "source": "Vorlesungsquiz 11, Folie 200"
    },
@@ -1638,6 +1805,13 @@
      "Die Länder dürfen von bundesrechtlichen Verfahrensregeln nie abweichen."
     ],
     "correct": 2,
+    "notes": [
+     "Eine bloße Verwaltungsvorschrift genügt nicht. Die Länder weichen grundsätzlich durch Gesetz ab.",
+     "Der Bundesrat muss dem Landesgesetz nicht zustimmen. Das Land entscheidet selbst.",
+     "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme.",
+     "Die Bundesregierung muss nicht zustimmen. Art. 84 Abs. 1 Satz 2 GG erlaubt abweichende Landesgesetze ohne diese Bedingung.",
+     "Abweichungen sind nach Art. 84 Abs. 1 Satz 2 GG grundsätzlich erlaubt. Nur in Ausnahmefällen kann der Bund sie ausschließen."
+    ],
     "why": "Art. 84 Abs. 1 GG sieht grundsätzlich eine Abweichungsmöglichkeit vor. Satz 5 und 6 regeln eine Ausnahme.",
     "source": "Vorlesungsquiz 11, Folie 200"
    },
@@ -1654,6 +1828,13 @@
      "Bei besonderem Bedürfnis nach bundeseinheitlicher Regelung ohne Zustimmung des Bundesrates."
     ],
     "correct": 3,
+    "notes": [
+     "Nicht der Bundestag, sondern der Bundesrat muss zustimmen.",
+     "Eine Verwaltungsvorschrift genügt nicht. Nötig ist ein Bundesgesetz mit Zustimmung des Bundesrates.",
+     "Eine Finanzierung durch den Bund begründet die Ausnahme nicht. Zustimmen muss der Bundesrat, nicht die Landesregierung.",
+     "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates.",
+     "Das besondere Bedürfnis allein reicht nicht. Der Bundesrat muss dem Gesetz zustimmen."
+    ],
     "why": "Art. 84 Abs. 1 Satz 5 und 6 GG verlangt ein besonderes Bedürfnis und die Zustimmung des Bundesrates.",
     "source": "Vorlesungsquiz 11, Folie 200"
    },
@@ -1693,6 +1874,13 @@
      "An den Landtag des ausführenden Landes."
     ],
     "correct": 1,
+    "notes": [
+     "Eine Gemeinde ist nicht der reguläre Adressat. Die Weisung geht an die oberste Landesbehörde.",
+     "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet.",
+     "Der Bundesrat ist ein Bundesorgan und führt die Gesetze nicht aus. Er ist nicht Adressat dieser Weisungen.",
+     "Weisungen richten sich an Behörden, nicht an Parlamente. Ob das Gesetz zustimmungspflichtig ist, spielt keine Rolle.",
+     "Weisungen richten sich an Behörden. Der Landtag ist ein Parlament und keine Behörde."
+    ],
     "why": "Art. 85 Abs. 3 GG bestimmt die obersten Landesbehörden als Adressaten. Die Ausnahme greift, wenn die Bundesregierung den Fall für dringlich erachtet.",
     "source": "Vorlesungsquiz 11, Folie 203"
    },
@@ -1709,6 +1897,13 @@
      "Der Bund nimmt die Verwaltungsaufgabe durch Landesbehörden nach seinen Weisungen wahr."
     ],
     "correct": 2,
+    "notes": [
+     "Bei bundeseigener Verwaltung handelt der Bund selbst, nicht die Länder.",
+     "Das beschreibt den landeseigenen Vollzug nach Art. 83 und 84 GG.",
+     "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz.",
+     "Über den Bundesrat wirken die Länder an Gesetzgebung und Verwaltung des Bundes mit, Art. 50 GG. Er führt aber selbst keine Verwaltungsaufgaben aus.",
+     "Das beschreibt die Auftragsverwaltung nach Art. 85 GG."
+    ],
     "why": "Art. 86 und 87 ff. GG regeln die Bundesverwaltung. Die Gesetzgebungskompetenz allein begründet keine allgemeine Vollzugskompetenz.",
     "source": "Vorlesungsquiz 11, Folie 205"
    },
@@ -1725,6 +1920,13 @@
      "Die Zuständigkeit für den Erlass einer Norm bestimmt nicht automatisch die Zuständigkeit für ihren Vollzug."
     ],
     "correct": 4,
+    "notes": [
+     "Die Finanzierung entscheidet nicht über die Gesetzgebung. Diese Zuständigkeit regeln Art. 70 ff. GG.",
+     "Aus dem Vollzug folgt keine Zuständigkeit für die Gesetzgebung. Die Länder vollziehen viele Gesetze, die der Bund erlassen hat.",
+     "Die Verteilung der Steuererträge entscheidet nicht über den Vollzug. Diese Zuständigkeit regeln Art. 83 ff. GG.",
+     "Das wäre Kongruenz, also das Gegenteil. Bundesgesetze werden grundsätzlich von den Ländern ausgeführt.",
+     "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln."
+    ],
     "why": "Art. 70 ff. und Art. 83 ff. GG verteilen Gesetzgebung und Verwaltung nach unterschiedlichen Regeln.",
     "source": "Vorlesungsquiz 11, Folie 196 und 206"
    },
@@ -1741,6 +1943,13 @@
      "Ob der Bundestag beide Behörden zur gemeinsamen Wahrnehmung im Einzelfall angewiesen hat."
     ],
     "correct": 1,
+    "notes": [
+     "Eine Zustimmung des Bundesrates ersetzt keine Kompetenzgrundlage.",
+     "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG.",
+     "Es geht um die Verwaltungskompetenz. Gesetzgebung und Finanzierung begründen sie nicht.",
+     "Die Finanzierung allein schafft keine Zuständigkeit.",
+     "Ein Beschluss des Bundestages im Einzelfall ersetzt keine Kompetenzgrundlage."
+    ],
     "why": "Die Kompetenzordnung verlangt grundsätzlich klare Verantwortungszuordnung. Gemeinsame Verwaltung braucht eine tragfähige verfassungsrechtliche Grundlage, etwa Art. 91c GG.",
     "source": "Vorlesungsquiz 11, Folie 207 und 208"
    },
@@ -1780,6 +1989,13 @@
      "Die Zuständigkeit für die Steuergesetzgebung entscheidet über die Verteilung des Steuerertrags."
     ],
     "correct": 3,
+    "notes": [
+     "Die Steuerverwaltung regelt Art. 108 GG eigenständig. Sie folgt nicht automatisch der Gesetzgebung.",
+     "Die Steuerverwaltung folgt nicht aus dem Ertrag. Art. 106 GG regelt den Ertrag, Art. 108 GG die Verwaltung.",
+     "Wer den Ertrag erhält, darf die Steuer nicht automatisch selbst regeln. Die Gesetzgebung steht in Art. 105 GG.",
+     "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen.",
+     "Die Verteilung des Ertrags folgt eigenen Regeln in Art. 106 GG, nicht der Gesetzgebung."
+    ],
     "why": "Art. 105, 106 und 108 GG regeln unterschiedliche Zuständigkeitsfragen.",
     "source": "Vorlesungsquiz 11, Folie 218"
    },
@@ -1796,6 +2012,13 @@
      "Auswärtiger Dienst und Bundesfinanzverwaltung."
     ],
     "correct": 4,
+    "notes": [
+     "Beide Bereiche gehören nicht zur bundeseigenen Verwaltung.",
+     "Beide Bereiche gehören grundsätzlich zur Zuständigkeit der Länder und Kommunen.",
+     "Die Bundesfinanzverwaltung ist bundeseigen, die Landespolizei nicht.",
+     "Der Auswärtige Dienst ist bundeseigen, die allgemeine Schulverwaltung nicht.",
+     "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung."
+    ],
     "why": "Art. 87 Abs. 1 GG nennt unter anderem den Auswärtigen Dienst und die Bundesfinanzverwaltung.",
     "source": "Vorlesungsquiz 11, Folie 205"
    },
@@ -1812,6 +2035,13 @@
      "Die Gemeinden, soweit nicht das Land mit Zustimmung des Bundesrates etwas anderes bestimmt."
     ],
     "correct": 2,
+    "notes": [
+     "Eine Verwaltungsvorschrift der Bundesregierung genügt nicht. Abweichungen brauchen ein Bundesgesetz mit Zustimmung des Bundesrates.",
+     "Zuständig ist grundsätzlich das Land, nicht der Bund. Vereinbarungen mit Gemeinden sieht Art. 85 Abs. 1 GG nicht vor.",
+     "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen.",
+     "Der Bundesrat richtet keine Landesbehörden ein. Er muss nur abweichenden Bundesgesetzen zustimmen.",
+     "Art. 85 Abs. 1 GG nennt die Länder, nicht die Gemeinden."
+    ],
     "why": "Art. 85 Abs. 1 GG weist die Behördeneinrichtung grundsätzlich den Ländern zu. Bundesgesetze können mit Zustimmung des Bundesrates abweichende Regelungen treffen.",
     "source": "Vorlesungsquiz 11, Folie 202"
    },
@@ -1828,6 +2058,13 @@
      "Die Landesbehörden unterliegen der Weisungsbefugnis der zuständigen obersten Bundesbehörden."
     ],
     "correct": 4,
+    "notes": [
+     "Die bloße Rechtsaufsicht gehört zum landeseigenen Vollzug. Bei der Auftragsverwaltung gibt es Weisungen und Fachaufsicht.",
+     "Es ist umgekehrt: Die Länder führen aus, der Bund führt die Aufsicht.",
+     "Die Aufsicht führt nicht der Bundesrat. Sie liegt bei der Bundesregierung und den obersten Bundesbehörden.",
+     "Die Weisungen kommen von den obersten Bundesbehörden, nicht von den Landesparlamenten.",
+     "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt."
+    ],
     "why": "Art. 85 Abs. 3 GG sieht die Weisungsbindung der Landesbehörden vor. Die Aufgaben werden weiterhin durch Länder ausgeführt.",
     "source": "Vorlesungsquiz 11, Folie 203"
    },
@@ -1869,6 +2106,13 @@
      "Schutzbereich, Rechtsweg und anschließend demokratische Legitimation."
     ],
     "correct": 1,
+    "notes": [
+     "Die Reihenfolge stimmt nicht. Die Rechtfertigung wird erst nach Schutzbereich und Eingriff geprüft.",
+     "Zunächst sind persönlicher und sachlicher Schutzbereich zu prüfen, dann Eingriff und Rechtfertigung.",
+     "Der Schutzbereich fehlt. Gerichtszuständigkeit und Verfassungsänderung gehören nicht in diese Prüfung.",
+     "Eingriff und Rechtfertigung fehlen. Der Rechtsweg gehört zur Zulässigkeit.",
+     "Eingriff und Rechtfertigung fehlen. Der Rechtsweg gehört zur Zulässigkeit, die demokratische Legitimation ist ein anderes Thema."
+    ],
     "why": "Zunächst sind persönlicher und sachlicher Schutzbereich zu prüfen, dann Eingriff und Rechtfertigung.",
     "source": "Vorlesungsquiz 12, Folie 229 und 241"
    },
@@ -2103,6 +2347,29 @@
     "source": "Vorlesungsquiz 12, Folie 224"
    },
    {
+    "id": "staatsrecht-12/exam-q12",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Aussage zur institutionellen Garantie trifft zu?",
+    "options": [
+     "Sie schützt den Kern bestimmter öffentlich-rechtlicher Einrichtungen wie der kommunalen Selbstverwaltung.",
+     "Sie schützt die unveränderte Ausgestaltung jeder historisch bestehenden Einrichtung.",
+     "Sie schützt staatliche Einrichtungen vor jeder organisatorischen Veränderung.",
+     "Sie schützt jede private Einrichtung vor staatlicher gesetzlicher Regelung.",
+     "Sie schützt individuelle Zahlungsansprüche unabhängig von der gesetzlichen Ausgestaltung."
+    ],
+    "correct": 0,
+    "notes": [
+     "Die kommunale Selbstverwaltung nach Art. 28 Abs. 2 GG ist ein typisches Beispiel für eine institutionelle Garantie.",
+     "Die konkrete Ausgestaltung darf sich ändern.",
+     "Geschützt ist nur der Kern der Einrichtung. Organisatorische Änderungen bleiben möglich.",
+     "Ehe und Eigentum fallen unter die Institutsgarantie, nicht unter die institutionelle Garantie. Auch dort darf der Gesetzgeber Regeln schaffen.",
+     "Individuelle Zahlungsansprüche sind keine institutionelle Garantie."
+    ],
+    "why": "Institutionelle Garantien schützen öffentlich-rechtliche Einrichtungen im Kern, zum Beispiel die kommunale Selbstverwaltung (Art. 28 Abs. 2 GG). Institutsgarantien schützen dagegen Einrichtungen des Privatrechts, zum Beispiel Ehe und Familie (Art. 6 Abs. 1 GG) sowie Eigentum und Erbrecht (Art. 14 Abs. 1 GG).",
+    "source": "Vorlesungsquiz 12, Folie 225"
+   },
+   {
     "id": "staatsrecht-12/exam-q13",
     "type": "choice",
     "level": 2,
@@ -2123,6 +2390,29 @@
      "Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz."
     ],
     "why": "Art. 5 Abs. 1 GG schützt insbesondere die Meinungsfreiheit. Art. 3 Abs. 1 GG enthält den allgemeinen Gleichheitssatz.",
+    "source": "Vorlesungsquiz 12, Folie 226"
+   },
+   {
+    "id": "staatsrecht-12/exam-q14",
+    "type": "choice",
+    "level": 3,
+    "prompt": "Welche Zuordnung nennt ein Justizgrundrecht und ein Gleichheitsgrundrecht?",
+    "options": [
+     "Art. 103 Abs. 1 GG und Art. 5 Abs. 1 GG.",
+     "Art. 2 Abs. 1 GG und Art. 3 Abs. 1 GG.",
+     "Art. 103 Abs. 1 GG und Art. 3 Abs. 1 GG.",
+     "Art. 101 Abs. 1 GG und Art. 103 Abs. 1 GG.",
+     "Art. 5 Abs. 1 GG und Art. 8 Abs. 1 GG."
+    ],
+    "correct": 2,
+    "notes": [
+     "Art. 5 Abs. 1 GG ist ein Freiheitsrecht.",
+     "Art. 2 Abs. 1 GG ist ein Freiheitsrecht.",
+     "Art. 103 Abs. 1 GG gewährleistet rechtliches Gehör. Art. 3 Abs. 1 GG ist der allgemeine Gleichheitssatz.",
+     "Beide sind Justizgrundrechte: gesetzlicher Richter und rechtliches Gehör. Ein Gleichheitsgrundrecht fehlt.",
+     "Beide Vorschriften schützen Freiheiten."
+    ],
+    "why": "Art. 103 Abs. 1 GG gewährleistet rechtliches Gehör. Art. 3 Abs. 1 GG ist der allgemeine Gleichheitssatz.",
     "source": "Vorlesungsquiz 12, Folie 226"
    },
    {
@@ -2232,6 +2522,13 @@
      "Das allgemeine Persönlichkeitsrecht besteht unverändert als Grundrecht des Verstorbenen fort."
     ],
     "correct": 1,
+    "notes": [
+     "Die Menschenwürde schützt jeden Menschen. Der Schutz kann über den Tod hinauswirken.",
+     "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung.",
+     "Die Menschenwürde steht jedem Menschen zu. Die Staatsangehörigkeit spielt keine Rolle.",
+     "Der Schutz entfällt nicht ganz. Die Menschenwürde kann nach dem Tod fortwirken.",
+     "Das allgemeine Persönlichkeitsrecht steht nur lebenden Personen zu. Nach dem Tod bleibt der Schutz aus Art. 1 Abs. 1 GG."
+    ],
     "why": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung.",
     "source": "Vorlesungsquiz 13, Folie 248"
    },
@@ -2363,6 +2660,13 @@
      "Art. 10 GG schützt die Vertraulichkeit laufender Telekommunikation."
     ],
     "correct": 4,
+    "notes": [
+     "Die Wohnung schützt Art. 13 GG.",
+     "Art. 10 GG schützt vor allem den laufenden Vorgang. Für Daten, die danach beim Teilnehmer gespeichert sind, gilt das Recht auf informationelle Selbstbestimmung.",
+     "Die Verbreitung von Zeitungen schützt die Pressefreiheit nach Art. 5 Abs. 1 GG.",
+     "Wertende Äußerungen schützt die Meinungsfreiheit nach Art. 5 Abs. 1 GG.",
+     "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab."
+    ],
     "why": "Art. 10 GG gewährleistet Brief-, Post- und Fernmeldegeheimnis. Die Abgrenzung zu anderen Grundrechten hängt vom Zugriff ab.",
     "source": "Vorlesungsquiz 13, Folie 267 und 268"
    },
@@ -2402,6 +2706,13 @@
      "Grundsätzlich ordnet der Richter die Durchsuchung an, bei Gefahr im Verzug der Bundesrat."
     ],
     "correct": 2,
+    "notes": [
+     "Bei Gefahr im Verzug gibt es eine Ausnahme. Dann dürfen auch andere gesetzlich bestimmte Organe anordnen.",
+     "Der Richtervorbehalt gilt auch für Wohnungen, die nur zeitweise genutzt werden.",
+     "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug.",
+     "Regel und Ausnahme sind vertauscht. Grundsätzlich ordnet der Richter an.",
+     "Der Bundesrat ordnet keine Durchsuchungen an. Bei Gefahr im Verzug handeln die gesetzlich bestimmten Organe, zum Beispiel die Staatsanwaltschaft."
+    ],
     "why": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug.",
     "source": "Vorlesungsquiz 13, Folie 269 und 270"
    }
@@ -2560,6 +2871,13 @@
      "Jede staatliche Entscheidung muss durch eine unmittelbare Volksabstimmung bestätigt werden."
     ],
     "correct": 3,
+    "notes": [
+     "Die Staatsgewalt geht vom Volk aus, nicht vom Parlament. Auch das Parlament braucht die Rückbindung an das Volk.",
+     "Auch die Verwaltung übt Staatsgewalt aus und braucht deshalb demokratische Legitimation.",
+     "Der Bundestag erhält seine Legitimation durch die Wahl des Volkes, nicht aus sich selbst.",
+     "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung.",
+     "Das Grundgesetz verlangt nicht für jede Entscheidung eine Abstimmung. Das Volk handelt auch durch besondere Organe."
+    ],
     "why": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung.",
     "source": "Vorlesungsquiz 15, Folie 282"
    },
@@ -2576,6 +2894,13 @@
      "Die Wahl der Abgeordneten erfolgt geheim und unmittelbar."
     ],
     "correct": 1,
+    "notes": [
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Beide Grundsätze stehen in Art. 38 Abs. 1 Satz 1 GG.",
+     "Diese Aussage ist falsch und daher auszuwählen. Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Jede Stimme zählt gleich viel, und die Stimmabgabe bleibt geheim.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Niemand darf Druck auf die Wahl ausüben, und jede Stimme zählt gleich viel.",
+     "Diese Aussage ist richtig und daher nicht auszuwählen. Die Stimmabgabe bleibt geheim, und zwischen Wählern und Abgeordneten stehen keine Wahlleute."
+    ],
     "why": "Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar.",
     "source": "Vorlesungsquiz 15, Folie 283"
    },

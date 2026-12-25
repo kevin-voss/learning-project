@@ -38,7 +38,7 @@ Start from: we already have `Q = 1` and `Q̄ = 0`.
 Filled sketch (matches the task’s “aim for” table):
 
 ```text
-        S = 0
+        R = 0
           |
           v
      +----[NOR]----+----> Q  = 1
@@ -52,15 +52,15 @@ Filled sketch (matches the task’s “aim for” table):
      +----[NOR]----+----> Q̄ = 0
           ^
           |
-        R = 0
+        S = 0
 ```
 
 Proof that this is stable (each NOR checked once):
 
 | Gate | Inputs | NOR rule | Output |
 |------|--------|----------|--------|
-| Top → `Q` | `S=0`, `Q̄=0` | both 0 → 1 | `Q = 1` |
-| Bottom → `Q̄` | `R=0`, `Q=1` | any 1 → 0 | `Q̄ = 0` |
+| Top → `Q` | `R=0`, `Q̄=0` | both 0 → 1 | `Q = 1` |
+| Bottom → `Q̄` | `S=0`, `Q=1` | any 1 → 0 | `Q̄ = 0` |
 
 Outputs match the inputs fed back into the other gate → the loop does not flip. Hold of **1** is proven.
 
@@ -77,8 +77,8 @@ Same hold inputs, opposite memory. Proof table:
 
 | Gate | Inputs | NOR rule | Output |
 |------|--------|----------|--------|
-| Top → `Q` | `S=0`, `Q̄=1` | any 1 → 0 | `Q = 0` |
-| Bottom → `Q̄` | `R=0`, `Q=0` | both 0 → 1 | `Q̄ = 1` |
+| Top → `Q` | `R=0`, `Q̄=1` | any 1 → 0 | `Q = 0` |
+| Bottom → `Q̄` | `S=0`, `Q=0` | both 0 → 1 | `Q̄ = 1` |
 
 Stable again — feedback matches.
 
@@ -101,6 +101,7 @@ Stable again — feedback matches.
 | Mistake | What you see | Fix |
 |---------|--------------|-----|
 | Setting `Q = Q̄ = 0` under hold | Not a normal hold | Hold keeps opposites |
+| Drawing `S` at the `Q` gate | `S = 1` would then force `Q = 0` | In a NOR cell, `R` belongs to the `Q` gate and `S` to the `Q̄` gate |
 | Using NAND rules on a NOR sketch | Wrong outputs | NOR is 1 only for 0,0 |
 | Ignoring the paper’s printed bit | “My” state ≠ sketch | Start from the non-gray numbers |
 

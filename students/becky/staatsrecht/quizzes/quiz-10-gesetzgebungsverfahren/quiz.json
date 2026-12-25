@@ -173,25 +173,25 @@
           "id": "a",
           "text": "Der Bundestag kann einen mit Zweidrittelmehrheit erhobenen Einspruch mit der Mehrheit seiner Mitglieder zurückweisen.",
           "correct": false,
-          "why": "Bei Zweidritteleinspruch gelten erhöhte Anforderungen an die Zurückweisung."
+          "why": "Hat der Bundesrat mit zwei Dritteln seiner Stimmen Einspruch erhoben, braucht auch der Bundestag zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit seiner Mitglieder."
         },
         {
           "id": "b",
           "text": "Der Bundespräsident kann den Einspruch bei der Ausfertigung des Gesetzes durch Gegenzeichnung aufheben.",
           "correct": false,
-          "why": "Gegenzeichnung ersetzt die Zurückweisung nicht."
+          "why": "Der Bundespräsident kann den Einspruch nicht aufheben. Nur der Bundestag kann ihn zurückweisen."
         },
         {
           "id": "c",
           "text": "Der Einspruch kann durch einen erneuten Gesetzesbeschluss des Bundesrates zurückgewiesen werden.",
           "correct": false,
-          "why": "Der Bundesrat kann seinen Einspruch nicht auf diesem Weg zurückweisen."
+          "why": "Der Bundesrat hat den Einspruch selbst erhoben. Zurückweisen kann ihn nur der Bundestag."
         },
         {
           "id": "d",
           "text": "Der Einspruch kann durch eine einfache Mehrheit der abgegebenen Bundestagsstimmen zurückgewiesen werden.",
           "correct": false,
-          "why": "Eine einfache Mehrheit reicht nur unter den Voraussetzungen des Art. 77 Abs. 4 GG."
+          "why": "Eine einfache Mehrheit der abgegebenen Stimmen reicht nie. Art. 77 Abs. 4 GG verlangt immer mindestens die Mehrheit der Mitglieder des Bundestages."
         },
         {
           "id": "e",
@@ -214,19 +214,19 @@
           "id": "a",
           "text": "Der Vorschlag ersetzt unmittelbar den Gesetzesbeschluss.",
           "correct": false,
-          "why": "Der Vorschlag wird nicht unmittelbar Gesetz."
+          "why": "Der Vorschlag wird nicht unmittelbar Gesetz. Erst muss der Bundestag darüber beschließen."
         },
         {
           "id": "b",
           "text": "Die Bundesregierung entscheidet anstelle des Bundestages über die Änderung.",
           "correct": false,
-          "why": "Die Bundesregierung ersetzt den erneuten Beschluss nicht."
+          "why": "Die Bundesregierung kann den Beschluss des Bundestages nicht ersetzen."
         },
         {
           "id": "c",
           "text": "Die Bundesregierung muss den Vorschlag unverändert übernehmen.",
           "correct": false,
-          "why": "Die Ausfertigung liegt beim Bundespräsidenten."
+          "why": "Die Bundesregierung entscheidet nicht über den Vorschlag. Zuständig ist der Bundestag."
         },
         {
           "id": "d",
@@ -238,7 +238,7 @@
           "id": "e",
           "text": "Der Bundesrat muss den Vorschlag als Gesetz ausfertigen.",
           "correct": false,
-          "why": "Über den Änderungsvorschlag beschließt der Bundestag erneut."
+          "why": "Der Bundesrat fertigt keine Gesetze aus. Das macht der Bundespräsident, und erst nach dem Ende des Verfahrens."
         }
       ],
       "explain": "Art. 77 Abs. 2 Satz 5 GG verlangt bei einem Änderungsvorschlag eine erneute Beschlussfassung des Bundestages.",
@@ -255,7 +255,7 @@
           "id": "a",
           "text": "Nach der Gegenzeichnung wird das verfassungsgemäß zustande gekommene Gesetz vom Bundestagspräsidenten ausgefertigt und verkündet.",
           "correct": false,
-          "why": "Die Ausfertigung steht dem Bundespräsidenten zu."
+          "why": "Der Bundestagspräsident fertigt Bundesgesetze nicht aus. Das ist Aufgabe des Bundespräsidenten."
         },
         {
           "id": "b",
@@ -267,19 +267,19 @@
           "id": "c",
           "text": "Nach der Zustimmung des Bundesrates wird das Gesetz von der Bundesregierung ausgefertigt und im Bundesgesetzblatt verkündet.",
           "correct": false,
-          "why": "Der Bundestagspräsident fertigt Bundesgesetze nicht aus."
+          "why": "Die Bundesregierung fertigt das Gesetz nicht aus. Sie wirkt nur durch die Gegenzeichnung mit."
         },
         {
           "id": "d",
           "text": "Nach der Ausfertigung durch den Bundesrat wird das Gesetz vom Bundespräsidenten gegengezeichnet und verkündet.",
           "correct": false,
-          "why": "Die Bundesregierung übernimmt die Ausfertigung nicht selbst."
+          "why": "Die Rollen sind vertauscht: Der Bundespräsident fertigt aus. Gegengezeichnet wird durch die Bundesregierung."
         },
         {
           "id": "e",
           "text": "Nach der Verkündung durch den Bundestagspräsidenten wird das Gesetz vom Bundespräsidenten ausgefertigt.",
           "correct": false,
-          "why": "Die Verkündung folgt der Ausfertigung."
+          "why": "Die Reihenfolge ist falsch: Erst kommt die Ausfertigung, dann die Verkündung im Bundesgesetzblatt."
         }
       ],
       "explain": "Art. 82 Abs. 1 GG regelt Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt.",
@@ -296,13 +296,13 @@
           "id": "a",
           "text": "Die Mehrheit der Bundestagsmitglieder und zwei Drittel der Bundesratsstimmen genügen.",
           "correct": false,
-          "why": "Eine einfache Stimmenmehrheit im Bundesrat genügt nicht."
+          "why": "Im Bundestag reicht die Mehrheit der Mitglieder nicht. Nötig sind zwei Drittel der Mitglieder."
         },
         {
           "id": "b",
           "text": "Zwei Drittel der abgegebenen Bundestagsstimmen und die Mehrheit des Bundesrates.",
           "correct": false,
-          "why": "Die Mehrheit der abgegebenen Stimmen genügt im Bundestag nicht."
+          "why": "Im Bundestag zählen zwei Drittel der Mitglieder, nicht der abgegebenen Stimmen. Auch im Bundesrat sind zwei Drittel der Stimmen nötig."
         },
         {
           "id": "c",
@@ -314,13 +314,13 @@
           "id": "d",
           "text": "Die Mehrheit der Bundestagsmitglieder und zwei Drittel der Bundesratsmitglieder.",
           "correct": false,
-          "why": "Der Bundesrat muss mit zwei Dritteln seiner Stimmen zustimmen."
+          "why": "Im Bundestag sind zwei Drittel der Mitglieder nötig. Im Bundesrat zählen die Stimmen der Länder, nicht die einzelnen Mitglieder."
         },
         {
           "id": "e",
           "text": "Zwei Drittel der Bundestagsmitglieder und die Mehrheit der Stimmen des Bundesrates.",
           "correct": false,
-          "why": "Im Bundesrat sind Stimmen der Länder maßgeblich, nicht einzelne Mitglieder."
+          "why": "Auch im Bundesrat sind zwei Drittel der Stimmen nötig, nicht nur die Mehrheit."
         }
       ],
       "explain": "Art. 79 Abs. 2 GG verlangt die qualifizierten Mehrheiten beider Organe. Zusätzlich setzt Abs. 3 materielle Grenzen.",

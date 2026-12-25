@@ -12,7 +12,7 @@
 2. 2 × 12 → **2**, **12**
 3. 3 × 8 → **3**, **8**
 4. 4 × 6 → **4**, **6**
-5. Next trial **d = 5**: 24 ÷ 5 not integer — stop (5² > 24 is false but 5 doesn't divide — next is 6 already listed)
+5. Stop here: 5² = 25 is greater than 24, so every pair has been found (5 does not divide 24, and 6 is already in the list).
 
 $$\boxed{T_{24} = \{1, 2, 3, 4, 6, 8, 12, 24\}}$$
 

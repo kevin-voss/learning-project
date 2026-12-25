@@ -51,7 +51,7 @@
           "id": "a",
           "text": "Die Menschenwürde kann nur von lebenden Angehörigen des Staates geschützt werden.",
           "correct": false,
-          "why": "Der Würdeschutz hängt nicht von deutscher Staatsangehörigkeit ab."
+          "why": "Die Menschenwürde schützt jeden Menschen. Der Schutz kann über den Tod hinauswirken."
         },
         {
           "id": "b",
@@ -63,19 +63,19 @@
           "id": "c",
           "text": "Ein Schutz ist nur möglich, wenn der Verstorbene deutscher Staatsangehöriger war.",
           "correct": false,
-          "why": "Der Würdeschutz kann über den Tod hinauswirken."
+          "why": "Die Menschenwürde steht jedem Menschen zu. Die Staatsangehörigkeit spielt keine Rolle."
         },
         {
           "id": "d",
           "text": "Mit dem Tod entfällt jeder verfassungsrechtliche Schutz der Persönlichkeit.",
           "correct": false,
-          "why": "Das allgemeine Persönlichkeitsrecht Lebender besteht nicht unverändert fort."
+          "why": "Der Schutz entfällt nicht ganz. Die Menschenwürde kann nach dem Tod fortwirken."
         },
         {
           "id": "e",
           "text": "Das allgemeine Persönlichkeitsrecht besteht unverändert als Grundrecht des Verstorbenen fort.",
           "correct": false,
-          "why": "Der postmortale Schutz folgt aus Art. 1 Abs. 1 GG."
+          "why": "Das allgemeine Persönlichkeitsrecht steht nur lebenden Personen zu. Nach dem Tod bleibt der Schutz aus Art. 1 Abs. 1 GG."
         }
       ],
       "explain": "Der postmortale Persönlichkeitsschutz folgt aus Art. 1 Abs. 1 GG und schützt vor grober Entwürdigung.",
@@ -294,25 +294,25 @@
           "id": "a",
           "text": "Er schützt die räumliche Privatsphäre gegenüber dem Betreten einer Wohnung.",
           "correct": false,
-          "why": "Art. 13 GG schützt die Wohnung."
+          "why": "Die Wohnung schützt Art. 13 GG."
         },
         {
           "id": "b",
           "text": "Er schützt personenbezogene Daten nach Abschluss jedes Kommunikationsvorgangs umfassend.",
           "correct": false,
-          "why": "Der Briefschutz ist nicht auf Handschrift oder Inland beschränkt."
+          "why": "Art. 10 GG schützt vor allem den laufenden Vorgang. Für Daten, die danach beim Teilnehmer gespeichert sind, gilt das Recht auf informationelle Selbstbestimmung."
         },
         {
           "id": "c",
           "text": "Er schützt die Verbreitung gedruckter Zeitungen gegenüber staatlichen Vertriebsverboten.",
           "correct": false,
-          "why": "Art. 5 GG schützt die Verbreitung von Zeitungen."
+          "why": "Die Verbreitung von Zeitungen schützt die Pressefreiheit nach Art. 5 Abs. 1 GG."
         },
         {
           "id": "d",
           "text": "Er schützt die Äußerung wertender Stellungnahmen in öffentlich zugänglichen Medien.",
           "correct": false,
-          "why": "Art. 5 GG schützt insbesondere die Meinungsäußerung."
+          "why": "Wertende Äußerungen schützt die Meinungsfreiheit nach Art. 5 Abs. 1 GG."
         },
         {
           "id": "e",
@@ -376,13 +376,13 @@
           "id": "a",
           "text": "Grundsätzlich ist eine richterliche Anordnung auch bei Gefahr im Verzug ohne Ausnahme erforderlich.",
           "correct": false,
-          "why": "Der Wohnungsstatus entfällt nicht allein wegen zeitweiser Nutzung."
+          "why": "Bei Gefahr im Verzug gibt es eine Ausnahme. Dann dürfen auch andere gesetzlich bestimmte Organe anordnen."
         },
         {
           "id": "b",
           "text": "Grundsätzlich genügt die Anordnung der zuständigen Behörde, wenn die Wohnung nicht dauerhaft bewohnt wird.",
           "correct": false,
-          "why": "Art. 13 Abs. 2 GG sieht grundsätzlich den Richter vor."
+          "why": "Der Richtervorbehalt gilt auch für Wohnungen, die nur zeitweise genutzt werden."
         },
         {
           "id": "c",
@@ -394,13 +394,13 @@
           "id": "d",
           "text": "Grundsätzlich ordnet die Staatsanwaltschaft die Durchsuchung an, der Richter nur bei Gefahr im Verzug.",
           "correct": false,
-          "why": "Der Richtervorbehalt gilt grundsätzlich, die Ausnahme bei Gefahr im Verzug."
+          "why": "Regel und Ausnahme sind vertauscht. Grundsätzlich ordnet der Richter an."
         },
         {
           "id": "e",
           "text": "Grundsätzlich ordnet der Richter die Durchsuchung an, bei Gefahr im Verzug der Bundesrat.",
           "correct": false,
-          "why": "Art. 13 Abs. 2 GG enthält eine Ausnahme bei Gefahr im Verzug."
+          "why": "Der Bundesrat ordnet keine Durchsuchungen an. Bei Gefahr im Verzug handeln die gesetzlich bestimmten Organe, zum Beispiel die Staatsanwaltschaft."
         }
       ],
       "explain": "Art. 13 Abs. 2 GG regelt den Richtervorbehalt und die gesetzlich ausgestaltete Ausnahme bei Gefahr im Verzug.",

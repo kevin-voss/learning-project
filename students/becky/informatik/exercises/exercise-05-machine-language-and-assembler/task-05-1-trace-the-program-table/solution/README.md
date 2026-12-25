@@ -9,7 +9,7 @@ Fill the trace table: after each instruction, write the accumulator and memory `
 | Tool | When to use it |
 |------|----------------|
 | `INP [n]` | Keyboard → memory only; accumulator stays `-`. |
-| `LDA n` | Load memory `[n]` → accumulator. |
+| `LDA n` | No brackets: load the constant `n` itself → accumulator. (`LDA [n]` would load memory `[n]`.) |
 | `ADD [n]` | Add memory `[n]` to accumulator. |
 | `MUL n` | Multiply accumulator by constant `n`. |
 | `STA [n]` | Copy accumulator → memory `[n]`. |
@@ -19,53 +19,54 @@ Fill the trace table: after each instruction, write the accumulator and memory `
 
 **Given after line 01:** `[1]=18`, `[2]=5`, accumulator `-`, `[0]` empty (`-`).
 
-1. **Line 02 `LDA 2`** — Load jar `[2]` → accumulator `5`. Memory unchanged.
+1. **Line 02 `LDA 2`** — Load the number `2` → accumulator `2`. Memory unchanged.
 
    | Acc | `[0]` | `[1]` | `[2]` |
    |-----|-------|-------|-------|
-   | `5` | `-` | `18` | `5` |
+   | `2` | `-` | `18` | `5` |
 
-2. **Line 03 `ADD [1]`** — `5 + 18 = 23` in the accumulator.
-
-   | Acc | `[0]` | `[1]` | `[2]` |
-   |-----|-------|-------|-------|
-   | `23` | `-` | `18` | `5` |
-
-3. **Line 04 `MUL 3`** — `23 × 3 = 69`.
+2. **Line 03 `ADD [1]`** — `2 + 18 = 20` in the accumulator.
 
    | Acc | `[0]` | `[1]` | `[2]` |
    |-----|-------|-------|-------|
-   | `69` | `-` | `18` | `5` |
+   | `20` | `-` | `18` | `5` |
 
-4. **Line 05 `ADD [2]`** — `69 + 5 = 74`.
-
-   | Acc | `[0]` | `[1]` | `[2]` |
-   |-----|-------|-------|-------|
-   | `74` | `-` | `18` | `5` |
-
-5. **Line 06 `STA [0]`** — Store `74` into `[0]`. Accumulator still `74`.
+3. **Line 04 `MUL 3`** — `20 × 3 = 60`.
 
    | Acc | `[0]` | `[1]` | `[2]` |
    |-----|-------|-------|-------|
-   | `74` | `74` | `18` | `5` |
+   | `60` | `-` | `18` | `5` |
 
-6. **Line 07 `OUT [0]`** — Prints `74`. Table unchanged.
+4. **Line 05 `ADD [2]`** — `60 + 5 = 65`.
+
+   | Acc | `[0]` | `[1]` | `[2]` |
+   |-----|-------|-------|-------|
+   | `65` | `-` | `18` | `5` |
+
+5. **Line 06 `STA [0]`** — Store `65` into `[0]`. Accumulator still `65`.
+
+   | Acc | `[0]` | `[1]` | `[2]` |
+   |-----|-------|-------|-------|
+   | `65` | `65` | `18` | `5` |
+
+6. **Line 07 `OUT [0]`** — Prints `65`. Table unchanged.
 
 7. **Line 08 `HLT`** — Stop. Same row as after line 07.
 
 ## Final answer
 
-**Printed output:** `74`.
+**Printed output:** `65`.
 
-**Why in one breath:** The program computes `(5 + 18) × 3 + 5 = 74` using jars `[1]` and `[2]`, saves the result in `[0]`, and prints it.
+**Why in one breath:** The program computes `(2 + 18) × 3 + 5 = 65` using the constant `2` and jars `[1]` and `[2]`, saves the result in `[0]`, and prints it.
 
 ## Common mistakes
 
 | Mistake | What went wrong |
 |---------|-----------------|
+| Accumulator `5` after `LDA 2` | `5` is the content of jar `[2]`. Without brackets, `LDA 2` loads the number `2`. |
 | Accumulator `-` after `LDA` | After `LDA`, the accumulator always holds a number. |
 | `[0]` changes on `ADD` | Only `INP` and `STA` write memory. |
 | `MUL 3` adds 3 | `MUL` multiplies; `ADD 3` would add. |
-| Forgot `ADD [2]` | Stopping at `69` misses the last jar. |
+| Forgot `ADD [2]` | Stopping at `60` misses the last jar. |
 
 Back to [Task 05_1](../README.md).

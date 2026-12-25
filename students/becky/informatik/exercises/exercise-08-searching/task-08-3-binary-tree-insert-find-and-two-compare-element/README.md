@@ -30,44 +30,44 @@ graph TD
 **b)** You **find `14`**. **How many** comparisons (and with which values)?  
 **c)** Name **one new value** whose **insertion** needs **exactly two** comparisons in this tree. **Why** does it work?
 
-### Counting rule (matches the sheet)
+### Counting rule
 
-Count a comparison **each time** you check the search key against a node **while walking down** to choose left or right.  
-When you attach at an **empty child** or **see the equal key**, you stop — you do **not** add an extra comparison “at the new leaf”.
+Count **one comparison for every node** you check the key against. The check that finds the **equal key** counts too, just like in [task 08_1](../task-08-1-sequential-vs-binary-search-for-9/README.md).  
+An **empty child** has no value, so attaching the new node there costs **no** extra comparison.
 
 ## The task, simply said
 
-1. **Insert `17`:** start at `15`; go right (`17 > 15`); go left at `21` (`17 < 21`); hang as **right child of `16`**.
-2. **Find `14`:** start at `15`; go left; go right at `11`; meet `14`.
+1. **Insert `17`:** start at `15`; go right (`17 > 15`); go left at `21` (`17 < 21`); go right at `16` (`17 > 16`); hang as **right child of `16`**.
+2. **Find `14`:** start at `15`; go left; go right at `11`; compare with `14`: equal, found.
 3. **Two comparisons on insert:** pick a value that only compares at the **root** and **one** child, then fits an **empty** child slot without a third compare.
 
 ## Check examples
 
 | Part | Expected idea |
 |------|----------------|
-| **a)** insert `17` | Compared with **`15`** and **`21`** → **2** comparisons; new node as **right child of `16`**. |
-| **b)** find `14` | Compared with **`15`** and **`11`** → **2** comparisons. |
+| **a)** insert `17` | Compared with **`15`**, **`21`** and **`16`** → **3** comparisons; new node as **right child of `16`**. |
+| **b)** find `14` | Compared with **`15`**, **`11`** and **`14`** → **3** comparisons. |
 | **c)** two compares | Any integer **`> 21`** (e.g. `22`) → empty **right child of `21`**. |
 
 ## Little helpers
 
 <details>
-<summary>Why not a third compare with 16 for insert 17?</summary>
+<summary>Why a third compare with 16 for insert 17?</summary>
 
-After `17` vs `21` you know `17` belongs in the **left subtree of `21`**. The only open spot on that path for a BST is **right of `16`**. The lecture counts **`15`** and **`21`** only.
+After `17` vs `21` you go left and reach node `16`. Node `16` has two empty children. Only the compare `17 > 16` tells you that the right one is correct.
 
 </details>
 
 <details>
-<summary>Why can 18 need three comparisons?</summary>
+<summary>Why is 18 not an answer for part c)?</summary>
 
-`18` is greater than `16` but less than `21`. You must **also** compare with **`16`** to place it between `16` and `21` — that is **three** comparisons, not two.
+`18` takes the same path as `17`: `15`, `21`, `16`. That is **three** comparisons, not two.
 
 </details>
 
 ## Done when
 
-- [ ] Parts **a)** and **b)** name the compared values and say **2**.
+- [ ] Parts **a)** and **b)** name the compared values and say **3**.
 - [ ] Part **c)** gives a valid example (e.g. `22`) and mentions the **empty right child of `21`**.
 
 Back to [Exercise 08](../README.md).

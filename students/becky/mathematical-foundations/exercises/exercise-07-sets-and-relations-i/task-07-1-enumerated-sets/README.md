@@ -27,7 +27,7 @@ Give the following sets in **enumerated form** (list every element inside `{ …
 
 1. **a** and **b**: List every number that fits **strictly** between −3,3 and 2,7 — first using only ℕ, then using all of ℤ.
 2. **c**: List every natural number that **divides** 30 evenly (no remainder).
-3. **d**: List every natural number *d* such that **30 divides** *d* (so *d* is 30 · 1, 30 · 2, …). If the list never stops, say so clearly.
+3. **d**: List every natural number *d* such that **30 divides** *d* (so *d* is 30 · 0, 30 · 1, 30 · 2, …). If the list never stops, say so clearly.
 4. **e**: Plug in *n* = 0, 1, …, 5 into *n*² + 1 and collect the values in a set (no repeats).
 
 ## Check examples
@@ -39,7 +39,7 @@ These rows help you see if you are on track. The exercise page explains that we 
 | **a** | You should get **three** small counting numbers (0 is allowed in our ℕ). |
 | **b** | You should get **six** integers, including some **negative** ones. |
 | **c** | The **smallest** divisor of 30 is 1; the **largest** is 30. |
-| **d** | The **smallest** *d* is 30; the next is 60. |
+| **d** | The **smallest** *d* is 0, because 0 = 30 · 0 and 0 is in our ℕ. The next ones are 30 and 60. |
 | **e** | When *n* = 0, the expression is 0² + 1 = **1**. When *n* = 5, you get 5² + 1 = **26**. |
 
 ## Little helpers
@@ -47,7 +47,7 @@ These rows help you see if you are on track. The exercise page explains that we 
 <details>
 <summary>Does ℕ include 0?</summary>
 
-On **this exercise** we use **ℕ = {0, 1, 2, …}**, as on the parent [exercise page](../README.md). If your lecture course book says “ℕ starts at 1”, then in **a** and **e** drop 0 from your lists and shift **e** accordingly — see “If your course uses ℕ = {1, 2, …}” in [`solution/README.md`](solution/README.md).
+On **this exercise** we use **ℕ = {0, 1, 2, …}**, as on the parent [exercise page](../README.md). If your lecture course book says “ℕ starts at 1”, then drop 0 from your lists in **a** and **d**, and start **e** with *n* = 1 — see “If your course uses ℕ = {1, 2, …}” in [`solution/README.md`](solution/README.md).
 
 </details>
 
@@ -61,7 +61,7 @@ On **this exercise** we use **ℕ = {0, 1, 2, …}**, as on the parent [exercise
 <details>
 <summary>For (d), how many answers should I write?</summary>
 
-The set is **infinite**. Writing the first few numbers and using “…” is enough, or write { 30·*k* | *k* ∈ ℕ, *k* ≥ 1 } if your class likes that form — but the sheet asked for *enumerated* form, so listing 30, 60, 90, … with dots is the honest answer.
+The set is **infinite**. Writing the first few numbers and using “…” is enough, or write { 30·*k* | *k* ∈ ℕ } if your class likes that form — but the sheet asked for *enumerated* form, so listing 0, 30, 60, 90, … with dots is the honest answer.
 
 </details>
 

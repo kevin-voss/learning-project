@@ -183,9 +183,9 @@
       "prompt": "Aufgabe 13, Block 4, Aussage 3. Ist die Aussage richtig oder falsch?\n\nEs handelt sich bei einem Verwaltungsakt um einen Formfehler, wenn die zuständige Behörde auf dem Dokument nicht genannt wurde",
       "options": [
         { "id": "richtig", "text": "Richtig", "correct": true, "why": "Das Skript nennt bei Formfehlern ausdrücklich die Angabe der Behörde. Fehlt sie, liegt ein Formfehler vor." },
-        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die fehlende Behördenangabe ist im Skript ein Formfehler. Ist die erlassende Behörde gar nicht erkennbar, kann der Akt sogar nichtig sein." }
+        { "id": "falsch", "text": "Falsch", "correct": false, "why": "Die fehlende Behördenangabe ist im Skript ein Formfehler. Ist die erlassende Behörde in einem schriftlichen Verwaltungsakt gar nicht erkennbar, ist er sogar nichtig, § 44 Abs. 2 Nr. 1 VwVfG." }
       ],
-      "explain": "Grundsätzlich gibt es keine Formvorschriften. Fachgesetze verlangen aber oft Behörde, Aktenzeichen, Datum, Adressierung, Begründung und Rechtsbehelfsbelehrung."
+      "explain": "Grundsätzlich gibt es keine Formvorschriften. Fachgesetze verlangen aber oft Behörde, Aktenzeichen, Datum, Adressierung, Begründung und Rechtsbehelfsbelehrung. Achtung: Dieser Formfehler wiegt besonders schwer. Lässt ein schriftlicher Verwaltungsakt die erlassende Behörde nicht erkennen, ist er nach § 44 Abs. 2 Nr. 1 VwVfG nichtig."
     },
     {
       "id": "q13-5-1", "number": "13.5.1", "points": 1, "topic": "Verordnung", "type": "single",
@@ -237,7 +237,7 @@
       "prompt": "Aufgabe 13, Block 8. Die Aussagen sind im Notion-Transkript sinngemäß rekonstruiert.\n\nAussage 3. Ist die Aussage richtig oder falsch?\n\nWird ein Verwaltungsakt mit dem Zeitpunkt seiner Verkündung unwirksam?",
       "options": [
         { "id": "richtig", "text": "Richtig", "correct": false, "why": "Mit der Bekanntgabe wird der Verwaltungsakt wirksam, nicht unwirksam." },
-        { "id": "falsch", "text": "Falsch", "correct": true, "why": "§ 43 VwVfG im Skript: wirksam mit Bekanntmachung. Unwirksam wird er erst durch Rücknahme, Widerruf, Aufhebung oder Nichtigkeit." }
+        { "id": "falsch", "text": "Falsch", "correct": true, "why": "§ 43 Abs. 1 VwVfG: wirksam mit der Bekanntgabe. Unwirksam wird er erst durch Rücknahme, Widerruf, andere Aufhebung oder Erledigung, § 43 Abs. 2 VwVfG. Ein nichtiger Verwaltungsakt ist von Anfang an unwirksam, § 43 Abs. 3 VwVfG." }
       ],
       "explain": "Ein rechtswidriger Verwaltungsakt bleibt in der Regel wirksam, bis er beseitigt wird. Das Transkript antwortet auf die Frage mit Nein."
     },

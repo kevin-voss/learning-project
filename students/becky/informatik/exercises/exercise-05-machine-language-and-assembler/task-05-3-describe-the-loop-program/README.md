@@ -42,8 +42,8 @@ Assume you type one number at line `00` (it goes into memory `[0]`).
 
 | Input at line 00 | Printed at line 11 | Idea |
 |------------------|--------------------|------|
-| `8` | `3` | Halve `8` → `4` → `2` → `1` → `0`; count halvings. |
-| `10` | `3` | `10→5→2→1→0` (integer division drops remainders). |
+| `8` | `3` | Halve `8` → `4` → `2` → `1`: three halvings. The next one gives `0` and is not counted. |
+| `10` | `3` | `10→5→2→1`: three halvings (integer division drops remainders). The next one gives `0` and is not counted. |
 | `1` | `0` | First `DIV 2` gives `0`, loop exits immediately. |
 
 ## Little helpers

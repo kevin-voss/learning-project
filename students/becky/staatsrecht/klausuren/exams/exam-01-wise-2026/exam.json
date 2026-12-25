@@ -434,7 +434,7 @@
       "type": "text",
       "prompt": "Welche Mehrheit gilt für die Wahl des Bundeskanzlers, wenn im ersten Wahldurchgang die Kanzlermehrheit nicht erreicht wird und innerhalb von 14 Tagen eine erneute Wahl versucht wird?",
       "sample": "Weiterhin die Mehrheit der Mitglieder des Bundestages, Art. 63 Abs. 3 GG. Mehr als die Hälfte der gesetzlichen Mitglieder.",
-      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Im ersten Wahlgang gilt die Kanzlermehrheit, Art. 63 Abs. 2 Satz 1 GG. In den ersten 14 Tagen weiterer Wahlgänge bleibt die Mehrheit der Mitglieder, Art. 63 Abs. 3 GG. Erst danach genügt die Mehrheit der abgegebenen Stimmen, Art. 63 Abs. 4 GG."
+      "explain": "Offizielle Lösungen wurden nicht veröffentlicht. Die Vorlesungsantwort: Im ersten Wahlgang gilt die Kanzlermehrheit, Art. 63 Abs. 2 Satz 1 GG. In den ersten 14 Tagen weiterer Wahlgänge bleibt die Mehrheit der Mitglieder, Art. 63 Abs. 3 GG. Erst danach ist gewählt, wer die meisten Stimmen erhält (relative Mehrheit), Art. 63 Abs. 4 GG."
     },
     {
       "id": "q19",

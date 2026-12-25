@@ -13,15 +13,15 @@ Part of [Exercise 09 · Sorting](../README.md). Read the exercise page for bubbl
 
 ## The task, simply said
 
-1. Same bubble algorithm as task 09_1.
+1. Variant 2 walks from **back to front**: compare `A[j − 1]` and `A[j]` for `j = n − 1` down to `i + 1`. The smallest value moves to the front.
 2. Do **not** list every swap — only the five numbers **after** the inner loop finishes for each `i`.
 
 ## Check examples
 
 | After pass `i` | Array |
 |----------------|-------|
-| 0 | `[ 5, 2, 0, 7, 8 ]` |
-| 1 | `[ 2, 0, 5, 7, 8 ]` |
+| 0 | `[ 0, 5, 8, 2, 7 ]` |
+| 1 | `[ 0, 2, 5, 8, 7 ]` |
 | 2 | `[ 0, 2, 5, 7, 8 ]` |
 | 3 | `[ 0, 2, 5, 7, 8 ]` |
 

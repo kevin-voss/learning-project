@@ -30,10 +30,10 @@ Below is the **same kind of sketch** redrawn in text so you can fill the missing
 
 ## Sketch (text version)
 
-Cross-coupled NOR RS. Gray boxes are `[ ? ]`.
+Cross-coupled NOR RS. Gray boxes are `[ ? ]`. In a NOR cell, `R` goes to the gate that makes `Q`, and `S` goes to the gate that makes `Q̄`.
 
 ```text
-        S = 0
+        R = 0
           |
           v
      +----[NOR]----+----> Q  = [ ? ]
@@ -47,7 +47,7 @@ Cross-coupled NOR RS. Gray boxes are `[ ? ]`.
      +----[NOR]----+----> Q̄ = [ ? ]
           ^
           |
-        R = 0
+        S = 0
 ```
 
 **Stable hold example to aim for** (when the cell already stored `Q = 1`):
@@ -86,7 +86,7 @@ If the cell had stored `Q = 0`, the hold pair is `Q = 0`, `Q̄ = 1` instead. Use
 <details>
 <summary>Why does hold stay put?</summary>
 
-If `Q = 1` and `Q̄ = 0`, the bottom NOR sees `R = 0` and `Q = 1` → output `Q̄ = 0`. The top NOR sees `S = 0` and `Q̄ = 0` → output `Q = 1`. Stable.
+If `Q = 1` and `Q̄ = 0`, the bottom NOR sees `S = 0` and `Q = 1` → output `Q̄ = 0`. The top NOR sees `R = 0` and `Q̄ = 0` → output `Q = 1`. Stable.
 
 </details>
 

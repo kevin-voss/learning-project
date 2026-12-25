@@ -42,7 +42,7 @@ These tasks are **written work**, not programs. There are no automated `make tes
 
 ## Convention on this sheet (read once)
 
-Many tasks use **ℕ** (the natural numbers). Books disagree whether **0** is natural. **On this exercise we use ℕ = {0, 1, 2, 3, …}**, which is common in computer-science math. If your lecture defines ℕ without 0, replace the answers that change (only the first and last parts of task 07_1 — the README there says how).
+Many tasks use **ℕ** (the natural numbers). Books disagree whether **0** is natural. **On this exercise we use ℕ = {0, 1, 2, 3, …}**, which is common in computer-science math. If your lecture defines ℕ without 0, replace the answers that change (only parts **a**, **d** and **e** of task 07_1 — the README there says how).
 
 ---
 
@@ -89,7 +89,7 @@ Read: “the set of *x* in ℤ such that *x* is strictly greater than −3.3 and
 > [!PICTURE]
 > “*d* **divides** 30” means you can share 30 cookies into equal piles of size *d* with no crumbs: 30 = *d* · *k* for some *k* in ℕ.
 
-“30 divides *d*” turns it around: *d* must be **30, 60, 90, …** (a never-ending list unless the sheet caps it — here it does not).
+“30 divides *d*” turns it around: *d* must be **0, 30, 60, 90, …** (0 counts too, because 0 = 30 · 0; a never-ending list unless the sheet caps it — here it does not).
 
 **In task 07_1 (c) and (d)** you use that split: list divisors of 30, then describe multiples of 30.
 

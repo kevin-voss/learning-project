@@ -50,15 +50,22 @@ Index positions: `0 → 5`, `1 → 8`, `2 → 2`, `3 → 0`, `4 → 7`.
 
 ### Bubble sort (tasks 09_1 and 09_2)
 
-**Outer loop:** `i = 0, 1, …, n − 2` (each value of `i` is one **pass** / *Durchlauf*).
+**Outer loop (both variants):** `i = 0, 1, …, n − 2` (each value of `i` is one **pass** / *Durchlauf*).
 
-**Inner loop:** `j = 0, …, n − 2 − i`. Compare `A[j]` and `A[j + 1]`. **Swap** only if `A[j] > A[j + 1]`.
+**Variant 1 (task 09_1), front to back:** `j = 0, …, n − 2 − i`. Compare `A[j]` and `A[j + 1]`. **Swap** only if `A[j] > A[j + 1]`. The **largest** value moves to the end.
+
+**Variant 2 (task 09_2), back to front:** `j = n − 1, …, i + 1`. Compare `A[j − 1]` and `A[j]`. **Swap** only if `A[j − 1] > A[j]`. The **smallest** value moves to the front.
 
 > [!PICTURE]
-> Bubbles rising: after pass `i = 0`, the **largest** value among the unsorted part has “floated” to index `n − 1`.
+> Variant 1: the heaviest stone sinks to the end. Variant 2: the lightest bubble rises to the front.
 
-- **Variant 1 (task 09_1):** Inside each pass, list **every swap** and the **whole array after each swap**.
-- **Variant 2 (task 09_2):** After the inner loop finishes for one `i`, write **one line**: the whole array (no swap-by-swap list).
+What you write down:
+
+- **Task 09_1:** inside each pass, **every swap** and the **whole array after each swap**.
+- **Task 09_2:** after each pass, **one line** with the whole array (no swap-by-swap list).
+
+> [!NOTE]
+> The exam also asks for “Variante 2” and means the version from back to front (lecture 10). If your sheet or slides show other loops, follow them.
 
 ### Selection sort (task 09_3)
 
@@ -92,7 +99,7 @@ Start array: `[ 2, 1, 4, 9, 3, 5 ]`.
 ### Bubble sort
 
 > [!PICTURE]
-> Walk through a line of kids by height. Compare each **pair** of neighbors; if the left one is taller, they switch places. Repeat until nobody switches in a full walk.
+> Walk through a line of kids by height. Compare each **pair** of neighbors; if the left one is taller, they switch places. Repeat until everybody stands in order. You can walk from the front (variant 1) or from the back (variant 2).
 
 Task **09_1** records every switch; task **09_2** only the line-up after each full walk.
 

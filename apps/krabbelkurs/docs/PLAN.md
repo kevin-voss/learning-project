@@ -54,7 +54,7 @@ Rules for all of them: a wrong answer shows the right solution in the same pictu
 
 ## Content
 
-- 129 Staatsrecht questions come from her lecture quizzes. `corrections.json` leaves out five faulty ones and notes that belong to another option. The other 722 tasks were written from her course sheets by AI agents and checked by separate ones. **No person has checked them yet.** Every task names its source.
+- 134 Staatsrecht questions come from her lecture quizzes. The mistakes a review found were fixed in the quizzes themselves. `corrections.json` is empty now; it can hide a faulty question (`skip`) or its option notes (`no-notes`) until the quiz is fixed. The other 722 tasks were written from her course sheets by AI agents and checked by separate ones. **No person has checked them yet.** Every task names its source.
 - Where possible the app works out the answer itself (truth tables, search trees, sorting, binary numbers), so a typo cannot teach something wrong.
 - Everything in this folder is public in the repository. Her progress never leaves her device.
 

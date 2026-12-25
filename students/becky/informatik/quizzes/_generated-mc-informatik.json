@@ -246,11 +246,11 @@
     "thema": "Schaltwerke",
     "frage": "Ein D-Flip-Flop übernimmt den Eingang D typischerweise:",
     "a": "sofort ohne Takt, unabhängig von allem",
-    "b": "zu einem definierten Taktflanken (edge-triggered), dann hält es den Wert bis zum nächsten Takt",
+    "b": "wenn der Takt es erlaubt (Übung 04: solange der Takt 1 ist), sonst hält es den alten Wert",
     "c": "nur wenn alle Ausgänge des Decoders 1 sind",
     "d": "nur während RESET immer mit Zufallswerten",
     "richtig": "b",
-    "erklaerung": "Taktflanke definiert den Zeitpunkt; zwischen Takten bleibt der gespeicherte Wert stabil — Grundlage von Registern."
+    "erklaerung": "In Übung 04 ist das D-Flip-Flop taktzustandsgesteuert (level-triggered): Bei Takt 1 folgt Q dem Eingang D, bei Takt 0 bleibt Q gleich. Es gibt auch taktflankengesteuerte Flip-Flops (edge-triggered): Sie übernehmen D nur im Moment des Taktwechsels."
   },
   {
     "fach": "Informatik",
@@ -272,18 +272,18 @@
     "c": "Maschinencode ist immer kürzer als jeder Algorithmus in Java.",
     "d": "Assembler braucht keinen Speicher.",
     "richtig": "a",
-    "erklaerung": "Jede Assemblerzeile entspricht (hier) im Modellkurs einem Maschinenbefehl — LDA, ADD, STO usw."
+    "erklaerung": "Jede Assemblerzeile entspricht (hier) im Modellkurs einem Maschinenbefehl — LDA, ADD, STA usw."
   },
   {
     "fach": "Informatik",
     "thema": "Assembler und Maschinensprache",
-    "frage": "Nach `LDA 2` in einem Akkumulator-Modell (Zelle [2] enthält 5):",
+    "frage": "Nach `LDA [2]` in einem Akkumulator-Modell (Zelle [2] enthält 5):",
     "a": "steht 5 im Akkumulator",
     "b": "wird [2] auf 0 gesetzt",
     "c": "wird nur die Tastatur gelesen",
     "d": "bleibt der Akkumulator unverändert",
     "richtig": "a",
-    "erklaerung": "LDA (load accumulator) kopiert den Speicherinhalt der Adresse in den Akkumulator — zentral beim Trace von Übungsprogrammen."
+    "erklaerung": "LDA [2] kopiert den Inhalt von Speicherzelle 2 in den Akkumulator. Ohne Klammern lädt LDA 2 die Zahl 2 selbst."
   },
   {
     "fach": "Informatik",
@@ -299,13 +299,13 @@
   {
     "fach": "Informatik",
     "thema": "Assembler und Maschinensprache",
-    "frage": "Eine einfache Schleife mit Sprungbefehl `JMP` und bedingtem `JNZ` beendet sich, wenn:",
-    "a": "die Abbruchbedingung im Zähler/Register erfüllt ist und nicht mehr gesprungen wird",
+    "frage": "Eine einfache Schleife mit Sprungbefehl `JMP` und bedingtem `JEZ` beendet sich, wenn:",
+    "a": "der Akkumulator bei `JEZ` den Wert 0 hat und das Programm aus der Schleife herausspringt",
     "b": "nach dem ersten Durchlauf immer der Strom ausfällt",
     "c": "JMP niemals verwendet werden darf",
     "d": "der Akkumulator immer 1 bleibt",
     "richtig": "a",
-    "erklaerung": "Schleifen = Befehlsfolge + Sprung zurück; Abbruch, wenn die Bedingung für den Sprung falsch ist (z. B. Zähler null)."
+    "erklaerung": "JMP springt immer zurück zum Anfang der Schleife. JEZ (jump if equal zero) springt nur, wenn der Akkumulator 0 ist, und verlässt so die Schleife."
   },
   {
     "fach": "Informatik",
@@ -316,7 +316,7 @@
     "c": "Er ersetzt alle Flip-Flops im RAM.",
     "d": "Er wandelt ASCII automatisch in Huffman um.",
     "richtig": "a",
-    "erklaerung": "ADD, SUB usw. verändern den Akkumulator; STO schreibt ihn zurück in den Speicher — daher Spalten in Trace-Tabellen."
+    "erklaerung": "ADD, SUB usw. verändern den Akkumulator; STA schreibt ihn zurück in den Speicher — daher Spalten in Trace-Tabellen."
   },
   {
     "fach": "Informatik",

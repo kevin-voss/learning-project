@@ -13,10 +13,11 @@
           "label": "accumulator",
           "kind": "number",
           "placeholder": "0",
-          "accept": ["69"],
-          "hint": "Line 03 left 23 in the accumulator. Multiply that by 3.",
+          "accept": ["60"],
+          "hint": "Line 03 left 20 in the accumulator. Multiply that by 3.",
           "traps": [
-            { "accept": ["23"], "hint": "That was after ADD [1]. Line 04 multiplies by 3." },
+            { "accept": ["20"], "hint": "That was after ADD [1]. Line 04 multiplies by 3." },
+            { "accept": ["69"], "hint": "You loaded jar [2]. LDA 2 has no brackets, so it loads the number 2 itself." },
             { "accept": ["18"], "hint": "18 is in memory [1], not the accumulator after MUL." }
           ]
         }
@@ -33,7 +34,7 @@
           "label": "accumulator",
           "kind": "number",
           "placeholder": "0",
-          "accept": ["74"],
+          "accept": ["65"],
           "hint": "STA copies the accumulator into [0]. It does not clear the accumulator."
         },
         {
@@ -41,7 +42,7 @@
           "label": "memory [0]",
           "kind": "number",
           "placeholder": "0",
-          "accept": ["74"],
+          "accept": ["65"],
           "hint": "STA [0] stores the same value that is in the accumulator."
         }
       ]
@@ -57,10 +58,11 @@
           "label": "printed",
           "kind": "number",
           "placeholder": "0",
-          "accept": ["74"],
+          "accept": ["65"],
           "hint": "OUT prints whatever sits in memory [0] after STA.",
           "traps": [
-            { "accept": ["69"], "hint": "69 was before ADD [2]. One more step adds jar [2]." }
+            { "accept": ["60"], "hint": "60 was before ADD [2]. One more step adds jar [2]." },
+            { "accept": ["74"], "hint": "You loaded jar [2] at line 02. LDA 2 has no brackets, so it loads the number 2 itself." }
           ]
         }
       ]

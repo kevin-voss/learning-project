@@ -53,19 +53,21 @@ Tiny example:
 | Step | What happens |
 |------|----------------|
 | `INP [2]` | You type `5` at the keyboard. Jar `[2]` becomes `5`. The hand counter is not used (shown as `-` on the sheet). |
-| `LDA 2` | Copy jar `[2]` into the hand counter → counter shows `5`. |
-| `ADD [1]` | Add jar `[1]` to the counter. If `[1]` is `18`, the counter becomes `23`. |
+| `LDA [2]` | With brackets: copy **jar** `[2]` into the hand counter → counter shows `5`. |
+| `LDA 2` | Without brackets: put the **number** `2` itself into the hand counter → counter shows `2`. |
+| `ADD [1]` | Add jar `[1]` to the counter. If the counter is `2` and `[1]` is `18`, the counter becomes `20`. |
 
 **In task 05_1** you fill a table after **every** line of a given program.
 
 ### 2. The instruction set on this sheet
 
-The course uses one small machine. Brackets `[n]` mean **memory cell n**.
+The course uses one small machine. Brackets `[n]` mean **memory cell n**. A number **without** brackets is a **constant**: the number itself.
 
 | Instruction | What it does |
 |-------------|--------------|
 | `INP [n]` | Read a number from the keyboard into memory `[n]`. Accumulator unchanged. |
-| `LDA n` or `LDA [n]` | Load memory `[n]` into the accumulator. |
+| `LDA [n]` | Load memory `[n]` into the accumulator. |
+| `LDA n` | Load the constant `n` itself into the accumulator. |
 | `ADD [n]` or `ADD n` | Add memory `[n]` or the constant `n` to the accumulator. |
 | `MUL n` | Multiply the accumulator by the constant `n` (whole numbers only). |
 | `DIV n` | Divide the accumulator by `n` (integer division — drop the remainder). |
@@ -114,7 +116,7 @@ Tiny idea:
 | Assembler | The same instructions written as short mnemonics (`LDA`, `ADD`, …). |
 | Accumulator | One working register; many steps read or update this value first. |
 | Memory cell `[n]` | Jar number `n` in the machine’s small store. |
-| Immediate | A constant written in the instruction itself (e.g. `MUL 3`). |
+| Immediate | A constant written in the instruction itself (e.g. `LDA 2` or `MUL 3`). |
 | Integer division | Divide and drop the remainder (`7 DIV 2` → `3`, not `3.5`). |
 | Jump | Continue at another line number instead of the next line. |
 

@@ -8,9 +8,9 @@
       "options": [
         {
           "id": "a",
-          "text": "Unterrichtungspflicht, Art. 65 Satz 4 GG",
+          "text": "Unterrichtungspflicht, § 5 GO BReg",
           "correct": false,
-          "why": "Satz 4 betrifft die Unterrichtung des Präsidenten."
+          "why": "§ 5 GO BReg betrifft die Unterrichtung des Bundespräsidenten durch den Kanzler."
         },
         {
           "id": "b",
@@ -96,19 +96,19 @@
           "id": "b",
           "text": "Zwei Drittel der Mitglieder des Bundestages.",
           "correct": false,
-          "why": "Die Mitgliederzahl ist maßgeblich."
+          "why": "Zwei Drittel sind nicht nötig. Es genügt mehr als die Hälfte der Mitglieder."
         },
         {
           "id": "c",
           "text": "Die Mehrheit der anwesenden Mitglieder.",
           "correct": false,
-          "why": "Die Stimmenmehrheit der Anwesenden genügt nicht."
+          "why": "Es zählen alle Mitglieder des Bundestages, nicht nur die anwesenden."
         },
         {
           "id": "d",
           "text": "Die Mehrheit der abgegebenen Stimmen.",
           "correct": false,
-          "why": "Art. 63 Abs. 3 GG verlangt die Mitgliedermehrheit."
+          "why": "Es zählen alle Mitglieder des Bundestages, nicht nur die abgegebenen Stimmen."
         },
         {
           "id": "e",
@@ -196,10 +196,10 @@
           "id": "e",
           "text": "Er unterrichtet ihn über die Politik und die Geschäftsführung der Bundesminister.",
           "correct": true,
-          "why": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten."
+          "why": "§ 5 GO BReg verpflichtet den Bundeskanzler, den Bundespräsidenten laufend zu unterrichten."
         }
       ],
-      "explain": "Art. 65 Satz 4 GG enthält die Unterrichtungspflicht des Bundeskanzlers gegenüber dem Bundespräsidenten.",
+      "explain": "Die Pflicht steht in § 5 der Geschäftsordnung der Bundesregierung (GO BReg), nicht im Grundgesetz.",
       "slidePages": [
         92
       ],

@@ -41,7 +41,7 @@ recursive n=45 note: naive recursion at n=45 takes many seconds on this machine
 
 | Mistake | What you see | Fix |
 |---------|--------------|-----|
-| `fib(2)` returns `1` | Wrong base ordering | Handle `n == 1` before the recursive sum |
+| Recursive returns `0` for every `n` | The base case `n == 1` is missing | Return `1` for `n == 1` before the recursive sum |
 | Iterative returns `0` for all `n > 1` | Loop never updates | Shift `a`, `b`, and `next` each iteration |
 | Recursive `main` calls `fib(45)` in tests | Test runner times out (10 s) | Time a smaller recursive `n` for the demo, discuss `45` in words |
 | `int` overflow for large `n` | Negative garbage for big `n` | Use `long` for Fibonacci values |

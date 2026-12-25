@@ -41,7 +41,7 @@ $$\boxed{R = \{(1,1),\,(1,2),\,(1,3),\,(1,4),\,(3,1),\,(3,2),\,(3,3),\,(3,4)\}}$
 
 ### b) Relation graph
 
-Five nodes **1…4**. An arrow *x* → *y* for each pair above. Nodes **2** and **4** have **no** outgoing arrows (even first coordinates).
+Four nodes **1…4**. An arrow *x* → *y* for each pair above. Nodes **2** and **4** have **no** outgoing arrows (even first coordinates).
 
 ```mermaid
 flowchart LR

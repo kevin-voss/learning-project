@@ -11,7 +11,7 @@ On the given BST, count comparisons for inserting `17`, finding `14`, and give o
 | Rule | Meaning |
 |------|---------|
 | BST search | Smaller → left; larger → right. |
-| Comparison count (this sheet) | Count compares **while walking**; stop when you find the key or reach the **parent** of an empty child. |
+| Comparison count | One comparison for **every node** you check the key against, also the one that finds the key. An empty child costs nothing. |
 
 ## Tree (fixed)
 
@@ -34,23 +34,23 @@ graph TD
 
 1. Compare **`17`** with **`15`**. `17 > 15` → go **right**.
 2. Compare **`17`** with **`21`**. `17 < 21` → go **left** (subtree rooted at `16`).
-3. The empty spot for a value between `16` and `21` is the **right child of `16`**. Attach **`17`** there.
+3. Compare **`17`** with **`16`**. `17 > 16` → go **right**. This child is empty, so attach **`17`** there.
 
-*Why two comparisons?* The sheet counts **`15`** and **`21`** only — you do not add a third line for comparing at `16`.
+*Why three comparisons?* Node `16` has two empty children. Only the compare with `16` tells you which one is right.
 
 ### Final answer (a)
 
-**Compared with:** `15`, `21`. **How many:** **2**. **Where:** right child of **`16`**.
+**Compared with:** `15`, `21`, `16`. **How many:** **3**. **Where:** right child of **`16`**.
 
 ## b) Find `14`
 
 1. Compare **`14`** with **`15`**. `14 < 15` → go **left**.
 2. Compare **`14`** with **`11`**. `14 > 11` → go **right**.
-3. Next node is **`14`** — **found** (no third counted compare on this sheet).
+3. Compare **`14`** with **`14`**. Equal → **found**.
 
 ### Final answer (b)
 
-**Compared with:** `15`, `11`. **How many:** **2**.
+**Compared with:** `15`, `11`, `14`. **How many:** **3**.
 
 ## c) A new value with exactly two insert comparisons
 
@@ -67,7 +67,7 @@ So any integer **`> 21`** works (examples: **`22`**, **`25`**, **`100`**).
 2. `22` vs `21` → right into **empty** child (2nd compare).
 3. Hang **`22`** as **right child of `21`**.
 
-*Why not `18`–`20`?* Those lie between `16` and `21`; the walk must also compare with **`16`** — **three** comparisons on this counting rule.
+*Why not `18`–`20`?* Those lie between `16` and `21`; the walk must also compare with **`16`** — **three** comparisons, just like `17`.
 
 *Why not `2`–`10` on the left?* After `15` and `11`, both child slots of `11` are taken — you would compare with `2` or `14` next (third compare).
 
@@ -79,8 +79,8 @@ Example: **`22`**. **Why:** only compares at **`15`** and **`21`**, then uses th
 
 | Mistake | Why it is wrong |
 |---------|-----------------|
-| Three compares for `17` with `15`, `21`, `16` | Matches strict node-by-node thinking but **not** this sheet’s stop rule. |
+| Two compares for `17` with `15` and `21` | Leaves out `16`. Without that compare you do not know if `17` hangs left or right of `16`. |
 | `18` as a two-compare insert | Needs compare with **`16`** as well. |
-| `14` as two compares with `15` and `14` | Finding stops after **`15`** and **`11`** on the walk down. |
+| Two compares for `14` with `15` and `11` | Leaves out the last one: only `14 = 14` tells you that the key is found. |
 
 Back to [Task 08_3](../README.md).

@@ -56,7 +56,7 @@ The exact millisecond numbers change per computer — that is fine. The **values
 <details>
 <summary>My recursive fib(2) is wrong</summary>
 
-`fib(2)` needs `fib(1) + fib(0)` → `1 + 0 = 2`. Check that `n == 1` returns `1` and `n <= 0` returns `0` **before** the recursive line.
+`fib(2)` needs `fib(1) + fib(0)` → `1 + 0 = 1`. Check that `n == 1` returns `1` and `n <= 0` returns `0` **before** the recursive line.
 
 </details>
 

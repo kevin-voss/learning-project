@@ -6,7 +6,7 @@
 
 ---
 
-### Pass `i = 0` (inner `j = 0, 1, 2`)
+### Pass `i = 0` (inner `j = 0, 1, 2, 3`)
 
 | Step | Swap (values) | Array after swap |
 |------|---------------|------------------|
@@ -14,22 +14,22 @@
 | 2 | 8 and 0 | `[ 5, 2, 0, 8, 7 ]` |
 | 3 | 8 and 7 | `[ 5, 2, 0, 7, 8 ]` |
 
-*Why three swaps?* The largest value 8 walks to index 4.
+*Why three swaps for four compares?* At `j = 0`, 5 and 8 are already in order. Then the largest value 8 walks to index 4.
 
-### Pass `i = 1` (`j = 0, 1`)
+### Pass `i = 1` (`j = 0, 1, 2`)
 
 | Step | Swap | Array after |
 |------|------|-------------|
 | 1 | 5 and 2 | `[ 2, 5, 0, 7, 8 ]` |
 | 2 | 5 and 0 | `[ 2, 0, 5, 7, 8 ]` |
 
-### Pass `i = 2` (`j = 0`)
+### Pass `i = 2` (`j = 0, 1`)
 
 | Step | Swap | Array after |
 |------|------|-------------|
 | 1 | 2 and 0 | `[ 0, 2, 5, 7, 8 ]` |
 
-### Pass `i = 3`
+### Pass `i = 3` (`j = 0`)
 
 No swaps — already sorted.
 

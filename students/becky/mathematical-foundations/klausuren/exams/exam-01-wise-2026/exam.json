@@ -20,7 +20,7 @@
           "id": "a",
           "text": "67₁₀",
           "correct": false,
-          "why": "67 wäre 1000011₂. Hier fehlen die Stellen 2⁵ und 2⁴ nicht so, und 2¹ ist 0."
+          "why": "67 wäre 1000011₂, also 64 + 2 + 1. In 110101₂ sind andere Stellen gesetzt: 32 + 16 + 4 + 1."
         },
         {
           "id": "b",
@@ -96,13 +96,13 @@
           "id": "b",
           "text": "Es existiert kein Studierender, der keine Klausur bestanden hat",
           "correct": false,
-          "why": "Das klingt nach ¬∃s ∃k (s hat k nicht bestanden), also nach „jeder hat jede Klausur bestanden“."
+          "why": "Das wäre ¬∃s ∀k ¬(s hat k bestanden), umgeformt ∀s ∃k (s hat k bestanden): Jeder hat mindestens eine Klausur bestanden. Die Formel sagt dagegen, dass jeder mindestens eine Klausur nicht bestanden hat."
         },
         {
           "id": "c",
           "text": "Alle Studierenden haben (mindestens) eine Klausur bestanden",
           "correct": false,
-          "why": "Das wäre ∀s ∃k (s hat k bestanden). Die Formel sagt etwas Stärkeres über das Nicht-Bestehen aller Klausuren."
+          "why": "Das wäre ∀s ∃k (s hat k bestanden). Die Formel heißt umgeformt ∀s ∃k ¬(s hat k bestanden): Jeder hat mindestens eine Klausur nicht bestanden. Das ist eine andere Aussage."
         },
         {
           "id": "d",

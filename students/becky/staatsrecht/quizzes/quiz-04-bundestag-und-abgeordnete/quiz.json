@@ -10,34 +10,34 @@
           "id": "a",
           "text": "Über ihre Aufhebung entscheidet allein das zuständige Gericht.",
           "correct": false,
-          "why": "Art. 46 Abs. 2 und 4 GG enthalten Ausnahmen und Eingriffsmöglichkeiten."
+          "why": "Über die Aufhebung entscheidet der Bundestag, nicht ein Gericht."
         },
         {
           "id": "b",
           "text": "Sie schützt nur Äußerungen in Ausschüssen und im Plenum.",
           "correct": false,
-          "why": "Indemnität schützt parlamentarische Äußerungen."
+          "why": "Das beschreibt die Indemnität nach Art. 46 Abs. 1 GG. Die Immunität erfasst grundsätzlich auch Straftaten außerhalb des Parlaments."
         },
         {
           "id": "c",
           "text": "Sie schließt jede Strafverfolgung ohne Ausnahme aus.",
           "correct": false,
-          "why": "Der Schutz endet grundsätzlich mit dem Mandat."
+          "why": "Der Bundestag kann die Verfolgung genehmigen. Bei einer Festnahme bei Begehung der Tat oder im Laufe des folgenden Tages ist keine Genehmigung nötig."
         },
         {
           "id": "d",
           "text": "Der Bundestag kann die Strafverfolgung genehmigen.",
           "correct": true,
-          "why": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Die Genehmigung kann durch den Bundestag erteilt werden. Bei Ergreifung bei der Tat oder im Laufe des folgenden Tages gilt die Ausnahme des Abs. 2."
+          "why": "Nach Art. 46 Abs. 2 GG darf ein Abgeordneter mit Genehmigung des Bundestages verfolgt werden."
         },
         {
           "id": "e",
           "text": "Sie bleibt nach dem Ende des Mandats für frühere Taten bestehen.",
           "correct": false,
-          "why": "Immunität erfasst grundsätzlich auch auß parlamentarische Straftaten."
+          "why": "Die Immunität endet mit dem Mandat. Danach ist die Strafverfolgung ohne Genehmigung möglich."
         }
       ],
-      "explain": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Die Genehmigung kann durch den Bundestag erteilt werden. Bei Ergreifung bei der Tat oder im Laufe des folgenden Tages gilt die Ausnahme des Abs. 2.",
+      "explain": "Art. 46 Abs. 2 bis 4 GG schützt die Arbeitsfähigkeit des Parlaments. Der Bundestag kann die Genehmigung erteilen. Wird der Abgeordnete bei Begehung der Tat oder im Laufe des folgenden Tages festgenommen, gilt die Ausnahme des Abs. 2.",
       "slidePages": [
         72,
         73
@@ -297,7 +297,7 @@
           "id": "a",
           "text": "Der Schutz gilt nur nach Zustimmung des Bundesrates.",
           "correct": false,
-          "why": "Abstimmungen sind nach Art. 46 Abs. 1 GG geschützt."
+          "why": "Der Schutz folgt direkt aus Art. 46 Abs. 1 GG. Eine Zustimmung des Bundesrates ist nicht nötig."
         },
         {
           "id": "b",
@@ -309,19 +309,19 @@
           "id": "c",
           "text": "Er erfasst jede private Äußerung außerhalb des Parlaments.",
           "correct": false,
-          "why": "Der Schutz setzt keine Bundesratszustimmung voraus."
+          "why": "Private Äußerungen sind nicht erfasst. Geschützt sind Abstimmungen und Äußerungen im Bundestag oder in seinen Ausschüssen."
         },
         {
           "id": "d",
           "text": "Der Schutz endet stets mit der laufenden Wahlperiode.",
           "correct": false,
-          "why": "Verleumderische Beleidigungen sind ausgenommen."
+          "why": "Der Schutz gilt dauerhaft, also auch nach dem Ende der Wahlperiode und des Mandats."
         },
         {
           "id": "e",
           "text": "Er schützt auch verleumderische Beleidigungen uneingeschränkt.",
           "correct": false,
-          "why": "Private Äußerungen sind nicht von Art. 46 Abs. 1 GG erfasst."
+          "why": "Verleumderische Beleidigungen sind nach Art. 46 Abs. 1 Satz 2 GG ausgenommen."
         }
       ],
       "explain": "Art. 46 Abs. 1 GG schützt Abstimmungen und parlamentarische Äußerungen dauerhaft. Verleumderische Beleidigungen sind ausgenommen.",
@@ -331,40 +331,40 @@
     },
     {
       "id": "exam-q9",
-      "prompt": "Ein Abgeordneter wird bei einer Straftat auf frischer Tat betroffen. Welche Besonderheit gilt?",
+      "prompt": "Ein Abgeordneter wird bei Begehung einer Straftat festgenommen. Welche Besonderheit gilt?",
       "options": [
         {
           "id": "a",
           "text": "Die Strafverfolgung ist für die gesamte Wahlperiode ausgeschlossen.",
           "correct": false,
-          "why": "Art. 46 Abs. 2 GG enthält eine Ausnahme."
+          "why": "Im Gegenteil: In diesem Fall ist die Strafverfolgung sogar ohne Genehmigung möglich."
         },
         {
           "id": "b",
           "text": "Der Bundestag verliert dadurch sein Recht auf Aussetzung.",
           "correct": false,
-          "why": "Das Aussetzungsrecht bleibt nach Abs. 4 bestehen."
+          "why": "Der Bundestag kann nach Art. 46 Abs. 4 GG weiterhin verlangen, dass das Verfahren ausgesetzt wird."
         },
         {
           "id": "c",
           "text": "Die Genehmigung nach Art. 46 Abs. 2 GG ist dann entbehrlich.",
           "correct": true,
-          "why": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen."
+          "why": "Art. 46 Abs. 2 GG macht eine Ausnahme, wenn der Abgeordnete bei Begehung der Tat oder im Laufe des folgenden Tages festgenommen wird."
         },
         {
           "id": "d",
           "text": "Die Strafverfolgung setzt zwingend ein Mandatsende voraus.",
           "correct": false,
-          "why": "Ein Mandatsende ist nicht erforderlich."
+          "why": "Das Mandat muss nicht enden. Die Verfolgung ist auch während des Mandats möglich."
         },
         {
           "id": "e",
           "text": "Nur der Bundesrat darf die Verfolgung genehmigen.",
           "correct": false,
-          "why": "Der Bundestag kann die Aussetzung verlangen."
+          "why": "Für Genehmigungen ist der Bundestag zuständig, nicht der Bundesrat. Hier ist aber gar keine Genehmigung nötig."
         }
       ],
-      "explain": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Ergreifung bei der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
+      "explain": "Art. 46 Abs. 2 GG enthält eine Ausnahme für die Festnahme bei Begehung der Tat oder im Laufe des folgenden Tages. Abs. 4 regelt das Aussetzungsverlangen.",
       "slidePages": [
         72,
         73

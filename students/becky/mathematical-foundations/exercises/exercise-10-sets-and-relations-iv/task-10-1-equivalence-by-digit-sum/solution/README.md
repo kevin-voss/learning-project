@@ -83,10 +83,10 @@ So **R** is **transitive**.
 | 1 | 10 (only 1+0) |
 | 2 ≤ *s* ≤ 9 | 1(*s*−1) in words: tens 1, ones *s*−1 — e.g. *s*=5 → 14 |
 | 10 | 19 (1+9) |
-| 11 ≤ *s* ≤ 17 | e.g. 99 gives 18; for 17 use 98 (9+8), and similarly fill gaps |
+| 11 ≤ *s* ≤ 17 | tens *s*−9, ones 9 — e.g. *s*=11 → 29, *s*=17 → 89 |
 | 18 | 99 |
 
-9. **Why not stop at 9?** Sums **10** through **18** need a large tens digit (e.g. **19** for sum 10). They still lie in **A**.
+9. **Why not stop at 9?** Sums **10** through **18** occur too: put **9** in the ones place and *s*−9 in the tens place (e.g. **19** for sum 10, **29** for sum 11). These numbers all lie in **A**.
 
 10. **Count:** The possible sums are exactly **1, 2, 3, …, 18** — that is **18** values, each giving one equivalence class.
 

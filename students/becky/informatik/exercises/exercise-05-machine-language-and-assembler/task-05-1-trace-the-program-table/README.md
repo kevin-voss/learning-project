@@ -41,18 +41,18 @@ Use these to catch slips **after** you finish the whole table.
 
 | After line | Accumulator | `[0]` | `[1]` | `[2]` |
 |------------|-------------|-------|-------|-------|
-| 04 `MUL 3` | `69` | `-` | `18` | `5` |
-| 06 `STA [0]` | `74` | `74` | `18` | `5` |
-| 08 `HLT` (same as after 07) | `74` | `74` | `18` | `5` |
+| 04 `MUL 3` | `60` | `-` | `18` | `5` |
+| 06 `STA [0]` | `65` | `65` | `18` | `5` |
+| 08 `HLT` (same as after 07) | `65` | `65` | `18` | `5` |
 
-The program should **print** `74` at line `07`.
+The program should **print** `65` at line `07`.
 
 ## Little helpers
 
 <details>
 <summary>What does `LDA 2` load — the number 2 or jar `[2]`?</summary>
 
-On this sheet, `LDA 2` loads **memory cell `[2]`**, which already holds `5`. The accumulator becomes `5`.
+The **number 2**. Without brackets, the number itself is meant, so the accumulator becomes `2`. Only `LDA [2]` (with brackets) would load memory cell `[2]`, which holds `5`. The lecture and the exam use the same rule.
 
 </details>
 

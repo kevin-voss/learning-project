@@ -35,9 +35,9 @@ Explain each line of the given program and say what it prints.
 
 ## What the whole program does (summary)
 
-It **counts how many times you can integer-halve the input** stored in `[0]` **before the halved value becomes `0`**, and prints that count from `[1]`.
+It **counts how many times you can integer-halve the input** stored in `[0]` **while the result is still greater than `0`**, and prints that count from `[1]`.
 
-Equivalently: keep replacing `n` with `⌊n/2⌋` until `n` is `0`; the printed value is the number of replacements (for `n ≥ 1`).
+Equivalently: keep replacing `n` with `⌊n/2⌋` until `n` is `1`; the printed value is the number of replacements (for `n ≥ 1`). The last halving, from `1` to `0`, only ends the loop and is **not** counted.
 
 ## Trace input `8`
 
@@ -61,7 +61,7 @@ Line `03`–`05`: acc `1`, `DIV 2` → `0`, jump to `11` without running `06`–
 
 **Example:** input `8` → output **`3`**.
 
-**One-sentence story:** The program repeatedly halves the input in `[0]` until that halving yields zero, counting each halving step in `[1]`, then prints the counter.
+**One-sentence story:** The program repeatedly halves the input in `[0]` until a halving yields zero, counts in `[1]` only the halvings before that one, then prints the counter.
 
 ## Common mistakes
 

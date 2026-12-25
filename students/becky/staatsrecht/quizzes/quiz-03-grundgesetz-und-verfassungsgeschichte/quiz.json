@@ -10,19 +10,19 @@
           "id": "a",
           "text": "Art. 79 Abs. 2 GG verlangt eine Mehrheit der Mitglieder beider Organe.",
           "correct": false,
-          "why": "Art. 79 Abs. 2 GG zählt Mitglieder und Bundesratsstimmen."
+          "why": "Die Mehrheit der Mitglieder (absolute Mehrheit) reicht nicht. Nötig sind im Bundestag zwei Drittel der Mitglieder und im Bundesrat zwei Drittel der Stimmen."
         },
         {
           "id": "b",
           "text": "Art. 79 Abs. 2 GG verlangt drei Viertel der Bundesratsstimmen.",
           "correct": false,
-          "why": "Im Bundesrat sind zwei Drittel der Stimmen erforderlich."
+          "why": "Im Bundesrat sind zwei Drittel der Stimmen erforderlich, nicht drei Viertel."
         },
         {
           "id": "c",
           "text": "Art. 79 Abs. 2 GG verlangt zwei Drittel der abgegebenen Bundestagsstimmen allein.",
           "correct": false,
-          "why": "Die Mitgliedermehrheit im Bundestag ist erforderlich."
+          "why": "Im Bundestag zählen zwei Drittel der Mitglieder, nicht der abgegebenen Stimmen. Außerdem muss der Bundesrat mit zwei Dritteln seiner Stimmen zustimmen."
         },
         {
           "id": "d",

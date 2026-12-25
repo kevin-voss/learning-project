@@ -52,19 +52,19 @@
           "id": "a",
           "text": "Alle Staatsgewalt geht vom Parlament aus, das keiner Rückbindung an den Volkswillen bedarf.",
           "correct": false,
-          "why": "Das Grundgesetz verlangt nicht für jede Entscheidung eine Abstimmung."
+          "why": "Die Staatsgewalt geht vom Volk aus, nicht vom Parlament. Auch das Parlament braucht die Rückbindung an das Volk."
         },
         {
           "id": "b",
           "text": "Nur die Gesetzgebung, nicht die Verwaltung, bedarf einer demokratischen Legitimation.",
           "correct": false,
-          "why": "Art. 20 Abs. 2 GG führt die Staatsgewalt auf das Volk zurück."
+          "why": "Auch die Verwaltung übt Staatsgewalt aus und braucht deshalb demokratische Legitimation."
         },
         {
           "id": "c",
           "text": "Der Bundestag darf seine Legitimation unabhängig vom Volk aus seiner eigenen Stellung begründen.",
           "correct": false,
-          "why": "Auch die Verwaltung braucht demokratische Legitimation."
+          "why": "Der Bundestag erhält seine Legitimation durch die Wahl des Volkes, nicht aus sich selbst."
         },
         {
           "id": "d",
@@ -76,7 +76,7 @@
           "id": "e",
           "text": "Jede staatliche Entscheidung muss durch eine unmittelbare Volksabstimmung bestätigt werden.",
           "correct": false,
-          "why": "Demokratische Legitimation verlangt Rückbindung an das Volk."
+          "why": "Das Grundgesetz verlangt nicht für jede Entscheidung eine Abstimmung. Das Volk handelt auch durch besondere Organe."
         }
       ],
       "explain": "Art. 20 Abs. 2 GG nennt Wahlen und Abstimmungen sowie besondere Organe der Gesetzgebung, vollziehenden Gewalt und Rechtsprechung.",
@@ -92,7 +92,7 @@
           "id": "a",
           "text": "Die Wahl der Abgeordneten erfolgt allgemein und unmittelbar.",
           "correct": false,
-          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Art. 38 Abs. 1 Satz 1 GG verlangt unmittelbare Wahl."
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Beide Grundsätze stehen in Art. 38 Abs. 1 Satz 1 GG."
         },
         {
           "id": "b",
@@ -104,19 +104,19 @@
           "id": "c",
           "text": "Die Wahl der Abgeordneten erfolgt gleich und geheim.",
           "correct": false,
-          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Stimmen haben grundsätzlich gleichen Zählwert."
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Jede Stimme zählt gleich viel, und die Stimmabgabe bleibt geheim."
         },
         {
           "id": "d",
           "text": "Die Wahl der Abgeordneten erfolgt frei und gleich.",
           "correct": false,
-          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Öffentlichkeit ersetzt die geheime Stimmabgabe nicht."
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Niemand darf Druck auf die Wahl ausüben, und jede Stimme zählt gleich viel."
         },
         {
           "id": "e",
           "text": "Die Wahl der Abgeordneten erfolgt geheim und unmittelbar.",
           "correct": false,
-          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Wahl muss frei von Weisungen sein."
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Stimmabgabe bleibt geheim, und zwischen Wählern und Abgeordneten stehen keine Wahlleute."
         }
       ],
       "explain": "Art. 38 Abs. 1 Satz 1 GG nennt allgemein, unmittelbar, frei, gleich und geheim. Die Wahl ist unmittelbar.",

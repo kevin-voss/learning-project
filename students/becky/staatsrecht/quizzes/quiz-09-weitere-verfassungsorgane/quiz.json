@@ -58,7 +58,7 @@
           "id": "b",
           "text": "Die Bundestagsmitglieder werden vom Bundestag entsprechend dem Stärkeverhältnis der Fraktionen bestimmt.",
           "correct": false,
-          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Länder sind durch Bundesratsmitglieder vertreten."
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Das bestimmt Art. 53a Abs. 1 Satz 2 GG."
         },
         {
           "id": "c",
@@ -76,7 +76,7 @@
           "id": "e",
           "text": "Die Länder werden durch Mitglieder des Bundesrates vertreten.",
           "correct": false,
-          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Die Bundestagsmitglieder bestimmt der Bundestag nach Fraktionsstärke."
+          "why": "Diese Aussage ist richtig und daher nicht auszuwählen. Nach Art. 53a Abs. 1 GG ist jedes Land durch ein Mitglied des Bundesrates vertreten."
         }
       ],
       "explain": "Art. 53a Abs. 1 GG bestimmt zwei Drittel Bundestagsmitglieder und ein Drittel Bundesratsmitglieder. Eine hälftige Verteilung ist daher falsch.",
@@ -92,19 +92,19 @@
           "id": "a",
           "text": "Er besteht aus Mitgliedern der Bundesversammlung und des Bundesrates.",
           "correct": false,
-          "why": "Die Bundesversammlung ist ein anderes Organ."
+          "why": "Die Bundesversammlung wählt nur den Bundespräsidenten. Im Vermittlungsausschuss sitzen Mitglieder des Bundestages und des Bundesrates."
         },
         {
           "id": "b",
           "text": "Er besteht aus Mitgliedern des Bundestages und der Bundesregierung.",
           "correct": false,
-          "why": "Die Bundesregierung ist nicht Mitglied des Vermittlungsausschusses."
+          "why": "Die Bundesregierung stellt keine Mitglieder. Neben dem Bundestag ist der Bundesrat vertreten."
         },
         {
           "id": "c",
           "text": "Er besteht aus den Ministerpräsidenten und dem Bundespräsidenten.",
           "correct": false,
-          "why": "Die Bundesversammlung und Ministerpräsidenten bilden dieses Gremium nicht."
+          "why": "Der Bundespräsident gehört dem Ausschuss nicht an, und es fehlen die Mitglieder des Bundestages."
         },
         {
           "id": "d",
@@ -116,7 +116,7 @@
           "id": "e",
           "text": "Er besteht aus je einem Mitglied jeder Landesregierung und dem Bundeskanzler.",
           "correct": false,
-          "why": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor."
+          "why": "Der Bundeskanzler gehört dem Ausschuss nicht an, und es fehlen die Mitglieder des Bundestages."
         }
       ],
       "explain": "Art. 77 Abs. 2 GG sieht Mitglieder beider Organe vor. Die Bundesratsmitglieder im Ausschuss sind nicht an Weisungen gebunden.",
@@ -256,7 +256,7 @@
           "id": "a",
           "text": "Zwei Drittel seiner Mitglieder, mindestens die Mehrheit der Bundesratsstimmen.",
           "correct": false,
-          "why": "Die besondere Mehrheit und die Voraussetzungen des Art. 115a Abs. 2 GG sind maßgeblich."
+          "why": "Es zählen zwei Drittel der abgegebenen Stimmen. Die Mindestzahl richtet sich nach den Mitgliedern des Gemeinsamen Ausschusses, nicht nach dem Bundesrat."
         },
         {
           "id": "b",
@@ -268,19 +268,19 @@
           "id": "c",
           "text": "Die Mehrheit seiner Mitglieder, mindestens zwei Drittel der Bundestagsmitglieder.",
           "correct": false,
-          "why": "Die Mehrheit allein reicht ohne Zweidrittelmehrheit der abgegebenen Stimmen nicht."
+          "why": "Die Mehrheit der Mitglieder ist nur die Mindestzahl. Zusätzlich sind zwei Drittel der abgegebenen Stimmen nötig."
         },
         {
           "id": "d",
           "text": "Die Mehrheit der abgegebenen Stimmen ohne weitere Mindestzahl.",
           "correct": false,
-          "why": "Die Norm verlangt mindestens die Mitgliedermehrheit."
+          "why": "Die einfache Mehrheit reicht nicht. Nötig sind zwei Drittel der abgegebenen Stimmen und mindestens die Mehrheit der Mitglieder."
         },
         {
           "id": "e",
-          "text": "Die Feststellung setzt die besonderen Voraussetzungen des Art. 115a Abs. 2 GG voraus.",
+          "text": "Zwei Drittel der Stimmen des Bundesrates, mindestens die Mehrheit der Landesregierungen.",
           "correct": false,
-          "why": "Die Mindestzahl bezieht sich auf die Mitglieder des Gemeinsamen Ausschusses."
+          "why": "Hier entscheidet der Gemeinsame Ausschuss selbst, nicht der Bundesrat oder die Landesregierungen."
         }
       ],
       "explain": "Art. 115a Abs. 2 GG verlangt zwei Drittel der abgegebenen Stimmen, mindestens die Mehrheit der Mitglieder des Gemeinsamen Ausschusses.",

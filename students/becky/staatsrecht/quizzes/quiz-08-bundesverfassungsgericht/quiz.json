@@ -145,7 +145,7 @@
           "id": "c",
           "text": "Die Länderparlamente wählen sämtliche Richter unmittelbar.",
           "correct": false,
-          "why": "Auch der Bundesrat wählt Richter."
+          "why": "Die Länderparlamente wählen keine Richter. Die Länder wirken nur über den Bundesrat mit."
         },
         {
           "id": "d",

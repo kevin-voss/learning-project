@@ -52,11 +52,11 @@ There is no program. Compare your lists to the steps below. We use **ℕ = {0, 1
 
 ### Part d
 
-1. **Translate:** “30 divides *d*” means *d* = 30 · *k* for *k* ∈ ℕ (here *k* ≥ 1 gives the usual positives).
-2. **Shape:** 30, 60, 90, … — never stops.
-3. **Enumerated form with dots:** { 30, 60, 90, … }
+1. **Translate:** “30 divides *d*” means *d* = 30 · *k* for some *k* ∈ ℕ. Our ℕ contains 0, so *k* = 0 is allowed and gives *d* = 0.
+2. **Shape:** 0, 30, 60, 90, … — never stops.
+3. **Enumerated form with dots:** { 0, 30, 60, 90, … }
 
-**Answer d:** { 30, 60, 90, … } (infinite)
+**Answer d:** { 0, 30, 60, 90, … } (infinite)
 
 ### Part e
 
@@ -80,13 +80,13 @@ There is no program. Compare your lists to the steps below. We use **ℕ = {0, 1
 
 ## If your course uses ℕ = {1, 2, 3, …}
 
-Then **a** becomes { 1, 2 } (drop 0) and **e** uses *n* ∈ {1,…,5}, giving { 2, 5, 10, 17, 26 }.
+Then **a** becomes { 1, 2 } (drop 0), **d** becomes { 30, 60, 90, … } (drop 0) and **e** uses *n* ∈ {1,…,5}, giving { 2, 5, 10, 17, 26 }.
 
 ## Common mistakes
 
 | Mistake | What you see | Fix |
 |---------|----------------|-----|
-| Forgetting 0 in ℕ | **a** or **e** misses 0 | Say clearly which ℕ you use; here 0 counts |
+| Forgetting 0 in ℕ | **a** or **d** misses 0, or **e** misses 1 | Say clearly which ℕ you use; here 0 counts |
 | Including endpoints | **a** or **b** has 2,7 or −3,3 | Strict **<** — ends are out |
 | Missing a divisor of 30 | **c** skips 6 or 15 | Check 30 = 2·15 = 3·10 = 5·6 |
 | Finite list for **d** | You stop at one number | Multiples of 30 go on forever — use … |
